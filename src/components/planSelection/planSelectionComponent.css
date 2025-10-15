@@ -1,0 +1,164 @@
+.custom-memberlist {
+    width: 100%;
+    padding: 12px;
+}
+.custom-first-title-section {
+    width: 100%;
+    border: 1px dashed rgb(170, 175, 185);
+    text-align: center;
+    padding: 30px;
+}
+
+.custom-memberlist .col-lg-3 {
+    vertical-align: top;
+    min-height: 40px; 
+    display: inline-block !important;
+    float: none !important;
+}
+.custom-plan-name {
+    color: #555b5a;
+    font-size: 15px;
+}
+.custom-checkbox-planandprovider .MuiFormControlLabel-root {
+    margin-left: -12px !important;
+}
+.custom-planList{
+    width: 100%;
+    padding: 20px 0;
+}
+.custom-title-section p.headline {
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+}
+.custom-benefits-button {
+    justify-content: center;
+}
+.custom-benefits-button button {
+    padding: 10px 30px;
+    font-size: 12px;
+}
+div#benefit-615923 {
+    max-width: 100% !important;
+}
+.custom-benefit-title-section p.headline {
+    color: #000;
+    font-weight: bold;
+}
+.custom-checkbox-planandprovider .custom-control-label::after {
+    width: 22.4px;
+    height: 22.4px;
+    background-image: url(/src/resources/images/white_tick.png) !important;
+    background-size: 12px 10px;
+    background-position: top 3px left 2px;
+}
+.custom-control-input:checked + .custom-control-label::before {
+    background-color: #274463;
+    border: 0px;
+}
+.custom-compare-button-section.custom-benefits-button {
+    justify-content: flex-end;
+}
+.custom-compare-button-section p.headline {
+    margin-right: 47px;
+}
+.dashboard-home-content-container .row .card {
+    min-height: auto !important;
+}
+/* .back-btn, .next-btn {
+    font-size: 0.85rem !important;
+    padding: 7px 30px !important;
+} */
+.custom-title-section.custom-first-title-section p.mb-0 {
+    font-size: 16px;
+    color: #000;
+    font-weight: 700;
+}
+/* .dashboard-home-content-container .row .card:focus,
+.dashboard-home-content-container .row .card:hover {
+    background-color: #fff; 
+    cursor: pointer;
+} */
+.dashboard-home-content-container .row .card:focus .selectProvider {
+    background-color: #274463;
+    color: #fff;
+}
+/* btn Class*/
+.back-btn, .next-btn {
+   font-size: 0.875rem;
+   font-weight: 700;
+   padding: 20px 35px !important;
+}
+.MuiTypography-body1 {
+    font-size: 0.9rem !important;
+    font-family: "Open Sans", sans-serif !important;
+
+}
+.custom-checkbox-planandprovider .MuiFormGroup-root {
+    margin-bottom: 0px !important;
+}
+
+.custom-memberlist .MuiFormControlLabel-root {
+    align-items: center;
+}
+.arrow-right.faded-right {
+    pointer-events: none;
+    opacity: 0.3;
+}
+.arrow-left.faded-left {
+    pointer-events: none;
+    opacity: 0.3;
+}
+/*
+.custom-memberlist span.MuiButtonBase-root.MuiIconButton-root.MuiCheckbox-root.MuiCheckbox-colorPrimary.MuiIconButton-colorPrimary {
+    padding-top: 9px !important;
+    top: -7px;
+}
+ .plan-select-btn .back-btn.provider-next-btn , .plan-select-btn .next-btn.provider-next-btn  {
+    text-transform: uppercase;
+    padding: 10px 30px !important;
+    line-height: 0.2;
+    height: 46px;
+} */
+
+  @media only screen and (min-width: 992px) and (max-width:1024px){
+  
+    button.compare-btn {
+        margin-right: 2em;
+    }
+
+  }
+  @media only screen and (min-width: 768px) and (max-width:991px){
+  
+    button.compare-btn {
+        margin-right: 2em;
+    }
+  }
+
+  @media only screen  and (max-width:767.7px){
+      .provider-bck-btn {
+        margin-bottom: 3%;
+    }
+    .provider-next-btn {
+        margin-right: 1%;
+    }
+   .Plan-view-btn{
+        padding: 15px 0px;
+   }
+   .custom-plan-card-main-section.card{
+        width: auto !important;
+    }
+    button.compare-btn {
+        margin-right: 4em;
+    }
+    .arrow-left {
+        margin-left: -10px !important;
+        width: 0px !important;
+        z-index: 1;
+        
+    }
+    .arrow-right {
+        margin-right: -10px !important;
+        width: 0 !important;
+    }
+}

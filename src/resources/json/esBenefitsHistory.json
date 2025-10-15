@@ -1,0 +1,494 @@
+{
+  "stateId": "GA",
+  "languageId": "en",
+  "screenName": "UserDashboard",
+  "pageId": "515",
+  "pageName": "UserDashboard page",
+  "config": {
+    "id": "42",
+    "align": "center",
+    "backgroundImage": {
+      "url": "/src/resources/images/white_tick.png",
+      "size": "",
+      "alt": "",
+      "position": ""
+    }
+  },
+  "content": {
+    "header": {
+      "config": {
+        "id": "43",
+        "align": "center",
+        "theme": "theme-background-light"
+      },
+      "content": {
+        "logoDetails": {
+          "items": [
+            {
+              "id": "4",
+              "url": "/src/resources/images/state_logo.png",
+              "altText": "State logo",
+              "title": "",
+              "textAlign": "center",
+              "href": "http://dhhs.ne.gov/Pages/default.aspx",
+              "target": "_blank"
+            }
+          ]
+        },
+        "welcomeMessage": {
+          "text": "Welcome"
+        },
+        "navigationDetails": {
+          "theme": "theme-background-light",
+          "textAlign": "right",
+          "items": [
+            {
+              "id": "2664",
+              "text":"Casa",
+              "href": "/home",
+              "highlight": false,
+              "target": "_self"
+            },
+            {
+              "id": "2665",
+              "text": "HELP",
+              "href": "/help",
+              "highlight": false,
+              "target": "_blank"
+            },
+            {
+              "id": "2666",
+              "text": "ABOUT US",
+              "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+              "highlight": false,
+              "target": "_blank"
+            },
+            {
+              "id": "2667",
+              "text": "MY ACCOUNT",
+              "href": "#",
+              "highlight": false,
+              "target": "_self",
+              "subMenu": [
+                {
+                  "id": "2669",
+                  "text": "My Profile",
+                  "href": "/user/my-account",
+                  "target": "_self",
+                  "highlight": false
+                },
+                {
+                  "id": "2668",
+                  "text": "Logout",
+                  "href": "/logout",
+                  "target": "_self",
+                  "highlight": false
+                }
+              ]
+            }
+          ]
+        },
+        "languageDetails": {
+          "textAlign": "right",
+          "defaultLang": {
+            "value": "en",
+            "title": "English"
+          },
+          "options": [
+            {
+              "value": "en",
+              "title": "English"
+            },
+            {
+              "value": "vi",
+              "title": "Ti\u1ebfng Vi\u1ec7t"
+            },
+            {
+              "value": "uk",
+              "title": "\u0410\u041d\u0413\u041b\u0406\u0419\u0421\u042c\u041a\u0410"
+            },
+            {
+              "value": "ru",
+              "title": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+            },
+            {
+              "value": "es",
+              "title": "ESPA\u00d1OLA"
+            },
+            {
+              "value": "pt",
+              "title": "Portugu\u00eas"
+            },
+            {
+              "value": "zh",
+              "title": "\u82f1\u8bed"
+            }
+          ]
+        }
+      }
+    },
+    "footer": {
+      "config": {
+        "id": "52",
+        "align": "center",
+        "theme": "theme-background-dark-grey"
+      },
+      "content": {
+        "mainContent": {
+          "textAlign": "left",
+          "headline": {
+            "text": "State Information"
+          },
+          "text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+        },
+        "contactDetails": {
+          "textAlign": "right",
+          "items": [
+            {
+              "id": "9100",
+              "text": "Chat with Us",
+              "iconDetails": {
+                "url": "/src/resources/images/chat_icon.png"
+              },
+              "altText": "Chat with Us",
+              "title": "",
+              "href": "https://kog.chfs.ky.gov/public/contact/"
+            },
+            {
+              "id": "18",
+              "text": "Call Us",
+              "iconDetails": {
+                "url": "/src/resources/images/phone_icon.png"
+              },
+              "altText": "Call Us",
+              "title": "",
+              "href": "https://kog.chfs.ky.gov/public/contact/"
+            },
+            {
+              "id": "20",
+              "text": "Email Us",
+              "iconDetails": {
+                "url": "/src/resources/images/email_icon.png"
+              },
+              "altText": "Email Us",
+              "title": "",
+              "href": "https://kog.chfs.ky.gov/public/contact/"
+            }
+          ]
+        },
+        "policyLinks": {
+          "textAlign": "center",
+          "items": [
+            {
+              "id": "22",
+              "text": "Privacy Policy",
+              "href": "http://www.nebraska.gov/policies/",
+              "target": "_blank"
+            },
+            {
+              "id": "23",
+              "text": "Accessibility Policy",
+              "href": "http://www.nebraska.gov/policies/",
+              "target": "_blank"
+            },
+            {
+              "id": "24",
+              "text": "Non-discrimination Policy",
+              "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+              "target": "_blank"
+            }
+          ]
+        },
+        "copyright": {
+          "textAlign": "center",
+          "text": "&copy; 2012-2019. All Rights Reserved."
+        }
+      }
+    },
+    "benefitshistory": {
+      "config": {
+        "id": "6120",
+        "align": "center",
+        "theme": "theme-background-light-grey",
+        "height": "tall"
+      },
+      "content": {
+        "dashboardHeaderLinks": [
+          {
+            "id": "6121",
+            "text":"Tutorial aplicación",
+            "href": "/src/resources/videos/instruction_video.mp4",
+            "target": "_blank",
+            "iconDetails": {
+              "url": "/src/resources/images/application_workthrough.png",
+              "altText":"Tutorial aplicación"
+            },
+            "show": true
+          },
+          {
+            "id": "6122",
+            "text": "Ayuda - Tablero de instrumentos",
+            "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+            "target": "_blank",
+            "iconDetails": {
+              "url": "/src/resources/images/help_dashboard.png",
+              "altText": "Help-Dashboard"
+            },
+            "show": true
+          }
+        ],
+        "navigationButton": [
+          {
+            "id": "223",
+            "href": "#",
+            "text": "Imprime esta página",
+            "target": "",
+            "name": "printThisPage",
+            "className": "btn-outline-dark small",
+            "isDisabled": false
+          }
+        ],
+        "healthcare": {
+          "config": {
+            "id": "6120",
+            "align": "center",
+            "theme": "theme-background-light-grey",
+            "height": "tall",
+            "className": "theme-background-dark",
+            "headerText": "Historial de beneficios"
+          },
+          "content": {
+            "table": {
+              "headers": [
+                {
+                  "text":"Miembro",
+                  "field": "memberName"
+                },
+                {
+                  "text":"ID de Caso",
+                  "field": "caseId"
+                },
+                {
+                  "text":"Fecha de nacimiento",
+                  "field": "dateOfBirth"
+                },
+                {
+                  "text":"Estado",
+                  "field": "status"
+                },
+                {
+                  "text":"HMO",
+                  "field": "hmo"
+                },
+                {
+                  "text":"Fecha de inicio de elegibilidad",
+                  "field": "eligibilityBeginDate"
+                },
+                {
+                  "text":"Fecha de finalización de la elegibilidad",
+                  "field": "eligibilityEndDate"
+                },
+                {
+                  "text":"Fecha de inicio de su inscripción",
+                  "field": "enrollmentBeginDate"
+                },
+                {
+                  "text":"Fecha de finalización de su inscripción",
+                  "field": "enrollmentEndDate"
+                },
+                {
+                  "text":"Fecha de Renovación",
+                  "field": "renewalDate"
+                },
+                {
+                  "text":"Programa",
+                  "field": "program"
+                },
+                {
+                  "text":"Proveedor",
+                  "field": "provider"
+                },
+                {
+                  "text":"Número de seguridad social",
+                  "field": "ssn"
+                }
+              ],
+              "isExpandable": false,
+              "expandableRowData": [
+                {
+                  "text":"Programa",
+                  "field": "program"
+                },
+                {
+                  "text":"Proveedor",
+                  "field": "provider"
+                },
+                {
+                  "text":"Número de seguridad social",
+                  "field": "ssn"
+                }
+              ],
+              "tooltipInfo":{
+                "field" : "status",
+                "text": "<div className=\"tooltip-content\"><p><span>Activo</span> : actualmente inscritos en este programa.</p><p><span>Inactivo</span> : No receiveing ​​beneficios de este programa en este momento.</p><p><span>en proceso</span> : Aplicación en revisión por parte del Estado.</p><p><span>Enviado</span> : Aplicación enviado correctamente a Estado.</p><p><span>Elegibles</span> : No cumplir con los criterios de elegibilidad para este programa. No inscrito.</p></div>"
+              },
+              "viewHistoryButton": {
+                "id": "223",
+                "href": "#",
+                "text":"ESPALDA",
+                "target": "/user/benefits",
+                "name": "back",
+                "className": "btn-dark small",
+                "isDisabled": false,
+                "ref":"myBenefits"
+              }
+            }
+          },
+          "className": "healthcare"
+        },
+        "snap": {
+          "config": {
+            "id": "6120",
+            "align": "center",
+            "theme": "theme-background-light-grey",
+            "height": "tall",
+            "headerText": "Historial de beneficios"
+          },
+          "content": {
+            "table": {
+              "headers": [
+                {
+                  "text":"Identificación Caso / ID de la aplicación",
+                  "field": "caseId"
+                },
+                {
+                  "text":"ID de la persona",
+                  "field": "personId"
+                },
+                {
+                  "text":"Estado",
+                  "field": "status"
+                },
+                {
+                  "text": "Cantidad de beneficio recibido por última vez",
+                  "field": "currentMonthBenefitAmount"
+                },
+                {
+                  "text":"Fecha de inicio de su inscripción",
+                  "field": "enrollmentBeginDate"
+                },
+                {
+                  "text":"Fecha de finalización de su inscripción",
+                  "field": "enrollmentEndDate"
+                }
+              ],
+              "isExpandable": false,
+              "expandableRowData": [],
+              "viewHistoryButton": {
+                "id": "223",
+                "href": "#",
+                "text":"ESPALDA",
+                "target": "/user/benefits",
+                "name": "back",
+                "className": "btn-dark small",
+                "isDisabled": false,
+                "ref":"myBenefits"
+              }
+            }
+          },
+          "className": "healthcare"
+        },
+        "tanf": {
+          "config": {
+            "id": "6120",
+            "align": "center",
+            "theme": "theme-background-light-grey",
+            "height": "tall",
+            "headerText": "Historial de beneficios"
+          },
+          "content": {
+            "table": {
+              "headers": [
+                {
+                  "text":"Identificación Caso / ID de la aplicación",
+                  "field": "caseId"
+                },
+                {
+                  "text":"ID de la persona",
+                  "field": "personId"
+                },
+                {
+                  "text":"Estado",
+                  "field": "status"
+                },
+                {
+                  "text": "Cantidad de beneficio recibido por última vez",
+                  "field": "currentMonthBenefitAmount"
+                },
+                {
+                  "text":"Fecha de inicio de su inscripción",
+                  "field": "enrollmentBeginDate"
+                },
+                {
+                  "text":"Fecha de finalización de su inscripción",
+                  "field": "enrollmentEndDate"
+                }
+              ],
+              "isExpandable": false,
+              "expandableRowData": [],
+              "viewHistoryButton": {
+                "id": "223",
+                "href": "#",
+                "text":"ESPALDA",
+                "target": "/user/benefits",
+                "name": "back",
+                "className": "btn-dark small",
+                "isDisabled": false,
+                "ref":"myBenefits"
+              }
+            }
+          },
+          "className": "tanf"
+        },
+        "datanotfound":{
+          "text" : "Sin registros inactivos disponibles para este programa.",
+          "id" : "1.3",
+          "style": "info-section",
+          "type" : "info"
+        }
+      },
+      "className": "benefits-history"
+    },
+    "banner": {
+      "config": {
+        "id": "468",
+        "align": "right",
+        "theme": "theme-background-dark",
+        "bannerImage": {
+          "alt": "banner image",
+          "title": "",
+          "url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+        },
+        "height": "short"
+      },
+      "content": {
+        "headline": {
+          "text":"Mi Historia Beneficio"
+        },
+        "paragraph": {
+          "text": ""
+        },
+        "primaryButton": {
+          "id": "14672",
+          "href": "#",
+          "text": "",
+          "target": ""
+        },
+        "hatchText": {
+          "text": ""
+        }
+      },
+      "className": ""
+    }
+  }
+}

@@ -1,0 +1,414 @@
+{
+    "data": {
+        "statusCode": 200,
+        "timestamp": 1564664557,
+        "message": "SUCCESSFULLY DATA FETCHED",
+        "data": {
+            "stateId": "GA",
+            "languageId": "en",
+            "screenName": "myBenefit",
+            "pageId": "516",
+            "pageName": "My Benefits",
+            "config": {
+              "id": "42",
+              "align": "center",
+              "backgroundImage": {
+                "url": "/src/resources/images/white_tick.png",
+                "size": "",
+                "alt": "",
+                "position": "",
+                "theme": "theme-background-light"
+              },
+              "className": "benefits-content",
+              "theme": "theme-background-light"
+            },
+            "content": {
+              "section": [
+                {
+                  "navigationButton": [
+                    {
+                      "id": "223",
+                      "href": "#",
+                      "text": "REPORT CHANGES",
+                      "target": "/user/reportchanges",
+                      "name": "reportChanges",
+                      "className":"btn-dark small",
+                      "isDisabled":false,
+                            "ref":"reportChanges"
+                    },
+                    {
+                      "id": "223",
+                      "href": "#",
+                      "text": "SELECT PLAN/PROVIDER",
+                      "target": "/user/selectPlanProvider",
+                      "name": "selectPlanProvider",
+                      "className":"btn-outline-dark small",
+                      "isDisabled":false,
+                      "ref":"planSelection"
+                      
+                    },
+                    {
+                      "id": "223",
+                      "href": "#",
+                      "text": "Print this page",
+                      "target": "",
+                      "name": "printThisPage",
+                      "className": "btn-outline-dark small",
+                      "isDisabled":false
+                    }
+                  ],
+                  "healthcare": {
+                    "config": {
+                      "id": "6120",
+                      "align": "center",
+                      "theme": "theme-background-light-grey",
+                      "height": "tall",
+                      "className": "theme-background-dark",
+                      "headerText": "Benefit Details"
+                    },
+                    "content": {
+                      "table": {
+                        "headers": [
+                          {
+                            "text": "Member",
+                            "field": "memberName"
+                          },
+                          {
+                            "text": "Case ID",
+                            "field": "caseId"
+                          },
+                          {
+                            "text": "Date of Birth",
+                            "field": "dateOfBirth",
+                            "type":"date"
+                          },
+                          {
+                            "text": "Status",
+                            "field": "status"
+                          },
+                          {
+                            "text": "HMO",
+                            "field": "hmo"
+                          },
+                          {
+                            "text": "Eligibility Begin Date",
+                            "field": "eligibilityBeginDate",
+                            "type":"date"
+                          },
+                          {
+                            "text": "Eligibility End Date",
+                            "field": "eligibilityEndDate",
+                            "type":"date"
+                          },
+                          {
+                            "text": "Enrollment Begin Date",
+                            "field": "enrollmentBeginDate",
+                            "type":"date"
+                          },
+                          {
+                            "text": "Enrollment End Date",
+                            "field": "enrollmentEndDate",
+                            "type":"date"
+                          },
+                          {
+                            "text": "Renewal Date",
+                            "field": "renewalDate",
+                            "type":"date"
+                          }
+                        ],
+                        "isExpandable": true,
+                        "expandableRowData": [
+                          {
+                            "text": "Program",
+                            "field": "program"
+                          },
+                          {
+                            "text": "Provider",
+                            "field": "provider"
+                          },
+                          {
+                            "text": "SSN",
+                            "field": "ssn"
+                          }
+                        ],
+                        "isToolTipEnabled": true,
+                        "tooltipInfo":{
+                          "field" : "status",
+                          "text": "<div className=\"tooltip-content\"><p><span>Active</span> : Currently enrolled in this program. </p><p><span>Inactive</span> : Not receiveing benefits for this program at this time. </p><p><span>In-process</span> : Application under review by State.</p><p><span>Submitted</span> : Application successfully submitted to State. </p><p><span>Ineligible</span> : Do not meet the eligibility criteria for this program. Not enrolled.</p></div>"
+                        },
+                        "viewHistoryButton":{
+                            "id": "223",
+                            "href": "#",
+                            "text": "View Benefit History",
+                            "target": "/user/benefitshistory",
+                            "name": "viewHistory",
+                            "className":"btn-outline-dark small",
+                            "isDisabled":false,
+                            "ref": "healthcare"
+                        }
+                      }
+                    },
+                    "className": "healthcare"
+                  },
+                  "snap": {
+                    "config": {
+                      "id": "6120",
+                      "align": "center",
+                      "theme": "theme-background-light-grey",
+                      "height": "tall",
+                      "headerText": {
+                        "text": "SNAP Unit Head",
+                        "field": "memberName"
+                      }
+                    },
+                    "content": {
+                      "table": {
+                        "headers": [
+                          {
+                            "text": "Member",
+                            "field": "memberName"
+                          },
+                          {
+                            "text": "Case ID/App ID",
+                            "field": "caseId"
+                          },
+                          {
+                            "text": "Person Id",
+                            "field": "personId"
+                          },
+                          {
+                            "text": "Status",
+                            "field": "status"
+                          },
+                          {
+                            "text": "Current Month Benefit Amount",
+                            "field": "currentMonthBenefitAmount"
+                          },
+                          {
+                            "text": "Next Month Benefit Amount",
+                            "field": "nextMonthBenefitAmount"
+                          },
+                          {
+                            "text": "Enrollment Begin Date",
+                            "field": "enrollmentBeginDate",
+                            "type":"date"
+                          },
+                          {
+                            "text": "Enrollment End Date",
+                            "field": "enrollmentEndDate",
+                            "type":"date"
+                          }
+                        ],
+                        "isExpandable": false,
+                        "expandableRowData": [],
+                        "isToolTipEnabled": true,
+                        "tooltipInfo":{
+                          "field" : "status",
+                          "text": "<div className=\"tooltip-content\"><p><span>Active</span> : Currently enrolled in this program. </p><p><span>Inactive</span> : Not receiveing benefits for this program at this time. </p><p><span>In-process</span> : Application under review by State.</p><p><span>Submitted</span> : Application successfully submitted to State. </p><p><span>Ineligible</span> : Do not meet the eligibility criteria for this program. Not enrolled.</p></div>"
+                        },
+                        "viewHistoryButton":{
+                          "id": "223",
+                          "href": "#",
+                          "text": "View History",
+                          "target": "/user/benefitshistory",
+                          "name": "viewHistory",
+                          "className": "btn-outline-dark small",
+                          "isDisabled": false,
+                          "ref": "snap"
+                        }
+                      }
+                    },
+                    "className": "healthcare"
+                  },
+                  "tanf": {
+                    "config": {
+                      "id": "6120",
+                      "align": "center",
+                      "theme": "theme-background-light-grey",
+                      "height": "tall",
+                      "headerText": {
+                        "text": "HOH",
+                        "field": "memberName"
+                      }
+                    },
+                    "content": {
+                      "table": {
+                        "headers": [
+                          {
+                            "text": "Case ID/App ID",
+                            "field": "caseId"
+                          },
+                          {
+                            "text": "Person Id",
+                            "field": "personId"
+                          },
+                          {
+                            "text": "Status",
+                            "field": "status"
+                          },
+                          {
+                            "text": "Benefit Amount",
+                            "field": "currentMonthBenefitAmount"
+                          },
+                          {
+                            "text": "Enrollment Begin Date",
+                            "field": "enrollmentBeginDate",
+                            "type":"date"
+                          },
+                          {
+                            "text": "Enrollment End Date",
+                            "field": "enrollmentEndDate",
+                            "type":"date"
+                          }
+                        ],
+                        "isExpandable": false,
+                        "expandableRowData": [               
+                        ],
+                        "isToolTipEnabled": true,
+                        "tooltipInfo":{
+                          "field" : "status",
+                          "text": "<div className=\"tooltip-content\"><p><span>Active</span> : Currently enrolled in this program. </p><p><span>Inactive</span> : Not receiveing benefits for this program at this time. </p><p><span>In-process</span> : Application under review by State.</p><p><span>Submitted</span> : Application successfully submitted to State. </p><p><span>Ineligible</span> : Do not meet the eligibility criteria for this program. Not enrolled.</p></div>"
+                        },
+                        "viewHistoryButton":{
+                          "id": "223",
+                          "href": "#",
+                          "text": "View History",
+                          "target": "/user/benefitshistory",
+                          "name": "viewHistory",
+                          "className": "btn-outline-dark small",
+                          "isDisabled": false,
+                          "ref": "tanf"
+                        }
+                      }
+                    },
+                    "className": "healthcare"
+                  },
+                  "datanotfound":{
+                    "text" : "No Records available, since you are not enrolled in this program.",
+                    "id" : "1.3",
+                    "style": "info-section",
+                    "type": "info"
+                  },
+                  "premiumPayment": {
+                    "config": {
+                      "id": "612",
+                      "align": "center",
+                      "theme": "theme-background-light-grey",
+                      "height": "tall",
+                      "className": "theme-background-dark",
+                      "headerText": "Premium Payment Details"
+                    },
+                    "content": {
+                      "table": {
+                        "headers": [
+                          {
+                            "text": "Payment Date",
+                            "field": "paymentDate",
+                            "type":"date"
+                          },
+                          {
+                            "text": "Premium Amount Paid",
+                            "field": "amountPaid",
+                            "type": "decimal",
+                            "isDollarSymbolRequired": true
+                          },
+                          {
+                            "text": "Payment Type",
+                            "field": "paymentType"
+                          },
+                          {
+                            "text": "Payment Mode",
+                            "field": "payMode"
+                          },
+                          {
+                            "text": "Account",
+                            "field": "account",
+                            "type": "mask"
+                          },
+                          {
+                            "text": "Reference ID",
+                            "field": "referenceId"
+                          },
+                          {
+                            "text": "Status",
+                            "field": "status"
+                          }
+                        ],
+                        "previewTable": true,
+                        "previewTableDataLimit": 5,
+                        "isToolTipEnabled": true,
+                        "tooltipInfo":{
+                          "field" : "status",
+                          "text": "<div className=\"tooltip-content\"><p><span>Active</span> : Currently enrolled in this program. </p><p><span>Inactive</span> : Not receiveing benefits for this program at this time. </p><p><span>In-process</span> : Application under review by State.</p><p><span>Submitted</span> : Application successfully submitted to State. </p><p><span>Ineligible</span> : Do not meet the eligibility criteria for this program. Not enrolled.</p></div>"
+                        },
+                        "viewHistoryButton": {
+                          "id": "223",
+                          "href": "#",
+                          "text": "View More Payments",
+                          "target": "/user/paymenthistory",
+                          "name": "viewMorePayments",
+                          "className": "btn-outline-dark small",
+                          "isDisabled": false,
+                          "ref": "healthcare"
+                        }
+                      },
+                      "currentPayment": {
+                        "config": {
+                          "id": "612",
+                          "align": "center",
+                          "theme": "theme-background-light-grey",
+                          "height": "tall",
+                          "className": "theme-background-light-grey",
+                          "headerText": "Current Premium Payment"
+                        },
+                        "currentPaymentTile": [
+                          {
+                            "type":"currentPayment",
+                            "text": "Amount you need to pay",
+                            "currency_prefix": "$",
+                            "content-align":"middle"
+                          },
+                          {
+                            "type":"dueDate",
+                            "text": "Payment Due Date",
+                            "currency_prefix": "$",
+                            "content-align":"middle"
+                          },
+                          {
+                            "type":"paymentTotal",
+                            "subtext_1": "Due this month",
+                            "subtext_2": "Past Due",
+                            "text": "Total Amount Due",
+                            "currency_prefix": "$",
+                            "content-align":"custom"
+                          },
+                          {
+                            "type":"payNow",
+                            "payNowButton": {
+                              "type": "button",
+                              "text": "Pay Now",
+                              "style": "btn-dark",
+                              "className": "btn-dark small"
+                            },
+                            "or": {
+                              "text": "OR"
+                            },
+                            "mailtoCheck": {
+                              "type":"mailBox",
+                              "text": "Mail Check to:",
+                              "label":"NJ Family Care, P.O. BOX :8485 Trenton,NJ 08650-9912"
+                            },
+                            "content-align":"middle"
+                          }
+                        ]
+                      }
+                    },
+                    "className": "premiumPayment"
+                  }
+                }
+              ]
+            }
+          }
+          
+    }
+}

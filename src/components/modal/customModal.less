@@ -1,0 +1,124 @@
+
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+ @import '../../resources/constants.less';
+
+.modal {
+	.extra-large-modal {
+		@media (min-width: 992px) {
+			&.modal-lg, &.modal-xl {
+				max-width: 820px;
+				.modal-content {
+					.modal-footer {
+						.buttonWidthSecondary {
+							max-width: 170px;
+						}
+					}
+				}
+			}
+		}
+	}
+
+    .modal-content {
+        padding: 15px 15px 25px 15px;
+        .banner-modal-close {
+            position: absolute;
+            right: 10px;
+            top: 5px;
+        }
+        .banner-modal-header {
+			border-bottom: 0px;
+			figure {
+				margin: 0 10px 0 0;
+				img.max-width {
+					max-width: 30px;
+				}
+			}
+        }
+        .modal-title {
+            font-family: 'Open Sans', Arial, sans-serif;
+            font-size: 22px;
+            font-weight: bold;
+            color: @dark-blue;
+            text-align: center;
+            width: 100%;
+        }
+        .close {
+            margin: 0px;
+        }
+        .modal-body {
+            font-family: 'Open Sans', Arial, sans-serif;
+            font-size: 19px;
+            text-align: center;
+            color: @black;
+            line-height: 27px;
+            word-break: break-word;
+		}
+		.alignVertical {
+				padding: 20px 109px;
+		}
+        .modal-footer {
+            justify-content: center;
+            border-top: 0px;
+            .buttonWidthSecondary {
+                padding: 18px 2px;
+				margin-left: 13px;
+				max-width: 136px;
+			}
+			.buttonWidthPrimary {
+                padding: 18px 12px;
+    			margin-right: 30px;
+			}
+			.preserveButtonTextCase {
+				text-transform: none;
+			}
+            @media (max-width: 767px) {
+              display: flex;
+              justify-content: center;
+            }
+            .primary {
+                flex: 1;
+			}
+
+			@media (max-width: 991.98px) {
+				.btn-fullWidth {
+					width: 100%;
+					margin: auto;
+    				margin-top: 10px;
+				}
+			}
+
+            .secondary {
+                flex: 1;
+            }
+		}
+		@media screen and (max-width: 767px) and (min-width: 320px){
+			.alignVertical {
+				padding: inherit;
+				.buttonWidthPrimary {
+					margin-right: 0px;
+					margin-bottom: 35px;
+				}
+				.buttonWidthSecondary {
+					margin-left: 0px;
+					max-width: none;
+				}
+                }
+            }
+
+        @media (max-device-width: 823px) and (orientation: portrait) {
+            .modal-title {
+                font-size: 25px;
+            }
+        }
+    }
+
+    @media (min-width: 992px) {
+        .modal-lg, .modal-xl {
+            max-width: 650px;
+        }
+    }
+}

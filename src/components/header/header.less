@@ -1,0 +1,391 @@
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+
+@import '../../resources/constants.less';
+
+.header-container {
+	.logged-user {
+		margin-top: 5px;
+		margin-bottom: 5px;
+		font-size: 14px;
+		width: 100%;
+		padding: 0px 150px 0px;
+	}
+
+    &.navbar {
+        padding: 0px !important;
+        height: 104px !important;
+        border-top: 4.8px solid @yellow !important;
+    }
+    .header-content-center {
+        margin: 0px;
+        width: 100%;
+		padding: 0px 150px 0px;
+		font-family: @font-family;
+		font-weight: bold;
+        .navbar-brand {
+            font-size: 9.6px !important;
+            .header-logo {
+                height: 20px;
+            }
+        }
+
+        .navbar-nav {
+            a:focus {
+                background-color: #f4f4f4;
+            }
+            .nav-link {
+                color: @black !important;
+                font-size: 14px !important;
+            }
+            >a {
+                &.nav-link {
+                    margin-right: 15px !important;
+                }
+                &.highlight {
+                    background-color: @light-grey;
+                    color: @dark-blue !important;
+                    border-radius: 3.2px;
+                    padding-right: 15px;
+                    padding-left: 15px;
+                }
+			}
+			div {
+				&.sub-menu {
+					&.highlight {
+						background-color: @light-grey;
+						color: @dark-blue !important;
+						border-radius: 3.2px;
+						padding-right: 15px;
+						padding-left: 15px;
+					}
+				}
+			}
+        }
+
+        .bg-language {
+			background-color: @light-grey;
+			.selected {
+				background-color: @dark-blue;
+				color: @white;
+			}
+            
+        }
+
+        div {
+            &.dropdown {
+                width: 145px !important;
+                height: 100% !important;
+                a {
+                    &.dropdown-toggle {
+						font-size: 14px !important;
+                        color: @dark-blue !important;
+                    }
+                }
+            }
+		}
+
+		div.sub-menu {
+            &.dropdown {
+                width: 145px !important;
+				height: 100% !important;
+				margin-right: 68px;
+                a {
+                    &.dropdown-toggle {
+						font-size: 14px !important;
+                        color: @black !important;
+					}
+					&.dropdown-toggle::after {
+						font-size: 14px !important;
+                        color: @dark-blue !important;
+					}
+				}
+				.dropdown-menu {
+					top: 37px;
+					left: 20px !important;
+					padding: 0px;
+					min-width: 160px;
+					a {
+						&.dropdown-item {
+							padding: 20px 24px;
+							font-size: 14px !important;
+							border-bottom: 1px solid @grey;
+                            font-weight: 600;
+                            color: @black;
+						}
+						&.dropdown-item:last-child {
+							padding: 20px 24px;
+							font-size: 14px !important;
+							border-bottom: 0px;
+                            font-weight: 600;
+                            color: @black;
+						}
+						&:active {
+							background-color: @light-grey;
+							color: @black;
+						}
+					}
+				}
+            }
+        }
+
+        .navbar-toggler {
+            background-color: @light-grey !important;
+            border-color: transparent !important;
+        }
+
+        .sideNavigation {
+            height: 100%; /* 100% Full-height */
+            width: 0; /* 0 width - change this with JavaScript */
+            position: fixed; /* Stay in place */
+            z-index: 2; /* Stay on top */
+            top: 104px; /* Stay at the top */
+            right: 0; /* Open from right */
+            background-color: @white; /* White*/
+            overflow: hidden; /* Disable horizontal scroll */
+            padding-top: 8px; /* Place content 60px from the top */
+            transition: 0.5s; /* 0.5 second transition effect to slide in the sidenav */
+			opacity: 0;
+
+			.scroll {
+				position: absolute;
+				top: 0px;
+				left: 0px;
+				width: 100%;
+				overflow-y: scroll;
+
+				.card {
+					border: none;
+					color: @black;
+					font-size: 18px;
+					.card-header {
+						background-color: @white;
+						padding: 16px;
+						border-bottom: none;
+						&.active {
+							background-color: @light-grey;
+							border-left: 5px solid @yellow;
+						}
+						.accordian-open {
+							width: 0;
+							height: 0;
+							border: 5px solid transparent;
+							border-top: 5px solid @dark-blue;
+							position: absolute;
+							right: 16px;
+							top: 25px;
+						}
+						.accordian-close {
+							width: 0;
+							height: 0;
+							border: 5px solid transparent;
+							border-left: 5px solid @dark-blue;
+							position: absolute;
+							right: 16px;
+							top: 24px;
+						}
+					}
+					a {
+						text-decoration: none;
+						.card-body {
+							padding: 16px 32px;
+							font-size: 18px;
+							color: @black;
+						}
+					}
+				}
+			}
+        }
+
+        .small-screen-only {
+            display: none;
+        }
+
+        @media (max-width: 991.98px) {
+
+            .small-screen-only {
+                display: block;
+            }
+
+            .navigation-overlay {
+                position: fixed; /* Sit on top of the page content */
+                width: 0%; /* Full width (cover the whole page) */
+                height: 100%; /* Full height (cover the whole page) */
+                top: 104px;
+                right: 0;
+                bottom: 0;
+                background-color: @overlay-dark; /* Black background with opacity */
+                z-index: 1; /* Specify a stack order in case you're using a different order for other elements */
+                cursor: pointer; /* Add a pointer on hover */
+                transition: 0.5s;
+                opacity: 0;
+                &.show-overlay {
+                    width: 100%;
+                    opacity: 1;
+                }
+            }
+
+            .navbar-brand {
+                .header-logo {
+                    height: 30px;
+                }
+            }
+        }
+
+        @media (max-width: 767.98px) {
+			&.logged-user-menu {
+				margin-bottom: 16px;
+			}
+
+            .sideNavigation {
+                top: 80px;
+                .nav-link {
+                    color: @black !important;
+                    font-size: 14px !important;
+                    padding: 12px !important;
+                }
+                >a {
+                    &.nav-link {
+                        padding-right: 32px !important;
+                    }
+				}
+
+				.card {
+					font-size: 14px !important;
+					.card-header {
+						padding: 12px;
+						.accordian-open {
+							top: 20px;
+						}
+						.accordian-close {
+							top: 18px;
+						}
+					}
+					.card-body {
+						padding: 12px 24px;
+						font-size: 14px !important;
+						color: @black;
+					}
+				}
+
+                &.sideNavigationClose {
+                    width: 0%;
+                }
+
+                &.sideNavigationOpen {
+                    width: 65%;
+                    opacity: 1;
+                }
+            }
+
+            .navbar-brand {
+                .header-logo {
+                    height: 25px;
+                }
+            }
+
+            .navbar-toggler {
+                height: 36.8px !important;
+                padding: 4.8px !important;
+                .navbar-toggler-icon {
+                    font-size: 14px;
+                }
+            }
+
+            .navigation-overlay {
+                top: 80px;
+            }
+
+            .small-screen-only {
+                div {
+                    &.dropdown {
+                        width: 136px !important;
+                        a {
+                            &.dropdown-toggle {
+                                font-size: 14px !important;
+                                color: @dark-blue !important;
+                            }
+                        }
+                    }
+                }
+
+                .bg-language {
+                    background-color: @light-grey;
+                }
+            }
+        }
+
+        @media (max-width: 991.98px) and (min-width: 768px) {
+			.logged-user {
+				font-size: 14px;
+			}
+
+			&.logged-user-menu {
+				margin-bottom: 24px;
+			}
+
+            .sideNavigation {
+                .nav-link {
+                    color: @black !important;
+                    font-size: 18px !important;
+                    padding: 16px !important;
+                }
+                &.sideNavigationOpen {
+                    width:40%;
+                    opacity: 1;
+                }
+            }
+
+            .small-screen-only {
+                div {
+                    &.dropdown {
+                        width: 192px !important;
+                    }
+
+                    a {
+                        &.dropdown-toggle {
+                            font-size: 22.4px !important;
+                            color: @dark-blue !important;
+                        }
+                    }
+                }
+
+                .bg-language {
+                    background-color: @light-grey;
+                }
+            }
+        }
+	}
+
+	@media (max-width: 991.98px){
+		.logged-user {
+			margin-top: 0px;
+			margin-bottom: 0px;
+		}
+	}
+
+    @media (max-width: 767.98px) {
+        &.navbar {
+            height: 80px !important;
+        }
+    }
+
+    @media (max-width: 1199.98px) {
+		.logged-user {
+			padding: 0px 24px 0px;
+		}
+
+        .header-content-center {
+			padding: 0px 24px 0px;
+        }
+
+        .dropdown-menu {
+            left: auto !important;
+            right: 0 !important;
+        }
+    }
+
+}

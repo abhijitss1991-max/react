@@ -1,0 +1,110 @@
+{
+  "allFieldsMandatory_1": "All fields with",
+  "allFieldsMandatory_2": "*",
+  "allFieldsMandatory_3": "are mandatory",
+  "meAndMyHouseHold": "Me and My Household",
+  "incomeInfo": "Income Information",
+  "expenses": "Expenses and deductions",
+  "healthInsuranceCover": "Health Insurance Coverage",
+  "resource": "Resources",
+  "eduction": "Education and Training",
+  "addInfo": "Additional Information",
+  "summary": "Application Summary",
+  "submitApp": "Submit Application",
+  "submitAppBtn": "SUBMIT APPLICATION",
+  "whatNxt": "What's Next",
+  "voterReg": "Voter Registration",
+  "application": "Application",
+  "progress": "Progress",
+  "back": "Back",
+  "backToHome": "Back To Home",
+  "next": "Next",
+  "saveAsDraft": "Save As Draft",
+  "save": "SAVE",
+  "submit": "SUBMIT",
+  "date": "Date",
+  "lastSaved": "Last Saved",
+  "applicationData": "Application Data Saved Successfully",
+  "understand": "OK",
+  "voterSubmit": "Continue",
+  "employmentQuestions": "Back to Employment Questions",
+  "otherIncomeQuestions": "Back to Other Income Questions",
+  "backToDeductionQuestions": "BACK TO Deductions Questions",
+  "backToExpenseQuestions": "BACK TO Expenses Questions",
+  "backToHealthInsuranceQuestions": "Back to Health Insurance Information Questions",
+  "backToEducationTrainingQuestions": "Back to Education & Training Questions",
+  "backToAdditionalQuestions": "Back to Additional Information Questions",
+  "descheader": {
+    "text": "Application Walkthrough",
+    "descriptionText": "Application Walkthrough"
+  },
+  "desscHelp": "Help - ",
+  "descriptionTextHeader": [
+    {
+      "text": "PH - Application Walkthrough",
+      "descriptionText": "PH - Application Walkthrough"
+    },
+    {
+      "text": "Help - Me And My Household",
+      "descriptionText": "Help - Me And My Household"
+    }
+  ],
+  "submitTextHeader": [
+    {
+      "text": "Application Walkthrough",
+      "descriptionText": "Application Walkthrough"
+    },
+    {
+      "text": "Help - Submit Application",
+      "descriptionText": "Help - Submit Application"
+    }
+  ],
+  "whatsNextTextHeader": [
+    {
+      "text": "Application Walkthrough",
+      "descriptionText": "Application Walkthrough"
+    },
+    {
+      "text": "Help - What's Next",
+      "descriptionText": "Help - What's Next"
+    }
+  ],
+  "voterTextHeader": [
+    {
+      "text": "Application Walkthrough",
+      "descriptionText": "Application Walkthrough"
+    },
+    {
+      "text": "Help - Voter Registration",
+      "descriptionText": "Help - Voter Registration"
+    }
+  ],
+  "snapModalData": "Completing as much of the application as possible will help in determining eligibility for the program(s) you have selected. ",
+  "voterRegModalData": "Would you like to take a survey at this time?  ",
+  "voterRadio": "<span class=\"voterRadio\"> <input type= \"radio\" name=\"yes\"> Yes </span> <span class=\"voterRadio\"> <input type= \"radio\" name=\"yes\"> No </span>",
+  "customModalText": "Are you sure you want to remove this member?         If you do, any information you entered will be lost.        Click \"OK\" to continue or click \"CANCEL\" to stay on the current page.",
+  "customModalUnSelectText": "The Information you have entered in this section will be deleted. Do you want to continue?",
+  "customModalHICText": "Health Coverage Information entered will be deleted. Do you want to continue?",
+  "customModalEduText": "Education and Training Information entered for the unselected Member will be deleted. Do you want to continue?",
+  "customModalResourceText": "Resources Information entered will be deleted. Do you want to continue?",
+  "customModalAdditionalText": "Additional Information entered will be deleted. Do you want to continue?",
+  "yes_txt": "Yes",
+  "no_txt": "No",
+  "removeMemOk": "OK",
+  "removeMemCancel": "CANCEL",
+  "addressOk": "Ok",
+  "addressHeader": "Verify your address details",
+  "whatsNextTitle": "Would you like to take a Survey at this time",
+  "customOwnrHeader": "Owner Information entered will be deleted. Do you want to continue?",
+  "dataLoseTitle": "Are you sure you want to leave this page?",
+  "dataLoseMsg": "If you do, any information you entered will be lost. Click \"<strong>OK</strong>\" to continue or click \"<strong>CANCEL</strong>\" to stay on the current page",
+  "incompleteModTitle": "Before you can submit your application, you will need to complete all modules and ensure that the left navigation progress bars turn \"Green\" indicating the module is complete.",
+  "saveFail": "System is unable to save the record due to some technical error.",
+  "summaryEdit": "EDIT",
+  "reSubmitMsg": "The current Application has already been submitted",
+  "modalTitle":"Appeal submitted successfully",
+  "btnText": "OK",
+  "submitBtn":"submit",
+  "backBtn":"back",
+  "nextBtn":"next"
+}

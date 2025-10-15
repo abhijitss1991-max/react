@@ -1,0 +1,1241 @@
+{
+  "module": {
+    "id": "1A",
+    "value": "file-grievance-appeal",
+    "name": "Grievances & Appeals",
+    "title": "Grievances & Appeals"
+  },
+  "steps": [
+    {
+      "name": "appeal_terms",
+      "id": "1",
+      "sections": [
+        {
+          "name": "simpleTextTermTxt",
+          "fields": [],
+          "id": "1.1",
+          "style": "termsText",
+          "text": "YOUR RIGHTS"
+        },
+        {
+          "name": "simpleTextBox",
+          "fields": [],
+          "id": "1.2",
+          "style": "termsBox appeal-termsBox",
+          "text": "<ol><li>When a state Medicaid agency rejects an application for benefits, it must issue a written denial notice.</li><li>States must obey federal deadlines about issuing decisions about Medicaid applications. States have the following amount of time to send you a denial notice: <ul><li>90 days from the date of your application if you apply for Medicaid on the basis of a disability </li><li>45 days from the date of your application if you apply for Medicaid on some other basis. You should receive a written notice of decision within those deadlines. </li></ul><li>The notice must tell you that you have the right to a hearing to appeal the denial, how to request a hearing, and that you have the right to represent yourself, hire an attorney, or have a spokesperson (like a friend or relative) help you. The notice must also give the reasons for denying your application and the notice must include the specific rules your state Medicaid agency is using to deny you eligibility. </li><li>The appeal deadline is one of the most important pieces of information on your appeal notice. You must request your appeal within the deadline, or you will be required to justify a late appeal. States have different deadlines, but all are required to be no more than 90 days from the date that the denial notice is mailed. </li><li>If you decide to file an appeal, ask your doctor, health care provider, or supplier for any information that may help your case.</li><li>If you think your health could be seriously harmed by waiting for a decision about a service, ask the plan for a fast decision. If the plan or doctor agrees, the plan must make a decision within 72 hours. </li><li>The plan must tell you, in writing, how to appeal. After you file an appeal, the plan will review its decision. Then, if your plan doesn't decide in your favor, the appeal is reviewed by an independent organization that works for Medicare, not for the plan.</li><li>If you believe you're being discharged from a hospital too soon, you have a right to immediate review by your Beneficiary And Family Centered Care Quality Improvement Organization (Bfcc-Qio). You'll be able to stay in the hospital at no charge while they review your case. The hospital can't force you to leave before the BFCC-QIO reaches a decision.</li><li>You'll have the right to a fast-track appeals process when you disagree with a decision that you no longer need services you're getting from a skilled nursing facility, home health agency, or a comprehensive outpatient rehabilitation facility. </li></ol>"
+        },
+        {
+          "name": "appealTermsHeading",
+          "id": "1.3",
+          "style": "firstBlock",
+          "fields": [
+            {
+              "name": "appealCheckbox",
+              "id": "1.3.1",
+              "component": "input",
+              "style": {
+                "class": "terms-check-block terms-check-align",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "required": true,
+              "caption": "I have read and acknowledge my legal rights and responsibilities.",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please check the box to continue"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ShouldBeRendered": true
+    },
+    {
+      "name": "HeadOfHouseHoldInfo",
+      "id": "2",
+      "memberStep": true,
+      "sections": [
+        {
+          "name": "simpleTextPlace1",
+          "fields": [],
+          "id": "2.1",
+          "style": "mainFrame2",
+          "text": "To better assist the State process your appeal, provide any additional details below that help support your reason for the appeal. Then submit your request after you have provided the details."
+        },
+        {
+          "name": "simpleTextPlace",
+          "fields": [],
+          "id": "2.40",
+          "style": "header-bg",
+          "text": "Select the program you are appealing for?",
+          "summaryHeader": "Select the program you are appealing for?"
+        },
+        {
+          "name": "Step1Header9",
+          "id": "2.30",
+          "fields": [
+            {
+              "name": "programName",
+              "id": "2.30.6",
+              "api_key": "appealInfo.programName",
+              "component": "select",
+              "required": true,
+              "caption": "",
+              "initialValue": "",
+              "style": {
+                "class": "dynamic-cust-mrgn col-xl-6 col-lg-12 col-md-12",
+                "colWidth": "6"
+              },
+              "placeholder": "Select the program you are appealing for",
+              "options": [
+                {
+                  "title": "Health Care",
+                  "value": "Healthcare"
+                },
+                {
+                  "title": "Supplemental Nutritional Assistance Program(SNAP)",
+                  "value": "SNAP"
+                },
+                {
+                  "title": "Temporary Assistance for Needy Families(TANF)",
+                  "value": "TANF"
+                },
+                {
+                  "title": "Low-Income Home Energy Assistance Program(LIHEAP)",
+                  "value": "LIHEAP"
+                }
+              ],
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Program name is required."
+                }
+              ]
+            }  
+          ]
+        },
+        {
+          "name": "Step1Header8",
+          "id": "2.2",
+          "text": "Head of Household Information",
+          "summaryHeader": "Head of Household Information",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "appealInfo",
+          "id": "2.3",
+          "fields": [
+            {
+              "name": "firstName",
+              "id": "2.3.1",
+              "component": "input",
+              "api_key": "appealInfo.firstName",
+              "type": "text",
+              "required": true,
+              "maxLength": "50",
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "initialValue": "",
+              "placeholder": "First Name",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "First Name is required"
+                },
+                {
+                  "validation": "CheckRegex",
+                  "validateRule": "(?!^ +$)^.+$",
+                  "message": "First Name is required"
+                }
+              ]
+            },
+            {
+              "name": "middleName",
+              "id": "2.3.2",
+              "component": "input",
+              "api_key": "appealInfo.middleName",
+              "type": "text",
+              "placeholder": "Middle Name",
+              "required": false,
+              "maxLength": "50",
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "initialValue": ""
+            },
+            {
+              "name": "lastName",
+              "id": "2.3.3",
+              "component": "input",
+              "placeholder": "Last Name",
+              "required": true,
+              "api_key": "appealInfo.lastName",
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "initialValue": "",
+              "maxLength": "50",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Last Name is required"
+                },
+                {
+                  "validation": "CheckRegex",
+                  "validateRule": "(?!^ +$)^.+$",
+                  "message": "Last Name is required."
+                }
+              ]
+            },
+            {
+              "name": "suffix",
+              "id": "2.3.4",
+              "api_key": "appealInfo.suffix",
+              "component": "select",
+              "caption": "",
+              "required": false,
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "placeholder": "Suffix",
+              "options": [
+                {
+                  "value": "I",
+                  "title": "I"
+                },
+                {
+                  "value": "II",
+                  "title": "II"
+                },
+                {
+                  "value": "III",
+                  "title": "III"
+                },
+                {
+                  "value": "IV",
+                  "title": "IV"
+                },
+                {
+                  "value": "Jr",
+                  "title": "Jr."
+                },
+                {
+                  "value": "Sr",
+                  "title": "Sr."
+                },
+                {
+                  "value": "V",
+                  "title": "V"
+                }
+              ]
+            },
+            {
+              "name": "dateOfBirth",
+              "component": "input",
+              "caption": "",
+              "placeholder": "Date of Birth",
+              "api_key": "appealInfo.dateOfBirth",
+              "required": true,
+              "id": "2.3.5",
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "type": "date",
+              "validations": [
+                {
+                  "validation": "maxDate",
+                  "maxDate": "newDate",
+                  "minDate": "1900-01-01"
+                },
+                {
+                  "validation": "IsMandatory",
+                  "message": "Date of Birth is required"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Step1Header",
+          "id": "2.20",
+          "text": "For whom in the household are you filing an appeal?",
+          "summaryHeader": "Mailing Address",
+          "style": "header-bg",
+          "fields": [],
+          "tooltipRequired": {
+            "required": true,
+            "tooltipDisplayOnStepHeader": true,
+            "message": "Choose the Person(s) for whom you wish to file an appeal. If there are multiple members in your household, you will need to file a seperate appeal for each person in your household.",
+            "toolTipImageClass":"header-tooltip"
+          },
+          "Dependency": [
+            {
+              "DependencyID": "2.30.6",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Healthcare"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "checkboxList",
+          "id": "2.7",
+          "memberStep": true,
+          "fields": [
+            {
+              "name": "houseHoldMemberName",
+              "memberStep": true,
+              "component": "select",
+              "initialValue": [],
+              "id": "2.7.1",
+              "api_key": "appealInfo.houseHoldMemberName",
+              "tooltipRequired": {
+                "required": true,
+                "tooltipDisplayOnInputEnd": true,
+                "message": "If you wish to file an appeal for multiple household members, you must submit a separate appeal form for each member."
+              },
+              "placeholder": "Household Members (including Head of Household)",
+              "style": {
+                "class": "className appeal-member-list col-xl-6 col-lg-12 col-md-12",
+                "colWidth": "6"
+              },
+              "dynamicOpt":true,
+              "required": true,
+              "options":[],
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Household name is required"
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "2.30.6",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Healthcare"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "Step1Header1",
+          "id": "2.8",
+          "text": "Mailing Address",
+          "summaryHeader": "Mailing Address",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "headofhousehold23",
+          "id": "2.9",
+          "fields": [
+            {
+              "name": "addressLine1",
+              "component": "input",
+              "api_key": "appealMailingAddress.addressLine1",
+              "tooltipRequired": {
+                "required": true,
+                "tooltipDisplayOnInputEnd": true,
+                "message": "Enter Street Number/ Street Name/P.O. Box"
+              },
+              "required": true,
+              "id": "2.9.1",
+              "placeholder": "Address Line 1",
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "maxLength": "100",
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Address Line 1 is required."
+                }
+              ]
+            },
+            {
+              "name": "addressLine2",
+              "component": "input",
+              "api_key": "appealMailingAddress.addressLine2",
+              "tooltipRequired": {
+                "required": true,
+                "tooltipDisplayOnInputEnd": true,
+                "message": "Enter Apartment/Suite/Building number"
+              },
+              "required": false,
+              "id": "2.9.2",
+              "placeholder": "Address Line 2",
+              "maxLength": "100",
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "initialValue": ""
+            },
+            {
+              "name": "city",
+              "component": "input",
+              "id": "2.9.3",
+              "api_key": "appealMailingAddress.city",
+              "required": true,
+              "placeholder": "City",
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "initialValue": "",
+              "maxLength": "50",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "City is required."
+                }
+              ]
+            },
+            {
+              "name": "state",
+              "id": "2.9.4",
+              "api_key": "appealMailingAddress.state",
+              "required": true,
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "component": "select",
+              "caption": "",
+              "placeholder": "State",
+              "initialValue": "IL",
+              "options": [
+                {
+                  "title": "Illinois",
+                  "value": "IL"
+                },
+                {
+                  "title": "Alabama",
+                  "value": "AL"
+                },
+                {
+                  "title": "Alaska",
+                  "value": "AK"
+                },
+                {
+                  "title": "American Samoa",
+                  "value": "AS"
+                },
+                {
+                  "title": "Arizona",
+                  "value": "AZ"
+                },
+                {
+                  "title": "Arkansas",
+                  "value": "AR"
+                },
+                {
+                  "title": "California",
+                  "value": "CA"
+                },
+                {
+                  "title": "Colorado",
+                  "value": "CO"
+                },
+                {
+                  "title": "Connecticut",
+                  "value": "CT"
+                },
+                {
+                  "title": "Delaware",
+                  "value": "DE"
+                },
+                {
+                  "title": "District of Columbia",
+                  "value": "DC"
+                },
+                {
+                  "title": "Federated States of Micronesia",
+                  "value": "FM"
+                },
+                {
+                  "title": "Florida",
+                  "value": "FL"
+                },
+                {
+                  "title": "Georgia",
+                  "value": "GA"
+                },
+                {
+                  "title": "Guam",
+                  "value": "GM"
+                },
+                {
+                  "title": "Hawaii",
+                  "value": "HI"
+                },
+                {
+                  "title": "Idaho",
+                  "value": "ID"
+                },
+                {
+                  "title": "Indiana",
+                  "value": "IN"
+                },
+                {
+                  "title": "Iowa",
+                  "value": "IA"
+                },
+                {
+                  "title": "Kansas",
+                  "value": "KS"
+                },
+                {
+                  "title": "Kentucky",
+                  "value": "KY"
+                },
+                {
+                  "title": "Louisiana",
+                  "value": "LA"
+                },
+                {
+                  "title": "Maine",
+                  "value": "ME"
+                },
+                {
+                  "title": "Marshall Islands",
+                  "value": "MH"
+                },
+                {
+                  "title": "Maryland",
+                  "value": "MD"
+                },
+                {
+                  "title": "Massachusetts",
+                  "value": "MA"
+                },
+                {
+                  "title": "Michigan",
+                  "value": "MI"
+                },
+                {
+                  "title": "Minnesota",
+                  "value": "MN"
+                },
+                {
+                  "title": "Mississippi",
+                  "value": "MS"
+                },
+                {
+                  "title": "Missouri",
+                  "value": "MO"
+                },
+                {
+                  "title": "Montana",
+                  "value": "MT"
+                },
+                {
+                  "title": "Nebraska",
+                  "value": "NE"
+                },
+                {
+                  "title": "Nevada",
+                  "value": "NV"
+                },
+                {
+                  "title": "New Hampshire",
+                  "value": "NH"
+                },
+                {
+                  "title": "New Jersey",
+                  "value": "NJ"
+                },
+                {
+                  "title": "New Mexico",
+                  "value": "NM"
+                },
+                {
+                  "title": "New York",
+                  "value": "NY"
+                },
+                {
+                  "title": "North Carolina",
+                  "value": "NC"
+                },
+                {
+                  "title": "North Dakota",
+                  "value": "ND"
+                },
+                {
+                  "title": "Northern Mariana Islands",
+                  "value": "MP"
+                },
+                {
+                  "title": "Ohio",
+                  "value": "OH"
+                },
+                {
+                  "title": "Oklahoma",
+                  "value": "OK"
+                },
+                {
+                  "title": "Oregon",
+                  "value": "OR"
+                },
+                {
+                  "title": "Palau",
+                  "value": "PW"
+                },
+                {
+                  "title": "Pennsylvania",
+                  "value": "PA"
+                },
+                {
+                  "title": "Puerto Rico",
+                  "value": "PR"
+                },
+                {
+                  "title": "Rhode Island",
+                  "value": "RI"
+                },
+                {
+                  "title": "South Carolina",
+                  "value": "SC"
+                },
+                {
+                  "title": "South Dakota",
+                  "value": "SD"
+                },
+                {
+                  "title": "Tennessee",
+                  "value": "TN"
+                },
+                {
+                  "title": "Texas",
+                  "value": "TX"
+                },
+                {
+                  "title": "Utah",
+                  "value": "UT"
+                },
+                {
+                  "title": "Vermont",
+                  "value": "VT"
+                },
+                {
+                  "title": "Virgin Islands",
+                  "value": "VI"
+                },
+                {
+                  "title": "Virginia",
+                  "value": "VA"
+                },
+                {
+                  "title": "Washington",
+                  "value": "WA"
+                },
+                {
+                  "title": "West Virginia",
+                  "value": "WV"
+                },
+                {
+                  "title": "Wisconsin",
+                  "value": "WI"
+                },
+                {
+                  "title": "Wyoming",
+                  "value": "WY"
+                }
+              ],
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select a value."
+                }
+              ]
+            },
+            {
+              "name": "zipcode",
+              "component": "input",
+              "id": "2.9.5",
+              "api_key": "appealMailingAddress.zipCode",
+              "required": true,
+              "placeholder": "Zip Code",
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Zip Code is required."
+                },
+                {
+                  "validation": "IsAddressValid",
+                  "message": ""
+                },
+                {
+                  "validation": "CheckRegex",
+                  "validateRule": "^\\d{5}(?:[-]\\d{4})?$",
+                  "message": "Zip Code is required."
+                }
+              ],
+              "maxLength": "10"
+            },
+            {
+              "name": "county",
+              "component": "input",
+              "id": "2.9.6",
+              "api_key": "appealMailingAddress.county",
+              "required": false,
+              "placeholder": "County",
+              "maxLength": "50",
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "initialValue": ""
+            }
+          ]
+        },
+        {
+          "name": "Step1Header2",
+          "id": "2.10",
+          "text": "Contact Preference",
+          "summaryHeader": "Contact Preference",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "simpleTextAppeal",
+          "fields": [],
+          "id": "2.11",
+          "style": "mainFrame2",
+          "text": "If wish to receive email notifications, text alerts, and/or updates about your appeal, Please select your preferred communication method."
+        },
+        {
+          "name": "headofhousehold",
+          "id": "2.12",
+          "fields": [
+            {
+              "name": "mobileNumber",
+              "id": "2.12.1",
+              "api_key": "contactPreference.mobileNumber",
+              "component": "input",
+              "placeholder": "Mobile Number",
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "initialValue": "",
+              "type": "text",
+              "required": true,
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please enter a valid mobile number"
+                },
+                {
+                  "validation": "StripChar",
+                  "striplength": "10"
+                },
+                {
+                  "validation": "CheckRegex",
+                  "validateRule": "^\\d{10}$",
+                  "message": "Please enter a valid mobile number"
+                }
+              ]
+            },
+            {
+              "name": "emailAddress",
+              "id": "2.12.2",
+              "component": "input",
+              "api_key": "contactPreference.emailAddress",
+              "required": true,
+              "placeholder": "Email Address",
+              "maxLength": "50",
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please enter a valid Email address."
+                },
+                {
+                  "validation": "CheckRegex",
+                  "validateRule": "^([A-Za-z0-9_\\-\\.])+\\@([A-Za-z0-9_\\-\\.])+\\.([A-Za-z]{2,4})$",
+                  "message": "Please enter a valid Email address."
+                }
+              ]
+            },
+            {
+              "name": "homePhoneNumber",
+              "component": "input",
+              "id": "2.12.3",
+              "api_key": "contactPreference.homePhoneNumber",
+              "placeholder": "Home Phone Number",
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "initialValue": "",
+              "type": "text",
+              "required": false,
+              "validations": [
+                {
+                  "validation": "StripChar",
+                  "striplength": "10"
+                },
+                {
+                  "validation": "CheckRegex",
+                  "validateRule": "^\\d{10}$",
+                  "message": "Please enter a valid home phone number."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "headofhousehold908",
+          "caption": "What is the best way for us to contact you with information about this application?",
+          "id": "2.13",
+          "required": true,
+          "fields": [
+            {
+              "name": "emailContactInd",
+              "id": "2.13.1",
+              "component": "checkBoxList",
+              "caption": "What is the best way for us to contact you with information about this application?",
+              "required": true,
+              "api_key": "contactPreferenceInd.emailContactInd",
+              "style": {
+                "class": "appeal-contact-preference-list col-lg-4 col-md-6",
+                "colWidth": "4"
+              },
+              "type": "checkbox",
+              "options": [
+                {
+                  "value": "mobileContactInd",
+                  "label": "Mobile Phone",
+                  "checked": false
+                },
+                {
+                  "value": "emailContactInd",
+                  "label": "Email",
+                  "checked": false
+                }
+              ],
+              "initialValue": [],
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please check the box to continue"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ShouldBeRendered": true
+    },
+    {
+      "name": "HeadOfHouseHoldOtherInfo",
+      "id": "3",
+      "sections": [
+        {
+          "name": "Step1Header3",
+          "id": "3.1",
+          "text": "Tell us why you're appealing",
+          "summaryHeader": "Tell us why you're appealing",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "dateofStart",
+          "id": "3.2",
+          "fields": [
+            {
+              "name": "applicationSubmitDate",
+              "component": "input",
+              "id": "3.2.1",
+              "api_key": "applicationSubmitDate",
+              "required": true,
+              "placeholder": "What date did you submit this application?",
+              "style": {
+                "class": "placeholder-style-two-line-mobile",
+                "colWidth": "6"
+              },
+              "type": "date",
+              "validations": [
+                {
+                  "validation": "maxDate",
+                  "maxDate": "newDate",
+                  "minDate": "1900-01-01"
+                },
+                {
+                  "validation": "IsMandatory",
+                  "message": "Application submit date is required"
+                }
+              ]
+            },
+            {
+              "name": "applicationId",
+              "id": "3.2.2",
+              "component": "input",
+              "api_key": "applicationId",
+              "type": "text",
+              "placeholder": "Application ID #",
+              "required": true,
+              "maxLength": "20",
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Application ID is required"
+                },
+                {
+                  "validation": "CheckRegex",
+                  "validateRule": "^[a-zA-Z0-9]+$",
+                  "message": "Application ID is required"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "appealReason",
+          "id": "3.3",
+          "style": "select-appeal-reason-block",
+          "summaryHeader": "Appeal Reason",
+          "caption": "Select an appeal reason that applies to you or someone in your household.",
+          "required": true,
+          "fields": [
+            {
+              "name": "appealReasons",
+              "id": "3.3.1",
+              "component": "checkBoxList",
+              "api_key": "appealReasons",
+              "caption": "Select an appeal reason that applies to you or someone in your household.",
+              "style": {
+                "class": "appeal-reason-list hide-label-of-appealReasons",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "options": [
+                {
+                  "value": "State determined that I wasn’t eligible for coverage.",
+                  "label": "State determined that I wasn’t eligible for coverage.",
+                  "checked": false
+                },
+                {
+                  "value": "I lost financial assistance for my State Health coverage, also called advance payments of the premium tax credit or costsharing reductions.",
+                  "label": "I lost financial assistance for my State Health coverage, also called advance payments of the premium tax credit or costsharing reductions.",
+                  "checked": false
+                },
+                {
+                  "value": "I disagree with the amount of financial assistance (advance payments of the premium tax credit or cost-sharing reductions) that I was found eligible for.",
+                  "label": "I disagree with the amount of financial assistance (advance payments of the premium tax credit or cost-sharing reductions) that I was found eligible for.",
+                  "checked": false
+                },
+                {
+                  "value": "State determined that I wasn’t eligible to enroll in or change plans through the Marketplace outside of an open enrollment period.",
+                  "label": "State determined that I wasn’t eligible to enroll in or change plans through the Marketplace outside of an open enrollment period.",
+                  "checked": false
+                },
+                {
+                  "value": "State determined that I wasn’t eligible for Medicaid or the Children’s Health Insurance Program (CHIP). (Note: In your state, the Medicaid or CHIP program may have another name.)",
+                  "label": "State determined that I wasn’t eligible for Medicaid or the Children’s Health Insurance Program (CHIP). (Note: In your state, the Medicaid or CHIP program may have another name.)",
+                  "checked": false
+                },
+                {
+                  "value": "I would like to have my appeal of my denial of Medicaid eligibility heard by the State Appeals Center, which is the appeals entity for the Health Insurance Marketplace.",
+                  "label": "I would like to have my appeal of my denial of Medicaid eligibility heard by the State Appeals Center, which is the appeals entity for the Health Insurance Marketplace.",
+                  "checked": false
+                },
+                {
+                  "value": "I would like to have my appeal of my denial of Medicaid eligibility heard by my state Medicaid Agency. The Marketplace Appeals Center will forward this request to your state agency. (In Wyoming, contact Kid Care CHIP to appeal your eligibility for this program.).",
+                  "label": "I would like to have my appeal of my denial of Medicaid eligibility heard by my state Medicaid Agency. The Marketplace Appeals Center will forward this request to your state agency. (In Wyoming, contact Kid Care CHIP to appeal your eligibility for this program.).",
+                  "checked": false
+                },
+                {
+                  "value": "I applied for an exemption from the fee for not having health coverage and the Marketplace said that I did not qualify for an exemption.",
+                  "label": "I applied for an exemption from the fee for not having health coverage and the Marketplace said that I did not qualify for an exemption.",
+                  "checked": false
+                },
+                {
+                  "value": "State didn’t provide a timely eligibility determination after I applied for coverage.",
+                  "label": "State didn’t provide a timely eligibility determination after I applied for coverage.",
+                  "checked": false
+                }
+              ],
+              "initialValue": [],
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Appeal Reasons"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Step1Header4",
+          "id": "3.50",
+          "text": "Tell us more about why you’re requesting this appeal",
+          "summaryHeader": "Tell us more about why you’re requesting this appeal",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "Step1Header5",
+          "id": "3.4",
+          "text": "Tell us more about why you’re requesting this appeal",
+          "summaryHeader": "Tell us more about why you’re requesting this appeal",
+          "style": "",
+          "fields": [
+            {
+              "name": "whyYouAreAppealing",
+              "component": "input",
+              "api_key": "whyYouAreAppealing",
+              "required": false,
+              "id": "3.4.2",
+              "placeholder": "Please tell us in your own words why you wish to file an appeal.",
+              "style": {
+                "class": "type-response-block hide-label-textarea",
+                "colWidth": "12"
+              },
+              "maxLength": "1000",
+              "initialValue": "",
+              "mutiline": true,
+              "textAreaPlaceholder": true,
+              "rows":10
+            }
+          ]
+        },
+        {
+          "name": "Step1Header6",
+          "id": "3.6",
+          "text": "Ask for a faster appeal if you need one.",
+          "summaryHeader": "Ask for a faster appeal if you need one.",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "simpleTexthealth",
+          "fields": [],
+          "id": "3.30",
+          "style": "mainFrame2",
+          "text": "If you have an immediate need for health services, and a delay could seriously jeopardize your life, health, or ability to attain, maintain, or retain maximum function, you can ask for an expedited (faster) appeal review."
+        },
+        {
+          "name": "simpleText37",
+          "fields": [],
+          "id": "3.7",
+          "style": "header-bg",
+          "text": "Do you need an expedited appeal?",
+          "stepHedaerReuired":true
+        },
+        {
+          "name": "expeditedAppeal",
+          "id": "3.8",
+          "fields": [
+            {
+              "name": "expeditedAppealInd",
+              "id": "3.8.1",
+              "api_key": "expeditedAppealInd",
+              "required": true,
+              "component": "radio",
+              "style": {
+                "class": "enable-expedited-appeal hide-label-of-enable-expedited",
+                "colWidth": ""
+              },
+              "caption": "Do you need an expedited appeal?",
+              "initialValue": "",
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select a value."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "expediteAppeanDesc",
+          "id": "3.9",
+          "fields": [
+            {
+              "name": "expeditedAppealDesc",
+              "component": "input",
+              "required": true,
+              "id": "3.9.1",
+              "api_key": "expeditedAppealDesc",
+              "placeholder": "In the space provided, Please provide the reason you are requesting an expedited appeal.",
+              "style": {
+                "class": "type-response-block hide-label-textarea",
+                "colWidth": "12"
+              },
+              "initialValue": "",
+              "mutiline": true,
+              "rows":10,
+              "maxLength": "1000",
+              "textAreaPlaceholder": true,
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please enter valid reason for expedited appeal"
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "3.8.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        }
+      ],
+      "ShouldBeRendered": true
+    },
+    
+    {
+      "name": "submitApplication",
+      "id": "4",
+      "sections": [
+        {
+          "name": "simpleTextTerms",
+          "fields": [],
+          "id": "4.1",
+          "style": "termsText",
+          "text": "Terms and Conditions"
+        },
+        {
+          "name": "simpleTextTerm",
+          "fields": [],
+          "id": "4.2",
+          "style": "termsBox appeal-termsBox",
+          "text": "<p>By signing below, I hereby authorize the disclosure of my Personal Identifying Information (PII) by the agency. I understand that:</p><ul><li>This authorization expires upon my writing notice. </li><li>I may revoke this authorization at any time. If I revoke this authorization, the revocation is not effective for the use or for the disclosure of my information that has already occurred.</li> <li>Any information used or disclosed pursuant to this authorization could be re-disclosed by the person or entity receiving the information, and will likely no longer be protected by federal privacy regulations.</li><li>This authorization is voluntary and that I may refuse to sign it. The provision of enrollment in a health plan, or eligibility for benefits cannot be conditioned on the signing of this authorization, unless the authorization is necessary for determining eligibility for the program or enrollment in the program. </li></ul> <p>This authorization permits the use and/or disclosure of information related my household personnel identifiable information, demographics, income, expenses and other resources.</p>"
+        },
+        {
+          "name": "appealsubmit",
+          "id": "4.3",
+          "fields": [
+            {
+              "name": "appealSubmitCheck",
+              "id": "4.3.1",
+              "component": "input",
+              "style": {
+                "class": "terms-check-block terms-check-align",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "required": true,
+              "caption": "I have read my rights and responsibilities. By Clicking in the box you acknowledge that you accept and wish to continue.",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please check the box to continue"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Step1Header7",
+          "id": "4.4",
+          "text": "Electronic Signature",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "headofhouseholdInfo",
+          "id": "4.5",
+          "fields": [
+            {
+              "name": "submitESignature",
+              "id": "4.5.1",
+              "api_key":"signature",
+              "component": "input",
+              "maxLength": "101",
+              "type": "text",
+              "required": true,
+              "style": {
+                "class": "cursive-text-field",
+                "colWidth": "6"
+              },
+              "initialValue": "",
+              "placeholder": "Electronic Signature",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Electronic Signature is required"
+                },
+                {
+                  "validation": "NameMatch",
+                  "message": "Please enter valid signature"
+                }
+              ]
+            },
+            {
+              "name": "location",
+              "id": "4.5.2",
+              "required": true,
+              "component": "input",
+              "type": "text",
+              "style": {
+                "class": "",
+                "colWidth": "6"
+              },
+              "api_key": "location",
+              "initialValue": "",
+              "placeholder": "Location",
+              "maxLength": "50",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Location is requied"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "timeStampInfo",
+          "id": "4.6",
+          "style": "firstBlock",
+          "fields": []
+        }
+      ],
+      "ShouldBeRendered": true
+    }
+  ]
+}

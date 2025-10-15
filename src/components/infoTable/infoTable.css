@@ -1,0 +1,38 @@
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+/****************** btn variables*****************************/
+/************ Checkbox & Radio button variables ************/
+/************ Fonts for questions and form ************/
+.cst-muted-text {
+  color: #AAAFB9;
+}
+.page-section-head {
+  border-bottom: 2px solid #dadddc;
+  margin: 15px 0px;
+}
+.page-section-head .custom-link figure {
+  margin: 0 5px 5px 0;
+}
+.page-section-head .custom-link span {
+  color: #00b4a0;
+  font-size: 16px;
+}
+.page-section-head .custom-link:hover {
+  text-decoration: none;
+}
+.page-section-head .head-label {
+  font-weight: 700;
+  color: #000;
+  font-size: 18px;
+}
+ul.section-list li {
+  margin: 15px 0px;
+}

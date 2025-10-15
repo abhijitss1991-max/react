@@ -1,0 +1,575 @@
+@import "../../resources/constants.less";
+@import "../../resources/global.less";
+
+.dashboard-benefits-content-container {
+    .benefit-content-block {
+        .button-container {
+            text-align: right;
+            margin: 1% 0 5% 1%;
+            display: flex;
+            justify-content: flex-end;
+            .small {
+                height: 100%;
+                padding: 5px 20px;
+                font-size: 0.75rem;
+                margin-left: 1%;
+            }
+        }
+        .benefit-payment-card-wrap {
+            border: 1px solid @darker-green;
+            .card-header {
+                .theme-background-dark();
+            }
+            .card-header {
+                .text-left{
+                    margin: 1% 0;
+                }
+            }
+            .card-body{
+                .MuiTable-root{
+                    .theme-background-light-grey();
+                    .expandable-subTable{
+                        margin: 1rem
+                    }
+                }
+                .dotted-border{
+                    font-weight: 600;
+                    border: 1px dashed #aaafb9;
+                    padding: 30px 20px;
+                }
+                .btn-align{
+                    text-align: right;
+                    .btn{
+                        font-size:1rem;
+                        font-weight: 700;
+                    }                    
+                    .secondary-button {
+                        margin-right:20px;
+                    }
+                    .float-left {
+                        float: left;
+                    }
+                    @media (max-width: 767.98px) {
+                        .secondary-button {
+                            margin-bottom:20px;
+                        }
+                    }
+                    @media only screen and (min-device-width: 481px) and (max-device-width: 768px) and (orientation:portrait) {
+                        .secondary-button {
+                            margin-right:-36px;
+                        }
+                    }
+                }
+                
+                .section-header {
+                    background: #f4f4f4;
+                    display: flex;
+                    align-items: center;
+                    font-size: 18px;
+                    font-weight: 700;
+                    color: #000;
+                    margin-top: 25px;
+                    padding-left: 10px;
+                    padding: 10px 15px;
+                    border-left: 15px solid #00b4a0;
+                  }
+                  .review-data{
+                    font-size: 0.9rem;
+                    //font-weight: 600;
+                    margin-top: 2px !important;
+                    color:#000;
+                  }
+            }
+            .card-footer{
+                padding: 0;
+                background-color: #fff;
+                border-top: none;
+                .button-container {
+                    text-align: right;
+                    margin: 1%;
+                    display: flex;
+                    justify-content: flex-start;
+                    .small {
+                        height: 100%;
+                        padding: 10px 30px;
+                        font-size: 0.8rem;
+                    }
+                }
+            }
+        }
+    }
+
+}
+.benefits-dashboardHeaderLinks-container {
+	font-family: @font-family;
+	padding: 20px 35px 35px 35px;
+	.dashboard-header-link {
+		.dashboard-header-link {
+			padding: 5px;
+			margin-right: 90px;
+			a {
+				text-decoration: none;
+				p {
+					color: @black;
+					font-weight: 600;
+					font-size: 16px;
+				}
+			}
+		}
+		.dashboard-header-link:last-child {
+			margin-right: 0px;
+		}
+		.video-link {
+			cursor: pointer;
+		}
+	}
+	@media (max-width: 575.98px) {
+		padding: 20px 10px 35px 10px;
+	}
+}
+.benefit-payment-card-wrap .card-title {
+    margin-top: .75rem !important;
+}
+.benefit-payment-card-wrap .form-row .row {
+    width: 100%;
+    margin-bottom: -35px !important;
+}
+.benefit-payment-card-wrap .form-row .row div div.extra-padding-right {
+    margin-top: -10% !important;
+}
+.benefit-payment-card-wrap .form-row .row .col-md-4 div:nth-child(2){
+    margin-top: 6% !important;
+}
+.top-val.review-data {
+    margin-left: -6px !important;
+}
+/*.form-row .MuiGrid-align-items-xs-flex-end {
+    margin-left: 5% !important;
+}*/
+.benefit-payment-card-wrap .form-row .row div:nth-child(2){
+    margin-top: -1% !important;
+}
+.benefit-payment-card-wrap .form-row .row div:nth-child(2) div div label{
+    margin-bottom: 28px !important;
+    margin-top: -5px !important;
+}
+.benefit-payment-card-wrap .form-row .row div:nth-child(3) div:nth-child(1){
+    top: 33% !important;
+}
+.benefit-payment-card-wrap .form-row .row div:nth-child(3) div:nth-child(2){
+    top: -9% !important;
+}
+.benefit-payment-card-wrap .form-row .MuiFormControlLabel-label {
+    font-size: 14.5px !important;
+    color: #000 !important;
+}
+.benefit-payment-card-wrap .offset-md-1 {
+    margin-left: 0.1% !important;
+}
+// .benefit-payment-card-wrap .form-row>.col, .form-row>[class*=col-] {
+//     padding-right: 30px;
+//     padding-left: 5px;
+// }
+.benefit-payment-card-wrap .form-label p:nth-child(2) {
+    margin-left: 38px;
+    text-align: start;
+    font-size: 0.9rem;
+}
+.benefit-payment-card-wrap .form-label p:nth-child(1) {
+    margin-bottom: 0 !important;
+}
+.benefit-payment-card-wrap .input-roots {
+    margin-bottom: 45px !important;
+}
+.benefit-payment-card-wrap .form-group .row {
+    margin-bottom: 0 !important;
+}
+.benefit-payment-card-wrap .form-group .row div:nth-child(2){
+    margin-top: 0 !important;
+    color: #000;
+    font-size: 0.9rem;
+}
+.benefit-payment-card-wrap .section-header label.form-label {
+    margin-top: 0.5rem;
+}
+.benefit-payment-card-wrap .form-group .row div:nth-child(1){
+    font-size: 15px !important;
+    font-weight: 600;
+    color: #000;
+}
+
+.benefit-payment-card-wrap .form-row .dollarAlignment  {
+    font-size: 16px;
+    font-weight: 600;
+    margin-left: 5px !important;
+   top: 47px !important;
+  }
+  .reviewPremium .row {
+    margin-top: 16%;
+  }
+ 
+  .reviewPayment .row .review-data {
+    top: 0px !important;
+  }
+  .reviewPayment .row {
+    margin-top: 5.3%;
+  }
+  .benefit-payment-card-wrap .form-row .MuiTypography-body1, .MuiFormHelperText-root{
+    font-family: "Open Sans", sans-serif !important;
+  }
+  .benefit-payment-card-wrap .form-row > .col, .benefit-payment-card-wrap .form-row > [class*=col-] {
+    padding-right: 45px;
+    padding-left: 0px;
+}
+
+.benefit-payment-card-wrap .form-row .row div:nth-child(2) div div label {
+    margin-bottom: 11px !important;
+    font-weight: 600 !important;
+    margin-top: -1px !important;
+    color: #000 !important;
+
+}
+/* Payment-details */
+// .payments .MuiFormGroup-root {
+//     flex-direction: column;
+// }
+// .cards .MuiFormGroup-root {
+//     flex-direction: column;
+// }
+.payments .extra-padding-right.form-group.col {
+    margin-top: -16% !important;
+    margin-left: 5px !important;
+}
+.benefit-payment-card-wrap .col-md-6.col-lg-4.col-12.payments {
+    margin-top: 18px;
+}
+.benefit-payment-card-wrap .col-md-6.col-lg-5.col-12.cards {
+    top: 27%;
+}
+.benefit-payment-card-wrap .col-md-6.col-12.review-2.reviewPayment {
+    top: 27%;
+}
+.benefit-payment-card-wrap .form-row label.MuiFormLabel-root{
+    font-size: 15px !important;
+}
+.benefit-payment-card-wrap .col-md-6.col-lg-4.col-12.cards {
+    margin-top: 32px !important;
+}
+.benefit-payment-card-wrap .form-row .MuiGrid-root.amount-line.MuiGrid-item {
+    width: 98.5%;
+}
+.benefit-payment-card-wrap .mailing .form-group.col-md-9 {
+    margin-left: 50px;
+}
+.benefit-payment-card-wrap .mailing .form-group.col-md-3 {
+    padding: 0px;
+}
+
+.benefit-payment-card-wrap .review-mail.form-group.col-md-3 {
+    padding: 0px;
+}
+.benefit-payment-card-wrap .review-mail.form-group.col-md-9 {
+    margin-left: 65px;
+}
+.benefit-payment-card-wrap .mailing div .form-label {
+    margin-right: -50%;
+}
+.benefit-payment-card-wrap p.Mail-fonts-h {
+    font-weight: 600;
+    margin-top: -5px !important;
+    text-align: start;
+}
+.benefit-payment-card-wrap p.Mail-font-h{
+    font-weight: 600;
+    margin-top: -5px !important;
+    text-align: start;
+}
+.benefit-payment-card-wrap p.Mail-font-d, p.Mail-fonts-d{
+    
+    margin-left: 0px !important;
+}
+.benefit-payment-card-wrap .review-1 .col-6 {
+    padding-right: 0px;
+}
+.benefit-payment-card-wrap .review-2.form-group.col {
+    padding-right: 0px;
+}
+.benefit-payment-card-wrap .paymentBack {
+    padding: 20px 35px !important;
+    margin-right: 7px !important;
+}
+.benefit-payment-card-wrap .paymentNext {
+    padding: 20px 35px !important;
+    margin-left: 7px;
+}
+.benefit-payment-card-wrap .previewBack {
+    padding: 20px 35px !important;
+}
+.benefit-payment-card-wrap .previewCancel {
+    padding: 20px 35px !important;
+    margin-right: 7px;  
+}
+.benefit-payment-card-wrap .previewSubmit {
+    padding: 20px 35px !important;
+    margin-left: 7px;
+}
+span.payment-t1 {
+    text-align: start;
+}
+
+
+
+
+  @media (max-width: 767.98px) {
+    .benefit-payment-card-wrap .form-row .row div:nth-child(3) div:nth-child(1){
+        top: 0 !important;
+    }
+    .benefit-payment-card-wrap .form-row .row div:nth-child(3) div:nth-child(2){
+        top: 0 !important;
+    }
+    .dashboard-benefits-content-container .benefit-content-block .benefit-payment-card-wrap .card-body .section-header {
+        margin-bottom: 25px !important;
+        padding-left: 15px !important;
+    }
+    .benefit-payment-card-wrap .form-row > .col, .benefit-payment-card-wrap .form-row > [class*=col-] {
+        padding-right: 0px !important;
+        padding-left: 0px !important;
+    }
+    .benefit-payment-card-wrap .payments .extra-padding-right.form-group.col {
+        margin-top: -21% !important;
+    }
+    .benefit-payment-card-wrap .benefit-payment-card-wrap .form-row label.MuiFormLabel-root{
+        font-size: 14px !important;
+    }
+    .benefit-payment-card-wrap .col-md-6.col-lg-4.col-12.mailing {
+        margin-top: -20px;
+        margin-bottom: 15px;   
+    }
+    .benefit-payment-card-wrap .form-row .dollarAlignment  {
+        font-size: 16px;
+        font-weight: 600;
+        margin-left: 5px !important;
+        top: 100px !important;
+    }
+    .benefit-payment-card-wrap .mailing .form-group.col-md-9 {
+        margin-left: -10px;
+        text-align: start !important;
+    }
+    
+    .benefit-payment-card-wrap .mailing .form-group.col-md-3 {
+        text-align: start !important;
+        margin-left: 5px;
+    }
+    .benefit-payment-card-wrap .review-mail.form-group.col-md-3 {
+        text-align: start !important;
+        margin-left: 5px;
+    }
+    .benefit-payment-card-wrap .review-mail.form-group.col-md-9 {
+        margin-left: -10px;
+        text-align: start !important
+    }
+    .benefit-payment-card-wrap .col-md-6.col-lg-4.col-12.payments {
+        margin-top: 10px;
+    }
+    .benefit-payment-card-wrap p.font-align {
+        margin-left: 0px !important;
+    }
+    .benefit-payment-card-wrap .review-mail {
+        text-align: left !important;
+        margin-left: -15px;
+    }
+    .benefit-payment-card-wrap p.Mail-font-d {
+        padding-left: 0px !important;
+        text-align: left !important;
+        margin-left: 0px !important;
+    }
+    .benefit-payment-card-wrap p.Mail-font-O {
+        margin-left: 0px;
+    }
+    .benefit-payment-card-wrap p.Mail-font-d {
+        margin-left: 0px !important;
+    }
+    .benefit-payment-card-wrap .form-group .row div:nth-child(1) {
+        font-size: 14px !important;
+    }
+    .benefit-payment-card-wrap .card-body {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+    .benefit-payment-card-wrap .col-md-6.col-lg-5.col-12.cards {
+        top: 3%;
+    }
+    .benefit-payment-card-wrap .col-md-6.col-lg-4.col-12.payments div:nth-child(2) {
+        margin-top: 2px !important;
+    }
+    .benefit-payment-card-wrap .col-md-6.col-lg-3.col-12.mailing div:nth-child(1) {
+        text-align: center !important;
+        margin-left: -50px;
+    }
+    .benefit-payment-card-wrap .col-md-6.col-12.review-2.reviewPayment {
+        top: 0;
+    }
+    .benefit-payment-card-wrap .form-label .Mail-font-O {
+        margin-left: 100px;
+    }
+    .benefit-payment-card-wrap .MuiSelect-select.MuiSelect-select {
+        min-width: 140px !important;
+        width: 300px;
+    }
+    .dashboard-benefits-content-container .benefit-content-block .benefit-payment-card-wrap .card-body .review-data {
+        margin-top: 0px !important;
+    }
+    .benefit-payment-card-wrap .paymentBack {
+        margin-bottom: 7px !important;
+    }
+    .benefit-payment-card-wrap .paymentNext {
+        margin-top: 7px !important;
+        margin-left: 0px;
+    }
+    .benefit-payment-card-wrap .previewBack {
+        margin-bottom: 7px !important;
+    }
+    .benefit-payment-card-wrap .previewCancel {
+        margin-top: 7px !important;
+        margin-bottom: 7px !important;
+    }
+    .benefit-payment-card-wrap .previewSubmit {
+        margin-top: 7px !important;
+        margin-left: 0px;
+    }
+    
+}
+.benefit-payment-card-wrap .benefit-payment-card-wrap .form-row .MuiFormControlLabel-root {
+        margin-left: -20px !important;
+}
+
+
+
+@media only screen and (min-width: 768px) and (max-width: 1023.7px) {
+   
+    .benefit-payment-card-wrap label.MuiFormLabel-root{
+        font-size: 14px !important;
+    }
+    .benefit-payment-card-wrap .payments .extra-padding-right.form-group.col {
+        margin-top: -20% !important;
+    }
+    .benefit-payment-card-wrap .col-md-6.col-lg-4.col-12.payments {
+        margin-top: -12px;
+    }
+    .benefit-payment-card-wrap .mailing .form-group.col-md-9 {
+        margin-left: 70px;
+        padding-right: 0px;
+    }
+    .benefit-payment-card-wrap .mailing.form-group.col-md-3 {
+        padding: 0;
+        text-align: start !important;
+        margin-left: 5px !important;
+    }
+    .benefit-payment-card-wrap .review-mail.form-group.col-md-3 {
+        padding: 0;
+        text-align: start !important;
+        margin-left: -5px !important;
+
+    }
+    .benefit-payment-card-wrap .review-mail.form-group.col-md-9 {
+        margin-left: 70px;
+        padding-right: 0px;
+    }
+    .benefit-payment-card-wrap .form-group .row div:nth-child(1) {
+        font-size: 14.5px !important;
+    }
+    .benefit-payment-card-wrap .reviewPayment .row {
+        margin-top: 9.5%;
+    }
+    .dashboard-benefits-content-container .benefit-content-block .benefit-payment-card-wrap .card-body .review-data {
+        margin-top: 2px !important;
+    }
+    .benefit-payment-card-wrap .col-md-6.col-lg-4.col-12.cards {
+        margin-top: 20px !important;
+    }
+    .i-1 label {
+        margin-top: -1rem !important;
+    }
+    .pdng-rt.form-group.col {
+        padding-right: 5px;
+    }
+    
+
+}
+    
+
+@media only screen and (min-width: 1024px) and (max-width:1292px){
+    .benefit-payment-card-wrap .payments .extra-padding-right.form-group.col {
+        margin-top: -20% !important;
+    }
+    .benefit-payment-card-wrap .col-md-6.col-lg-4.col-12.cards {
+        margin-top: 34px !important;
+    }
+}
+@media only screen and (min-device-width: 481px) and (max-device-width: 768px) and (orientation:portrait) {
+    .benefit-payment-card-wrap .form-group .row div:nth-child(1){
+        font-size: 14px !important;
+    }
+    .benefit-payment-card-wrap .form-group .row div:nth-child(2){
+        font-size: 14px !important;
+    }
+    .benefit-payment-card-wrap .offset-md-1 {
+        margin-left: 0% !important;
+    }
+    .benefit-payment-card-wrap .btn-align .btn-outline-dark {
+        padding: 18px 40px;
+    }
+    .benefit-payment-card-wrap .btn-align .btn-dark {
+        padding: 18px 40px;
+    }
+    .dashboard-benefits-content-container .benefit-content-block .benefit-payment-card-wrap .card-body .review-data {
+        margin-top: 0 !important;
+    }
+    .benefit-payment-card-wrap .reviewPayment .row {
+        margin-top: 7.5%;
+    }
+    .dashboard-benefits-content-container .benefit-content-block .benefit-payment-card-wrap .card-body .section-header {
+        margin-bottom: 25px !important;
+    }
+    .benefit-payment-card-wrap .col-md-6.col-lg-5.col-12.cards {
+        top: -1%;
+    }
+    .benefit-payment-card-wrap .col-md-6.col-lg-3.col-12.mailing {
+        margin-left: 17%;
+    }
+    // .benefit-payment-card-wrap .col-md-6.col-lg-5.col-12.cards {
+    //     margin-left: 20%;
+    // }
+    .benefit-payment-card-wrap .col-md-6.col-12.review-2.reviewPayment {
+        top: 8%;
+    }
+    .benefit-payment-card-wrap .col-md-6.col-12.review-2.reviewPayment + div {
+        margin-left: 25%;
+    }
+    .benefit-payment-card-wrap .form-row .dollarAlignment {
+        font-size: 16px;
+        font-weight: 600;
+        margin-left: 5px !important;
+        top: 94px !important;
+    }
+    .benefit-payment-card-wrap .form-row .row div:nth-child(2) {
+        margin-top: 0 !important;
+    }
+    .benefit-payment-card-wrap .previewCancel {
+        margin-right: 2%;
+    }
+    .benefit-payment-card-wrap .previewSubmit {
+        margin-right: -7%;
+    }
+    
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}

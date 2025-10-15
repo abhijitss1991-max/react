@@ -1,0 +1,204 @@
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Infinite Computer Solutions, Aug 2021.
+ * Author: Sunny Bhattacharjee
+ */
+@import "../../resources/constants.less";
+@import "../../resources/global.less";
+.survey-modal {
+	&.modal {
+		.modal-content {
+			padding: 0;
+			border-radius: 0;
+			.modal-header {
+				padding: 0;
+				background-color: #00837b;
+				color: #ffffff;
+				border-radius: 0;
+				.text-heading {
+					padding: 1rem;
+					font-size: 24px;
+				}
+				.close {
+					padding: 0;
+					padding-right: 0.5rem;
+					color: #fff;
+					opacity: 1;
+					width: auto;
+					font-weight: normal;
+				}
+			}
+			.modal-body {
+				color: #000000;
+				.MuiTypography-root {
+					font-weight: 600;
+				}
+				.MuiRating-root {
+					margin-top: 15px;
+				}
+				.surveyBtn {
+					margin-top: 1rem;
+					.btn-dark {
+						padding: 8px 25px;
+					}
+				}
+				.MuiSvgIcon-root {
+					height: 30px;
+					width: 30px;
+				}
+			}
+		}
+	}
+}
+
+.prompt-modal,
+.radio-survey-modal {
+	.modal-header {
+		justify-content: end;
+		padding: 0;
+		border: none;
+		.close {
+			padding: 0;
+			font-size: 2rem;
+			font-weight: 500;
+		}
+	}
+	.modal-body {
+		.MuiTypography-body1 {
+			font-size: @font-size-15 !important;
+			color: @dark-blue !important;
+			font-weight: 700;
+		}
+		legend {
+			font-size: @font-size-15 !important;
+			color: @dark-grey !important;
+			font-weight: 600;
+		}
+		.MuiFormGroup-row {
+			justify-content: space-evenly;
+		}
+		.survey-prompt-radio {
+			.MuiRadio-colorSecondary.Mui-checked {
+			}
+			.MuiFormControlLabel-root {
+				border: none !important;
+				background-color: transparent !important;
+			}
+		}
+		.surveyBtn {
+			margin-top: 1rem;
+			.btn-dark {
+				padding: 18px 62px;
+				text-transform: uppercase;
+				font-family: "Open Sans", Arial, sans-serif;
+				font-weight: 500;
+				font-size: 18px;
+				color: #fff;
+				background-color: #274463;
+				border: 2px solid #274463;
+				&:hover {
+					border: 2px solid #274463;
+				}
+			}
+			.btn-dark.Mui-disabled {
+				color: #333 !important;
+				border: 2px solid #e5e5e5 !important;
+			}
+		}
+		.custom-radio {
+			margin-top: 15px;
+			top: 4px;
+			left: 8px;
+			label {
+				word-break: keep-all;
+				font-size: @small-font-size;
+				color: @dark-grey;
+				line-height: 1.4;
+			}
+			.MuiTypography-body1 {
+				color: #555b5a !important;
+				font-weight: 500;
+				font-size: 14px;
+			}
+			.MuiRadio-root {
+				color: @dark-blue !important;
+			}
+			.MuiIconButton-colorSecondary:hover {
+				background-color: rgb(2 1 124 / 4%);
+			}
+			.custom-control-input:focus + .custom-control-label::before {
+				background-color: none;
+				border: @radio-focus-border;
+			}
+
+			.custom-control-input:checked + .custom-control-label::after {
+				background-image: none;
+				background-color: @dark-blue;
+				padding: 2px;
+				border-radius: 50%;
+				border: @radio-focus-border;
+				top: 8px !important;
+				left: -20px !important;
+				width: 2px !important;
+				height: 2px !important;
+			}
+
+			.custom-control-input:checked + .custom-control-label::before {
+				border: @radio-focus-border;
+				background-color: @white;
+			}
+		}
+	}
+}
+.radio-survey-modal {
+	.modal-header {
+		justify-content: space-between !important;
+	}
+	.radio-survey-modal {
+		margin-bottom: 15px;
+	}
+	.custom-radio {
+		margin-top: 0px;
+	}
+}
+.thankyou-modal {
+	.close {
+		width: 20px;
+		height: 30px;
+	}
+}
+@media (max-width: 767.98px) {
+	.prompt-modal {
+		.modal-content {
+			.modal-body {
+				.MuiTypography-body1{
+					font-size: 14px !important;
+				}
+			}
+			.close {
+				width: 20px;
+				height: 30px;
+			}
+		}
+	}
+	.radio-survey-modal{
+		.modal-body{
+			.survey-prompt-radio {
+				.MuiFormControlLabel-root{
+					margin: 10px;
+				}
+			}
+			.custom-radio{ 
+				.MuiRadio-root{
+					padding: 0;
+				}
+			}
+		}
+	}
+	.what-next-container,.voter-registration {
+		.next-button{
+			margin-top: 0 !important;
+		}
+	}
+}

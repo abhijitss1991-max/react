@@ -1,0 +1,1384 @@
+{
+	"statusCode": 200,
+	"success": true,
+	"timestamp": 1575475380,
+	"message": "DATA FETCHED SUCCESSFULLY",
+	"data": {
+		"stateId": "GA",
+		"languageId": "en",
+		"screenName": "CreateAccount",
+		"pageId": "99",
+		"pageName": "CreateAccount page",
+		"config": {
+			"id": "42",
+			"align": "center",
+			"backgroundImage": {
+				"url": "/src/resources/images/white_tick.png",
+				"size": "",
+				"alt": "",
+				"position": ""
+			}
+		},
+		"content": {
+			"header": {
+				"config": {
+					"id": "43",
+					"align": "center",
+					"theme": "theme-background-light"
+				},
+				"content": {
+					"logoDetails": {
+						"items": [
+							{
+								"id": "4",
+								"url": "/src/resources/images/state_logo.png",
+								"altText": "State logo",
+								"title": "",
+								"textAlign": "center",
+								"href": "http://dhhs.ne.gov/Pages/default.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"welcomeMessage": {
+						"text": "Welcome"
+					},
+					"navigationDetails": {
+						"theme": "theme-background-light",
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "880",
+								"text": "HOME",
+								"href": "/home",
+								"highlight": true,
+								"target": "_self"
+							},
+							{
+								"id": "881",
+								"text": "LOGIN",
+								"href": "/login",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "882",
+								"text": "CREATE AN ACCOUNT",
+								"href": "/create-account",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "883",
+								"text": "HELP",
+								"href": "/help",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "884",
+								"text": "ABOUT US",
+								"href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "16987",
+								"text": "MY ACCOUNT",
+								"href": "#",
+								"highlight": false,
+								"target": "_self",
+								"subMenu": [
+									{
+										"id": "16988",
+										"text": "My Profile",
+										"href": "/user/my-account",
+										"target": "_self",
+										"highlight": false
+									},
+									{
+										"id": "16989",
+										"text": "Logout",
+										"href": "/logout",
+										"target": "_self",
+										"highlight": false
+									}
+								]
+							}
+						]
+					},
+					"languageDetails": {
+						"textAlign": "right",
+						"defaultLang": {
+							"value": "en",
+							"title": "English"
+						},
+						"options": [
+							{
+								"value": "en",
+								"title": "English"
+							},
+							{
+								"value": "vi",
+								"title": "Tiếng Việt"
+							},
+							{
+								"value": "uk",
+								"title": "АНГЛІЙСЬКА"
+							},
+							{
+								"value": "ru",
+								"title": "русский"
+							},
+							{
+								"value": "es",
+								"title": "ESPAÑOLA"
+							},
+							{
+								"value": "pt",
+								"title": "Português"
+							},
+							{
+								"value": "zh",
+								"title": "英语"
+							}
+						]
+					}
+				}
+			},
+			"footer": {
+				"config": {
+					"id": "52",
+					"align": "center",
+					"theme": "theme-background-dark-grey"
+				},
+				"content": {
+					"mainContent": {
+						"textAlign": "left",
+						"headline": {
+							"text": "State Information"
+						},
+						"text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+					},
+					"contactDetails": {
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "9100",
+								"text": "Chat with Us",
+								"iconDetails": {
+									"url": "/src/resources/images/chat_icon.png"
+								},
+								"altText": "Chat with Us",
+								"title": "",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							},
+							{
+								"id": "18",
+								"text": "Call Us",
+								"iconDetails": {
+									"url": "/src/resources/images/phone_icon.png"
+								},
+								"altText": "Call Us",
+								"title": "",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							},
+							{
+								"id": "20",
+								"text": "Email Us",
+								"iconDetails": {
+									"url": "/src/resources/images/email_icon.png"
+								},
+								"altText": "Email Us",
+								"title": "",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							}
+						]
+					},
+					"policyLinks": {
+						"textAlign": "center",
+						"items": [
+							{
+								"id": "22",
+								"text": "Privacy Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "23",
+								"text": "Accessibility Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "24",
+								"text": "Non-discrimination Policy",
+								"href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"copyright": {
+						"textAlign": "center",
+						"text": "&copy; 2012-2019. All Rights Reserved."
+					}
+				}
+			},
+			"createAccount": {
+				"config": {
+					"id": "3977",
+					"align": "center",
+					"theme": "theme-background-light",
+					"height": "tall"
+				},
+				"content": {
+					"id": "211",
+					"headline": {
+						"text": "Create  an Account",
+						"iconDetails": {
+							"url": "/src/resources/images/create_account_icon.png",
+							"altText": "Create  an Account"
+						}
+					},
+					"primaryFields": [
+						{
+							"fieldType": "Paragraph",
+							"dataType": "text",
+							"fieldLabel": "",
+							"validations": [],
+							"placeHolder": "",
+							"maxLength": "",
+							"minLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"prefix": "",
+							"suffix": "",
+							"name": "",
+							"isRequired": 0,
+							"options": [],
+							"hint": "",
+							"textAlign": "right",
+							"defaultValue": "All fields with <span class=\"MuiFormLabel-asterisk\">*</span> are mandatory",
+							"href": ""
+						},
+						{
+							"fieldType": "input",
+							"dataType": "text",
+							"fieldLabel": "First Name",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Provide a First name"
+								},
+								{
+									"type": "characterMismatch",
+									"validationRule": "^[a-zA-Z](?:['-.\\/a-zA-Z]*[a-zA-Z])?$",
+									"errorMessage": "First Name cannot contain numbers or special characters (except apostrophe and hyphen)."
+								}
+							],
+							"placeHolder": "",
+							"maxLength": "50",
+							"minLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"prefix": "",
+							"suffix": "",
+							"name": "firstName",
+							"isRequired": 1,
+							"options": [],
+							"hint": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"href": ""
+						},
+						{
+							"fieldType": "input",
+							"dataType": "text",
+							"fieldLabel": "Last Name",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Provide a Last Name"
+								},
+								{
+									"type": "characterMismatch",
+									"validationRule": "^[a-zA-Z](?:['-.\\/a-zA-Z]*[a-zA-Z])?$",
+									"errorMessage": "Last Name cannot contain numbers or special characters (except apostrophe and hyphen)."
+								}
+							],
+							"placeHolder": "",
+							"maxLength": "50",
+							"minLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"prefix": "",
+							"suffix": "",
+							"name": "lastName",
+							"isRequired": 1,
+							"options": [],
+							"hint": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"href": ""
+						},
+						{
+							"fieldType": "input",
+							"dataType": "text",
+							"fieldLabel": "Email",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Provide an email address"
+								},
+								{
+									"type": "email",
+									"validationRule": "^(\\w+((-\\w+)|(\\.\\w+))*\\@[A-Za-z0-9]+((\\.)[A-Za-z0-9]+)*\\.[A-Za-z0-9]{2,4})$",
+									"errorMessage": "Provide a valid email address"
+								},
+								{
+									"type": "uniqueNameEmail",
+									"validationRule": "",
+									"errorMessage": "The combination of First name, Last name and Email Address you entered is already present in our System. You may choose to enter a different Email Address for creating an account or you can click on the “Back to Login” link and choose the “Forgot Password” link to reset your password.  \r\nPlease understand if you create a new account the program information you have connected to your current account will not be available in your new account."
+								}
+							],
+							"placeHolder": "",
+							"maxLength": "50",
+							"minLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"prefix": "",
+							"suffix": "",
+							"name": "emailId",
+							"isRequired": 1,
+							"options": [],
+							"hint": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"href": ""
+						},
+						{
+							"fieldType": "input",
+							"dataType": "text",
+							"fieldLabel": "Mobile",
+							"validations": [
+								{
+									"type": "integer",
+									"validationRule": "^[0-9]{10}$",
+									"errorMessage": "Provide a 10 digit mobile number"
+								},
+								{
+									"type": "contactViaMobile",
+									"validationRule": "",
+									"errorMessage": "Provide a Mobile number"
+								}
+							],
+							"placeHolder": "",
+							"maxLength": "10",
+							"minLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"prefix": "",
+							"suffix": "",
+							"name": "mobileNumber",
+							"isRequired": 0,
+							"options": [],
+							"hint": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"href": ""
+						},
+						{
+							"fieldType": "input",
+							"dataType": "text",
+							"fieldLabel": "Zip Code",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Provide a 5 digit Zip Code"
+								},
+								{
+									"type": "integer",
+									"validationRule": "^[0-9]{5}$",
+									"errorMessage": "Provide a 5 digit Zip Code"
+								}
+							],
+							"placeHolder": "",
+							"maxLength": "10",
+							"minLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"prefix": "",
+							"suffix": "",
+							"name": "zipCode",
+							"isRequired": 1,
+							"options": [],
+							"hint": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"href": ""
+						}
+					],
+					"termAndConditions": {
+						"headline": {
+							"text": "Terms and Conditions"
+						},
+						"fields": [
+							{
+								"fieldType": "Paragraph",
+								"dataType": "text",
+								"fieldLabel": "",
+								"validations": [],
+								"placeHolder": "",
+								"maxLength": "",
+								"minLength": "",
+								"minValue": "",
+								"maxValue": "",
+								"prefix": "",
+								"suffix": "",
+								"name": "",
+								"isRequired": 0,
+								"options": [],
+								"hint": "",
+								"textAlign": "right",
+								"defaultValue": "    <div class=\"container\">\r\n        <div class=\"row\">\r\n            <div class=\"col-12 d-flex flex-column justify-content-center align-items-center\">\r\n                <span class=\"p-1 header-style\"> Conduent Business Services, LLC </span>\r\n                <span class=\"header-style my-1\"> End User License Agreement and Terms of Use</span>\r\n               <span class=\"header-sm-style my-2\"> ACCEPTANCE OF TERMS</span>\r\n\t\t\t\t<p>The services that Conduent Business Services, LLC, and/or any of its parent, subsidiary or affiliated companies, (collectively, <b> \"CONDUENT\" </b>) provides to you are subject to the terms and conditions of this End User License Agreement and Terms of Use <b> (hereinafter, \"Agreement\")</b>. CONDUENT reserves the right to amend this Agreement at any time without notice to you. This Agreement governs the use of any and all data and software available at this site <b>(\"Site\")</b>. Please read the rules contained in this Agreement carefully. You can access this Agreement at any time by clicking on 'User Agreement' at the bottom of every page on this Site. If you do not agree to abide by this Agreement, your access to any other pages of this Site will be denied. <b>Clicking on the \"I Agree\" button at the end of this Agreement and accessing of this Site by you will constitute your acceptance of this Agreement. Continued accessing of this Site by you will constitute your acceptance of any amendments made to this Agreement</b>. Your failure to follow the terms and conditions for use of this Site, whether listed below or in bulletins posted at various points in this Site, may result in suspension or termination of your access to this Site, without notice, in addition to other remedies available to CONDUENT.</p>\r\n\t\t\t</div>\r\n        </div>\r\n        <div class=\"row\">\r\n            <div class=\"col-12\">\r\n            <ol>\r\n                <li>\r\n\t\t\t\t\t<span class=\"header-md-style\">DEFINITIONS</span><br>\r\n\t\t\t\t\t<p>In addition to the terms defined elsewhere in this Agreement, for purposes of this Agreement the\r\n\t\t\t\t\t\tfollowing terms shall be defined as specified below:\r\n\t\t\t\t\t</p>\r\n                    <ol class=\"order-list\">\r\n                        <li class=\"pb-3\">\r\n                            <p>\r\n                                <b> Authorized Employee </b> shall mean an employee of yours who has need to access this\r\n                                Site to perform their duties\r\n                                for you and who has been properly trained by you regarding use of this Site, the\r\n                                Services, the Software, HIPAA requirements and HITECH requirements. Authorized Employees\r\n                                are expressly bound by all of the terms and conditions of this Agreement.\r\n                            </p>\r\n                        </li>\r\n                        <li class=\"pb-3\">\r\n                            <p><b>HIPAA </b>shall mean the Health Insurance Portability and Accountability Act of 1996,\r\n                                all\r\n                                implementing regulations, and any and all modifications and amendments made thereto.\r\n                            </p>\r\n                        </li>\r\n                        <li class=\"pb-3\">\r\n                            <p><b>HITECH </b>shall mean the Health Information Technology for Economic and Clinical\r\n                                Health Act of\r\n                                2009, all implementing regulations, and any and all modifications and amendments made\r\n                                thereto.\r\n                            </p>\r\n                        </li>\r\n                        <li class=\"pb-3\">\r\n                            <p><b>Services </b>shall mean all data applications and data available at this Site,\r\n                                including without\r\n                                limitation, data relating to Medicaid, Supplemental Nutrition Assistance Program\r\n                                (\"SNAP\"), Transitional Assistance to Needy Families (\"TANF\"), Children's Health\r\n                                Insurance Program (\"CHIP\"), including Protected Health Information (\"PHI\"), as that term\r\n                                is defined by HIPAA and Personally Identifiable Information (\"PII\").\r\n\r\n                            </p>\r\n                        </li>\r\n                        <li class=\"pb-3\">\r\n                            <p><b>Software</b> shall mean software that is made available for download from this Site.\r\n                            </p>\r\n                        </li>\r\n                    </ol>\r\n                <li>\r\n                    <p>\r\n                         <b>DESCRIPTION OF SERVICES</b> <br>\r\n                        <p> CONDUENT has an agreement with the State of <<____STATE NAME____>> (\"<<____STATE NAME____>\r\n                                    >\") to\r\n                                    provide support services. Pursuant to that agreement, CONDUENT granted a license to\r\n                                    <<____STATE NAME____>> to give all <<____STATE NAME____>> consumers access to data\r\n                                            relating\r\n                                            to <<____STATE NAME____>> Medicaid, SNAP, TANF, and CHIP programs. The\r\n                                                portal\r\n                                                can be\r\n                                                used to conduct an anonymous high level screening for potential\r\n                                                eligibility\r\n                                                for\r\n                                                Medicaid, SNAP and TANF, as well as submit an application for Medicaid,\r\n                                                CHIP,\r\n                                                SNAP, or TANF (subject to additional requirements imposed by <<____STATE\r\n                                                    NAME____>>). The portal may also be used to manage benefits (report\r\n                                                    changes,\r\n                                                    upload documents, check their application status, and renew\r\n                                                    benefits).\r\n                        </p> \r\n                        <p> CONDUENT provides you access to the Services. These Services,\r\n                            including\r\n                            any\r\n                            updates, enhancements, new features, and/or the addition of any new\r\n                            Web\r\n                            properties or data, and your use of the Services, are subject to\r\n                            this\r\n                            Agreement.\r\n                        </p>\r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n                        <b>LICENSE</b>\r\n\r\n                         \r\n                        <p> CONDUENT grants you a non-transferable, non-sublicensable, non-exclusive, terminable license\r\n                            to\r\n                            access the Services during the term of this Agreement, subject to the terms and conditions\r\n                            of\r\n                            this Agreement, HIPAA, HITECH, the data privacy laws, all applicable copyright and\r\n                            intellectual\r\n                            property laws, and all applicable federal and state laws. You may not use, manipulate,\r\n                            access,\r\n                            reproduce or distribute Services, Software or CONDUENT Intellectual Property, as defined in\r\n                            Section 8 below, except as expressly permitted in this Agreement.\r\n                        </p>\r\n                         <p>\r\n                            You may not use, copy, translate, modify, deploy, disassemble or decompile, or create or\r\n                            attempt\r\n                            to create, by reverse engineering or otherwise, the Software or use any CONDUENT\r\n                            Intellectual\r\n                            Property to create a Larger Work, as defined in Section 8 below, or a derivative work of any\r\n                            kind or for any purpose.\r\n                             </p>\r\n                        <p>\r\n                            CONDUENT shall not be obligated to provide the computer hardware, internet browser software\r\n                            and\r\n                            internet access necessary for you to access this Site or the Services. CONDUENT shall not be\r\n                            obligated to maintain, manage, program, correct, repair or facilitate in any way your\r\n                            computer\r\n                            or equipment that may be used by you or an Authorized Employee to access the Services.\r\n                            CONDUENT\r\n                            shall not be obligated to maintain this Site or the Services or to provide any corrections,\r\n                            upgrades, modifications, enhancements to, or new versions of the Services or this Site, but\r\n                            may,\r\n                            within CONDUENT’s sole discretion, do so without notice to you.\r\n                             </p>\r\n                        <p>\r\n                            You shall not, without prior written permission of CONDUENT, provide access to this Site or\r\n                            the\r\n                            Services to any person other than yourself or Authorized Employees. You may not assign,\r\n                            delegate, sublicense, pledge or otherwise transfer any rights granted herein relating to\r\n                            this\r\n                            Site or the Services.\r\n                             </p>\r\n                        <p>\r\n                            This Agreement does not grant any rights to use any of CONDUENT’S trademarks or trade names.\r\n                            No\r\n                            CONDUENT trademarks may be used to endorse or promote products other than CONDUENT products.\r\n                             </p>\r\n                        <p>\r\n                            CONDUENT and its authorized agents shall have the right, upon reasonable advanced notice, to\r\n                            audit and inspect your access and use of the Site, the Services, or the Software in order to\r\n                            verify your compliance with this Agreement.\r\n                        </p> \r\n                        <p>\r\n                            CONDUENT retains all rights, title and interest in and to this Site, the Software, the\r\n                            Services,\r\n                            and any modifications made thereto by or on behalf of CONDUENT.\r\n                        </p>\r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n\r\n                        <b> USE OF PASSWORD </b>\r\n                         <p>\r\n                            Your right to use the Services is personal to you. You may not authorize others to use the\r\n                            Services, and you are responsible for all use by you. You may not sublicense, transfer, sell\r\n                            or\r\n                            assign this Agreement to any third party without CONDUENT’s written approval. Any attempt to\r\n                            do\r\n                            so will be null and void ab initio and shall be considered a material breach of this\r\n                            Agreement.\r\n                            You are solely responsible for maintaining the confidentiality of your password. You are\r\n                            solely\r\n                            responsible for all usage or activity on your account including, but not limited to, use of\r\n                            the\r\n                            account by any person who uses your subscriber ID and password.\r\n                        </p>\r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n                        <b> PERSONAL AND NON-COMMERCIAL USE LIMITATION</b>\r\n                         <p>\r\n                            Unless otherwise specified, the Services are for your non-commercial use. You may not\r\n                            modify,\r\n                            copy, distribute, transmit, display, perform, reproduce, publish, license, create derivative\r\n                            works from, transfer, or sell any information, data, software, products or services obtained\r\n                            from the Services. Such Services may only be used as set forth in this Agreement.\r\n                        </p>\r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n                        <b>PRIVACY AND PROTECTION OF PERSONAL INFORMATION</b>\r\n                         <p>\r\n                            The Services contain information which is protected by HIPAA, HITECH, various other data\r\n                            privacy\r\n                            laws, and other federal and state laws or regulations. By using these Services, you agree to\r\n                            be\r\n                            bound by, and comply with, all applicable current laws and regulations, and as amended, as\r\n                            well\r\n                            as any and all future laws and regulations.\r\n                        </p>\r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n                        <b> NOTICE SPECIFIC TO SOFTWARE/SERVICES </b>\r\n                          <p>\r\n                            All Software is the copyrighted work of CONDUENT or its suppliers, regardless of whether the\r\n                            Software is itself marked as a copyrighted work. Use of the Software is governed by the\r\n                            terms of this Agreement. You will be unable to install any Software or access any Services\r\n                            unless you first agree to the terms of this Agreement.\r\n                             </p>\r\n                        <p>\r\n                            The Software is made available for download solely for use by end users according to this\r\n                            Agreement. Any reproduction or redistribution of the Software is expressly prohibited by\r\n                            law, and may result in severe civil and criminal penalties. Violators will be prosecuted to\r\n                            the maximum extent possible.\r\n                        </p>\r\n                        <p>\r\n                            <b> WITHOUT LIMITING THE FOREGOING, COPYING OR REPRODUCTION OF THE SOFTWARE TO ANY OTHER\r\n                                SERVER OR LOCATION FOR FURTHER REPRODUCTION OR REDISTRIBUTION IS EXPRESSLY\r\n                                PROHIBITED.</b>\r\n                        </p> \r\n                        <p>\r\n                            This Site contains copyrighted and other proprietary information. You may not in any way\r\n                            make commercial or other unauthorized use, by publication, re-transmission, distribution,\r\n                            performance, caching or otherwise, of material obtained through this Site.\r\n                        </p>  \r\n                        <p>  \r\n                            You agree not to disrupt, modify or interfere with this Site, or its associated software,\r\n                            hardware, and/or servers in any way, and you agree not to impede or interfere with others'\r\n                            use of this Site. You further agree not to alter or tamper with any information or materials\r\n                            on or associated with this Site.\r\n                        </p>\r\n                        <p>\r\n                            Other than connecting to CONDUENT’S servers by http requests using a Web browser, you may\r\n                            not attempt to gain access to CONDUENT’S servers by any means - including, without\r\n                            limitation, by using administrator passwords or by masquerading as an administrator while\r\n                            using this Site or otherwise.\r\n                        </p>  \r\n                    </p>\r\n                </li>\r\n                <li>\r\n\r\n                    <p>\r\n                        <b>NOTICE SPECIFIC TO SERVICES AVAILABLE ON THIS SITE </b>\r\n                         \r\n                        <p>\r\n                            In addition to the other terms defined elsewhere in this Agreement, for purposes of this\r\n                            Agreement,\r\n                            <b> CONDUENT Intellectual  Property </b> means all information (regardless of the method of\r\n                            expression\r\n                            or storage of such information) that has been disclosed, is disclosed or will be disclosed\r\n                            by CONDUENT, its agents, clients or others to you, including without limitation information\r\n                            not known by or that is generally unavailable to the public at large which concerns the\r\n                            business, processes, techniques or affairs of CONDUENT or its clients. <b> Larger Work </b>\r\n                            means a\r\n                            work that combines any of the Software or portions thereof with code not governed by the\r\n                            terms of this Agreement.\r\n                        </p>\r\n                        <p>\r\n                            This Site contains copyrighted and other proprietary information. You may not in any way\r\n                            make unauthorized use, by publication, duplication or copying, re-transmission,\r\n                            distribution, performance, caching or otherwise, of any Software, Services, material, data\r\n                            processes or CONDUENT Intellectual  Property obtained through this Site. You agree not to\r\n                            disrupt, modify or interfere with this Site, or its associated software, hardware, and/or\r\n                            servers in any way, and you agree not to impede or interfere with others' use of this Site.\r\n                            You further agree not to alter or tamper with any information or materials on or associated\r\n                            with this Site. You may not attempt to gain access to CONDUENT’s servers by any means,\r\n                            including, without limitation, by using administrator passwords or by masquerading as an\r\n                            administrator while using this Site or otherwise.\r\n                        </p> \r\n                        <p>\r\n                            You shall have no ownership interest in or any other rights with regard to any CONDUENT\r\n                            Intellectual Property, Services and/or Software.\r\n                        </p>  \r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n                        <b> CONDUENT ASSUMES NO RESPONSIBILITY FOR ACCURACY </b>\r\n                          <p>\r\n                            You agree that the Services include information regarding person(s) that is protected from\r\n                            disclosure by federal and state law. You agree to use appropriate safeguards to prevent use\r\n                            or disclosure of the Services other than as provided by this Agreement.\r\n                             </p>\r\n                        <p>\r\n                            You agree to report to CONDUENT any use or disclosure of the Services not provided for by\r\n                            this Agreement of which you become aware within three (3) business days of your discovery of\r\n                            such unauthorized use or disclosure.\r\n                             </p>\r\n                        <p>\r\n                            You recognize that CONDUENT receives the information available on this Site from other\r\n                            sources and is therefore a secondary source of that information. As such, CONDUENT makes no\r\n                            representation about and shall not be held responsible for the accuracy of the information\r\n                            available on this Site. <b>YOU EXPRESSLY HEREBY AGREE TO WAIVE ANY RIGHT UNDER FEDERAL OR\r\n                                STATE STATUTORY, REGULATORY OR COMMON LAW, REGARDLESS OF THE CAUSE OF ACTION, TO ATTEMPT\r\n                                TO HOLD CONDUENT, ITS DIRECTORS, OFFICERS, EMPLOYEES, OR AGENTS RESPONSIBLE FOR THE\r\n                                ACCURACY, OR LACK THEREOF, OF THE INFORMATION AVAILABLE ON THIS SITE.</b>\r\n                        </p> \r\n                        <p>\r\n                            The provisions of this Section 9 shall survive expiration or termination of this Agreement.\r\n                        </p>\r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n                        <b> PERMITTED USES </b>\r\n                         \r\n                        <p>\r\n                            You may use the Services and this Site only to determine potential eligibility for Medicaid,\r\n                            SNAP and TANF programs, and/or to submit an application for Medicaid, CHIP, SNAP, or TANF,\r\n                            or to retrieve information regarding your case.\r\n                             </p>\r\n\r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n                        <b> TERMINATION </b>\r\n                          <p>\r\n                            CONDUENT shall have the right to terminate your access to this Site and to terminate this\r\n                            license and this Agreement automatically and immediately for any reason, or for no reason at\r\n                            all, without notice.\r\n                             </p>\r\n                        <p>\r\n                            Upon the termination or expiration of this Agreement, you shall: (a) immediately cease\r\n                            attempts to access this Site or use the Services; (b) within twenty-four (24) hours,\r\n                            irretrievably delete and remove the Site access codes and passwords from your systems,\r\n                            computer terminals, workstations, and application servers, and destroy all copies of the\r\n                            access codes and passwords; and (c) upon request by CONDUENT, certify in writing to CONDUENT\r\n                            that you have performed the foregoing.\r\n                        </p>\r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n                        <b>\r\n                            <p> EXPRESS DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY </p>\r\n                            <p>\r\n                                CONDUENT EXPRESSLY DISCLAIMS ANY AND ALL WARRANTIES AND/OR CONDITIONS, EXPRESS OR\r\n                                IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES AND/OR CONDITIONS OF\r\n                                MERCHANTIABILITY OR SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE AND\r\n                                NONINFRINGEMENT OF THIRD PARTY RIGHTS. CONDUENT DOES NOT WARRANT THAT THE FUNCTIONS\r\n                                CONTAINED IN THE SOFTWARE WILL MEET YOUR REQUIREMENTS, THAT THE OPERATION OF THE\r\n                                SOFTWARE WILL BE UNINTERRUPTED AND/OR ERROR-FREE, AND/OR THAT ANY DEFECTS IN THE\r\n                                SOFTWARE WILL BE CORRECTED. NO ORAL OR WRITTEN INFORMATION AND/OR ADVICE GIVEN BY\r\n                                CONDUENT, AND/OR A CONDUENT AUTHORIZED REPRESENTATIVE, SHALL CREATE A WARRANTY BY\r\n                                CONDUENT.\r\n                                 </p>\r\n                            <p>\r\n                                THE SITE IS PROVIDED \"AS-IS\". CONDUENT MAKES NO WARRANTY AND/OR REPRESENTATION REGARDING\r\n                                THE ACCURACY OF THE SERVICES, INCLUDING THE PATIENT DATA. YOU EXPRESSLY AND EXCLUSIVELY\r\n                                BEAR ALL OF THE RISK ARISING OUT OF USE AND/OR PERFORMANCE OF THIS SITE, THE SERVICES,\r\n                                AND/OR THE SOFTWARE.\r\n                            </p>\r\n                            <p> \r\n                                YOU ACKNOWLEDGE THAT YOU ARE USING THE SERVICES AND/OR SOFTWARE AT YOUR OWN RISK. IN NO\r\n                                EVENT SHALL CONDUENT BE LIABLE FOR ANY DIRECT OR ACTUAL DAMAGES, AND/OR ANY SPECIAL,\r\n                                INCIDENTAL, CONSEQUENTIAL, PUNITIVE OR INDIRECT DAMAGES WHATSOEVER (INCLUDING, WITHOUT\r\n                                LIMITATION, DAMAGES FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION, LOSS OF\r\n                                BUSINESS INFORMATION OR DATA, COMPUTER FAILURE OR MALFUNCTION, WORK STOPPAGE, LOSS OF\r\n                                GOOD WILL, EXEMPLARY OR PUNITIVE DAMAGES, AND/OR ANY OTHER COMMERCIAL, TORT OR PECUNIARY\r\n                                LOSS) ARISING OUT OF AND/OR RELATING TO, AND/OR BASED ON YOUR USE OF THIS SITE, THE\r\n                                SOFTWARE, THE SERVICES, THE PATIENT INFORMATION AVAILABLE ON THIS SITE, OR THIS\r\n                                AGREEMENT, WHETHER UNDER A THEORY OF CONTRACT, WARRANTY, TORT (INCLUDING WITHOUT\r\n                                LIMITATION NEGLIGENCE, GROSS NEGLIGENCE, OR MEDICAL MALPRACTICE), PRODUCTS LIABILITY OR\r\n                                OTHERWISE, EVEN IF CONDUENT HAS BEEN ADVISED OF THE POSSIBILITY OF DAMAGES AND\r\n                                NOTWITHSTANDING THE FAILURE OF ESSENTIAL PURPOSE OF ANY REMEDY.\r\n                            </p>\r\n                            <p>\r\n                                IT IS EXPRESSLY UNDERSTOOD AND AGREED THAT EACH AND EVERY PROVISION SET FORTH HEREIN\r\n                                WHICH PROVIDES FOR A LIMITATION OF LIABILITY, DISCLAIMER OF WARRANTIES, AND/OR EXCLUSION\r\n                                OF DAMAGES IS INTENDED BY THE PARTIES TO BE SEVERABLE AND INDEPENDENT OF ANY OTHER\r\n                                PROVISION AND TO BE ENFORCED AS SUCH AND SURVIVES TERMINATION OR EXPIRATION OF THIS\r\n                                AGREEMENT.\r\n                            </p> \r\n                            <p>\r\n                                YOU HEREBY AGREE TO RELEASE CONDUENT, ITS AFFILIATES AND THIRD-PARTY SERVICE PROVIDERS,\r\n                                AND EACH OF THEIR RESPECTIVE DIRECTORS, OFFICERS, EMPLOYEES, HEIRS AND AGENTS FROM ANY\r\n                                AND ALL CLAIMS, DEMANDS AND DAMAGES (DIRECT AND INDIRECT) OF EVERY KIND AND NATURE,\r\n                                KNOWN AND UNKNOWN, SUSPECTED AND UNSUSPECTED, DISCLOSED AND UNDISCLOSED (\"CLAIMS\"),\r\n                                ARISING OUT OF OR IN ANY WAY CONNECTED WITH YOUR USE OF THIS SITE, THE SERVICES, AND/OR\r\n                                THE SOFTWARE. IF YOU ARE A CALIFORNIA RESIDENT, YOU WAIVE CALIFORNIA CIVIL CODE SECTION\r\n                                1542, WHICH STATES, IN PERTINENT PART: \"A GENERAL RELEASE DOES NOT EXTEND TO CLAIMS\r\n                                WHICH THE CREDITOR DOES NOT KNOW OR SUSPECT TO EXIST IN HIS FAVOR AT THE TIME OF\r\n                                EXECUTING THE RELEASE, WHICH IF KNOWN BY HIM MUST HAVE MATERIALLY AFFECTED HIS\r\n                                SETTLEMENT WITH THE DEBTOR\".\r\n                            </p> \r\n                        </b>\r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n                        <b> JURISDICTION AND VENUE </b>\r\n                        <p>\r\n                            CONDUENT makes no representation whatsoever that materials related to the Service are\r\n                            appropriate, available or legal in any particular location. Those who choose to access the\r\n                            Site or use the Services or Software do so on their own initiative and are responsible for\r\n                            compliance with all laws, including local laws, if and to the extent local laws are\r\n                            applicable.\r\n                             </p>\r\n                        <p>\r\n                            You agree that this Agreement, for all purposes, shall be governed and construed in\r\n                            accordance with the laws of the State of New York, and without reference to its conflicts or\r\n                            choice of law provisions. You agree that any action based on or alleging a breach of this\r\n                            Agreement, or otherwise related to this Agreement, must be brought in a state or federal\r\n                            court in the Southern District of New York, without exception. In addition, you agree to\r\n                            submit to the personal jurisdiction and venue of such courts, without exception.\r\n                        </p>\r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n                        <b>FORCE MAJEURE </b>\r\n                        <p>\r\n                            CONDUENT shall not be liable for delays in performing or failure to perform this Agreement\r\n                            or any obligations hereunder, for any reason beyond CONDUENT’s control, including but not\r\n                            limited to acts of God, fires, terrorism, strikes, labor disputes, war, epidemic, pandemic,\r\n                            quarantine, or other public health emergency, acts or intervention by any governmental\r\n                            authority, failure of a common carrier, supplier, hardware, software, browser, or\r\n                            communications equipment, or network failure, congestion, or malfunction or for any other\r\n                            reason whatsoever.\r\n                        </p>\r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n                        <b> HEADINGS </b>\r\n                        <p>\r\n                            All headings are for reference only and shall not affect interpretation of this Agreement.\r\n                        </p>\r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n                        <b> THIRD PARTY BENEFICIARIES </b>\r\n                         \r\n                        <p> There are no intended third-party beneficiaries to this Agreement. </p>\r\n\r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n                        <b> INTERPRETATION </b>\r\n                         \r\n                        <p>\r\n                            If any term, condition and/or provision of this Agreement is determined by a court of\r\n                            competent jurisdiction in an final judgment or decree to be invalid, unlawful, or\r\n                            unenforceable, such a finding shall in no way affect the remaining obligations and all other\r\n                            provisions shall survive, and the invalid or unenforceable provision shall be interpreted to\r\n                            accomplish the intent of the parties, and to provide the parties with the benefits of this\r\n                            Agreement, as determined by such court.\r\n                        </p>\r\n                    </p>\r\n                </li>\r\n                <li>\r\n                    <p>\r\n                        <b> INJUNCTIVE RELIEF </b>\r\n                         \r\n                        <p>\r\n                            You agree that (a) a remedy at law for a breach or threatened breach of this Agreement by\r\n                            you or an Authorized Employee will be inadequate by its nature; (b) that CONDUENT shall be\r\n                            entitled to obtain an injunction and other appropriate remedies at law or in equity (without\r\n                            posting bond) to stop any ongoing breach, and prevent any future breach, by you or an\r\n                            Authorized Employee; and (c) that obtaining such an injunction or other relief at law or in\r\n                            equity shall not constitute an election of remedies by CONDUENT. The provisions of this\r\n                            Section 18 shall survive termination of this Agreement.\r\n                        </p>\r\n                    </p>\r\n                </li>\r\n                </li>\r\n            </ol>\r\n        </div>\r\n        </div>\r\n    </div>\r\n",
+								"href": ""
+							},
+							{
+								"fieldType": "checkbox",
+								"dataType": "",
+								"fieldLabel": "I agree to the Terms and Conditions",
+								"validations": [
+									{
+										"type": "empty",
+										"validationRule": "",
+										"errorMessage": "You must accept the Terms and Conditions to create your account."
+									}
+								],
+								"placeHolder": "",
+								"maxLength": "",
+								"minLength": "",
+								"minValue": "",
+								"maxValue": "",
+								"prefix": "",
+								"suffix": "",
+								"name": "isAgreeTermsAndConditions",
+								"isRequired": 1,
+								"options": [],
+								"hint": "",
+								"textAlign": "left",
+								"defaultValue": "",
+								"href": ""
+							}
+						]
+					},
+					"benefits": {
+						"headline": {
+							"text": "With an account you can"
+						},
+						"textAlign": "left",
+						"items": [
+							{
+								"id": "4171",
+								"text": "Apply for benefits",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "Apply for benefits"
+								},
+								"title": "Apply for benefits"
+							},
+							{
+								"id": "4172",
+								"text": "Check application status",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "Check application status"
+								},
+								"title": "Check application status"
+							},
+							{
+								"id": "4075",
+								"text": "Renew your benefits",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "Renew your benefits"
+								},
+								"title": "Renew your benefits"
+							},
+							{
+								"id": "4076",
+								"text": "Report changes to your case",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "Report changes to your case"
+								},
+								"title": "Report changes to your case"
+							},
+							{
+								"id": "4077",
+								"text": "View notices",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "View notices"
+								},
+								"title": "View notices"
+							},
+							{
+								"id": "4078",
+								"text": "Upload documents",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "Upload documents"
+								},
+								"title": "Upload documents"
+							},
+							{
+								"id": "4079",
+								"text": "Link to benefits you already have",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "Link to benefits you already have"
+								},
+								"title": "Link to benefits you already have"
+							},
+							{
+								"id": "4080",
+								"text": "Check premium information",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "Check premium information"
+								},
+								"title": "Check premium information"
+							}
+						]
+					},
+					"primaryButton": [
+						{
+							"id": "3992",
+							"href": "#",
+							"name": "createAccountButton",
+							"text": "CREATE ACCOUNT",
+							"target": ""
+						}
+					],
+					"backToLoginLink": [
+						{
+							"id": "3997",
+							"href": "/login",
+							"name": "backToLogin",
+							"text": "Back to Login",
+							"target": "_self"
+						}
+					],
+					"contactMethod": {
+						"headline": {
+							"text": "How can we contact you?"
+						},
+						"fields": [
+							{
+								"fieldType": "checkbox",
+								"dataType": "",
+								"fieldLabel": "Email",
+								"validations": [],
+								"placeHolder": "",
+								"maxLength": "",
+								"minLength": "",
+								"minValue": "",
+								"maxValue": "",
+								"prefix": "",
+								"suffix": "",
+								"name": "contactViaEmail",
+								"isRequired": 0,
+								"options": [],
+								"hint": "",
+								"textAlign": "left",
+								"defaultValue": "",
+								"href": ""
+							},
+							{
+								"fieldType": "checkbox",
+								"dataType": "",
+								"fieldLabel": "Mobile",
+								"validations": [],
+								"placeHolder": "",
+								"maxLength": "",
+								"minLength": "",
+								"minValue": "",
+								"maxValue": "",
+								"prefix": "",
+								"suffix": "",
+								"name": "contactViaMobile",
+								"isRequired": 0,
+								"options": [],
+								"hint": "",
+								"textAlign": "left",
+								"defaultValue": "",
+								"href": ""
+							}
+						]
+					},
+					"modal": [
+						{
+							"submitModal": {
+								"id": "4073",
+								"title": "",
+								"iconDetails": {
+									"url": "/src/resources/images/success_icon.png",
+									"altText": "success"
+								},
+								"guidelineInfo": {
+									"config": {
+										"id": "4087",
+										"align": "left",
+										"theme": "success-info"
+									},
+									"content": {
+										"title": "",
+										"iconDetails": {
+											"url": "",
+											"altText": ""
+										},
+										"guidelines": [
+											"You must keep your User ID and password confidential.\r\n\r\n",
+											"Do not share your login credentials with other people.",
+											"You must change your password every 90 (#?) days"
+										]
+									}
+								},
+								"primaryButton": {
+									"id": "4074",
+									"href": "#",
+									"name": "okButton",
+									"text": "OK",
+									"target": "_self"
+								},
+								"closeLink": {
+									"id": "6117",
+									"url": "#closelink",
+									"title": "",
+									"altText": "close",
+									"image_url": "/src/resources/images/modal_close.png"
+								},
+								"paragraph": "Your account was successfully created."
+							}
+						},
+						{
+							"usedNameEmail": {
+								"id": "4085",
+								"title": "",
+								"iconDetails": {
+									"url": "/src/resources/images/error_icon_lg.png",
+									"altText": "error"
+								},
+								"guidelineInfo": {
+									"config": {
+										"id": "4089",
+										"align": "",
+										"theme": ""
+									},
+									"content": {
+										"title": "",
+										"iconDetails": {
+											"url": "",
+											"altText": ""
+										},
+										"guidelines": []
+									}
+								},
+								"primaryButton": {
+									"id": "4086",
+									"href": "#",
+									"name": "okButton",
+									"text": "OK",
+									"target": "_self"
+								},
+								"closeLink": {
+									"id": "6118",
+									"url": "#closelink",
+									"title": "",
+									"altText": "close",
+									"image_url": "/src/resources/images/modal_close.png"
+								},
+								"paragraph": "The combination of First name, Last name and Email Address you entered is already present in our System. You may choose to enter a different Email Address for creating an account or you can click on the “Back to Login” link and choose the “Forgot Password” link to reset your password.  \r\nPlease understand if you create a new account the program information you have connected to your current account will not be available in your new account."
+							}
+						},
+						{
+							"usedUserId": {
+								"id": "4092",
+								"title": "",
+								"iconDetails": {
+									"url": "/src/resources/images/error_icon_lg.png",
+									"altText": "error"
+								},
+								"guidelineInfo": {
+									"config": {
+										"id": "4089",
+										"align": "",
+										"theme": ""
+									},
+									"content": {
+										"title": "",
+										"iconDetails": {
+											"url": "",
+											"altText": ""
+										},
+										"guidelines": []
+									}
+								},
+								"primaryButton": {
+									"id": "4093",
+									"href": "#",
+									"name": "okButton",
+									"text": "OK",
+									"target": "_self"
+								},
+								"closeLink": {
+									"id": "6119",
+									"url": "#closelink",
+									"title": "",
+									"altText": "close",
+									"image_url": "/src/resources/images/modal_close.png"
+								},
+								"paragraph": "User ID already exists, select  another User ID"
+							}
+						},
+						{
+							"warningModal": {
+								"id": "14692",
+								"title": "Are you sure you want to leave this page?",
+								"iconDetails": {
+									"url": "",
+									"altText": ""
+								},
+								"guidelineInfo": {
+									"config": {
+										"id": "4089",
+										"align": "",
+										"theme": ""
+									},
+									"content": {
+										"title": "",
+										"iconDetails": {
+											"url": "",
+											"altText": ""
+										},
+										"guidelines": []
+									}
+								},
+								"primaryButton": {
+									"id": "14693",
+									"href": "#",
+									"name": "",
+									"text": "OK",
+									"target": "_self"
+								},
+								"secondaryButton": {
+									"id": "14694",
+									"href": "#",
+									"name": "",
+									"text": "CANCEL",
+									"target": "_self"
+								},
+								"closeLink": {
+									"id": "14695",
+									"url": "#closelink",
+									"title": "",
+									"altText": "close",
+									"image_url": "/src/resources/images/modal_close.png"
+								},
+								"paragraph": "If you do, any information you entered will be lost. Click \"<strong>OK</strong>\" to continue or click \"<strong>CANCEL</strong>\" to stay on the current page."
+							}
+						}
+					],
+					"userLoginDetails": [
+						{
+							"fieldType": "input",
+							"dataType": "text",
+							"fieldLabel": "User ID ",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Select a User ID"
+								},
+								{
+									"type": "characterMismatch",
+									"validationRule": "^.{8,}$",
+									"errorMessage": "User ID must be at least eight (8) characters"
+								},
+								{
+									"type": "duplicate",
+									"validationRule": "",
+									"errorMessage": "User ID already exists, select another User ID"
+								}
+							],
+							"guidelineInfo": {
+								"config": {
+									"id": "4003",
+									"align": "left",
+									"theme": "guidelineInfo"
+								},
+								"content": {
+									"title": "User ID Guidelines:",
+									"iconDetails": {
+										"url": "/src/resources/images/info_icon.png",
+										"altText": "info"
+									},
+									"guidelines": [
+										" User ID must be at least eight (8) characters\r\n",
+										" User ID is not case sensitive "
+									]
+								}
+							},
+							"placeHolder": "",
+							"maxLength": "20",
+							"minLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"prefix": "",
+							"suffix": "",
+							"name": "userId",
+							"isRequired": 1,
+							"options": [],
+							"hint": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"href": ""
+						},
+						{
+							"fieldType": "input",
+							"dataType": "password",
+							"fieldLabel": "Password",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Select a Password"
+								},
+								{
+									"type": "characterMismatch",
+									"validationRule": "^(?=.*[0-9])(?=.*[a-z])(?=.*[A-Z])(?=.*[-\\.?#@_=$:])[0-9a-zA-Z\\-\\.?#@_=$:]{10,32}$",
+									"errorMessage": "Follow Password guidelines when selecting your password"
+								},
+								{
+									"type": "Password repeatation error",
+									"validationRule": "",
+									"errorMessage": "Your new password cannot be the same as any of your last 6 passwords"
+								},
+								{
+									"type": "strengthStrong",
+									"validationRule": "^(?=.*[0-9])(?=.*[a-z])(?=.*[A-Z])(?=.*[-\\.?#@_=$:])[0-9a-zA-Z\\-\\.?#@_=$:]{10,32}$",
+									"errorMessage": ""
+								},
+								{
+									"type": "strengthMedium",
+									"validationRule": "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[#$^+=!*()@%&]).{10,}$",
+									"errorMessage": ""
+								},
+								{
+									"type": "strengthWeakChar",
+									"validationRule": "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[#$^+=!*()@%&]).{4,}$",
+									"errorMessage": ""
+								},
+								{
+									"type": "strengthWeakCharSize",
+									"validationRule": "10&&32",
+									"errorMessage": ""
+								}
+							],
+							"guidelineInfo": null,
+							"placeHolder": "",
+							"maxLength": "",
+							"minLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"prefix": "",
+							"suffix": "",
+							"name": "password",
+							"isRequired": 1,
+							"options": [],
+							"hint": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"href": ""
+						},
+						{
+							"fieldType": "checkbox",
+							"dataType": "",
+							"fieldLabel": "Show Password",
+							"validations": [],
+							"guidelineInfo": null,
+							"placeHolder": "",
+							"maxLength": "",
+							"minLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"prefix": "",
+							"suffix": "",
+							"name": "showPassword",
+							"isRequired": 0,
+							"options": [],
+							"hint": "",
+							"textAlign": "right",
+							"defaultValue": "",
+							"href": ""
+						},
+						{
+							"fieldType": "progressbar",
+							"dataType": "",
+							"fieldLabel": "Password Criteria",
+							"validations": [],
+							"guidelineInfo": {
+								"config": {
+									"id": "4163",
+									"align": "left",
+									"theme": "theme-background-dark"
+								},
+								"content": {
+									"title": "Password Guidelines:",
+									"iconDetails": {
+										"url": "/src/resources/images/info_icon.png",
+										"altText": "info"
+									},
+									"guidelines": [
+										"Must be 10 to 32 characters.\r\n",
+										"Password are case-sensitive\r\n",
+										"Must include at least one upper case, one lower case, one number, and one special character.\r\n",
+										"Allowable Special characters are: question mark (?), pound sign (#), at sign (@), underscore (_), equal sign (=), dollar sign ($), colon (:), hyphen (-), or period (.) \r\n"
+									]
+								}
+							},
+							"placeHolder": "",
+							"maxLength": "",
+							"minLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"prefix": "Strong",
+							"suffix": "Weak",
+							"name": "passwordStrength",
+							"isRequired": 0,
+							"options": [],
+							"hint": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"href": ""
+						},
+						{
+							"fieldType": "input",
+							"dataType": "password",
+							"fieldLabel": "Confirm Password",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Your passwords must match"
+								},
+								{
+									"type": "passwordMatch",
+									"validationRule": "",
+									"errorMessage": "Your Passwords must match"
+								}
+							],
+							"guidelineInfo": null,
+							"placeHolder": "",
+							"maxLength": "",
+							"minLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"prefix": "",
+							"suffix": "",
+							"name": "confirmPassword",
+							"isRequired": 1,
+							"options": [],
+							"hint": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"href": ""
+						},
+						{
+							"fieldType": "checkbox",
+							"dataType": "",
+							"fieldLabel": "Show Password",
+							"validations": [],
+							"guidelineInfo": null,
+							"placeHolder": "",
+							"maxLength": "",
+							"minLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"prefix": "",
+							"suffix": "",
+							"name": "showConfirmPassword",
+							"isRequired": 0,
+							"options": [],
+							"hint": "",
+							"textAlign": "right",
+							"defaultValue": "",
+							"href": ""
+						}
+					],
+					"securityQuestions": {
+						"headline": {
+							"text": "Answer the security questions below: "
+						},
+						"fields": [
+							{
+								"questionId": "112",
+								"questionName": "Choose a Security Question *",
+								"subFields": [
+									{
+										"fieldType": "Select",
+										"dataType": "",
+										"fieldLabel": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>",
+										"validations": [
+											{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Select your Security question"
+											}
+										],
+										"placeHolder": "",
+										"maxLength": "",
+										"minLength": "",
+										"minValue": "",
+										"maxValue": "",
+										"prefix": "",
+										"suffix": "",
+										"name": "questionId",
+										"isRequired": 1,
+										"options": [
+											{
+												"title": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>",
+												"value": "q0"
+											},
+											{
+												"title": "Who is your favorite actor?",
+												"value": "q1"
+											},
+											{
+												"title": "What is the name of your high school?",
+												"value": "q2"
+											},
+											{
+												"title": "What is your favorite movie?",
+												"value": "q3"
+											},
+											{
+												"title": "What street did you grow up on?",
+												"value": "q4"
+											},
+											{
+												"title": "What is your favorite social media website?",
+												"value": "q5"
+											},
+											{
+												"title": "What is your mother's maiden name?",
+												"value": "q6"
+											},
+											{
+												"title": "What was your favorite place to visit as a child?",
+												"value": "q7"
+											},
+											{
+												"title": "In what city were you born?",
+												"value": "q8"
+											},
+											{
+												"title": "What is the name of your favorite pet?",
+												"value": "q9"
+											}
+										],
+										"hint": "",
+										"textAlign": "left",
+										"defaultValue": "q0",
+										"href": ""
+									},
+									{
+										"fieldType": "input",
+										"dataType": "text",
+										"fieldLabel": "Type your answer",
+										"validations": [
+											{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Provide an answer to your selected  security question"
+											}
+										],
+										"placeHolder": "",
+										"maxLength": "30",
+										"minLength": "",
+										"minValue": "",
+										"maxValue": "",
+										"prefix": "",
+										"suffix": "",
+										"name": "answer",
+										"isRequired": 1,
+										"options": [],
+										"hint": "",
+										"textAlign": "left",
+										"defaultValue": "",
+										"href": ""
+									}
+								]
+							},
+							{
+								"questionId": "84",
+								"questionName": "Who is your favorite actor?",
+								"subFields": [
+									{
+										"fieldType": "Select",
+										"dataType": "",
+										"fieldLabel": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>",
+										"validations": [
+											{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Select your Security question"
+											}
+										],
+										"placeHolder": "",
+										"maxLength": "",
+										"minLength": "",
+										"minValue": "",
+										"maxValue": "",
+										"prefix": "",
+										"suffix": "",
+										"name": "questionId",
+										"isRequired": 1,
+										"options": [
+											{
+												"title": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>",
+												"value": "q0"
+											},
+											{
+												"title": "Who is your favorite actor?",
+												"value": "q1"
+											},
+											{
+												"title": "What is the name of your high school?",
+												"value": "q2"
+											},
+											{
+												"title": "What is your favorite movie?",
+												"value": "q3"
+											},
+											{
+												"title": "What street did you grow up on?",
+												"value": "q4"
+											},
+											{
+												"title": "What is your favorite social media website?",
+												"value": "q5"
+											},
+											{
+												"title": "What is your mother's maiden name?",
+												"value": "q6"
+											},
+											{
+												"title": "What was your favorite place to visit as a child?",
+												"value": "q7"
+											},
+											{
+												"title": "In what city were you born?",
+												"value": "q8"
+											},
+											{
+												"title": "What is the name of your favorite pet?",
+												"value": "q9"
+											}
+										],
+										"hint": "",
+										"textAlign": "left",
+										"defaultValue": "q0",
+										"href": ""
+									},
+									{
+										"fieldType": "input",
+										"dataType": "text",
+										"fieldLabel": "Type your answer",
+										"validations": [
+											{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Provide an answer to your selected security question"
+											}
+										],
+										"placeHolder": "",
+										"maxLength": "30",
+										"minLength": "",
+										"minValue": "",
+										"maxValue": "",
+										"prefix": "",
+										"suffix": "",
+										"name": "answer",
+										"isRequired": 1,
+										"options": [],
+										"hint": "",
+										"textAlign": "left",
+										"defaultValue": "",
+										"href": ""
+									}
+								]
+							},
+							{
+								"questionId": "100",
+								"questionName": "What is the name of your high school?",
+								"subFields": [
+									{
+										"fieldType": "Select",
+										"dataType": "",
+										"fieldLabel": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>",
+										"validations": [
+											{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Select your Security question"
+											},
+											{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Provide an answer to your selected security question"
+											}
+										],
+										"placeHolder": "",
+										"maxLength": "",
+										"minLength": "",
+										"minValue": "",
+										"maxValue": "",
+										"prefix": "",
+										"suffix": "",
+										"name": "questionId",
+										"isRequired": 1,
+										"options": [
+											{
+												"title": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>",
+												"value": "q0"
+											},
+											{
+												"title": "Who is your favorite actor",
+												"value": "q1"
+											},
+											{
+												"title": "What is the name of your high school?",
+												"value": "q2"
+											},
+											{
+												"title": "What is your favorite movie?",
+												"value": "q3"
+											},
+											{
+												"title": "what street did you grow up on?",
+												"value": "q4"
+											},
+											{
+												"title": "What is your favorite social media website?",
+												"value": "q5"
+											},
+											{
+												"title": "What is your mother's maiden name?",
+												"value": "q6"
+											},
+											{
+												"title": "What is your favorite place to visit as a child?",
+												"value": "q7"
+											},
+											{
+												"title": "In what city were you born?",
+												"value": "q8"
+											},
+											{
+												"title": "What is the name of your favorite pet?",
+												"value": "q9"
+											}
+										],
+										"hint": "",
+										"textAlign": "left",
+										"defaultValue": "q0",
+										"href": ""
+									},
+									{
+										"fieldType": "input",
+										"dataType": "text",
+										"fieldLabel": "Type your answer",
+										"validations": [
+											{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Provide an answer to your selected security question"
+											}
+										],
+										"placeHolder": "",
+										"maxLength": "30",
+										"minLength": "",
+										"minValue": "",
+										"maxValue": "",
+										"prefix": "",
+										"suffix": "",
+										"name": "answer",
+										"isRequired": 1,
+										"options": [],
+										"hint": "",
+										"textAlign": "left",
+										"defaultValue": "",
+										"href": ""
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			"banner": {
+				"config": {
+					"id": "434",
+					"align": "right",
+					"theme": "theme-background-dark",
+					"bannerImage": {
+						"alt": "cdadssad",
+						"title": "",
+						"url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+					},
+					"height": "short"
+				},
+				"content": {
+					"headline": {
+						"text": "Create an Account"
+					},
+					"paragraph": {
+						"text": ""
+					},
+					"primaryButton": {
+						"id": "14396",
+						"href": "#",
+						"text": "",
+						"target": ""
+					},
+					"hatchText": {
+						"text": ""
+					},
+					"modal": {
+						"id": "14396",
+						"title": "",
+						"paragraph": "",
+						"primaryButton": {
+							"id": "14396",
+							"href": "#",
+							"text": "",
+							"target": ""
+						},
+						"closeLink": {
+							"image_url": "",
+							"url": "",
+							"altText": "",
+							"title": ""
+						}
+					}
+				},
+				"className": ""
+			}
+		}
+	}
+}

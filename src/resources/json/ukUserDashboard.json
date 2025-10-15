@@ -1,0 +1,1023 @@
+{
+    "stateId": "GA",
+    "languageId": "en",
+    "screenName": "UserDashboard",
+    "pageId": "515",
+    "pageName": "UserDashboard page",
+    "config": {
+      "id": "42",
+      "align": "center",
+      "backgroundImage": {
+        "url": "/src/resources/images/white_tick.png",
+        "size": "",
+        "alt": "",
+        "position": ""
+      }
+    },
+    "content": {
+      "header": {
+        "config": {
+          "id": "43",
+          "align": "center",
+          "theme": "theme-background-light"
+        },
+        "content": {
+          "logoDetails": {
+            "items": [
+              {
+                "id": "4",
+                "url": "/src/resources/images/state_logo.png",
+                "altText": "State logo",
+                "title": "",
+                "textAlign": "center",
+                "href": "http://dhhs.ne.gov/Pages/default.aspx",
+                "target": "_blank"
+              }
+            ]
+          },
+          "welcomeMessage": {
+            "text": "Ласкаво просимо"
+          },
+          "navigationDetails": {
+            "theme": "theme-background-light",
+            "textAlign": "right",
+            "items": [
+              {
+                "id": "2664",
+                "text": "будинки",
+                "href": "/home",
+                "highlight": false,
+                "target": "_self"
+              },
+              {
+                "id": "2665",
+                "text": "допомога",
+                "href": "/help",
+                "highlight": false,
+                "target": "_blank"
+              },
+              {
+                "id": "2666",
+                "text": "Про нас",
+                "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+                "highlight": false,
+                "target": "_blank"
+              },
+              {
+                "id": "2667",
+                "text": "Мій рахунок",
+                "href": "#",
+                "highlight": false,
+                "target": "_self",
+                "subMenu": [
+                  {
+                    "id": "2669",
+                    "text": "Мій профіль",
+                    "href": "/user/my-account",
+                    "target": "_self",
+                    "highlight": false
+                  },
+                  {
+                    "id": "2668",
+                    "text": "Вийти",
+                    "href": "/logout",
+                    "target": "_self",
+                    "highlight": false
+                  }
+                ]
+              }
+            ]
+          },
+          "languageDetails": {
+            "textAlign": "right",
+            "defaultLang": {
+              "value": "en",
+              "title": "English"
+            },
+            "options": [
+              {
+                "value": "en",
+                "title": "English"
+              },
+              {
+                "value": "vi",
+                "title": "Tiếng Việt"
+              },
+              {
+                "value": "uk",
+                "title": "АНГЛІЙСЬКА"
+              },
+              {
+                "value": "ru",
+                "title": "русский"
+              },
+              {
+                "value": "es",
+                "title": "ESPAÑOLA"
+              },
+              {
+                "value": "pt",
+                "title": "Português"
+              },
+              {
+                "value": "zh",
+                "title": "英语"
+              }
+            ]
+          }
+        }
+      },
+      "footer": {
+        "config": {
+          "id": "52",
+          "align": "center",
+          "theme": "theme-background-dark-grey"
+        },
+        "content": {
+          "mainContent": {
+            "textAlign": "left",
+            "headline": {
+              "text": "Державна інформація"
+            },
+            "text": "Of Департамент соціальних і сімейних послуг допомагає дітям і сім'ям досягти успіху як дорослі і допомагає людям похилого віку та інвалідам жити з гідністю та повагою. Наша мета - сприяти розвитку здорових сімей і безпечніших, процвітаючих громад"
+          },
+          "contactDetails": {
+            "textAlign": "right",
+            "items": [
+              {
+                "id": "9099",
+                "text": "Реєстрація виборців",
+                "iconDetails": {
+                  "url": "/src/resources/images/notes.png"
+                },
+                "altText": "Реєстрація виборців",
+                "title": "",
+                "href": "https://www.google.com/"
+              },
+              {
+                "id": "9100",
+                "text": "Спілкуйтеся з нами",
+                "iconDetails": {
+                  "url": "/src/resources/images/chat_icon.png"
+                },
+                "altText": "Спілкуйтеся з нами",
+                "title": "",
+                "href": "https://kog.chfs.ky.gov/public/contact/"
+              },
+              {
+                "id": "18",
+                "text": "Зателефонуйте нам",
+                "iconDetails": {
+                  "url": "/src/resources/images/phone_icon.png"
+                },
+                "altText": "Зателефонуйте нам",
+                "title": "",
+                "href": "https://kog.chfs.ky.gov/public/contact/"
+              },
+              {
+                "id": "20",
+                "text": "Надішліть нам електронного листа",
+                "iconDetails": {
+                  "url": "/src/resources/images/email_icon.png"
+                },
+                "altText": "Надішліть нам електронного листа",
+                "title": "",
+                "href": "https://kog.chfs.ky.gov/public/contact/"
+              }
+            ]
+          },
+          "policyLinks": {
+            "textAlign": "center",
+            "items": [
+              {
+                "id": "22",
+                "text": "Політика конфіденційності",
+                "href": "http://www.nebraska.gov/policies/",
+                "target": "_blank"
+              },
+              {
+                "id": "23",
+                "text": "Політика доступності",
+                "href": "http://www.nebraska.gov/policies/",
+                "target": "_blank"
+              },
+              {
+                "id": "24",
+                "text": "Політика недискримінації",
+                "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+                "target": "_blank"
+              }
+            ]
+          },
+          "copyright": {
+            "textAlign": "center",
+            "text": "&copy; 2012-2019. All Rights Reserved."
+          }
+        }
+      },
+      "dashboard": {
+        "config": {
+          "id": "6120",
+          "align": "center",
+          "theme": "theme-background-light-grey",
+          "height": "tall"
+        },
+        "content": {
+          "dashboardHeaderLinks": [
+            {
+              "id": "6121",
+              "text": "покрокове Застосування",
+              "href": "/src/resources/videos/instruction_video.mp4",
+              "target": "_blank",
+              "iconDetails": {
+                "url": "/src/resources/images/application_workthrough.png",
+                "altText": "покрокове Застосування"
+              },
+              "show": true
+            },
+            {
+              "id": "6122",
+              "text": "Допомога - Dashboard",
+              "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+              "target": "_blank",
+              "iconDetails": {
+                "url": "/src/resources/images/help_dashboard.png",
+                "altText": "Help-Dashboard"
+              },
+              "show": true
+            },
+            {
+              "id": "6126",
+              "text": "Я маю право?",
+              "href": "",
+              "target": "",
+              "iconDetails": {
+                "url": "/src/resources/images/dashboard_eligibility.png",
+                "altText": "Я маю право?"
+              }
+            }
+          ],
+          "modal": [
+            {
+              "id": "16933",
+              "title": "Давайте розпочнемо",
+              "paragraph": "Це попередній скринінг право на отримання допомоги. Вам рекомендується застосовувати для програм, особливо якщо ви думаєте, хтось у вашій родині може мати право на отримання пільг. Подача заяви є єдиним способом дізнатися, якщо члени сім'ї мають право на одержання допомоги.",
+              "primaryButton": {
+                "href": "#",
+                "text": "Я РОЗУМІЮ",
+                "target": "_self"
+              },
+              "closeLink": {
+                "image_url": "/src/resources/images/modal_close.png",
+                "url": "#closelink",
+                "altText": "close",
+                "title": ""
+              }
+            }
+          ],
+          "menu": [
+            {
+              "id": "6123",
+              "text": "будинки",
+              "disabled": false,
+              "tabId": "home",
+              "bannerText": "Споживчий портал Dashboard",
+              "showHeaderLinks": true,
+              "subMenu": []
+            },
+            {
+              "id": "6124",
+              "text": "Мої переваги",
+              "disabled": false,
+              "tabId": "myBenefits",
+              "bannerText": "Мої переваги",
+              "showHeaderLinks": true,
+              "subMenu": [
+                {
+                  "id": "6124_1",
+                  "text": "Охорона здоров'я",
+                  "disabled": false,
+                  "tabId": "healthcare",
+                  "bannerText": "Мої переваги",
+                  "showHeaderLinks": true
+                },
+                {
+                  "id": "6124_2",
+                  "text": "SNAP",
+                  "disabled": false,
+                  "tabId": "snap",
+                  "bannerText": "Мої переваги",
+                  "showHeaderLinks": false
+                },
+                {
+                  "id": "6124_3",
+                  "text": "TANF",
+                  "disabled": false,
+                  "tabId": "tanf",
+                  "bannerText": "Мої переваги",
+                  "showHeaderLinks": false
+                }
+              ]
+            },
+            {
+              "id": "6125",
+              "text": "Вибір плану / постачальника",
+              "disabled": false,
+              "tabId": "planSelection",
+              "bannerText": "",
+              "showHeaderLinks": true,
+              "subMenu": []
+            },
+            {
+              "id": "6129",
+              "text": "зміни Report",
+              "disabled": false,
+              "tabId": "reportChanges",
+              "bannerText": "зміни Report",
+              "showHeaderLinks": true,
+              "subMenu": []
+            },
+            {
+              "id": "6130",
+              "text": "що входять",
+              "disabled": false,
+              "tabId": "inbox",
+              "bannerText": "",
+              "showHeaderLinks": true,
+              "subMenu": [
+                {
+                  "id": "6130",
+                  "text": "повідомлення",
+                  "disabled": false,
+                  "tabId": "notifications",
+                  "bannerText": "",
+                  "showHeaderLinks": true
+                },
+                {
+                  "id": "6130",
+                  "text": "My Documents",
+                  "disabled": false,
+                  "tabId": "myDocuments",
+                  "bannerText": "My Documents",
+                  "showHeaderLinks": true
+                }
+              ]
+            }
+          ],
+          "pages": {
+            "home": {
+              "header": {
+                "theme": "theme-background-light",
+                "headline": {
+                  "text": "Ласкаво просимо до споживчого порталу"
+                },
+                "paragraph": {
+                  "text": "<strong>Ласкаво просимо на вашу інформаційну панель! Тут ви зможете подавати заявки, керувати та поновлювати свої пільги цілодобово та без вихідних. Для того, щоб розпочати, вам потрібно спочатку:</strong><br><strong>1. </strong>Посилання на вашу поточну програму (програми) допомоги, якщо ви чи члени вашої родини наразі зараховані до всіх або будь -якої програми Medicaid/SNAP/TANF. Натисніть плитку Посилання на переваги нижче, щоб розпочати.<br><strong>2. </strong>Якщо ви та ваша сім’я наразі не зареєстровані у програмі Medicaid/SNAP/TANF, натисніть плитку «Застосувати зараз», щоб розпочати роботу зі своєю програмою."
+                }
+              },
+              "application": {
+                "theme": "theme-background-light-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_application.png",
+                  "altText": "Dashboard Application"
+                },
+                "headline": {
+                  "text": "До додатків, оновлення та зміни"
+                },
+                "table": {
+                  "headers": [
+                    {
+                      "id": "6136",
+                      "text": "ім'я особи",
+                      "field": "personName"
+                    },
+                    {
+                      "id": "6137",
+                      "text": "програма",
+                      "field": "programName"
+                    },
+                    {
+                      "id": "6138",
+                      "text": "Зарахування дати Begin",
+                      "field": "enrollBeginDate"
+                    },
+                    {
+                      "id": "6139",
+                      "text": "Дата подачі заявок Кінець",
+                      "field": "enrollEndDate"
+                    },
+                    {
+                      "id": "6140",
+                      "text": "форма Тип",
+                      "field": "formType"
+                    },
+                    {
+                      "id": "6194",
+                      "text": "становище",
+                      "field": "programStatus"
+                    },
+                    {
+                      "id": "16193",
+                      "text": "ДІЯЛЬНІСТЬ",
+                      "field": "buttons"
+                    }
+                  ],
+                  "modal": [
+                    {
+                      "id": "16666",
+                      "title": "Продовжити свої переваги",
+                      "paragraph": "Усі програми, доступні для поновлення, будуть об’єднані в одну заявку та подані до всіх ваших програм оновлення. Натисніть \"Я розумію\", щоб продовжити програму поновлення",
+                      "primaryButton": {
+                        "href": "#",
+                        "text": "Я РОЗУМІЮ",
+                        "target": "_self"
+                      },
+                      "closeLink": {
+                        "image_url": "/src/resources/images/modal_close.png",
+                        "url": "#closelink",
+                        "altText": "close",
+                        "title": ""
+                      }
+                    },
+                    {
+                      "id": "16667",
+                      "title": "Продовжити свої переваги",
+                      "paragraph": "Тепер у вас є нова програма оновлення та інша, яка вже працює. Якщо ви хочете поєднати дві програми поновлення, натисніть \"Так\", щоб продовжити. Якщо ви вибрали «Ні», то спочатку подайте поточну заявку на поновлення, а потім можна переходити до програми оновлення іншої програми",
+                      "primaryButton": {
+                        "href": "#",
+                        "text": "Yes",
+                        "target": "_self"
+                      },
+                      "secondaryButton": {
+                        "href": "#",
+                        "text": "No",
+                        "target": "_self"
+                      },
+                      "closeLink": {
+                        "image_url": "/src/resources/images/modal_close.png",
+                        "url": "#closelink",
+                        "altText": "close",
+                        "title": ""
+                      }
+                    },
+                    {
+                      "id": "16668",
+                      "title": "Продовжити свої переваги",
+                      "paragraph": "У вас уже є програма \"Повідомити про зміну\", і якщо ви хочете поєднати її з програмою оновлення, яку ви збираєтесь запустити, натисніть \"Так\". Якщо ви вибрали «Ні», то спочатку подайте поточну заявку «Повідомити про зміну», а потім можна приступати до програми поновлення.",
+                      "primaryButton": {
+                        "href": "#",
+                        "text": "Yes",
+                        "target": "_self"
+                      },
+                      "secondaryButton": {
+                        "href": "#",
+                        "text": "No",
+                        "target": "_self"
+                      },
+                      "closeLink": {
+                        "image_url": "/src/resources/images/modal_close.png",
+                        "url": "#closelink",
+                        "altText": "close",
+                        "title": ""
+                      }
+                    }
+                  ],
+                  "secondaryButton": {
+                    "text": "ПРОДОВЖИТИ",
+                    "href": "#",
+                    "target": "_self"
+                  },
+                  "primaryButton": {
+                    "text": "ОНОВЛЕННЯ",
+                    "href": "/renewal-program",
+                    "target": "_self"
+                  },
+                  "programStatus": [
+                    {
+                      "text": "В процесі",
+                      "value": "In Process"
+                    },
+                    {
+                      "text": "Зміна",
+                      "value": "ReportAChange"
+                    },
+                    {
+                      "text": "ОНОВЛЕННЯ",
+                      "value": "Renew"
+                    }
+                  ],
+                  "formType": [
+                    {
+                      "text": "Додаток",
+                      "value": "Application"
+                    },
+                    {
+                      "text": "Зміна",
+                      "value": "ReportAChange"
+                    },
+                    {
+                      "text": "ОНОВЛЕННЯ",
+                      "value": "Renew"
+                    }
+                  ]
+                }
+              },
+              "reportChange": {
+                "popupTextReportAChange": {
+                  "text": "У вас уже працює поточна програма, і якщо ви хочете повідомити про зміну, ви можете використовувати поточну програму, щоб повідомити про свої зміни."
+                },
+                "popupTextRenew": {
+                  "text": "У вас вже є поточна заява на оновлення, і якщо ви хочете повідомити про зміну, ви можете використовувати поточну програму оновлення, щоб повідомити про свої зміни"
+                },
+                "okMsg": {
+                  "text": "в порядку"
+                }
+              },
+              "notifications": {
+                "theme": "theme-background-dark",
+                "message": "У вас немає жодного повідомлення в цей час",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_notification.png",
+                  "altText": "повідомлення"
+                },
+                "headline": {
+                  "text": "повідомлення"
+                },
+                "pendingMessage": {
+                  "id": 6148,
+                  "headline": {
+                      "count": "2",
+                      "message": "важливі та сенситивні сповіщення очікують на вашу дію."
+                  },
+                  "link": {
+                      "text": "Дивитись більше",
+                      "href": "#",
+                      "target": "_self"
+                  }
+                },
+                "details": [
+                  {
+                    "id": 6145,
+                    "iconDetails": {
+                      "url": "/src/resources/images/dashboard_inbox.png",
+                      "altText": "що входять"
+                    },
+                    "headline": {
+                      "count": "3",
+                      "text": "що входять",
+                      "message": "Непрочитані повідомлення"
+                    },
+                    "link": {
+                      "text": "Докладніше",
+                      "href": "#",
+                      "target": "_self"
+                    }
+                  },
+                  {
+                    "id": 6146,
+                    "iconDetails": {
+                      "url": "/src/resources/images/dashboard_renewal.png",
+                      "altText": "продовження"
+                    },
+                    "headline": {
+                      "count": "2",
+                      "text": "продовження",
+                      "message": "Продовженого в очікуванні"
+                    },
+                    "link": {
+                      "text": "Докладніше",
+                      "href": "#",
+                      "target": "_self"
+                    }
+                  },
+                  {
+                    "id": 6147,
+                    "iconDetails": {
+                      "url": "/src/resources/images/dashboard_appointment.png",
+                      "altText": "призначення"
+                    },
+                    "headline": {
+                      "count": "1",
+                      "text": "призначення",
+                      "message": "Майбутня призначення"
+                    },
+                    "link": {
+                      "text": "Докладніше",
+                      "href": "#",
+                      "target": "_self"
+                    }
+                  }
+                ]
+              },
+              "pendingRenewals": {
+                "theme": "theme-background-dark",
+                "message": "У вас немає будь-яких відкладених дій в цей час",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_pending_renewal.png",
+                  "altText": "До додатків, оновлення та зміни"
+                },
+                "headline": {
+                  "text": "До додатків, оновлення та зміни"
+                },
+                "paragraph": {
+                  "text": "<strong>На інформаційній панелі тепер можна: </strong><br>\r\n<strong>a. </strong>Перевірити стан програми, <strong>b. </strong>Повідомте про зміни у вашій справі, <strong>c. </strong>Поновіть свої пільги, <strong>d. </strong>Переглянути повідомлення, <strong>e. </strong>Завантажте документи, <strong>f. </strong>Здійснюйте платежі Premium, <strong>g. </strong>Виберіть свій план та постачальника"
+                }
+              },
+              "announcements": {
+                "theme": "theme-background-dark-green",
+                "message": "У вас немає ніяких оголошень в цей час",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_announcement.png",
+                  "altText": "оголошення"
+                },
+                "headline": {
+                  "text": "оголошення"
+                },
+                "items": [
+                  {
+                    "id": 1,
+                    "text": "Відкрита реєстрація починається найближчим часом - додати або змінити страхове покриття, щоб краще відповідати вашому needs- XX / XX / XXXX (Дата публікації)"
+                  },
+                  {
+                    "id": 2,
+                    "text": "Остерігайтеся Шахрайство - Ніколи не повідомляйте свій номер соціального страхування або іншої інформації для абонентів, які претендують на від SSA- XX / XX / XXXX (Дата публікації)"
+                  },
+                  {
+                    "id": 3,
+                    "text": "Нові ініціативи програми для одержувачів SNAP - SNAP розширили охоплення для досягнення більш семьи-XX / XX / XXXX (Дата публікації)"
+                  }
+                ],
+                "primaryButton": {
+                  "text": "Дивитись більше",
+                  "href": "#",
+                  "target": "_self"
+                }
+              },
+              "authorizedRepresentatives": {
+                "theme": "theme-background-dark",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_authorized_representatives.png",
+                  "altText": "уповноважений представник"
+                },
+                "headline": {
+                  "text": "уповноважений представник"
+                },
+                "name": "Jemes Smith",
+                "items": [
+                  {
+                    "id": "38875",
+                    "text": "James Smith",
+                    "label": "ім'я:"
+                  },
+                  {
+                    "id": "6152",
+                    "text": "Individuals",
+                    "label": "тип:"
+                  },
+                  {
+                    "id": "6153",
+                    "text": "1010 Smitsonian St, Mclean, VA, 20102",
+                    "label": "Адреса:"
+                  },
+                  {
+                    "id": "6154",
+                    "text": "(100) 230-2030",
+                    "label": "Телефон:"
+                  },
+                  {
+                    "id": "6155",
+                    "text": "james@gmail.com",
+                    "label": "E-mail:"
+                  }
+                ]
+              },
+              "programs": {
+                "theme": "theme-background-light-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_programs.png",
+                  "altText": "Подати заявку на переваги"
+                },
+                "headline": {
+                  "text": "Подати заявку на переваги"
+                },
+                "items": [
+                  {
+                    "id": "6157",
+                    "programId": "P01",
+                    "text": "Охорона здоров'я",
+                    "tooltipLink": {
+                      "text": "Вчи більше",
+                      "href": "http://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx",
+                      "target": "_blank"
+                    }
+                  },
+                  {
+                    "id": "6158",
+                    "programId": "P03",
+                    "text": "Довідкова програма Поживною допомоги",
+                    "tooltipLink": {
+                      "text": "Вчи більше",
+                      "href": "http://dhhs.ne.gov/Pages/SNAP.aspx",
+                      "target": "_blank"
+                    }
+                  },
+                  {
+                    "id": "6159",
+                    "programId": "P02",
+                    "text": "Тимчасова допомога нужденним сім'ям",
+                    "tooltipLink": {
+                      "text": "Вчи більше",
+                      "href": "http://dhhs.ne.gov/Pages/TANF.aspx",
+                      "target": "_blank"
+                    }
+                  }
+                ],
+                "primaryButton": {
+                  "text": "ПОДАТИ ЗАРАЗ",
+                  "href": "/user/welcome-introduction",
+                  "target": "_self"
+                },
+                "modal": [
+                  {
+                    "id": "14909",
+                    "title": null,
+                    "paragraph": "Будь ласка, виберіть хоча б одну програму, яку ви хочете застосувати для.",
+                    "primaryButton": {
+                      "id": "14911",
+                      "href": "#",
+                      "text": "в порядку",
+                      "target": "_self"
+                    },
+                    "closeLink": {
+                      "id": "14912",
+                      "image_url": "/src/resources/images/modal_close.png",
+                      "url": null,
+                      "altText": "close",
+                      "title": ""
+                    }
+                  },
+                  {
+                    "id": "15957",
+                    "title": null,
+                    "paragraph": "Заповніть та подайте заявку, яка вже була запущена. Ви не можете запускати нову заявку, але, використовуючи додаток, який уже працює, ви можете подати заявку на додаткові програми.",
+                    "primaryButton": {
+                      "id": "15959",
+                      "href": "#",
+                      "text": "в порядку",
+                      "target": "_self"
+                    },
+                    "closeLink": {
+                      "id": "15960",
+                      "image_url": "/src/resources/images/modal_close.png",
+                      "url": null,
+                      "altText": "close",
+                      "title": ""
+                    }
+                  },
+                  {
+                    "id": "15992",
+                    "title": null,
+                    "paragraph": "Якщо ви вже отримуєте переваги переконайтеся, що ви посилаєтеся на існуючі переваги перед застосуванням нових переваг, виберіть «YES» для посилання на існуючі пільги або «НІ», щоб застосувати нові переваги.",
+                    "primaryButton": {
+                      "id": "15994",
+                      "href": "#",
+                      "text": "YES",
+                      "target": "_self"
+                    },
+                    "secondaryButton": {
+                      "id": "15995",
+                      "href": "#",
+                      "text": "NO",
+                      "target": "_self"
+                    },
+                    "closeLink": {
+                      "id": "15996",
+                      "image_url": "/src/resources/images/modal_close.png",
+                      "url": null,
+                      "altText": "close",
+                      "title": ""
+                    }
+                  }
+                ]
+              },
+              "eligibility": {
+                "theme": "theme-background-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_eligibility.png",
+                  "altText": "Am I Eligible"
+                },
+                "headline": {
+                  "text": "Чи можу я право?"
+                },
+                "paragraph": {
+                  "text": "Програми доступні, щоб допомогти правомочних домогосподарствам витрати на <a href=\"http://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx\" class=\"inPageAnchor\" target=\"_blank\">охорону здоров'я</a> , <a href=\"http://dhhs.ne.gov/Pages/SNAP.aspx\" class=\"inPageAnchor\" target=\"_blank\">Оплата продуктів харчування</a> і <a href=\"http://dhhs.ne.gov/Pages/TANF.aspx\" class=\"inPageAnchor\" target=\"_blank\">надзвичайної грошової допомоги</a>\r\n"
+                },
+                "primaryButton": {
+                  "text": "Почати Скринінг Анкета",
+                  "href": "/eligibility-questions",
+                  "target": "_self"
+                },
+                "modal": [
+                  {
+                    "id": "16931",
+                    "title": "Давайте розпочнемо",
+                    "paragraph": "Це попередній скринінг право на отримання допомоги. Вам рекомендується застосовувати для програм, особливо якщо ви думаєте, хтось у вашій родині може мати право на отримання пільг. Подача заяви є єдиним способом дізнатися, якщо члени сім'ї мають право на одержання допомоги.",
+                    "primaryButton": {
+                      "href": "#",
+                      "text": "Я РОЗУМІЮ",
+                      "target": "_self"
+                    },
+                    "closeLink": {
+                      "image_url": "/src/resources/images/modal_close.png",
+                      "url": "#closelink",
+                      "altText": "close",
+                      "title": ""
+                    }
+                  }
+                ]
+              },
+              "enrolled": {
+                "theme": "theme-background-light-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_enrolled.png",
+                  "altText": "Підключення до мого поточного Переваги"
+                },
+                "paragraph": {
+                  "text": "Управління переваг, пов'язуючи інформацію з вашим порталом рахунку."
+                },
+                "headline": {
+                  "text": "Підключення до мого поточного Переваги"
+                },
+                "primaryButton": {
+                  "text": "Посилання Мої переваги",
+                  "href": "/user/link-my-benefits",
+                  "target": "_self"
+                }
+              },
+              "payPremium": {
+                "theme": "theme-background-light-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/credit-card.png",
+                  "altText": "Сплатіть премію"
+                },
+                "paragraph": {
+                  "text": "Ви можете сплатити премію в Інтернеті за допомогою кредитної / дебетової картки або банківського переказу"
+                },
+                "headline": {
+                  "text": "Сплатіть премію"
+                },
+                "primaryButton": {
+                  "text": "ПЛАТИТИ ЗАРАЗ",
+                  "href": "#",
+                  "target": "_self"
+                }
+              }
+            },
+            "inboxDocuments": {
+              "config": {
+                "theme": "theme-background-light",
+                "id": null,
+                "align": "center",
+                "height": "tall",
+                "columns": "2"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "config": {
+                      "theme": "theme-background-light-grey",
+                      "id": "6166",
+                      "align": "center",
+                      "height": "tall",
+                      "columns": "2"
+                    },
+                    "content": {
+                      "headline": {
+                        "text": "Upload and Submit Documents"
+                      },
+                      "iconDetails": {
+                        "url": "/src/resources/images/icon-Upload-Submit-Documents.png",
+                        "altText": "upload and submit documents icon",
+                        "title": ""
+                      },
+                      "paragraph": {
+                        "text": "<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Use your inbox to send the state documents they need to determine your eligibility for benefits.</p></div><div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Documents can be pictures, copies or word files.</p></div><div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Documents can be uploaded and submitted to the state using your computer or phone.</p></div><div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">You can upload the document once you link a program or have an application submitted or in progress.</p></div>"
+                      },
+                      "primaryButton": {
+                        "text": "SELECT DOCUMENTS TO UPLOAD",
+                        "href": "document-upload",
+                        "target": "_self"
+                      }
+                    }
+                  },
+                  {
+                    "config": {
+                      "theme": "theme-background-light-grey",
+                      "id": "6237",
+                      "align": "center",
+                      "height": "tall",
+                      "columns": "2"
+                    },
+                    "content": {
+                      "headline": {
+                        "text": "My Saved Documents"
+                      },
+                      "iconDetails": {
+                        "url": "/src/resources/images/icon-My-Saved-Documents.png",
+                        "altText": "my saved documents icon",
+                        "title": ""
+                      },
+                      "paragraph": {
+                        "text": "<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">All the documents you have uploaded are saved to your library.\r\n</p></div>\r\n<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Search your documents to view and submit them to the state.\r\n</p></div>\r\n<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Documents will be stored here for up to six months before they are deleted.\r\n</p></div>\r\n<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">You can view the document through My Saved Documents after uploading at least one document in the portal.</p></div>"
+                      },
+                      "primaryButton": {
+                        "text": "SEND DOCUMENTS TO STATE",
+                        "href": "#",
+                        "target": "_self"
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            "myBenefitsHealthCare": {
+              "config": {
+                "theme": "theme-background-light",
+                "id": null,
+                "align": "center",
+                "height": "tall",
+                "columns": "1"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "name": "healthCareBenefitTable",
+                    "isCustom": true,
+                    "isAccordion": true,
+                    "restrictAddMore": "6",
+                    "accordionName": "Benefits Details",
+                    "id": "1.2",
+                    "api_key": "",
+                    "style": {
+                      "class": "className",
+                      "colWidth": "12"
+                    },
+                    "subFields": []
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "className": "dashboard"
+      },
+      "banner": {
+        "config": {
+          "id": "468",
+          "align": "right",
+          "theme": "theme-background-dark",
+          "bannerImage": {
+            "alt": "banner image",
+            "title": "",
+            "url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+          },
+          "height": "short"
+        },
+        "content": {
+          "headline": {
+            "text": "Споживчий портал Dashboard"
+          },
+          "paragraph": {
+            "text": ""
+          },
+          "primaryButton": {
+            "id": "14672",
+            "href": "#",
+            "text": "",
+            "target": ""
+          },
+          "hatchText": {
+            "text": ""
+          },
+          "modal": {
+            "id": "14672",
+            "title": "",
+            "paragraph": "",
+            "primaryButton": {
+              "id": "14672",
+              "href": "#",
+              "text": "",
+              "target": ""
+            },
+            "closeLink": {
+              "image_url": "",
+              "url": "",
+              "altText": "",
+              "title": ""
+            }
+          }
+        },
+        "className": ""
+      }
+    }
+  }

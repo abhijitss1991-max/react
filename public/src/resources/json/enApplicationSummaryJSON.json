@@ -1,0 +1,25 @@
+{
+  "module": {
+    "id": "8",
+    "value": "application-summary",
+    "title": "Application Summary",
+    "name": "Summary",
+    "progressBar": false
+  },
+  "steps": [
+    {
+      "name": "summary",
+      "id": "60",
+      "sections": [
+        {
+          "name": "cautionText",
+          "id": "60.1",
+          "fields": [],
+          "style": "caution",
+          "text": "This Submit page is under construction."
+        }
+      ],
+      "ShouldBeRendered": true
+    }
+  ]
+}

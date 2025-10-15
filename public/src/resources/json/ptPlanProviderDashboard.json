@@ -1,0 +1,519 @@
+{
+  "stateId": "GA",
+  "languageId": "pt",
+  "screenName": "planproviderdashboard",
+  "pageId": "620",
+  "pageName": "Plan ",
+  "config": {
+    "id": "1",
+    "align": "center",
+    "backgroundImage": {
+      "url": "/src/resources/images/white_tick.png",
+      "size": "",
+      "alt": "",
+      "position": "",
+      "theme": "theme-background-light"
+    },
+    "className": "plan-provider-content",
+    "theme": "theme-background-light"
+  },
+  "content": {
+          "footer": {
+        "config": {
+          "theme": "theme-background-dark-grey",
+          "id": "52",
+          "align": "center"
+        },
+        "content": {
+          "copyright": {
+            "textAlign": "center",
+            "text": "&copy; 2012-2019. All Rights Reserved."
+          },
+          "policyLinks": {
+            "textAlign": "center",
+            "items": [
+              {
+                "id": "22",
+                "text": "Política de Privacidade",
+                "href": "http://www.nebraska.gov/policies/",
+                "target": "_blank"
+              },
+              {
+                "id": "23",
+                "text": "Política de Acessibilidade",
+                "href": "http://www.nebraska.gov/policies/",
+                "target": "_blank"
+              },
+              {
+                "id": "24",
+                "text": "Política de não discriminação",
+                "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+                "target": "_blank"
+              }
+            ]
+          },
+          "mainContent": {
+            "textAlign": "left",
+            "text": "«O departamento de Serviços Sociais e Familiares ajuda crianças e famílias a terem sucesso quando adultos e ajuda idosos e deficientes a viver com dignidade e respeito. Nosso objetivo é promover famílias mais saudáveis ​​e comunidades mais seguras e prósperas",
+            "headline": {
+              "text": "Informação do Estado"
+            }
+          },
+          "contactDetails": {
+            "textAlign": "right",
+            "items": [
+              {
+                "id": "9099",
+                "text":"Registro de Eleitor",
+                "iconDetails": {
+                    "url": "/src/resources/images/notes.png"
+                },
+                "altText":"Registro de Eleitor",
+                "title": "",
+                "href": "https://www.google.com/"
+              },
+              {
+                "id": "9100",
+                "text": "Converse conosco",
+                "iconDetails": {
+                  "url": "/src/resources/images/chat_icon.png"
+                },
+                "altText": "Converse conosco",
+                "title": "",
+                "href": "#"
+              },
+              {
+                "altText": "Ligue para nós",
+                "iconDetails": {
+                  "url": "/src/resources/images/phone_icon.png"
+                },
+                "id": "18",
+                "text": "Ligue para nós",
+                "href": "https://kog.chfs.ky.gov/public/contact/",
+                "title": "Ligue para nós"
+              },
+              {
+                "altText": "Envia-nos um email",
+                "iconDetails": {
+                  "url": "/src/resources/images/email_icon.png"
+                },
+                "id": "20",
+                "text": "Envia-nos um email",
+                "href": "https://kog.chfs.ky.gov/public/contact/",
+                "title": "Envia-nos um email"
+              }
+            ]
+          }
+        }
+      },
+      "header": {
+        "config": {
+          "theme": "theme-background-light",
+          "id": "43",
+          "align": "center"
+        },
+        "content": {
+          "languageDetails": {
+            "textAlign": "right",
+            "options": [
+              {
+                "title": "English",
+                "value": "en"
+              },
+              {
+                "title": "Tiếng Việt",
+                "value": "vi"
+              },
+              {
+                "title": "АНГЛІЙСЬКА",
+                "value": "uk"
+              },
+              {
+                "title": "русский",
+                "value": "ru"
+              },
+              {
+                "title": "ESPAÑOLA",
+                "value": "es"
+              },
+              {
+                "title": "Português",
+                "value": "pt"
+              },
+              {
+                "title": "英语",
+                "value": "zh"
+              }
+            ],
+            "defaultLang": {
+              "title": "English",
+              "value": "en"
+            }
+          },
+          "logoDetails": {
+            "items": [
+              {
+                "altText": "Test",
+                "textAlign": "center",
+                "id": "4",
+                "href": "http://dhhs.ne.gov/Pages/default.aspx",
+                "title": "test",
+                "url": "/src/resources/images/state_logo.png",
+                "target": "_blank"
+              }
+            ]
+          },
+          "welcomeMessage": {
+            "text": "Bem-vindo"
+          },
+          "navigationDetails": {
+            "textAlign": "right",
+            "theme": "theme-background-light",
+            "items": [
+              {
+                "highlight": true,
+                "id": "880",
+                "text": "Casa",
+                "href": "/home",
+                "target": "_self"
+              },
+              {
+                "highlight": false,
+                "id": "883",
+                "text": "Socorro",
+                "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+                "target": "_blank"
+              },
+              {
+                "highlight": false,
+                "id": "884",
+                "text": "Sobre nós",
+                "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+                "target": "_blank"
+              },
+              {
+                "highlight": false,
+                "id": "885",
+                "text": "Minha conta",
+                "href": "#",
+                "target": "_blank",
+                "subMenu": [
+                  {
+                    "highlight": false,
+                    "id": "886",
+                    "text": "Meu perfil",
+                    "href": "/user/my-account",
+                    "target": "_self"
+                  },
+                  {
+                    "highlight": false,
+                    "id": "887",
+                    "text": "Sair",
+                    "href": "/logout",
+                    "target": "_self"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "banner": {
+        "className": "",
+        "config": {
+          "bannerImage": {
+            "alt": "banner image",
+            "title": "banner image",
+            "url": "/src/resources/images/small_banner.jpg"
+          },
+          "theme": "theme-background-dark",
+          "id": "155",
+          "align": "right",
+          "height": "short"
+        },
+        "content": {
+          "paragraph": {
+            "text": ""
+          },
+          "primaryButton": {
+            "id": "958",
+            "href": "#",
+            "text": "",
+            "target": ""
+          },
+          "headline": {
+            "text": "Meus Documentos Gravadas"
+          },
+          "modal": {
+            "paragraph": "",
+            "closeLink": {
+              "altText": "",
+              "image_url": "",
+              "title": "",
+              "url": ""
+            },
+            "primaryButton": {
+              "id": "958",
+              "href": "#",
+              "text": "",
+              "target": ""
+            },
+            "id": "958",
+            "title": ""
+          },
+          "hatchText": {
+            "text": ""
+          }
+        }
+      },
+      "planProviderDashboard": {
+        "config": {
+          "theme": "theme-background-light-grey",
+          "id": 717,
+          "align": "center",
+          "height": "tall"
+        },
+         "content": {
+          "dashboardHeaderLinks": [
+            {
+              "id": "6121",
+              "text": "Passo a passo aplicação",
+              "href": "/src/resources/videos/instruction_video.mp4",
+              "target": "_blank",
+              "iconDetails": {
+                "url": "/src/resources/images/application_workthrough.png",
+                "altText": "Passo a passo aplicação"
+              },
+              "show": true
+            },
+            {
+              "id": "6122",
+              "text": "Ajuda - Painel",
+              "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+              "target": "_blank",
+              "iconDetails": {
+                "url": "/src/resources/images/help_dashboard.png",
+                "altText": "Help-Dashboard"
+              },
+              "show": true
+            },
+            {
+              "id": "6126",
+              "text": "Eu sou elegível?",
+              "href": "",
+              "target": "",
+              "iconDetails": {
+                "url": "/src/resources/images/dashboard_eligibility.png",
+                "altText": "Eu sou elegível?"
+              }
+            }
+          ],
+          "menu": [
+            {
+              "id": "6123",
+              "text": "Casa",
+              "disabled": false,
+              "tabId": "home",
+              "bannerText": "Consumidor Portal do Dashboard",
+              "showHeaderLinks": true,
+              "subMenu": []
+            },
+            {
+              "id": "6124",
+              "text": "meus Benefícios",
+              "disabled": false,
+              "tabId": "myBenefits",
+              "bannerText": "meus Benefícios",
+              "showHeaderLinks": true,
+              "subMenu": [
+                {
+                  "id": "6124_1",
+                  "text": "Healthcare",
+                  "disabled": false,
+                  "tabId": "healthcare",
+                  "bannerText": "meus Benefícios",
+                  "showHeaderLinks": true
+                },
+                {
+                  "id": "6124_2",
+                  "text": "SNAP",
+                  "disabled": false,
+                  "tabId": "snap",
+                  "bannerText": "meus Benefícios",
+                  "showHeaderLinks": true
+                },
+                {
+                  "id": "6124_3",
+                  "text": "TANF",
+                  "disabled": false,
+                  "tabId": "tanf",
+                  "bannerText": "meus Benefícios",
+                  "showHeaderLinks": true
+                }
+              ]
+            },
+            {
+              "id": "6125",
+              "text": "Seleção do plano / provedor",
+              "disabled": false,
+              "tabId": "planSelection",
+              "bannerText": "",
+              "showHeaderLinks": true,
+              "subMenu": []
+            },
+            {
+              "id": "6129",
+              "text": "relatório Alterações",
+              "disabled": false,
+              "tabId": "reportChanges",
+              "bannerText": "relatório Alterações",
+              "showHeaderLinks": true,
+              "subMenu": []
+            },
+            {
+              "id": "6130",
+              "text": "Caixa de entrada",
+              "disabled": false,
+              "tabId": "inbox",
+              "bannerText": "Caixa de entrada",
+              "showHeaderLinks": true,
+              "subMenu": [
+                {
+                  "id": "6130",
+                  "text": "notificações",
+                  "disabled": false,
+                  "tabId": "notifications",
+                  "bannerText": "Caixa de entrada",
+                  "showHeaderLinks": true
+                },
+                {
+                  "id": "6130",
+                  "text": "Meus documentos",
+                  "disabled": false,
+                  "tabId": "myDocuments",
+                  "bannerText": "Caixa de entrada",
+                  "showHeaderLinks": true
+                }
+              ]
+            }
+          ],
+    "navigationButton": [
+      {
+        "className": "btn-dark small",
+        "href": "#",
+        "id": "300",
+        "isDisabled": false,
+        "name": "planchanges",
+        "ref": "planchanges",
+        "target": "",
+        "text": "PLANEJAR / PROVEDOR ALTERAÇÕES"
+      },
+      {
+        "id": "301",
+        "className": "btn-outline-dark small",
+        "href": "#",
+        "isDisabled": false,
+        "name": "printThisPage",
+        "target": "",
+        "text": "Imprimir esta página"
+      }
+    ],
+    "paragraph": {
+      "text": "Selecione o (s) membro (s) da sua família e clique na caixa de seleção que melhor atende às suas necessidades."
+    },
+    "benefitDetail": {
+      "config": {
+        "id": "400",
+        "align": "center",
+        "theme": "theme-background-light-grey",
+        "height": "tall",
+        "className": "theme-background-dark",
+        "headerText": "Detalhes do plano e do provedor"
+      },
+      "table": {
+        "headers": [
+          {
+            "id": "5001",
+            "text": "Nome do membro",
+            "field": "memberName",
+            "nested": false,
+            "btn": false
+          },
+          {
+            "id": "5002",
+            "text": "Data de nascimento",
+            "field": "dateOfBirth",
+            "nested": false,
+            "btn": false
+          },
+          {
+            "id": "5003",
+            "text": "Status",
+            "field": "planAndProviderSelection",
+            "nested": false,
+            "btn": false
+          },
+          {
+            "id": "5004",
+            "text": "Plano",
+            "field": "plan",
+            "btn": false,
+            "nested": true,
+            "nestedData": {
+              "id": "6001",
+              "text": "Plano",
+              "field": "planName"
+            }
+          },
+          {
+            "id": "5005",
+            "text": "Fornecedor",
+            "field": "provider",
+            "btn": false,
+            "nested": true,
+            "nestedData": {
+              "id": "6002",
+              "text": "Fornecedor",
+              "field": "providerName"
+            }
+          }
+        ],
+        "isSelectableColumnRow": true,
+        "isExpandable": false
+      }
+    },
+    "planProviderDetails": [
+      {
+        "id": 600,
+        "title": "Eu conheço o PLANO, me ajude com o PROVEDOR.",
+        "content": "Clique aqui se você conhece o seu HMO, mas ainda precisa encontrar um médico de atenção primária para você e / ou para os membros da sua residência.",
+        "targetId": 1
+      },
+      {
+        "id": 601,
+        "title": "Eu conheço o PROVEDOR, me ajude com o PLANO.",
+        "content": "Clique aqui se você conhece seu médico de cuidados primários, mas ainda precisa decidir sobre um HMO para os membros de sua residência.",
+        "targetId": 2
+      },
+      {
+        "id": 602,
+        "title": "Me ajude com o PLANO e o PROVEDOR.",
+        "content": "Clique aqui se precisar decidir sobre um HMO e encontrar o seu médico de cuidados primários para você e / ou os membros da sua família.",
+        "targetId": 1
+      }
+    ],
+    "errorMessage": {
+      "MSG001": "Selecione o (s) membro (s) da sua família e clique na caixa de seleção que melhor atende às suas necessidades.",
+      "MSG002": "Não há seleção de plano / provedor disponível"
+    },
+    "planStatus": {
+    "notEnrolled": "Não inscrito",
+    "enrolled": "Inscrito",
+    "plan": "Nenhum plano selecionado",
+    "provider": "Nenhum provedor selecionado",
+    "pendingStatus": "Submission Pending"
+  }
+}
+}
+}
+}

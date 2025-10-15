@@ -1,0 +1,127 @@
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+@import '../../resources/constants.less';
+
+
+.submit-app-container {
+	border: 1px solid @grey;
+	padding: 15px 25px;
+	.meMyHousehold-controls {
+
+		.saveAsDraftButton {
+			background-color: @light-grey;
+			border: 2px solid @light-grey;
+			padding: 18px 10px;
+		}
+		.saveAsDraftButton:focus {
+			border: 2px solid @sky-blue;
+		}
+
+		.meMyHousehold-controls-hatchText {
+			font-size: 18px;
+			color: @black;
+		}
+	}
+	@media (max-width: 767px) {
+		padding: 0;
+	}
+	background: @white;
+	.page-head{
+		background: @light-grey;
+		box-shadow: 4px 0px 0 @light-green inset;
+		font-weight: 700;
+		padding: @font-size-10 @font-size-15;
+		margin-bottom: @font-size-10;
+		color: @black;
+		font-size: @font-size-18;
+	}
+	.section-header:not(:first-child){
+		margin-top: @font-size-20;
+	}
+	.section-list{
+		.fieldLabel{
+			font-size: @font-size-18;
+			color: @dark-grey;
+		}
+		.fieldValue{
+			font-size: @font-size-18;
+			color: @black;
+		}
+	}
+
+	.details-card {
+		.card-body {
+			min-height: 100px;
+			display: flex;
+			align-items: center;
+		}
+		.card-header .card-title {
+			color: @black;
+		}
+	}
+
+	.scrollbox-root {
+		.scrollbox-card.card {
+			border: 1px solid @grey-border;
+
+			.custom-container {
+				max-height: 200px;
+				overflow-x: hidden;
+				overflow-y: auto;
+				padding: @font-size-16;
+				font-size: @font-size-16;
+				color: @black;
+				.MuiTypography-body1{
+					font-size: @font-size-16;
+					color: @black;
+				}
+				.MuiFormControlLabel-root {
+					display: flex;
+					align-items: center;
+
+					.PrivateSwitchBase-root-17 {
+						padding: 2px 9px !important;
+					}
+				}
+			}
+		}
+	}
+	.p-root{
+		.details-label{
+			font-weight: 700;
+			font-size: @font-size-16;
+			color: @black;
+		}
+		.form-label{
+			font-size: @font-size-16;
+			font-weight: 400;
+			color: @black;
+		}
+	}
+	.backButton{
+		text-align:center;
+		padding: 18px 40px;
+	}
+	.nextButton {
+		text-align:center;
+		padding: 18px 10px;
+	}
+
+	.input-root{
+		input#eSignature {
+			font-family: 'Dancing Script', cursive;
+			font-size: 21px;
+			font-weight: 700;
+		}
+	}
+
+	.btn-wrap-text {
+		overflow: hidden;
+	  white-space: nowrap;
+	  display: inline-block;
+	  text-overflow: ellipsis;
+	}
+}

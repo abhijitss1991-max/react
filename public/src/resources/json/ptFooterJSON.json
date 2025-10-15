@@ -1,0 +1,88 @@
+{
+  "config": {
+    "id": "52",
+    "align": "center",
+    "theme": "theme-background-dark-grey"
+  },
+  "content": {
+    "mainContent": {
+      "textAlign": "left",
+      "headline": {
+        "text": "Informação do Estado"
+      },
+      "text": "O departamento de Serviços Sociais e Familiares ajuda crianças e famílias a terem sucesso quando adultos e ajuda idosos e deficientes a viver com dignidade e respeito. Nosso objetivo é promover famílias mais saudáveis ​​e comunidades mais seguras e prósperas"
+    },
+    "contactDetails": {
+      "textAlign": "right",
+      "items": [
+        {
+          "id": "9099",
+          "text": "Registro de Eleitor",
+          "iconDetails": {
+            "url": "/src/resources/images/notes.png"
+          },
+          "altText": "Registro de Eleitor",
+          "title": "",
+          "href": "https://www.google.com/"
+        },
+        {
+          "id": "9100",
+          "text": "Converse conosco",
+          "iconDetails": {
+            "url": "/src/resources/images/chat_icon.png"
+          },
+          "altText": "Converse conosco",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        },
+        {
+          "id": "18",
+          "text": "Ligue para nós",
+          "iconDetails": {
+            "url": "/src/resources/images/phone_icon.png"
+          },
+          "altText": "Ligue para nós",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        },
+        {
+          "id": "20",
+          "text": "Envia-nos um email",
+          "iconDetails": {
+            "url": "/src/resources/images/email_icon.png"
+          },
+          "altText": "Envia-nos um email",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        }
+      ]
+    },
+    "policyLinks": {
+      "textAlign": "center",
+      "items": [
+        {
+          "id": "22",
+          "text": "Política de Privacidade",
+          "href": "http://www.nebraska.gov/policies/",
+          "target": "_blank"
+        },
+        {
+          "id": "23",
+          "text": "Política de Acessibilidade",
+          "href": "http://www.nebraska.gov/policies/",
+          "target": "_blank"
+        },
+        {
+          "id": "24",
+          "text": "Política de não discriminação",
+          "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+          "target": "_blank"
+        }
+      ]
+    },
+    "copyright": {
+      "textAlign": "center",
+      "text": "&copy; 2012-2019. All Rights Reserved."
+    }
+  }
+}

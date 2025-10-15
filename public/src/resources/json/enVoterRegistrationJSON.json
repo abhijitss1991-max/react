@@ -1,0 +1,116 @@
+{
+  "module": {
+    "id": "8",
+    "value": "voter-registration",
+    "title": "Voter Registration",
+    "name": "Voter Registration",
+    "progressBar": false
+  },
+  "steps": [
+    {
+      "name": "voterRegistrationFrontPage",
+      "id": "35",
+      "sections": [
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "35.1",
+          "style": "mainFrame2 indentation",
+          "text": "<b>Voter Registration</b><ul class='json-list-style'><li>All individuals that are 18 years of age or older, who are U.S. Citizens or Naturalized Citizens must be registered to vote before they can actually vote in an election.</li><li>Online voter registration provides an easy and secure way to register yourself and any other qualified members of your household.</li><li>The link below will directly take you to the state's voter registration website.</li><li>On the Voter Registration website you can get help with all your questions or concerns.</li></ul><br> If you believe that someone has interfered with your right to register or to decline to register to vote, your right to privacy in deciding whether to register or in applying to register to vote, or your right to choose your own political party or other political preference, you may file a complaint with your state's Voter Registration Office."
+        },
+        {
+          "name": "voterRegistered",
+          "id": "35.2",
+          "fields": [
+            {
+              "name": "areYouRegistered",
+              "component": "radio",
+              "required": true,
+              "caption": "Are you registered to vote?",
+              "id": "35.2.1",
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "voterRegisterNow",
+          "id": "35.3",
+          "fields": [
+            {
+              "name": "registerAtThisTime",
+              "component": "radio",
+              "required": true,
+              "caption": "Would you like to register at this time?",
+              "id": "35.3.1",
+              "style": {
+                "class": "custom-radio",
+                "colWidth": "12"
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "35.2.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "No"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "CustomComponent",
+          "id": "35.4",
+          "fields": [],
+          "style": "header-bg voterReg-bg",
+          "text": "Please visit the following link:<a href = \"https://www.google.com/\" target=\"_blank\"> Voter Registration site</a> <br> Alternatively, you can contact the phone #: XXX-XXX-XXXX",
+          "Dependency": [
+            {
+              "DependencyID": "35.3.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        }
+      ],
+      "ShouldBeRendered": true
+    }
+  ]
+}

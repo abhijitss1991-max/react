@@ -1,0 +1,109 @@
+{
+  "stateId": "GA",
+  "languageId": "en",
+  "screenName": "planProviderReviewDetails",
+  "pageId": "620",
+  "pageName": "Plan & Provider Details - Review your changes ",
+  "reviewChangeScreen": {
+    "content": {
+      "disclosureText": {
+        "text": "<< Place holder for state specific messages to the Household.>>",
+        "id": 400
+      },
+      "messagetext": "Please review the selections you have made for your household member(s) before clicking on the SUBMIT button.",
+      "sectionHeader": "Plan & Provider Details - Review your changes",
+      "navigationButton": [
+        {
+          "id": "301",
+          "className": "btn-outline-dark small",
+          "href": "#",
+          "isDisabled": false,
+          "name": "printThisPage",
+          "target": "",
+          "text": "Print this page"
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "id": "7001",
+            "text": "Member Name",
+            "field": "memberName",
+            "nested": false,
+            "btn": false
+          },
+          {
+            "id": "7002",
+            "text": "DOB",
+            "field": "dateOfBirth",
+            "nested": false,
+            "btn": false
+          },
+          {
+            "id": "7003",
+            "text": "Status",
+            "field": "planAndProviderSelection",
+            "nested": false,
+            "btn": false
+          },
+          {
+            "id": "7004",
+            "text": "Plan",
+            "field": "plan",
+            "nested": true,
+            "btn": true,
+            "btnData": {
+              "btnText": "Change Plan",
+              "alternateText": "Select Plan"
+            },
+            "nestedData": {
+              "id": "7011",
+              "text": "Plan",
+              "field": "planName"
+            }
+          },
+          {
+            "id": "7005",
+            "text": "Provider",
+            "field": "provider",
+            "nested": true,
+            "btn": true,
+            "btnData": {
+              "btnText": "Change Provider",
+              "alternateText": "Select Provider"
+            },
+            "nestedData": {
+              "id": "7012",
+              "text": "Provider",
+              "field": "providerName"
+            }
+          }
+        ],
+        "isSelectableColumnRow": false,
+        "isExpandable": false
+      },
+      "reviewButtons": {
+        "backBtn": {
+          "btnText": "Back"
+        },
+        "submitBtn": {
+          "btnText": "Submit"
+        }
+      }
+    }
+  },
+  "planStatus": {
+    "notEnrolled": "Not Enrolled",
+    "enrolled": "Enrolled",
+    "plan": "No Plan Selected",
+    "provider": "No Provider Selected",
+    "pendingStatus": "Submission Pending"
+  },
+  "confirmationModal" : {
+    "modalTitle" : "Confirmation Message",
+    "btnOkText": "Ok",
+    "btnAlternate":"Ok",
+    "btnCancelText" : "Cancel",
+    "modalParagraph":"You cannot change the Plan once submitted; however, you can change the provider through Report Changes later on if needed"
+  }
+}

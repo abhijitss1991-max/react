@@ -1,0 +1,78 @@
+@import '../../resources/constants.less';
+
+.welcome-and-introduction-container {
+	font-family: @font-family;
+	padding: 45px 0px;
+	.headline {
+		margin-bottom: 40px;
+		font-weight: 500;
+		color: @black;
+		font-size: 30px;
+	}
+	.banner {
+		.row {
+			min-height: 180px;
+			@media (max-width: 991.98px) {
+				div:first-child {
+					padding-bottom: 25px;
+				}
+			}
+			.banner-headline {
+				text-align: left !important;
+				font-size: 23px !important;
+			}
+		}
+	}
+	ul {
+		padding: 20px;
+		li {
+			padding-bottom: 20px;
+			> p {
+				display: flex;
+				&:before {
+					content: "";
+					display: inline-block;
+					min-width: 18px;
+					height: 18px;
+					background-size: 8px 8px;
+					background-position: center;
+					background-color: @light-green;
+					background-repeat: no-repeat;
+					border-radius: 50%;
+					background-image: url('/src/resources/images/white_tick.png');
+					margin-right: 10px;
+					margin-top: 5px;
+				}
+			}
+		}
+		list-style: none;
+	}
+
+	.btn-dark {
+		font-weight: bold;
+	}
+}
+
+.list-item-container{
+	.instruction-progress{
+		.instruction-progress-row {
+			.custom-progress-bar {
+				.progress {
+					.bg-warning {
+						background-color: #FFBF00!important;
+					}
+				} 
+			}
+		}
+	}
+	@media all and (-ms-high-contrast: none), (-ms-high-contrast: active) {
+		// IE10+ CSS here
+		.row {
+			.thumbnail {
+				&.col-md-12 {
+					flex: none !important;
+				}
+			}
+		}
+	}  	
+}

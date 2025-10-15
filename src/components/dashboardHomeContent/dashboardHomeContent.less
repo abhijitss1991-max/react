@@ -1,0 +1,488 @@
+@import '../../resources/constants.less';
+
+.dashboard-home-content-container {
+	font-family: @font-family;
+	.header {
+		margin-bottom: 20px;
+		.headline {
+			color: @black;
+			font-size: 18px;
+			font-weight: bold;
+		}
+		.paragraph {
+			color: @black;
+			font-size: 14px;
+		}
+	}
+	p.application-paragraph {
+		font-size: 14px;
+	}
+	.application {
+		margin-bottom: 20px;
+		.application-headline {
+			.application-headline-text {
+				color: @black;
+				font-size: 20px;
+				font-weight: bold;
+			}
+		}
+		.application-table {
+			.react-collapsible {
+				thead {
+					background-color: @dark-grey;
+					color: @white !important;
+					font-size: 18px !important;
+					letter-spacing: 0px  !important;
+					text-transform: capitalize  !important;
+					tr {
+						th {
+							padding: 6px 10px !important;
+							border-left: 0.5px solid @dark-grey  !important;
+							border-right: 0.5px solid @dark-grey  !important;
+							font-weight: bold !important;
+							&.column-buttons {
+								text-align: left;
+							}
+						}
+
+						border-bottom: 0.5px solid @dark-grey  !important;
+					}
+				}
+				tbody {
+					tr {
+						border-left: 0.5px solid @dark-grey !important;
+						border-right: 0.5px solid @dark-grey !important;
+						border-bottom: 0.5px solid @dark-grey !important;
+						td {
+							padding: 5px 10px !important;
+							font-size: 18px !important;
+							font-weight: 500 !important;
+							color: @black !important;
+							word-break: break-all;
+							p {
+								&.child-cell {
+									margin-bottom: 0px;
+									padding: 5px;
+									.child-label {
+										font-size: 18px;
+										font-weight: bold;
+										color: @black;
+										letter-spacing: 0px;
+										margin-left: 0px;
+										flex-basis: 50%;
+										padding: 5px;
+										text-transform: capitalize;
+									}
+									.child-content {
+										padding: 5px;
+										.btn-float-right {
+											float: left;
+										}
+									}
+								}
+							}
+
+							.btn-float-right {
+								float: left;
+							}
+
+							.btn-action-width {
+								min-width: 108px;
+								font-weight: 600;
+							}
+						}
+					}
+					tr:first-child {
+						border-top: 0.5px solid @dark-grey !important;
+					}
+				}
+			}
+
+			.accordion {
+				.card {
+					.card-header {
+						min-height: 70px;
+						background-color: @light-grey;
+						border: 1px solid @grey;
+						border-bottom: 2px solid @grey;
+
+						.application-header-title {
+							color: @black;
+							font-size: 18px;
+							text-decoration: none;
+							line-height: 20px;
+							font-weight: 600;
+						}
+
+						.application-header-text {
+							color: @black;
+							font-size: 18px;
+							text-decoration: none;
+							line-height: 20px;
+							word-break: break-all;
+						}
+					}
+
+					.card-body {
+						.application-header-title {
+							color: @black;
+							font-size: 18px;
+							text-decoration: none;
+							line-height: 30px;
+							font-weight: 600;
+						}
+
+						.application-header-text {
+							color: @black;
+							font-size: 18px;
+							text-decoration: none;
+							line-height: 30px;
+						}
+
+						.btn-transperant-outline-dark {
+							color: #274463;
+							border: 2px solid #274463;
+							font-size: 14px;
+							padding: 8px 20px;
+							background-color: transparent;
+							width: 150px;
+						}
+
+						.btn-transperant-outline-dark:focus {
+							border: 2px solid @sky-blue;
+						}
+
+						.btn-secondary-outline-dark {
+							color: @white;
+							font-size: 14px;
+							padding: 8px 20px;
+							width: 150px;
+						}
+
+						.btn-transperant-outline-dark:focus {
+							border: 0;
+						}
+					}
+				}
+			}
+		}
+	}
+	.row {
+		.card {
+			min-height: 400px;
+			&.card-custom {
+				flex: 1;
+			}
+			.card-footer {
+				background-color: transparent;
+				border-top: none;
+			}
+			.mobile-only {
+				display: none !important;
+			}
+			.headline {
+				p {
+					font-weight: bold;
+					font-size: 20px;
+					word-break: break-word;
+				}
+				.headline-enrolled {
+					color: @black;
+				}
+				.headline-programs {
+					color: @black;
+				}
+			}
+			.floating-button {
+				// position: absolute;
+				bottom: 20px;
+				width: auto;
+				padding: 10px;
+				text-transform: capitalize !important;
+				&.disabled {
+					border: 2px solid @dark-blue;
+					cursor: not-allowed;
+				}
+			}
+			.notifications {
+				.details-content {
+					.headline-text {
+						font-weight: bold;
+						font-size: 16px;
+					}
+					.headline-msg{
+						text-align: center;
+						.headline-count {
+							font-weight: bold;
+							font-size: 18px;
+							color: @yellow;
+						}
+						.headline-message {
+							font-size: 16px;
+						}
+					}
+					a{
+						&.link {
+							color: @white;
+							font-size: 16px;
+							text-decoration: underline;
+							font-weight: 600;
+							&:hover {
+								color: @white;
+								cursor: pointer;
+							}
+							&:focus {
+								border: 2px solid @sky-blue;
+							}
+						}
+					}
+				}
+				.message {
+					font-size: 18px;
+					font-weight: lighter;
+				}
+			}
+			.announcements {
+				color: @white;
+				font-size: 16px;
+				font-weight: lighter;
+				@media (max-width: 767px) {
+					font-weight: 500;
+				}
+				ul {
+					padding-left: 25px;
+				}
+				.message {
+					font-size: 18px;
+				}
+			}
+			.pendingRenewal {
+				color: @white;
+				font-size: 16px;
+				font-weight: lighter;
+				ul {
+					padding-left: 25px;
+				}
+				.message {
+					font-size: 18px;
+				}
+			}
+			.authorized-representatives {
+				.authorized-representatives-text {
+					font-size: 24px;
+					font-weight: 600;
+					margin-bottom: 8px;
+				}
+				.authorized-representatives-label {
+					margin-bottom: 8px;
+					font-size: 18px;
+					word-break: break-all;
+					span {
+						font-weight: 600;
+						white-space: nowrap;
+					}
+				}
+			}
+			.programs {
+				color: @black;
+				.paragraph {
+					margin-bottom: 48px;
+					font-size: 18px;
+					text-align: center;
+					font-weight: 500;
+					margin-top: 20px;
+				}
+				.program-container {
+					margin-bottom: 35px;
+					.program-item {
+						border-top: 1px solid @grey;
+						padding: 3px;
+						padding-bottom: 6px;
+						padding-right: 12px;
+						font-size: 16px;
+						font-weight: 500;
+						a {
+							font-weight: 600;
+							&.program-link, &:hover {
+								margin-top: 3px;
+								color: @dark-blue;
+								text-decoration: underline;
+								font-weight: bold;
+							}
+						}
+						
+						.custom-checkbox {
+							padding-left: 32px;
+							margin-bottom: 3px;
+							&.disabled {
+								cursor: not-allowed;
+							}
+							.custom-control-label::before{
+							  border-radius: 0;
+							  width: 22.4px;
+							  height: 22.4px;
+							}
+
+							.custom-control-label::after{
+							  width: 22.4px;
+							  height: 22.4px;
+							  background-image: url('/src/resources/images/white_tick.png') !important;
+							  background-size: 15px 15px;
+							}
+
+							.custom-control-input:checked + .custom-control-label::before{
+							  background-color: @dark-blue;
+							  border: 0px;
+							}
+
+							.custom-control-input:focus + .custom-control-label::before{
+								background-color: none;
+								border: @checkbox-focus-border;
+							}
+
+							.custom-control-check {
+								margin-top: 6px;
+								position: absolute;
+								left: 0;
+								z-index: -1;
+								width: 2rem;
+								height: 1.25rem;
+								cursor: pointer;
+								&.disabled {
+									cursor: not-allowed;
+								}
+							}
+							input[type=checkbox] {
+								-moz-appearance: checkbox !important;
+							}
+							
+							input[type=checkbox]:checked:focus {
+								outline: 2px solid #c00;
+							  }
+						}
+					}
+					.program-item:last-child {
+						border-bottom: 1px solid @grey;
+					}
+				}
+			}
+			.eligibility {
+				.paragraph {
+					font-size: 16px;
+					text-align: center;
+					font-weight: 500;
+					a {
+						font-weight: 600;
+						text-decoration: underline;
+
+						&.inPageAnchor {
+							color: @dark-blue;
+						}
+					}
+					
+				}
+			}
+			.enrolled {
+				color: @black;
+				.paragraph {
+					margin-bottom: 48px;
+					font-size: 18px;
+					text-align: center;
+					font-weight: 600;
+					margin-top: 20px;
+				}
+			}
+		}
+	}
+	.no-list-style {
+		border: 1px solid #bbacac;
+		padding: 1rem;
+		text-align: center;
+	}
+	.appeal-tile-card {
+		.appeal-icon {
+			width: 35px;
+		}
+		.appeal-tile-col {
+			color: #000;
+			font-size: 16px;
+			padding-bottom: 20px;
+			.paragraph.text-center {
+				font-size: 16px;
+				margin-top: 48px;
+				margin-bottom: 20px;
+			}
+		}
+	}
+	.show-appeal-in-mobile .appeal-column-mobile {
+		display: none !important;
+	}
+	.custom-checkbox-display{
+		margin-bottom: 0rem !important
+	};
+
+	@media (max-width: 1349.98px) and (min-width: 992px) {
+		.row {
+			.card {
+				&.notification-container {
+					min-height: 380px;
+					.desktop-only {
+						display: none !important;
+					}
+					.mobile-only {
+						display: flex !important;
+					}
+				}
+				&.announcements-container {
+					min-height: 380px;
+				}
+				&.pendingRenewal-container {
+					min-height: 380px;
+				}
+				&.authorized-representatives-container {
+					min-height: 380px;
+				}
+			}
+		}
+	}
+	@media only screen and (max-width: 991px)  {
+		.hide-appeal-in-mobile .appeal-column-mobile, .hide-appeal-in-mobile {
+			display: none !important;
+		}
+		.show-appeal-in-mobile .appeal-column-mobile {
+			display: flex !important;
+		}
+		.appeal-tile-card .appeal-tile-col .paragraph.text-center {
+			margin-top: 10px;
+			margin-bottom: 10px;
+		}
+		.appeal-tile-card .appeal-tile-col {
+			padding-bottom: 10px;
+		}
+	}
+
+	@media (max-width: 420px) {
+		.row {
+			.card {
+				&.announcements-container {
+					min-height: 350px;
+				}
+			}
+		}
+	}
+
+	@media (max-width: 470px) {
+		.row {
+			.card {
+				&.notification-container {
+					.desktop-only {
+						display: none !important;
+					}
+					.mobile-only {
+						display: flex !important;
+					}
+				}
+			}
+		}
+	}
+}

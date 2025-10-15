@@ -1,0 +1,33 @@
+
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+@import '../../resources/constants.less';
+
+.program-headline {
+	padding-left: 35px;
+	padding-right: 35px;
+    font-size: 28px;
+	color: @dark-grey;
+	text-align: center;
+    &.secondary-headline {
+        font-size: 24px;
+        color: @darker-grey;
+		font-weight: 400;
+		text-align: left !important;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .program-headline {
+		padding-left: 15px;
+		padding-right: 15px;
+        font-size: 18px;
+        margin-bottom: 0px;
+		&.secondary-headline {
+			text-align: center !important;
+		}
+    }
+}

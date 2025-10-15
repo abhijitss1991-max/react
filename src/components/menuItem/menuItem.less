@@ -1,0 +1,66 @@
+@import '../../resources/constants.less';
+
+.progress-bar-container {
+	a {
+		color: @dark-grey;
+		&:hover {
+			text-decoration: none;
+		}
+		.progress-item {
+			padding: 18px 20px;
+			padding-right: 60px;
+			background-color: @white;
+			&.no-progress-bar {
+				padding-top: 5px;
+				padding-bottom: 5px;
+			}
+			p {
+				font-size: 12px;
+				font-weight: bold;
+				margin-bottom: 0px;
+				line-height: 27px;
+			}
+			.custom-progress-bar {
+				padding: 2px;
+				background-color: @white;
+				border: 0.2px solid @grey;
+				.progress {
+					background-color: @light-grey;
+					height: 5px;
+					border-radius: 0px;
+					.bg-warning, .bg-success {
+						background-color: @light-grey !important;
+					}
+				}
+			}
+		}
+		&.active {
+			color: @black !important;
+			.custom-progress-bar {
+				.progress {
+					.bg-warning {
+						background-color: @yellow !important;
+					}
+					.bg-success {
+						background-color: @light-green !important;
+					}
+				}
+			}
+		}
+		&.completed {
+			.custom-progress-bar {
+				.progress {
+					.bg-warning {
+						background-color: @yellow !important;
+					}
+					.bg-success {
+						background-color: @light-green !important;
+					}
+				}
+			}
+		}
+		&.no-pointer {
+			cursor: auto;
+		}
+	}
+}

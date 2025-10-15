@@ -1,0 +1,720 @@
+{
+    "statusCode": 200,
+    "timestamp": 1574903509,
+    "message": "SUCCESSFULLY DATA FETCHED",
+    "data": { 
+        "stateId": "GA",
+        "languageId": "en",
+        "screenName": "PersonalInfo",
+        "pageId": "2924",
+        "pageName": "PersonalInfo page",
+        "config": {
+            "id": "42",
+            "align": "center",
+            "backgroundImage": {
+                "url": "/src/resources/images/white_tick.png",
+                "size": "",
+                "alt": "",
+                "position": ""
+            }
+        },
+        "content": {
+            "header": {
+            	"config": {
+            		"id": "43",
+            		"align": "center",
+            		"theme": "theme-background-light"
+            	},
+            	"content": {
+            		"logoDetails": {
+            			"items": [{
+            				"id": "4",
+            				"url": "/src/resources/images/state_logo.png",
+            				"altText": "State logo",
+            				"title": "",
+            				"textAlign": "center",
+            				"href": "http://dhhs.ne.gov/Pages/default.aspx",
+            				"target": "_blank"
+            			}]
+            		},
+            		"welcomeMessage": {
+            			"text": "Welcome"
+            		},
+            		"navigationDetails": {
+            			"theme": "theme-background-light",
+            			"textAlign": "right",
+            			"items": [{
+            					"id": "2664",
+            					"text": "HOME",
+            					"href": "/home",
+            					"highlight": false,
+            					"target": "_self"
+            				},
+            				{
+            					"id": "2665",
+            					"text": "HELP",
+            					"href": "/help",
+            					"highlight": false,
+            					"target": "_blank"
+            				},
+            				{
+            					"id": "2666",
+            					"text": "ABOUT US",
+            					"href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+            					"highlight": false,
+            					"target": "_blank"
+            				},
+            				{
+            					"id": "2667",
+            					"text": "MY ACCOUNT",
+            					"href": "#",
+            					"highlight": false,
+            					"target": "_self",
+            					"subMenu": [{
+            							"id": "26691",
+            							"text": "My Profile",
+            							"href": "/user/my-account",
+            							"target": "_self",
+            							"highlight": false
+            						},
+            						{
+            							"id": "26682",
+            							"text": "Logout",
+            							"href": "/logout",
+            							"target": "_self",
+            							"highlight": false
+            						}
+            					]
+            				}
+            			]
+            		},
+            		"languageDetails": {
+            			"textAlign": "right",
+            			"defaultLang": {
+            				"value": "en",
+            				"title": "English"
+            			},
+            			"options": [{
+            					"value": "en",
+            					"title": "English"
+            				},
+            				{
+            					"value": "vi",
+            					"title": "Ti\u1ebfng Vi\u1ec7t"
+            				},
+            				{
+            					"value": "uk",
+            					"title": "\u0410\u041d\u0413\u041b\u0406\u0419\u0421\u042c\u041a\u0410"
+            				},
+            				{
+            					"value": "ru",
+            					"title": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+            				},
+            				{
+            					"value": "es",
+            					"title": "ESPA\u00d1OLA"
+            				},
+            				{
+            					"value": "pt",
+            					"title": "Portugu\u00eas"
+            				},
+            				{
+            					"value": "zh",
+            					"title": "\u82f1\u8bed"
+            				}
+            			]
+            		}
+            	}
+            },
+            "footer": {
+                "config": {
+                    "id": "52",
+                    "align": "center",
+                    "theme": "theme-background-dark-grey"
+                },
+                "content": {
+                    "mainContent": {
+                        "textAlign": "left",
+                        "headline": {
+                            "text": "State Information"
+                        },
+                        "text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+                    },
+                    "contactDetails": {
+                        "textAlign": "right",
+                        "items": [
+                            {
+                                "id": "9100",
+                                "text": "Chat with Us",
+                                "iconDetails": {
+                                    "url": "/src/resources/images/chat_icon.png"
+                                },
+                                "altText": "Chat with Us",
+                                "title": "",
+                                "href": "https://kog.chfs.ky.gov/public/contact/"
+                            },
+                            {
+                                "id": "18",
+                                "text": "Call Us",
+                                "iconDetails": {
+                                    "url": "/src/resources/images/phone_icon.png"
+                                },
+                                "altText": "Call Us",
+                                "title": "",
+                                "href": "https://kog.chfs.ky.gov/public/contact/"
+                            },
+                            {
+                                "id": "20",
+                                "text": "Email Us",
+                                "iconDetails": {
+                                    "url": "/src/resources/images/email_icon.png"
+                                },
+                                "altText": "Email Us",
+                                "title": "",
+                                "href": "https://kog.chfs.ky.gov/public/contact/"
+                            }
+                        ]
+                    },
+                    "policyLinks": {
+                        "textAlign": "center",
+                        "items": [
+                            {
+                                "id": "22",
+                                "text": "Privacy Policy",
+                                "href": "http://www.nebraska.gov/policies/",
+                                "target": "_blank"
+                            },
+                            {
+                                "id": "23",
+                                "text": "Accessibility Policy",
+                                "href": "http://www.nebraska.gov/policies/",
+                                "target": "_blank"
+                            },
+                            {
+                                "id": "24",
+                                "text": "Non-discrimination Policy",
+                                "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+                                "target": "_blank"
+                            }
+                        ]
+                    },
+                    "copyright": {
+                        "textAlign": "center",
+                        "text": "&copy; 2012-2019. All Rights Reserved."
+                    }
+                }
+            },
+            "personalInfo": {
+                "config": {
+                    "id": "",
+                    "align": "center",
+                    "theme": "theme-background-light",
+                    "height": "tall"
+                },
+                "content": {
+                    "id": "17654",
+                    "headline": {
+                        "text": "Update Profile Information",
+                        "iconDetails": {
+                            "url": "/src/resources/images/icon_update_profile_info.png",
+                            "altText": "icon update profile info"
+                        }
+                    },
+                    "primaryFields": [
+                        {
+                            "fieldType": "disclaimer",
+                            "dataType": "text",
+                            "fieldLabel": "",
+                            "validations": [],
+                            "placeHolder": "",
+                            "maxLength": "",
+                            "minLength": "",
+                            "minValue": "",
+                            "maxValue": "",
+                            "prefix": "",
+                            "suffix": "",
+                            "tooltip": {
+                                "text": ""
+                            },
+                            "name": "",
+                            "isRequired": 0,
+                            "options": [],
+                            "hint": "",
+                            "textAlign": "center",
+                            "defaultValue": "Please be aware that the personal information you change on this Profile Page can not be sent electronically to the state Department of Health and Human Services.  If you are updating information such as your last name, address, phone number or email address, you will need to go to your account's \"Report Changes\" tab and submit a change to your information.",
+                            "href": ""
+                        },
+                        {
+                            "fieldType": "input",
+                            "dataType": "text",
+                            "fieldLabel": "Last Name",
+                            "validations": [
+                                {
+                                    "type": "empty",
+                                    "validationRule": "",
+                                    "errorMessage": " Please enter your last name"
+                                },
+                                {
+                                    "type": "characterMismatch",
+                                    "validationRule": "^[a-zA-Z](?:['-.\/a-zA-Z]*[a-zA-Z])?$",
+                                    "errorMessage": "Last Name cannot contain numbers or special characters (except apostrophe and hyphen)."
+                                }
+                            ],
+                            "placeHolder": "",
+                            "maxLength": "25",
+                            "minLength": "",
+                            "minValue": "",
+                            "maxValue": "",
+                            "prefix": "",
+                            "suffix": "",
+                            "tooltip": {
+                                "text": ""
+                            },
+                            "name": "lastName",
+                            "isRequired": 1,
+                            "options": [],
+                            "hint": "",
+                            "textAlign": "left",
+                            "defaultValue": "",
+                            "href": ""
+                        },
+                        {
+                            "fieldType": "input",
+                            "dataType": "text",
+                            "fieldLabel": "Email Address",
+                            "validations": [
+                                {
+                                    "type": "empty",
+                                    "validationRule": "",
+                                    "errorMessage": "Please provide an email address."
+                                },
+                                {
+                                    "type": "email",
+                                    "validationRule": "^(\\w+((-\\w+)|(\\.\\w+))*\\@[A-Za-z0-9]+((\\.)[A-Za-z0-9]+)*\\.[A-Za-z0-9]{2,4})$",
+                                    "errorMessage": "Please provide a valid email address."
+                                },
+                                {
+                                    "type": "uniqueNameEmail",
+                                    "validationRule": "",
+                                    "errorMessage": "The combination of First name, Last name and Email Address you entered is already present in our System. Please review your information and make sure you have entered it correctly."
+                                }
+                            ],
+                            "placeHolder": "",
+                            "maxLength": "30",
+                            "minLength": "",
+                            "minValue": "",
+                            "maxValue": "",
+                            "prefix": "",
+                            "suffix": "",
+                            "tooltip": {
+                                "text": ""
+                            },
+                            "name": "emailId",
+                            "isRequired": 1,
+                            "options": [],
+                            "hint": "",
+                            "textAlign": "left",
+                            "defaultValue": "",
+                            "href": ""
+                        },
+                        {
+                            "fieldType": "input",
+                            "dataType": "text",
+                            "fieldLabel": "Mobile Number",
+                            "validations": [
+                                {
+                                    "type": "integer",
+                                    "validationRule": "^[0-9]{10}$",
+                                    "errorMessage": "Please provide a valid 10 digit mobile number."
+                                },
+                                {
+                                    "type": "contactViaMobile",
+                                    "validationRule": "",
+                                    "errorMessage": "In order to communicate with you via mobile phone we need you to enter your mobile phone number."
+                                }
+                            ],
+                            "placeHolder": "",
+                            "maxLength": "10",
+                            "minLength": "",
+                            "minValue": "",
+                            "maxValue": "",
+                            "prefix": "",
+                            "suffix": "",
+                            "tooltip": {
+                                "text": ""
+                            },
+                            "name": "mobileNumber",
+                            "isRequired": 0,
+                            "options": [],
+                            "hint": "",
+                            "textAlign": "left",
+                            "defaultValue": "",
+                            "href": ""
+                        },
+                        {
+                            "fieldType": "input",
+                            "dataType": "text",
+                            "fieldLabel": "Zip Code",
+                            "validations": [
+                                {
+                                    "type": "empty",
+                                    "validationRule": "",
+                                    "errorMessage": "Please provide a 5 digit zip code"
+                                },
+                                {
+                                    "type": "integer",
+                                    "validationRule": "^[0-9]{5}$",
+                                    "errorMessage": "Please provide a 5 digit zip code"
+                                }
+                            ],
+                            "placeHolder": "",
+                            "maxLength": "5",
+                            "minLength": "",
+                            "minValue": "",
+                            "maxValue": "",
+                            "prefix": "",
+                            "suffix": "",
+                            "tooltip": {
+                                "text": ""
+                            },
+                            "name": "zipCode",
+                            "isRequired": 1,
+                            "options": [],
+                            "hint": "",
+                            "textAlign": "left",
+                            "defaultValue": "",
+                            "href": ""
+                        }
+                    ],
+                    "contactMethod": {
+                        "headline": {
+                            "text": "Contact Preference(s)"
+                        },
+                        "fields": [
+                            {
+                                "fieldType": "checkbox",
+                                "dataType": "",
+                                "fieldLabel": "Email",
+                                "validations": [],
+                                "placeHolder": "",
+                                "maxLength": "",
+                                "minLength": "",
+                                "minValue": "",
+                                "maxValue": "",
+                                "prefix": "",
+                                "suffix": "",
+                                "tooltip": {
+                                    "text": ""
+                                },
+                                "name": "contactViaEmail",
+                                "isRequired": 0,
+                                "options": [],
+                                "hint": "",
+                                "textAlign": "left",
+                                "defaultValue": "",
+                                "href": ""
+                            },
+                            {
+                                "fieldType": "checkbox",
+                                "dataType": "",
+                                "fieldLabel": "Mobile",
+                                "validations": [],
+                                "placeHolder": "",
+                                "maxLength": "",
+                                "minLength": "",
+                                "minValue": "",
+                                "maxValue": "",
+                                "prefix": "",
+                                "suffix": "",
+                                "tooltip": {
+                                    "text": ""
+                                },
+                                "name": "contactViaMobile",
+                                "isRequired": 0,
+                                "opttions": [],
+                                "hint": "",
+                                "textAlign": "left",
+                                "defaultValue": "",
+                                "href": ""
+                            }
+                        ]
+                    },
+                    "primaryButton": [
+                        {
+                            "id": "17669",
+                            "href": "#",
+                            "name": "saveButton",
+                            "text": "Save",
+                            "target": ""
+                        },
+                        {
+                            "id": "17670",
+                            "href": "#",
+                            "name": "cancelButton",
+                            "text": "Cancel",
+                            "target": ""
+                        }
+                    ],
+                    "currentPassword": [
+                        {
+                            "fieldType": "input",
+                            "dataType": "password",
+                            "fieldLabel": "Current Password",
+                            "validations": [
+                                {
+                                    "type": "empty",
+                                    "validationRule": "",
+                                    "errorMessage": "Select a Password"
+                                }
+                            ],
+                            "placeHolder": "",
+                            "maxLength": "",
+                            "minLength": "",
+                            "minValue": "",
+                            "maxValue": "",
+                            "prefix": "",
+                            "suffix": "",
+                            "tooltip": {
+                                "text": ""
+                            },
+                            "name": "password",
+                            "isRequired": 1,
+                            "options": [],
+                            "hint": "",
+                            "textAlign": "left",
+                            "defaultValue": "",
+                            "href": ""
+                        }
+                    ],
+                    "modal": [
+                        {
+                            "submitModal": {
+                                "id": "17679",
+                                "title": "Profile Edit Success",
+                                "paragraph": "Your Profile updates have been saved successfully.",
+                                "iconDetails": {
+                                    "url": "/src/resources/images/success_icon.png",
+                                    "altText": "success"
+                                },
+                                "guidelineInfo": {
+                                    "config": {
+                                        "id": null,
+                                        "align": null,
+                                        "theme": null
+                                    },
+                                    "primaryControlFirst": null,
+                                    "content": {
+                                        "title": null,
+                                        "iconDetails": {
+                                            "url": null,
+                                            "altText": null
+                                        },
+                                        "guidelines": null
+                                    }
+                                },
+                                "primaryButton": {
+                                    "id": "17678",
+                                    "href": "#",
+                                    "name": "okButton",
+                                    "text": "OK",
+                                    "target": "_self"
+                                },
+                                "closeLink": {
+                                    "id": "17679",
+                                    "image_url": "/src/resources/images/modal_close.png",
+                                    "url": "#closelink",
+                                    "altText": "close",
+                                    "title": ""
+                                }
+                            }
+                        },
+                        {
+                        	"invalidCredential": {
+                        		"id": "3967",
+                        		"title": "",
+                        		"iconDetails": {
+                        			"url": "/src/resources/images/error_icon_lg.png",
+                        			"altText": "error"
+                        		},
+                        		"guidelineInfo": null,
+                        		"primaryControlFirst": true,
+                        		"primaryButton": {
+                        			"id": "3968",
+                        			"href": "#",
+                        			"name": "okButton",
+                        			"text": "OK",
+                        			"target": "_self"
+                        		},
+                        		"closeLink": {
+                        			"id": "3969",
+                        			"url": "#closelink",
+                        			"title": "",
+                        			"altText": "close",
+                        			"image_url": "/src/resources/images/modal_close.png"
+                        		},
+                        		"paragraph": "The User ID or Password you entered does not match our records."
+                        	}
+						},
+						{
+                        	"accountLockedModal": {
+                        		"id": "5615",
+                        		"title": "",
+                        		"iconDetails": {
+                        			"url": "/src/resources/images/error_icon_lg.png",
+                        			"altText": "success"
+                        		},
+                        		"guidelineInfo": null,
+                        		"primaryButton": {
+                        			"id": "5616",
+                        			"href": "#",
+                        			"name": "okButton",
+                        			"text": "OK",
+                        			"target": "_self"
+                        		},
+                        		"closeLink": {
+                        			"id": "5617",
+                        			"url": "#closelink",
+                        			"title": "",
+                        			"altText": "close",
+                        			"image_url": "/src/resources/images/modal_close.png"
+                        		},
+                        		"paragraph": "Your account has been locked due to invalid login attempts. Please call 1-800-XXX-XXXX for help with unlocking your account.",
+                        		"successlabel": ""
+                        	}
+						},
+						{
+							"usedNameEmail": {
+								"id": "17682",
+								"title": null,
+								"paragraph": "The combination of First name, Last name and Email Address you entered is already present in our System. Please review your information and make sure you have entered it correctly.",
+								"iconDetails": {
+									"url": "/src/resources/images/error_icon_lg.png",
+									"altText": "error"
+								},
+								"guidelineInfo": {
+									"config": {
+										"id": null,
+										"align": null,
+										"theme": null
+									},
+									"primaryControlFirst": null,
+									"content": {
+										"title": null,
+										"iconDetails": {
+											"url": null,
+											"altText": null
+										},
+										"guidelines": null
+									}
+								},
+								"primaryButton": {
+									"id": "17681",
+									"href": "#",
+									"name": "okButton\"",
+									"text": "OK",
+									"target": "_self"
+								},
+								"closeLink": {
+									"id": "17682",
+									"image_url": "/src/resources/images/modal_close.png",
+									"url": "#closelink",
+									"altText": "close",
+									"title": ""
+								}
+							}
+						},
+                        {
+                            "profileError": {
+                                "id": "17689",
+                                "title": null,
+                                "paragraph": "The combination of First name, Last name and Email Address you entered is already present in our System. Please review your information and make sure you have entered it correctly.",
+                                "iconDetails": {
+                                    "url": "/src/resources/images/error_icon_lg.png",
+                                    "altText": "error"
+                                },
+                                "guidelineInfo": {
+                                    "config": {
+                                        "id": null,
+                                        "align": null,
+                                        "theme": null
+                                    },
+                                    "primaryControlFirst": null,
+                                    "content": {
+                                        "title": null,
+                                        "iconDetails": {
+                                            "url": null,
+                                            "altText": null
+                                        },
+                                        "guidelines": null
+                                    }
+                                },
+                                "secondaryButton": {
+                                    "id": "17688",
+                                    "href": "#",
+                                    "name": "okButton",
+                                    "text": "OK",
+                                    "target": "_self"
+                                },
+                                "closeLink": {
+                                    "id": "17689",
+                                    "image_url": "/src/resources/images/modal_close.png",
+                                    "url": "#closelink",
+                                    "altText": "close",
+                                    "title": ""
+                                }
+                            }
+                        }
+                    ]
+                }
+            },
+            "banner": {
+                "config": {
+                    "id": "585",
+                    "align": "right",
+                    "theme": "theme-background-dark",
+                    "bannerImage": {
+                        "alt": "banner image",
+                        "title": "",
+                        "url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+                    },
+                    "height": "short"
+                },
+                "content": {
+                    "headline": {
+                        "text": "Profile"
+                    },
+                    "paragraph": {
+                        "text": ""
+                    },
+                    "primaryButton": {
+                        "id": "16447",
+                        "href": "#",
+                        "text": "",
+                        "target": ""
+                    },
+                    "hatchText": {
+                        "text": ""
+                    },
+                    "modal": {
+                        "id": "16447",
+                        "title": "",
+                        "paragraph": "",
+                        "primaryButton": {
+                            "id": "16447",
+                            "href": "#",
+                            "text": "",
+                            "target": ""
+                        },
+                        "closeLink": {
+                            "image_url": "",
+                            "url": "",
+                            "altText": "",
+                            "title": ""
+                        }
+                    }
+                },
+                "className": ""
+            }
+        }
+    }
+}

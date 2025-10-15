@@ -1,0 +1,242 @@
+{
+	"stateId": "GA",
+	"languageId": "en",
+	"screenName": "Survey",
+	"pageId": "102",
+	"pageName": "Survey Form",
+	"config": {
+		"id": "42",
+		"align": "center",
+		"backgroundImage": {
+			"url": "/src/resources/images/white_tick.png",
+			"size": "",
+			"alt": "",
+			"position": ""
+		}
+	},
+	"content": {
+		"surveyStarRatingModal": {
+			"screening": {
+				"id": "MSG001",
+				"title": "Survey",
+				"paragraph": "Before you begin, rate your Screening Experience with 1 star being difficult and 5 stars being easy.",
+				"primaryButton": {
+					"href": "javascript:void(0)",
+					"text": "Submit",
+					"target": "_self"
+				},
+				"closeLink": {
+					"image_url": "/src/resources/images/modal_close.png",
+					"url": "#closelink",
+					"altText": "close",
+					"title": ""
+				}
+			},
+			"linkmybenefits": {
+				"id": "MSG002",
+				"title": "Survey",
+				"paragraph": "Rate Your Benefit Linking Experience with 1 star being difficult and 5 stars being easy.",
+				"primaryButton": {
+					"href": "javascript:void(0)",
+					"text": "Submit",
+					"target": "_self"
+				},
+				"closeLink": {
+					"image_url": "/src/resources/images/modal_close.png",
+					"url": "#closelink",
+					"altText": "close",
+					"title": ""
+				}
+			},
+			"forgotpassword": {
+				"id": "MSG003",
+				"title": "Survey",
+				"paragraph": "Rate Your User ID and Password Support Experience with 1 star being difficult and 5 stars being easy.  ",
+				"primaryButton": {
+					"href": "javascript:void(0)",
+					"text": "Submit",
+					"target": "_self"
+				},
+				"closeLink": {
+					"image_url": "/src/resources/images/modal_close.png",
+					"url": "#closelink",
+					"altText": "close",
+					"title": ""
+				}
+			},
+			"reportchange": {
+				"id": "MSG004",
+				"title": "Survey",
+				"paragraph": "Rate Your Change Reporting Experience with 1 star being difficult and 5 stars being easy.  ",
+				"primaryButton": {
+					"href": "javascript:void(0)",
+					"text": "Submit",
+					"target": "_self"
+				},
+				"closeLink": {
+					"image_url": "/src/resources/images/modal_close.png",
+					"url": "#closelink",
+					"altText": "close",
+					"title": ""
+				}
+			},
+			"help": {
+				"id": "MSG005",
+				"title": "Survey",
+				"paragraph": "Rate your User Help Experience with 1 star being not helpful and 5 stars being most helpful.",
+				"primaryButton": {
+					"href": "javascript:void(0)",
+					"text": "Submit",
+					"target": "_self"
+				},
+				"closeLink": {
+					"image_url": "/src/resources/images/modal_close.png",
+					"url": "#closelink",
+					"altText": "close",
+					"title": ""
+				}
+			},
+			"documentUpload": {
+				"id": "MSG006",
+				"title": "Survey",
+				"paragraph": "Rate your experience Uploading and Submitting Documents with 1 star being difficult and 5 stars being easy.",
+				"primaryButton": {
+					"href": "javascript:void(0)",
+					"text": "Submit",
+					"target": "_self"
+				},
+				"closeLink": {
+					"image_url": "/src/resources/images/modal_close.png",
+					"url": "#closelink",
+					"altText": "close",
+					"title": ""
+				}
+			}
+		},
+		"thankyoumodal": {
+			"id": "01",
+			"title": "",
+			"iconDetails": {
+				"url": "/src/resources/images/success_icon.png",
+				"altText": "success"
+			},
+			"paragraph": "Thank you for sharing feedback",
+			"primaryButton": {
+				"id": "47",
+				"href": "#",
+				"text": "OK",
+				"target": "_self"
+			},
+			"closeLink": {
+				"url": "#closelink",
+				"altText": "close",
+				"title": "",
+				"image_url": "/src/resources/images/modal_close.png"
+			}
+		},
+		"surveyRadioRatingModal": {
+			"questions": [
+				{
+					"id": "MSG001",
+					"title": "Survey",
+					"field": {
+						"type": "radio",
+						"options": [
+							{ "text": "1", "value": "1" },
+							{ "text": "2", "value": "2" },
+							{ "text": "3", "value": "3" },
+							{ "text": "4", "value": "4" },
+							{ "text": "5", "value": "5" }
+						]
+					},
+					"paragraph": "Rate your overall Application Experience with 1 being not a good experience and 5 being a very good experience."
+				},
+				{
+					"id": "MSG002",
+					"title": "Survey",
+					"field": {
+						"type": "radio",
+						"options": [
+							{ "text": "1", "value": "1" },
+							{ "text": "2", "value": "2" },
+							{ "text": "3", "value": "3" },
+							{ "text": "4", "value": "4" },
+							{ "text": "5", "value": "5" }
+						]
+					},
+					"paragraph": "Rate your understanding of the Application Questions with 1 being difficult and 5 being easy."
+				},
+				{
+					"id": "MSG003",
+					"title": "Survey",
+					"field": {
+						"type": "radio",
+						"options": [
+							{ "text": "1", "value": "1" },
+							{ "text": "2", "value": "2" },
+							{ "text": "3", "value": "3" },
+							{ "text": "4", "value": "4" },
+							{ "text": "5", "value": "5" }
+						]
+					},
+					"paragraph": "Rate the upload and submit document functionality with 1 being difficult and 5 being easy."
+				},
+				{
+					"id": "MSG004",
+					"title": "Survey",
+					"field": {
+						"type": "radio",
+						"options": [
+							{ "text": "1", "value": "1" },
+							{ "text": "2", "value": "2" },
+							{ "text": "3", "value": "3" },
+							{ "text": "4", "value": "4" },
+							{ "text": "5", "value": "5" }
+						]
+					},
+					"paragraph": "Rate online help with 1 being not helpful and 5 being very helpful. "
+				},
+				{
+					"id": "MSG005",
+					"title": "Survey",
+					"field": {
+						"type": "radio",
+						"options": [
+							{ "text": "1", "value": "1" },
+							{ "text": "2", "value": "2" },
+							{ "text": "3", "value": "3" },
+							{ "text": "4", "value": "4" },
+							{ "text": "5", "value": "5" }
+						]
+					},
+					"paragraph": "Rate how likely are you to recommend this portal to someone else with 1 being very unlikely and 5 being very likely."
+				}
+			],
+			"button": {
+				"href": "javascript:void(0)",
+				"text": "Submit",
+				"target": "_self"
+			}
+		},
+		"promptModal": {
+			"id": "MSG006",
+			"title": "Would you like to take a Survey at this time ?",
+			"paragraph": "",
+			"field": {
+				"type": "radio",
+				"options": [{ "text": "Yes", "value": "yes" }, { "text": "No", "value": "no" }]
+			},
+			"primaryButton": {
+				"href": "javascript:void(0)",
+				"text": "OK",
+				"target": "_self"
+			},
+			"closeLink": {
+				"image_url": "/src/resources/images/modal_close.png",
+				"url": "#closelink",
+				"altText": "close",
+				"title": ""
+			}
+		}
+	}
+}

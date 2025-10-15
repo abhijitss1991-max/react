@@ -1,0 +1,46 @@
+{
+  "errMessage": "You must make a program selection for at least one member of the household. ",
+  "headers": [
+    {
+      "header": "HOUSEHOLD MEMBERS"
+    },
+    {
+      "header": "HEALTHCARE"
+    },
+    {
+      "header": "SNAP"
+    },
+    {
+      "header": "TANF"
+    },
+    {
+      "header": "LIHEAP"
+    }
+  ],
+  "summaryHeaders": [
+    {
+      "header": "HOUSEHOLD MEMBERS"
+    },
+    {
+      "header": "Programs Applied"
+    }
+  ],
+  "programs": [
+    {
+      "title": "Healthcare",
+      "value": "healthCare"
+    },
+    {
+      "title": "SNAP",
+      "value": "snap"
+    },
+    {
+      "title": "TANF",
+      "value": "tanf"
+    },
+    {
+      "title": "LIHEAP",
+      "value": "energyAssistance"
+    }
+  ]
+}

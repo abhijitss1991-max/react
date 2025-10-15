@@ -1,0 +1,90 @@
+{
+  "config": {
+    "id": "welcomeAndIntroduction",
+    "align": "center",
+    "theme": "theme-background-light-grey"
+  },
+  "content": {
+    "headline": {
+      "text": ""
+    },
+    "banner": {
+      "config": {
+        "id": "welcomeAndIntroductionBanner",
+        "bannerImage": {
+          "url": "/src/resources/images/small_right_banner.png",
+          "alt": "Banner Image",
+          "title": "Banner Image"
+        },
+        "theme": "theme-background-dark-grey",
+        "height": "short",
+        "align": "left"
+      },
+      "content": {
+        "headline": {
+          "text": "Before you Begin the Additional Information Section, <strong>here are few things you need to know.</strong>"
+        },
+        "paragraph": {
+          "text": ""
+        }
+      }
+    },
+    "instructions": [
+      {
+        "id": "1",
+        "headline": {
+          "text": "In this section you will be asked some additional questions about you and your household.  Refer to HELP for definitions and a list of documents you may need to complete this section.",
+          "links": {}
+        },
+        "video": {},
+        "programs": [],
+        "progress": []
+      },
+      {
+        "id": "2",
+        "headline": {
+          "text": "For a full list of documents you may need for this section, click here.",
+          "links": {
+            "id": "1",
+            "text": "click here",
+            "href": "https://www.healthcare.gov/verify-information/send-more-info/",
+            "target": "_blank"
+          },
+          "iconDetails": {
+            "url": "/src/resources/images/document.png",
+            "altText": "List of Documents",
+            "title": "List of Documents"
+          }
+        },
+        "video": {},
+        "programs": [],
+        "progress": []
+      },
+      {
+        "id": "3",
+        "headline": {
+          "text": "View a short video on how to complete this section.",
+          "links": {}
+        },
+        "video": {
+          "title": "",
+          "paragraph": "",
+          "closeLink": {
+            "image_url": "/src/resources/images/modal_close.png",
+            "altText": "Close Modal",
+            "title": ""
+          },
+          "url": "/src/resources/videos/instruction_video.mp4",
+          "autoPlay": false,
+          "muted": true,
+          "thumbnail": {
+            "url": "/src/resources/images/welcome_introduction_video_thumbnail.png",
+            "altText": "Video Thumbnail"
+          }
+        },
+        "programs": [],
+        "progress": []
+      }
+    ]
+  }
+}

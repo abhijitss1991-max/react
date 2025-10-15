@@ -1,0 +1,519 @@
+{
+  "stateId": "GA",
+  "languageId": "en",
+  "screenName": "planproviderdashboard",
+  "pageId": "620",
+  "pageName": "Plan ",
+  "config": {
+    "id": "1",
+    "align": "center",
+    "backgroundImage": {
+      "url": "/src/resources/images/white_tick.png",
+      "size": "",
+      "alt": "",
+      "position": "",
+      "theme": "theme-background-light"
+    },
+    "className": "plan-provider-content",
+    "theme": "theme-background-light"
+  },
+  "content": {
+    "header": {
+      "config": {
+        "id": "621",
+        "align": "center",
+        "theme": "theme-background-light"
+      },
+      "content": {
+        "logoDetails": {
+          "items": [
+            {
+              "id": "4",
+              "url": "/src/resources/images/state_logo.png",
+              "altText": "State logo",
+              "title": "",
+              "textAlign": "center",
+              "href": "http://dhhs.ne.gov/Pages/default.aspx",
+              "target": "_blank"
+            }
+          ]
+        },
+        "welcomeMessage": {
+          "text": "Welcome"
+        },
+        "navigationDetails": {
+          "theme": "theme-background-light",
+          "textAlign": "right",
+          "items": [
+            {
+              "id": "6221",
+              "text": "HOME",
+              "href": "/home",
+              "highlight": false,
+              "target": "_self"
+            },
+            {
+              "id": "6222",
+              "text": "HELP",
+              "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+              "highlight": false,
+              "target": "_blank"
+            },
+            {
+              "id": "6223",
+              "text": "ABOUT US",
+              "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+              "highlight": false,
+              "target": "_blank"
+            },
+            {
+              "id": "6224",
+              "text": "MY ACCOUNT",
+              "href": "#",
+              "highlight": false,
+              "target": "_self",
+              "subMenu": [
+                {
+                  "id": "62241",
+                  "text": "My Profile",
+                  "href": "/user/my-account",
+                  "target": "_self",
+                  "highlight": false
+                },
+                {
+                  "id": "62242",
+                  "text": "Logout",
+                  "href": "/logout",
+                  "target": "_self",
+                  "highlight": false
+                }
+              ]
+            }
+          ]
+        },
+        "languageDetails": {
+          "textAlign": "right",
+          "defaultLang": {
+            "value": "en",
+            "title": "English"
+          },
+          "options": [
+            {
+              "value": "en",
+              "title": "English"
+            },
+            {
+              "value": "vi",
+              "title": "Tiếng Việt"
+            },
+            {
+              "value": "uk",
+              "title": "АНГЛІЙСЬКА"
+            },
+            {
+              "value": "ru",
+              "title": "русский"
+            },
+            {
+              "value": "es",
+              "title": "ESPAÑOLA"
+            },
+            {
+              "value": "pt",
+              "title": "Português"
+            },
+            {
+              "value": "zh",
+              "title": "英语"
+            }
+          ]
+        }
+      }
+    },
+    "footer": {
+      "config": {
+        "id": "6230",
+        "align": "center",
+        "theme": "theme-background-dark-grey"
+      },
+      "content": {
+        "mainContent": {
+          "textAlign": "left",
+          "headline": {
+            "text": "State Information"
+          },
+          "text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+        },
+        "contactDetails": {
+          "textAlign": "right",
+          "items": [
+            {
+              "id": "6231",
+              "text": "Voter's Registration",
+              "iconDetails": {
+                "url": "/src/resources/images/notes.png"
+              },
+              "altText": "Voter's Registration",
+              "title": "",
+              "href": "https://www.google.com/"
+            },
+            {
+              "id": "6232",
+              "text": "Chat with Us",
+              "iconDetails": {
+                "url": "/src/resources/images/chat_icon.png"
+              },
+              "altText": "Chat with Us",
+              "title": "",
+              "href": "https://kog.chfs.ky.gov/public/contact/"
+            },
+            {
+              "id": "6233",
+              "text": "Call Us",
+              "iconDetails": {
+                "url": "/src/resources/images/phone_icon.png"
+              },
+              "altText": "Call Us",
+              "title": "",
+              "href": "https://kog.chfs.ky.gov/public/contact/"
+            },
+            {
+              "id": "6234",
+              "text": "Email Us",
+              "iconDetails": {
+                "url": "/src/resources/images/email_icon.png"
+              },
+              "altText": "Email Us",
+              "title": "",
+              "href": "https://kog.chfs.ky.gov/public/contact/"
+            }
+          ]
+        },
+        "policyLinks": {
+          "textAlign": "center",
+          "items": [
+            {
+              "id": "6241",
+              "text": "Privacy Policy",
+              "href": "http://www.nebraska.gov/policies/",
+              "target": "_blank"
+            },
+            {
+              "id": "6242",
+              "text": "Accessibility Policy",
+              "href": "http://www.nebraska.gov/policies/",
+              "target": "_blank"
+            },
+            {
+              "id": "6243",
+              "text": "Non-discrimination Policy",
+              "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+              "target": "_blank"
+            }
+          ]
+        },
+        "copyright": {
+          "textAlign": "center",
+          "text": "&copy; 2012-2019. All Rights Reserved."
+        }
+      }
+    },
+    "banner": {
+      "config": {
+        "id": "6250",
+        "align": "right",
+        "theme": "theme-background-dark",
+        "bannerImage": {
+          "alt": "banner image",
+          "title": "",
+          "url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+        },
+        "height": "short"
+      },
+      "content": {
+        "headline": {
+          "text": "Plan/Provider Selection"
+        },
+        "paragraph": {
+          "text": ""
+        },
+        "primaryButton": {
+          "id": "6251",
+          "href": "#",
+          "text": "",
+          "target": ""
+        },
+        "hatchText": {
+          "text": ""
+        },
+        "modal": {
+          "id": "6252",
+          "title": "",
+          "paragraph": "",
+          "primaryButton": {
+            "id": "62521",
+            "href": "#",
+            "text": "",
+            "target": ""
+          },
+          "closeLink": {
+            "image_url": "",
+            "url": "",
+            "altText": "",
+            "title": ""
+          }
+        }
+      },
+      "className": ""
+    },
+    "planProviderDashboard": { 
+      "config": {
+        "id": "6260",
+        "align": "center",
+        "theme": "theme-background-light-grey",
+        "height": "tall"
+      },
+      "content": {
+        "dashboardHeaderLinks": [
+          {
+            "id": "6261",
+            "text": "Application Walkthrough",
+            "href": "/src/resources/videos/instruction_video.mp4",
+            "target": "_blank",
+            "iconDetails": {
+              "url": "/src/resources/images/application_workthrough.png",
+              "altText": "Application Walkthrough"
+            },
+            "show": true
+          },
+          {
+            "id": "6262",
+            "text": "Help - Dashboard",
+            "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+            "target": "_blank",
+            "iconDetails": {
+              "url": "/src/resources/images/help_dashboard.png",
+              "altText": "Help-Dashboard"
+            },
+            "show": true
+          },
+          {
+            "id": "6263",
+            "text": "Am I Eligible?",
+            "href": "",
+            "target": "",
+            "iconDetails": {
+              "url": "/src/resources/images/dashboard_eligibility.png",
+              "altText": "Am I Eligible?"
+            }
+          }
+        ],
+        "menu": [
+          {
+            "id": "6271",
+            "text": "Home",
+            "disabled": false,
+            "tabId": "home",
+            "bannerText": "Consumer Portal Dashboard",
+            "showHeaderLinks": true,
+            "subMenu": []
+          },
+          {
+            "id": "6272",
+            "text": "My Benefits",
+            "disabled": false,
+            "tabId": "myBenefits",
+            "bannerText": "My Benefits",
+            "showHeaderLinks": true,
+            "subMenu": [
+              {
+                "id": "62721",
+                "text": "Healthcare",
+                "disabled": false,
+                "tabId": "healthcare",
+                "bannerText": "My Benefits",
+                "showHeaderLinks": true
+              },
+              {
+                "id": "62723",
+                "text": "SNAP",
+                "disabled": false,
+                "tabId": "snap",
+                "bannerText": "My Benefits",
+                "showHeaderLinks": true
+              },
+              {
+                "id": "62724",
+                "text": "TANF",
+                "disabled": false,
+                "tabId": "tanf",
+                "bannerText": "My Benefits",
+                "showHeaderLinks": true
+              }
+            ]
+          },
+          {
+            "id": "6273",
+            "text": "Plan/Provider Selection",
+            "disabled": false,
+            "tabId": "planSelection",
+            "bannerText": "Plan/Provider Selection",
+            "showHeaderLinks": true,
+            "subMenu": []
+          },
+          {
+            "id": "6274",
+            "text": "Report Changes",
+            "disabled": false,
+            "tabId": "reportChanges",
+            "bannerText": "Report Changes",
+            "showHeaderLinks": true,
+            "subMenu": []
+          },
+          {
+            "id": "6275",
+            "text": "Inbox",
+            "disabled": false,
+            "tabId": "inbox",
+            "bannerText": "Inbox",
+            "showHeaderLinks": true,
+            "subMenu": [
+              {
+                "id": "62751",
+                "text": "Notifications",
+                "disabled": false,
+                "tabId": "notifications",
+                "bannerText": "Inbox",
+                "showHeaderLinks": true
+              },
+              {
+                "id": "62752",
+                "text": "My Documents",
+                "disabled": false,
+                "tabId": "myDocuments",
+                "bannerText": "Inbox",
+                "showHeaderLinks": true
+              }
+            ]
+          }
+        ],
+        "navigationButton": [
+          {
+            "className": "btn-dark small",
+            "href": "#",
+            "id": "6280",
+            "isDisabled": false,
+            "name": "planchanges",
+            "ref": "planchanges",
+            "target": "",
+            "text": "PLAN/PROVIDER CHANGES"
+          },
+          {
+            "id": "6281",
+            "className": "btn-outline-dark small",
+            "href": "#",
+            "isDisabled": false,
+            "name": "printThisPage",
+            "target": "",
+            "text": "Print This Page"
+          }
+        ],
+        "paragraph": {
+          "text": "Please select your household member(s) and then click on the selection box that best fits your needs."
+        },
+        "benefitDetail": {
+          "config": {
+            "id": "400",
+            "align": "center",
+            "theme": "theme-background-light-grey",
+            "height": "tall",
+            "className": "theme-background-dark",
+            "headerText": "Plan & Provider Details"
+          },
+          "table": {
+            "headers": [
+              {
+                "id": "5001",
+                "text": "Member Name",
+                "field": "memberName",
+                "nested": false,
+                "btn": false
+              },
+              {
+                "id": "5002",
+                "text": "Date of Birth",
+                "field": "dateOfBirth",
+                "nested": false,
+                "btn": false
+              },
+              {
+                "id": "5003",
+                "text": "Status",
+                "field": "planAndProviderSelection",
+                "nested": false,
+                "btn": false
+              },
+              {
+                "id": "5004",
+                "text": "Plan",
+                "field": "plan",
+                "btn": false,
+                "nested": true,
+                "nestedData": {
+                  "id": "6001",
+                  "text": "Plan",
+                  "field": "planName"
+                }
+              },
+              {
+                "id": "5005",
+                "text": "Provider",
+                "field": "provider",
+                "btn": false,
+                "nested": true,
+                "nestedData": {
+                  "id": "6002",
+                  "text": "Provider",
+                  "field": "providerName"
+                }
+              }
+            ],
+            "isSelectableColumnRow": true,
+            "isExpandable": false
+          }
+        },
+        "planProviderDetails": [
+          {
+            "id": 600,
+            "title": "I know the PLAN, help me with the PROVIDER.",
+            "content": "Click here if you know your HMO, but still have to find a Primary Care Physician for yourself and/or your household members.",
+            "targetId": 1
+          },
+          {
+            "id": 601,
+            "title": "I know the PROVIDER, help me with the PLAN.",
+            "content": "Click here if you know your Primary Care Physician, but still have to decide on a HMO for your household members.",
+            "targetId": 2
+          },
+          {
+            "id": 602,
+            "title": "Help me with the PLAN and PROVIDER.",
+            "content": "Click here if you need to decide on a HMO and find your Primary Care Physician for yourself and/or your household members.",
+            "targetId": 1
+          }
+        ],
+        "errorMessage": {
+          "MSG001": "Please select your household member(s) and then click on the selection box that best fits your needs.",
+          "MSG002": "There is no Plan/Provider Selection available"
+        },
+        "planStatus": {
+          "notEnrolled": "Not Enrolled",
+          "enrolled": "Enrolled",
+          "plan": "No Plan Selected",
+          "provider": "No Provider Selected",
+          "pendingStatus": "Submission Pending"
+        }
+      }
+    }
+  }
+}

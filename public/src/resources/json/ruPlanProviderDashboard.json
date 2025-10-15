@@ -1,0 +1,519 @@
+{
+  "stateId": "GA",
+  "languageId": "ru",
+  "screenName": "planproviderdashboard",
+  "pageId": "620",
+  "pageName": "Plan ",
+  "config": {
+    "id": "1",
+    "align": "center",
+    "backgroundImage": {
+      "url": "/src/resources/images/white_tick.png",
+      "size": "",
+      "alt": "",
+      "position": "",
+      "theme": "theme-background-light"
+    },
+    "className": "plan-provider-content",
+    "theme": "theme-background-light"
+  },
+  "content": {
+    "footer": {
+      "config": {
+        "theme": "theme-background-dark-grey",
+        "id": "52",
+        "align": "center"
+      },
+      "content": {
+        "copyright": {
+          "textAlign": "center",
+          "text": "&copy; 2012-2019. All Rights Reserved."
+        },
+        "policyLinks": {
+          "textAlign": "center",
+          "items": [
+            {
+              "id": "22",
+              "text": "политика конфиденциальности",
+              "href": "http://www.nebraska.gov/policies/",
+              "target": "_blank"
+            },
+            {
+              "id": "23",
+              "text": "Политика доступности",
+              "href": "http://www.nebraska.gov/policies/",
+              "target": "_blank"
+            },
+            {
+              "id": "24",
+              "text": "Политика недискриминации",
+              "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+              "target": "_blank"
+            }
+          ]
+        },
+        "mainContent": {
+          "textAlign": "left",
+          "text": "‘Департамент социальных и семейных услуг помогает детям и семьям преуспеть в зрелом возрасте и помогает пожилым людям и инвалидам жить с достоинством и уважением. Наша цель - продвигать более здоровые семьи и более безопасные и процветающие общины »",
+          "headline": {
+            "text": "Государственная информация"
+          }
+        },
+        "contactDetails": {
+          "textAlign": "right",
+          "items": [
+            {
+              "id": "9099",
+              "text":"Регистрация избирателя",
+              "iconDetails": {
+                  "url": "/src/resources/images/notes.png"
+              },
+              "altText":"Регистрация избирателя",
+              "title": "",
+              "href": "https://www.google.com/"
+          },
+            {
+              "id": "9100",
+              "text": "Поболтай с нами",
+              "iconDetails": {
+                "url": "/src/resources/images/chat_icon.png"
+              },
+              "altText": "Поболтай с нами",
+              "title": "",
+              "href": "#"
+            },
+            {
+              "altText": "Позвоните нам",
+              "iconDetails": {
+                "url": "/src/resources/images/phone_icon.png"
+              },
+              "id": "18",
+              "text": "Позвоните нам",
+              "href": "https://kog.chfs.ky.gov/public/contact/",
+              "title": "Позвоните нам"
+            },
+            {
+              "altText": "Свяжитесь с нами по электронной почте",
+              "iconDetails": {
+                "url": "/src/resources/images/email_icon.png"
+              },
+              "id": "20",
+              "text": "Свяжитесь с нами по электронной почте",
+              "href": "https://kog.chfs.ky.gov/public/contact/",
+              "title": "Свяжитесь с нами по электронной почте"
+            }
+          ]
+        }
+      }
+    },
+    "header": {
+      "config": {
+        "theme": "theme-background-light",
+        "id": "43",
+        "align": "center"
+      },
+      "content": {
+        "languageDetails": {
+          "textAlign": "right",
+          "options": [
+            {
+              "title": "English",
+              "value": "en"
+            },
+            {
+              "title": "Tiếng Việt",
+              "value": "vi"
+            },
+            {
+              "title": "АНГЛІЙСЬКА",
+              "value": "uk"
+            },
+            {
+              "title": "русский",
+              "value": "ru"
+            },
+            {
+              "title": "ESPAÑOLA",
+              "value": "es"
+            },
+            {
+              "title": "Português",
+              "value": "pt"
+            },
+            {
+              "title": "英语",
+              "value": "zh"
+            }
+          ],
+          "defaultLang": {
+            "title": "English",
+            "value": "en"
+          }
+        },
+        "logoDetails": {
+          "items": [
+            {
+              "altText": "Test",
+              "textAlign": "center",
+              "id": "4",
+              "href": "http://dhhs.ne.gov/Pages/default.aspx",
+              "title": "test",
+              "url": "/src/resources/images/state_logo.png",
+              "target": "_blank"
+            }
+          ]
+        },
+        "welcomeMessage": {
+          "text": "Добро пожаловать"
+        },
+        "navigationDetails": {
+          "textAlign": "right",
+          "theme": "theme-background-light",
+          "items": [
+            {
+              "highlight": true,
+              "id": "880",
+              "text": "Главная",
+              "href": "/home",
+              "target": "_self"
+            },
+            {
+              "highlight": false,
+              "id": "883",
+              "text": "Помогите",
+              "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+              "target": "_blank"
+            },
+            {
+              "highlight": false,
+              "id": "884",
+              "text": "Насчет нас",
+              "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+              "target": "_blank"
+            },
+            {
+              "highlight": false,
+              "id": "885",
+              "text": "Мой аккаунт",
+              "href": "#",
+              "target": "_blank",
+              "subMenu": [
+                {
+                  "highlight": false,
+                  "id": "886",
+                  "text": "Мой профайл",
+                  "href": "/user/my-account",
+                  "target": "_self"
+                },
+                {
+                  "highlight": false,
+                  "id": "887",
+                  "text": "Выйти",
+                  "href": "/logout",
+                  "target": "_self"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "banner": {
+      "className": "",
+      "config": {
+        "bannerImage": {
+          "alt": "banner image",
+          "title": "banner image",
+          "url": "/src/resources/images/small_banner.jpg"
+        },
+        "theme": "theme-background-dark",
+        "id": "155",
+        "align": "right",
+        "height": "short"
+      },
+      "content": {
+        "paragraph": {
+          "text": ""
+        },
+        "primaryButton": {
+          "id": "958",
+          "href": "#",
+          "text": "",
+          "target": ""
+        },
+        "headline": {
+          "text": "Мои сохраненные документы"
+        },
+        "modal": {
+          "paragraph": "",
+          "closeLink": {
+            "altText": "",
+            "image_url": "",
+            "title": "",
+            "url": ""
+          },
+          "primaryButton": {
+            "id": "958",
+            "href": "#",
+            "text": "",
+            "target": ""
+          },
+          "id": "958",
+          "title": ""
+        },
+        "hatchText": {
+          "text": ""
+        }
+      }
+    },
+    "planProviderDashboard": {
+      "config": {
+        "theme": "theme-background-light-grey",
+        "id": 717,
+        "align": "center",
+        "height": "tall"
+      },
+      "content": {
+        "dashboardHeaderLinks": [
+          {
+            "id": "6121",
+            "text": "Пошаговое Применение",
+            "href": "/src/resources/videos/instruction_video.mp4",
+            "target": "_blank",
+            "iconDetails": {
+              "url": "/src/resources/images/application_workthrough.png",
+              "altText": "Пошаговое Применение"
+            },
+            "show": true
+          },
+          {
+            "id": "6122",
+            "text": "Помощь - Dashboard",
+            "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+            "target": "_blank",
+            "iconDetails": {
+              "url": "/src/resources/images/help_dashboard.png",
+              "altText": "Help-Dashboard"
+            },
+            "show": true
+          },
+          {
+            "id": "6126",
+            "text": "Я имею право?",
+            "href": "",
+            "target": "",
+            "iconDetails": {
+              "url": "/src/resources/images/dashboard_eligibility.png",
+              "altText": "Я имею право?"
+            }
+          }
+        ],
+        "menu": [
+          {
+            "id": "6123",
+            "text": "Главная",
+            "disabled": false,
+            "tabId": "home",
+            "bannerText": "Потребительский портал Dashboard",
+            "showHeaderLinks": true,
+            "subMenu": []
+          },
+          {
+            "id": "6124",
+            "text": "Мои преимущества",
+            "disabled": false,
+            "tabId": "myBenefits",
+            "bannerText": "Мои преимущества",
+            "showHeaderLinks": true,
+            "subMenu": [
+              {
+                "id": "6124_1",
+                "text": "Healthcare",
+                "disabled": false,
+                "tabId": "healthcare",
+                "bannerText": "Мои преимущества",
+                "showHeaderLinks": true
+              },
+              {
+                "id": "6124_2",
+                "text": "SNAP",
+                "disabled": false,
+                "tabId": "snap",
+                "bannerText": "Мои преимущества",
+                "showHeaderLinks": true
+              },
+              {
+                "id": "6124_3",
+                "text": "TANF",
+                "disabled": false,
+                "tabId": "tanf",
+                "bannerText": "Мои преимущества",
+                "showHeaderLinks": true
+              }
+            ]
+          },
+          {
+            "id": "6125",
+            "text": "Выбор плана / провайдера",
+            "disabled": false,
+            "tabId": "planSelection",
+            "bannerText": "",
+            "showHeaderLinks": true,
+            "subMenu": []
+          },
+          {
+            "id": "6129",
+            "text": "Изменения Report",
+            "disabled": false,
+            "tabId": "reportChanges",
+            "bannerText": "Изменения Report",
+            "showHeaderLinks": true,
+            "subMenu": []
+          },
+          {
+            "id": "6130",
+            "text": "входящие",
+            "disabled": false,
+            "tabId": "inbox",
+            "bannerText": "входящие",
+            "showHeaderLinks": true,
+            "subMenu": [
+              {
+                "id": "6130",
+                "text": "Уведомления",
+                "disabled": false,
+                "tabId": "notifications",
+                "bannerText": "входящие",
+                "showHeaderLinks": true
+              },
+              {
+                "id": "6130",
+                "text": "Мои документы",
+                "disabled": false,
+                "tabId": "myDocuments",
+                "bannerText": "входящие",
+                "showHeaderLinks": true
+              }
+            ]
+          }
+        ],
+        "navigationButton": [
+          {
+            "className": "btn-dark small",
+            "href": "#",
+            "id": "300",
+            "isDisabled": false,
+            "name": "planchanges",
+            "ref": "planchanges",
+            "target": "",
+            "text": "ПЛАН / ПОСТАВЩИК МЕНЯЕТСЯ"
+          },
+          {
+            "id": "301",
+            "className": "btn-outline-dark small",
+            "href": "#",
+            "isDisabled": false,
+            "name": "printThisPage",
+            "target": "",
+            "text": "Распечатайте эту страницу"
+          }
+        ],
+        "paragraph": {
+          "text": "Пожалуйста, выберите членов вашей семьи, а затем щелкните поле выбора, которое лучше всего соответствует вашим потребностям."
+        },
+        "benefitDetail": {
+          "config": {
+            "id": "400",
+            "align": "center",
+            "theme": "theme-background-light-grey",
+            "height": "tall",
+            "className": "theme-background-dark",
+            "headerText": "Подробная информация о плане и поставщике"
+          },
+          "table": {
+            "headers": [
+              {
+                "id": "5001",
+                "text": "Имя участника",
+                "field": "memberName",
+                "nested": false,
+                "btn": false
+              },
+              {
+                "id": "5002",
+                "text": "Дата рождения",
+                "field": "dateOfBirth",
+                "nested": false,
+                "btn": false
+              },
+              {
+                "id": "5003",
+                "text": "Статус",
+                "field": "planAndProviderSelection",
+                "nested": false,
+                "btn": false
+              },
+              {
+                "id": "5004",
+                "text": "Строить планы",
+                "field": "plan",
+                "btn": false,
+                "nested": true,
+                "nestedData": {
+                  "id": "6001",
+                  "text": "Строить планы",
+                  "field": "planName"
+                }
+              },
+              {
+                "id": "5005",
+                "text": "Провайдер",
+                "field": "provider",
+                "btn": false,
+                "nested": true,
+                "nestedData": {
+                  "id": "6002",
+                  "text": "Провайдер",
+                  "field": "providerName"
+                }
+              }
+            ],
+            "isSelectableColumnRow": true,
+            "isExpandable": false
+          }
+        },
+        "planProviderDetails": [
+          {
+            "id": 600,
+            "title": "Я знаю ПЛАН, помогите мне с ПРОВАЙДЕРОМ.",
+            "content": "Щелкните здесь, если вы знаете свою HMO, но все же должны найти врача первичной медицинской помощи для себя и / или членов вашей семьи.",
+            "targetId": 1
+          },
+          {
+            "id": 601,
+            "title": "Я знаю ПРОВАЙДЕРА, помогите мне с ПЛАНОМ.",
+            "content": "Щелкните здесь, если вы знаете своего лечащего врача, но все же должны выбрать HMO для членов вашей семьи.",
+            "targetId": 2
+          },
+          {
+            "id": 602,
+            "title": "Помогите мне с ПЛАНОМ и ПРОВАЙДЕРОМ.",
+            "content": "Щелкните здесь, если вам нужно выбрать HMO и найти лечащего врача для себя и / или членов вашей семьи.",
+            "targetId": 1
+          }
+        ],
+        "errorMessage": {
+          "MSG001": "Пожалуйста, выберите членов вашей семьи, а затем щелкните поле выбора, которое лучше всего соответствует вашим потребностям.",
+          "MSG002": "Нет доступного плана / поставщика услуг"
+        },
+        "planStatus": {
+          "notEnrolled": "Не зарегистрирован",
+          "enrolled": "Зарегистрирована",
+          "plan": "План не выбран",
+          "provider": "Поставщик не выбран",
+          "pendingStatus": "Submission Pending"
+        }
+      }
+    }
+  }
+}

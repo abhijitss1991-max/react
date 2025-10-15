@@ -1,0 +1,1023 @@
+{
+    "stateId": "GA",
+    "languageId": "en",
+    "screenName": "UserDashboard",
+    "pageId": "515",
+    "pageName": "UserDashboard page",
+    "config": {
+      "id": "42",
+      "align": "center",
+      "backgroundImage": {
+        "url": "/src/resources/images/white_tick.png",
+        "size": "",
+        "alt": "",
+        "position": ""
+      }
+    },
+    "content": {
+      "header": {
+        "config": {
+          "id": "43",
+          "align": "center",
+          "theme": "theme-background-light"
+        },
+        "content": {
+          "logoDetails": {
+            "items": [
+              {
+                "id": "4",
+                "url": "/src/resources/images/state_logo.png",
+                "altText": "State logo",
+                "title": "",
+                "textAlign": "center",
+                "href": "http://dhhs.ne.gov/Pages/default.aspx",
+                "target": "_blank"
+              }
+            ]
+          },
+          "welcomeMessage": {
+            "text": "Chào mừng"
+          },
+          "navigationDetails": {
+            "theme": "theme-background-light",
+            "textAlign": "right",
+            "items": [
+              {
+                "id": "2664",
+                "text": "Nhà",
+                "href": "/home",
+                "highlight": false,
+                "target": "_self"
+              },
+              {
+                "id": "2665",
+                "text": "Cứu giúp",
+                "href": "/help",
+                "highlight": false,
+                "target": "_blank"
+              },
+              {
+                "id": "2666",
+                "text": "Về chúng tôi",
+                "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+                "highlight": false,
+                "target": "_blank"
+              },
+              {
+                "id": "2667",
+                "text": "Tài khoản của tôi",
+                "href": "#",
+                "highlight": false,
+                "target": "_self",
+                "subMenu": [
+                  {
+                    "id": "2669",
+                    "text": "Thông tin của tôi",
+                    "href": "/user/my-account",
+                    "target": "_self",
+                    "highlight": false
+                  },
+                  {
+                    "id": "2668",
+                    "text": "Đăng xuất",
+                    "href": "/logout",
+                    "target": "_self",
+                    "highlight": false
+                  }
+                ]
+              }
+            ]
+          },
+          "languageDetails": {
+            "textAlign": "right",
+            "defaultLang": {
+              "value": "en",
+              "title": "English"
+            },
+            "options": [
+              {
+                "value": "en",
+                "title": "English"
+              },
+              {
+                "value": "vi",
+                "title": "Tiếng Việt"
+              },
+              {
+                "value": "uk",
+                "title": "АНГЛІЙСЬКА"
+              },
+              {
+                "value": "ru",
+                "title": "русский"
+              },
+              {
+                "value": "es",
+                "title": "ESPAÑOLA"
+              },
+              {
+                "value": "pt",
+                "title": "Português"
+              },
+              {
+                "value": "zh",
+                "title": "英语"
+              }
+            ]
+          }
+        }
+      },
+      "footer": {
+        "config": {
+          "id": "52",
+          "align": "center",
+          "theme": "theme-background-dark-grey"
+        },
+        "content": {
+          "mainContent": {
+            "textAlign": "left",
+            "headline": {
+              "text": "Thông tin nhà nước"
+            },
+            "text": "Bộ Dịch vụ Xã hội và Gia đình giúp trẻ em và gia đình thành công khi trưởng thành và giúp người già và người khuyết tật sống với nhân phẩm và sự tôn trọng. Mục tiêu của chúng tôi là thúc đẩy các gia đình khỏe mạnh hơn và các cộng đồng thịnh vượng hơn, an toàn hơn."
+          },
+          "contactDetails": {
+            "textAlign": "right",
+            "items": [
+              {
+                "id": "9099",
+                "text": "Đăng ký của cử tri",
+                "iconDetails": {
+                  "url": "/src/resources/images/notes.png"
+                },
+                "altText": "Đăng ký của cử tri",
+                "title": "",
+                "href": "https://www.google.com/"
+              },
+              {
+                "id": "9100",
+                "text": "Trò chuyện với chúng tôi",
+                "iconDetails": {
+                  "url": "/src/resources/images/chat_icon.png"
+                },
+                "altText": "Trò chuyện với chúng tôi",
+                "title": "",
+                "href": "https://kog.chfs.ky.gov/public/contact/"
+              },
+              {
+                "id": "18",
+                "text": "Gọi cho chúng tôi",
+                "iconDetails": {
+                  "url": "/src/resources/images/phone_icon.png"
+                },
+                "altText": "Gọi cho chúng tôi",
+                "title": "",
+                "href": "https://kog.chfs.ky.gov/public/contact/"
+              },
+              {
+                "id": "20",
+                "text": "Gửi email cho chúng tôi",
+                "iconDetails": {
+                  "url": "/src/resources/images/email_icon.png"
+                },
+                "altText": "Gửi email cho chúng tôi",
+                "title": "",
+                "href": "https://kog.chfs.ky.gov/public/contact/"
+              }
+            ]
+          },
+          "policyLinks": {
+            "textAlign": "center",
+            "items": [
+              {
+                "id": "22",
+                "text": "Chính sách bảo mật",
+                "href": "http://www.nebraska.gov/policies/",
+                "target": "_blank"
+              },
+              {
+                "id": "23",
+                "text": "Chính sách tiếp cận",
+                "href": "http://www.nebraska.gov/policies/",
+                "target": "_blank"
+              },
+              {
+                "id": "24",
+                "text": "Chính sách không phân biệt đối xử",
+                "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+                "target": "_blank"
+              }
+            ]
+          },
+          "copyright": {
+            "textAlign": "center",
+            "text": "&copy; 2012-2019. All Rights Reserved."
+          }
+        }
+      },
+      "dashboard": {
+        "config": {
+          "id": "6120",
+          "align": "center",
+          "theme": "theme-background-light-grey",
+          "height": "tall"
+        },
+        "content": {
+          "dashboardHeaderLinks": [
+            {
+              "id": "6121",
+              "text": "Walkthrough ứng dụng",
+              "href": "/src/resources/videos/instruction_video.mp4",
+              "target": "_blank",
+              "iconDetails": {
+                "url": "/src/resources/images/application_workthrough.png",
+                "altText": "Walkthrough ứng dụng"
+              },
+              "show": true
+            },
+            {
+              "id": "6122",
+              "text": "Trợ giúp - Dashboard",
+              "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+              "target": "_blank",
+              "iconDetails": {
+                "url": "/src/resources/images/help_dashboard.png",
+                "altText": "Help-Dashboard"
+              },
+              "show": true
+            },
+            {
+              "id": "6126",
+              "text": "Tôi có đủ điều kiện không?",
+              "href": "",
+              "target": "",
+              "iconDetails": {
+                "url": "/src/resources/images/dashboard_eligibility.png",
+                "altText": "Tôi có đủ điều kiện không?"
+              }
+            }
+          ],
+          "modal": [
+            {
+              "id": "16933",
+              "title": "Băt đâu nao",
+              "paragraph": "Đây là một sàng lọc đủ điều kiện sơ bộ để được giúp đỡ. Bạn được khuyến khích áp dụng cho các chương trình đặc biệt nếu bạn nghĩ rằng ai đó trong gia đình của bạn có thể đủ điều kiện để nhận trợ cấp. Nộp đơn là cách duy nhất để biết nếu các thành viên trong gia đình có đủ điều kiện để nhận trợ cấp.",
+              "primaryButton": {
+                "href": "#",
+                "text": "TÔI HIỂU",
+                "target": "_self"
+              },
+              "closeLink": {
+                "image_url": "/src/resources/images/modal_close.png",
+                "url": "#closelink",
+                "altText": "close",
+                "title": ""
+              }
+            }
+          ],
+          "menu": [
+            {
+              "id": "6123",
+              "text": "Nhà",
+              "disabled": false,
+              "tabId": "home",
+              "bannerText": "Bảng điều khiển Portal tiêu dùng",
+              "showHeaderLinks": true,
+              "subMenu": []
+            },
+            {
+              "id": "6124",
+              "text": "lợi ích của tôi",
+              "disabled": false,
+              "tabId": "myBenefits",
+              "bannerText": "lợi ích của tôi",
+              "showHeaderLinks": true,
+              "subMenu": [
+                {
+                  "id": "6124_1",
+                  "text": "Chăm sóc sức khỏe",
+                  "disabled": false,
+                  "tabId": "healthcare",
+                  "bannerText": "lợi ích của tôi",
+                  "showHeaderLinks": true
+                },
+                {
+                  "id": "6124_2",
+                  "text": "SNAP",
+                  "disabled": false,
+                  "tabId": "snap",
+                  "bannerText": "lợi ích của tôi",
+                  "showHeaderLinks": false
+                },
+                {
+                  "id": "6124_3",
+                  "text": "TANF",
+                  "disabled": false,
+                  "tabId": "tanf",
+                  "bannerText": "lợi ích của tôi",
+                  "showHeaderLinks": false
+                }
+              ]
+            },
+            {
+              "id": "6125",
+              "text": "Lựa chọn kế hoạch / nhà cung cấp",
+              "disabled": false,
+              "tabId": "planSelection",
+              "bannerText": "",
+              "showHeaderLinks": true,
+              "subMenu": []
+            },
+            {
+              "id": "6129",
+              "text": "báo cáo thay đổi",
+              "disabled": false,
+              "tabId": "reportChanges",
+              "bannerText": "báo cáo thay đổi",
+              "showHeaderLinks": true,
+              "subMenu": []
+            },
+            {
+              "id": "6130",
+              "text": "hộp thư đến",
+              "disabled": false,
+              "tabId": "inbox",
+              "bannerText": "",
+              "showHeaderLinks": true,
+              "subMenu": [
+                {
+                  "id": "6130",
+                  "text": "thông báo",
+                  "disabled": false,
+                  "tabId": "notifications",
+                  "bannerText": "",
+                  "showHeaderLinks": true
+                },
+                {
+                  "id": "6130",
+                  "text": "My Documents",
+                  "disabled": false,
+                  "tabId": "myDocuments",
+                  "bannerText": "My Documents",
+                  "showHeaderLinks": true
+                }
+              ]
+            }
+          ],
+          "pages": {
+            "home": {
+              "header": {
+                "theme": "theme-background-light",
+                "headline": {
+                  "text": "Chào mừng bạn đến với Cổng thông tin tiêu dùng"
+                },
+                "paragraph": {
+                  "text": "<strong>Hãy đến với Trang tổng quan của bạn! Tại đây, bạn sẽ có thể đăng ký, quản lý và gia hạn các quyền lợi của mình 24/7. Để bắt đầu, trước tiên bạn phải:</strong><br><strong>1. </strong>Liên kết đến (các) chương trình phúc lợi hiện tại của bạn nếu bạn hoặc các thành viên trong gia đình của bạn hiện đang đăng ký tham gia tất cả hoặc Medicaid / SNAP / TANF. Nhấp vào ô Liên kết đến Lợi ích bên dưới để bắt đầu.<br><strong>2. </strong>Nếu bạn và hộ gia đình của bạn hiện không đăng ký Medicaid / SNAP / TANF, hãy nhấp vào ô Nộp đơn ngay để bắt đầu với đơn đăng ký của bạn."
+                }
+              },
+              "application": {
+                "theme": "theme-background-light-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_application.png",
+                  "altText": "Dashboard Application"
+                },
+                "headline": {
+                  "text": "Trong khi chờ các ứng dụng, thay đổi và gia hạn"
+                },
+                "table": {
+                  "headers": [
+                    {
+                      "id": "6136",
+                      "text": "Tên người",
+                      "field": "personName"
+                    },
+                    {
+                      "id": "6137",
+                      "text": "Chương trình",
+                      "field": "programName"
+                    },
+                    {
+                      "id": "6138",
+                      "text": "Tuyển sinh Ngày bắt đầu",
+                      "field": "enrollBeginDate"
+                    },
+                    {
+                      "id": "6139",
+                      "text": "ngày ghi danh End",
+                      "field": "enrollEndDate"
+                    },
+                    {
+                      "id": "6140",
+                      "text": "Loại hình thức",
+                      "field": "formType"
+                    },
+                    {
+                      "id": "6194",
+                      "text": "Trạng thái",
+                      "field": "programStatus"
+                    },
+                    {
+                      "id": "16193",
+                      "text": "HOẠT ĐỘNG",
+                      "field": "buttons"
+                    }
+                  ],
+                  "modal": [
+                    {
+                      "id": "16666",
+                      "title": "Renew Lợi ích của bạn",
+                      "paragraph": "Tất cả các chương trình có sẵn để gia hạn sẽ được kết hợp thành một đơn đăng ký và được nộp cho tất cả các chương trình gia hạn của bạn. Nhấp vào “Tôi hiểu” để tiếp tục với Đơn gia hạn",
+                      "primaryButton": {
+                        "href": "#",
+                        "text": "TÔI HIỂU",
+                        "target": "_self"
+                      },
+                      "closeLink": {
+                        "image_url": "/src/resources/images/modal_close.png",
+                        "url": "#closelink",
+                        "altText": "close",
+                        "title": ""
+                      }
+                    },
+                    {
+                      "id": "16667",
+                      "title": "Renew Lợi ích của bạn",
+                      "paragraph": "Bây giờ bạn có một Đơn gia hạn mới và một đơn khác đang được tiến hành. Nếu bạn muốn kết hợp hai đơn đăng ký gia hạn, hãy nhấp vào “Có” để tiếp tục. Nếu bạn chọn “Không” thì trước tiên hãy gửi đơn đăng ký Gia hạn đang thực hiện và sau đó bạn có thể tiếp tục với Đơn gia hạn của một chương trình khác",
+                      "primaryButton": {
+                        "href": "#",
+                        "text": "Yes",
+                        "target": "_self"
+                      },
+                      "secondaryButton": {
+                        "href": "#",
+                        "text": "No",
+                        "target": "_self"
+                      },
+                      "closeLink": {
+                        "image_url": "/src/resources/images/modal_close.png",
+                        "url": "#closelink",
+                        "altText": "close",
+                        "title": ""
+                      }
+                    },
+                    {
+                      "id": "16668",
+                      "title": "Renew Lợi ích của bạn",
+                      "paragraph": "Bạn đã có một Ứng dụng “Báo cáo Thay đổi” đang được tiến hành và nếu bạn muốn kết hợp nó với ứng dụng gia hạn mà bạn sắp bắt đầu thì hãy nhấp vào “Có”. Nếu bạn chọn “Không” thì trước tiên hãy gửi đơn đăng ký “Báo cáo thay đổi” đang thực hiện và sau đó bạn có thể tiếp tục với Đơn gia hạn.",
+                      "primaryButton": {
+                        "href": "#",
+                        "text": "Yes",
+                        "target": "_self"
+                      },
+                      "secondaryButton": {
+                        "href": "#",
+                        "text": "No",
+                        "target": "_self"
+                      },
+                      "closeLink": {
+                        "image_url": "/src/resources/images/modal_close.png",
+                        "url": "#closelink",
+                        "altText": "close",
+                        "title": ""
+                      }
+                    }
+                  ],
+                  "secondaryButton": {
+                    "text": "TIẾP TỤC",
+                    "href": "#",
+                    "target": "_self"
+                  },
+                  "primaryButton": {
+                    "text": "THAY MỚI",
+                    "href": "/renewal-program",
+                    "target": "_self"
+                  },
+                  "programStatus": [
+                    {
+                      "text": "Đang tiến hành",
+                      "value": "In Process"
+                    },
+                    {
+                      "text": "Thay đổi",
+                      "value": "ReportAChange"
+                    },
+                    {
+                      "text": "THAY MỚI",
+                      "value": "Renew"
+                    }
+                  ],
+                  "formType": [
+                    {
+                      "text": "Đơn xin",
+                      "value": "Application"
+                    },
+                    {
+                      "text": "Thay đổi",
+                      "value": "ReportAChange"
+                    },
+                    {
+                      "text": "THAY MỚI",
+                      "value": "Renew"
+                    }
+                  ]
+                }
+              },
+              "reportChange": {
+                "popupTextReportAChange": {
+                  "text": "Bạn đã có một Ứng dụng đang diễn ra và nếu bạn muốn báo cáo thay đổi, bạn có thể sử dụng ứng dụng đang diễn ra để báo cáo các thay đổi của mình."
+                },
+                "popupTextRenew": {
+                  "text": "Bạn đã có Đơn gia hạn đang diễn ra và nếu bạn muốn báo cáo thay đổi, bạn có thể sử dụng Đơn gia hạn đang diễn ra để báo cáo các thay đổi của mình"
+                },
+                "okMsg": {
+                  "text": "được"
+                }
+              },
+              "notifications": {
+                "theme": "theme-background-dark",
+                "message": "Bạn không có bất kỳ thông báo vào thời điểm này",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_notification.png",
+                  "altText": "thông báo"
+                },
+                "headline": {
+                  "text": "thông báo"
+                },
+                "pendingMessage": {
+                  "id": 6148,
+                  "headline": {
+                      "count": "2",
+                      "message": "thông báo quan trọng và nhạy cảm về thời gian đang chờ bạn xử lý."
+                  },
+                  "link": {
+                      "text": "Xem thêm",
+                      "href": "#",
+                      "target": "_self"
+                  }
+                },
+                "details": [
+                  {
+                    "id": 6145,
+                    "iconDetails": {
+                      "url": "/src/resources/images/dashboard_inbox.png",
+                      "altText": "hộp thư đến"
+                    },
+                    "headline": {
+                      "count": "3",
+                      "text": "hộp thư đến",
+                      "message": "Tin nhắn chưa đọc"
+                    },
+                    "link": {
+                      "text": "Xem chi tiết",
+                      "href": "#",
+                      "target": "_self"
+                    }
+                  },
+                  {
+                    "id": 6146,
+                    "iconDetails": {
+                      "url": "/src/resources/images/dashboard_renewal.png",
+                      "altText": "gia hạn"
+                    },
+                    "headline": {
+                      "count": "2",
+                      "text": "gia hạn",
+                      "message": "Gia hạn cấp phát"
+                    },
+                    "link": {
+                      "text": "Xem chi tiết",
+                      "href": "#",
+                      "target": "_self"
+                    }
+                  },
+                  {
+                    "id": 6147,
+                    "iconDetails": {
+                      "url": "/src/resources/images/dashboard_appointment.png",
+                      "altText": "cuộc hẹn"
+                    },
+                    "headline": {
+                      "count": "1",
+                      "text": "cuộc hẹn",
+                      "message": "Hẹn sắp tới"
+                    },
+                    "link": {
+                      "text": "Xem chi tiết",
+                      "href": "#",
+                      "target": "_self"
+                    }
+                  }
+                ]
+              },
+              "pendingRenewals": {
+                "theme": "theme-background-dark",
+                "message": "Bạn không có bất kỳ hành vi bị hoãn vào thời điểm này",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_pending_renewal.png",
+                  "altText": "Trong khi chờ các ứng dụng, thay đổi và gia hạn"
+                },
+                "headline": {
+                  "text": "Trong khi chờ các ứng dụng, thay đổi và gia hạn"
+                },
+                "paragraph": {
+                  "text": "<strong>Trên Trang tổng quan của bạn bây giờ, bạn có thể: </strong><br>\r\n<strong>a. </strong>Kiểm tra trạng thái ứng dụng, <strong>b. </strong>Báo cáo chnages cho trường hợp của bạn, <strong>c. </strong>Gia hạn các quyền lợi của bạn, <strong>d. </strong>Xem thông báo, <strong>e. </strong>Tải lên Tài liệu, <strong>f. </strong>Thực hiện thanh toán Premium của bạn, <strong>g. </strong>Chọn gói và nhà cung cấp của bạn"
+                }
+              },
+              "announcements": {
+                "theme": "theme-background-dark-green",
+                "message": "Bạn không có bất kỳ thông báo vào thời điểm này",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_announcement.png",
+                  "altText": "Thông báo"
+                },
+                "headline": {
+                  "text": "Thông báo"
+                },
+                "items": [
+                  {
+                    "id": 1,
+                    "text": "Mở tuyển sinh bắt đầu sớm - Thêm hoặc thay đổi bảo hiểm của bạn để phù hợp hơn needs- bạn XX / XX / XXXX (Ngày đăng)"
+                  },
+                  {
+                    "id": 2,
+                    "text": "Cẩn thận với Scams - Never give SSN của bạn hoặc thông tin khác để người gọi tự xưng là từ SSA- XX / XX / XXXX (Ngày đăng)"
+                  },
+                  {
+                    "id": 3,
+                    "text": "Sáng kiến ​​Chương trình mới cho các đối tượng SNAP - SNAP đã mở rộng vùng phủ sóng để tiếp cận nhiều gia đình-XX / XX / XXXX (Ngày đăng)"
+                  }
+                ],
+                "primaryButton": {
+                  "text": "Xem thêm",
+                  "href": "#",
+                  "target": "_self"
+                }
+              },
+              "authorizedRepresentatives": {
+                "theme": "theme-background-dark",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_authorized_representatives.png",
+                  "altText": "Đại diện được ủy quyền"
+                },
+                "headline": {
+                  "text": "Đại diện được ủy quyền"
+                },
+                "name": "Jemes Smith",
+                "items": [
+                  {
+                    "id": "38875",
+                    "text": "James Smith",
+                    "label": "Tên:"
+                  },
+                  {
+                    "id": "6152",
+                    "text": "Individuals",
+                    "label": "Kiểu:"
+                  },
+                  {
+                    "id": "6153",
+                    "text": "1010 Smitsonian St, Mclean, VA, 20102",
+                    "label": "Địa chỉ nhà:"
+                  },
+                  {
+                    "id": "6154",
+                    "text": "(100) 230-2030",
+                    "label": "Điện thoại:"
+                  },
+                  {
+                    "id": "6155",
+                    "text": "james@gmail.com",
+                    "label": "E-mail:"
+                  }
+                ]
+              },
+              "programs": {
+                "theme": "theme-background-light-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_programs.png",
+                  "altText": "Áp dụng cho lợi ích"
+                },
+                "headline": {
+                  "text": "Áp dụng cho lợi ích"
+                },
+                "items": [
+                  {
+                    "id": "6157",
+                    "programId": "P01",
+                    "text": "Chăm sóc sức khỏe",
+                    "tooltipLink": {
+                      "text": "Tìm hiểu thêm",
+                      "href": "http://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx",
+                      "target": "_blank"
+                    }
+                  },
+                  {
+                    "id": "6158",
+                    "programId": "P03",
+                    "text": "Chương trình hỗ trợ dinh dưỡng bổ sung",
+                    "tooltipLink": {
+                      "text": "Tìm hiểu thêm",
+                      "href": "http://dhhs.ne.gov/Pages/SNAP.aspx",
+                      "target": "_blank"
+                    }
+                  },
+                  {
+                    "id": "6159",
+                    "programId": "P02",
+                    "text": "Hỗ trợ tạm thời cho những gia đình nghèo",
+                    "tooltipLink": {
+                      "text": "Tìm hiểu thêm",
+                      "href": "http://dhhs.ne.gov/Pages/TANF.aspx",
+                      "target": "_blank"
+                    }
+                  }
+                ],
+                "primaryButton": {
+                  "text": "ÁP DỤNG NGAY BÂY GIỜ",
+                  "href": "/user/welcome-introduction",
+                  "target": "_self"
+                },
+                "modal": [
+                  {
+                    "id": "14909",
+                    "title": null,
+                    "paragraph": "Vui lòng chọn ít nhất một chương trình bạn muốn áp dụng cho.",
+                    "primaryButton": {
+                      "id": "14911",
+                      "href": "#",
+                      "text": "được",
+                      "target": "_self"
+                    },
+                    "closeLink": {
+                      "id": "14912",
+                      "image_url": "/src/resources/images/modal_close.png",
+                      "url": null,
+                      "altText": "close",
+                      "title": ""
+                    }
+                  },
+                  {
+                    "id": "15957",
+                    "title": null,
+                    "paragraph": "Vui lòng hoàn thành và nộp đơn đăng ký đã bắt đầu. Bạn có thể không bắt đầu một ứng dụng mới nhưng bằng cách sử dụng ứng dụng đã được tiến hành, bạn có thể áp dụng cho các chương trình bổ sung.",
+                    "primaryButton": {
+                      "id": "15959",
+                      "href": "#",
+                      "text": "được",
+                      "target": "_self"
+                    },
+                    "closeLink": {
+                      "id": "15960",
+                      "image_url": "/src/resources/images/modal_close.png",
+                      "url": null,
+                      "altText": "close",
+                      "title": ""
+                    }
+                  },
+                  {
+                    "id": "15992",
+                    "title": null,
+                    "paragraph": "Nếu bạn đã nhận được lợi ích chắc chắn rằng bạn liên kết đến những lợi ích hiện có của bạn trước khi nộp đơn xin trợ mới, chọn 'YES' liên kết đến những lợi ích hiện tại hoặc 'KHÔNG' để áp dụng cho lợi ích mới.",
+                    "primaryButton": {
+                      "id": "15994",
+                      "href": "#",
+                      "text": "YES",
+                      "target": "_self"
+                    },
+                    "secondaryButton": {
+                      "id": "15995",
+                      "href": "#",
+                      "text": "NO",
+                      "target": "_self"
+                    },
+                    "closeLink": {
+                      "id": "15996",
+                      "image_url": "/src/resources/images/modal_close.png",
+                      "url": null,
+                      "altText": "close",
+                      "title": ""
+                    }
+                  }
+                ]
+              },
+              "eligibility": {
+                "theme": "theme-background-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_eligibility.png",
+                  "altText": "Am I Eligible"
+                },
+                "headline": {
+                  "text": "Tôi đủ điều kiện?"
+                },
+                "paragraph": {
+                  "text": "Các chương trình có sẵn để giúp các hộ gia đình đủ điều kiện có <a href=\"http://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx\" class=\"inPageAnchor\" target=\"_blank\">Chi phí Chăm sóc Sức khỏe</a>, <a href=\"http://dhhs.ne.gov/Pages/SNAP.aspx\" class=\"inPageAnchor\" target=\"_blank\">Trả tiền cho Thực phẩm</a> và <a href=\"http://dhhs.ne.gov/Pages/TANF.aspx\" class=\"inPageAnchor\" target=\"_blank\">Hỗ trợ Tiền mặt Khẩn cấp</a>\r\n"
+                },
+                "primaryButton": {
+                  "text": "Bắt đầu sàng lọc Questionnaire",
+                  "href": "/eligibility-questions",
+                  "target": "_self"
+                },
+                "modal": [
+                  {
+                    "id": "16931",
+                    "title": "Băt đâu nao",
+                    "paragraph": "Đây là một sàng lọc đủ điều kiện sơ bộ để được giúp đỡ. Bạn được khuyến khích áp dụng cho các chương trình đặc biệt nếu bạn nghĩ rằng ai đó trong gia đình của bạn có thể đủ điều kiện để nhận trợ cấp. Nộp đơn là cách duy nhất để biết nếu các thành viên trong gia đình có đủ điều kiện để nhận trợ cấp.",
+                    "primaryButton": {
+                      "href": "#",
+                      "text": "TÔI HIỂU",
+                      "target": "_self"
+                    },
+                    "closeLink": {
+                      "image_url": "/src/resources/images/modal_close.png",
+                      "url": "#closelink",
+                      "altText": "close",
+                      "title": ""
+                    }
+                  }
+                ]
+              },
+              "enrolled": {
+                "theme": "theme-background-light-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_enrolled.png",
+                  "altText": "Connect To Lợi ích hiện tại của tôi"
+                },
+                "paragraph": {
+                  "text": "Quản lý lợi ích của bạn bằng cách liên kết thông tin của bạn vào tài khoản của cổng thông tin của bạn."
+                },
+                "headline": {
+                  "text": "Connect To Lợi ích hiện tại của tôi"
+                },
+                "primaryButton": {
+                  "text": "Liên kết lợi ích của tôi",
+                  "href": "/user/link-my-benefits",
+                  "target": "_self"
+                }
+              },
+              "payPremium": {
+                "theme": "theme-background-light-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/credit-card.png",
+                  "altText": "Thanh toán phí bảo hiểm của bạn"
+                },
+                "paragraph": {
+                  "text": "Bạn có thể thanh toán phí bảo hiểm trực tuyến bằng thẻ tín dụng / thẻ ghi nợ hoặc chuyển khoản ngân hàng"
+                },
+                "headline": {
+                  "text": "Thanh toán phí bảo hiểm của bạn"
+                },
+                "primaryButton": {
+                  "text": "THANH TOÁN NGAY",
+                  "href": "#",
+                  "target": "_self"
+                }
+              }
+            },
+            "inboxDocuments": {
+              "config": {
+                "theme": "theme-background-light",
+                "id": null,
+                "align": "center",
+                "height": "tall",
+                "columns": "2"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "config": {
+                      "theme": "theme-background-light-grey",
+                      "id": "6166",
+                      "align": "center",
+                      "height": "tall",
+                      "columns": "2"
+                    },
+                    "content": {
+                      "headline": {
+                        "text": "Upload and Submit Documents"
+                      },
+                      "iconDetails": {
+                        "url": "/src/resources/images/icon-Upload-Submit-Documents.png",
+                        "altText": "upload and submit documents icon",
+                        "title": ""
+                      },
+                      "paragraph": {
+                        "text": "<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Use your inbox to send the state documents they need to determine your eligibility for benefits.</p></div><div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Documents can be pictures, copies or word files.</p></div><div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Documents can be uploaded and submitted to the state using your computer or phone.</p></div><div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">You can upload the document once you link a program or have an application submitted or in progress.</p></div>"
+                      },
+                      "primaryButton": {
+                        "text": "SELECT DOCUMENTS TO UPLOAD",
+                        "href": "document-upload",
+                        "target": "_self"
+                      }
+                    }
+                  },
+                  {
+                    "config": {
+                      "theme": "theme-background-light-grey",
+                      "id": "6237",
+                      "align": "center",
+                      "height": "tall",
+                      "columns": "2"
+                    },
+                    "content": {
+                      "headline": {
+                        "text": "My Saved Documents"
+                      },
+                      "iconDetails": {
+                        "url": "/src/resources/images/icon-My-Saved-Documents.png",
+                        "altText": "my saved documents icon",
+                        "title": ""
+                      },
+                      "paragraph": {
+                        "text": "<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">All the documents you have uploaded are saved to your library.\r\n</p></div>\r\n<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Search your documents to view and submit them to the state.\r\n</p></div>\r\n<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Documents will be stored here for up to six months before they are deleted.\r\n</p></div>\r\n<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">You can view the document through My Saved Documents after uploading at least one document in the portal.</p></div>"
+                      },
+                      "primaryButton": {
+                        "text": "SEND DOCUMENTS TO STATE",
+                        "href": "#",
+                        "target": "_self"
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            "myBenefitsHealthCare": {
+              "config": {
+                "theme": "theme-background-light",
+                "id": null,
+                "align": "center",
+                "height": "tall",
+                "columns": "1"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "name": "healthCareBenefitTable",
+                    "isCustom": true,
+                    "isAccordion": true,
+                    "restrictAddMore": "6",
+                    "accordionName": "Benefits Details",
+                    "id": "1.2",
+                    "api_key": "",
+                    "style": {
+                      "class": "className",
+                      "colWidth": "12"
+                    },
+                    "subFields": []
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "className": "dashboard"
+      },
+      "banner": {
+        "config": {
+          "id": "468",
+          "align": "right",
+          "theme": "theme-background-dark",
+          "bannerImage": {
+            "alt": "banner image",
+            "title": "",
+            "url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+          },
+          "height": "short"
+        },
+        "content": {
+          "headline": {
+            "text": "Bảng điều khiển Portal tiêu dùng"
+          },
+          "paragraph": {
+            "text": ""
+          },
+          "primaryButton": {
+            "id": "14672",
+            "href": "#",
+            "text": "",
+            "target": ""
+          },
+          "hatchText": {
+            "text": ""
+          },
+          "modal": {
+            "id": "14672",
+            "title": "",
+            "paragraph": "",
+            "primaryButton": {
+              "id": "14672",
+              "href": "#",
+              "text": "",
+              "target": ""
+            },
+            "closeLink": {
+              "image_url": "",
+              "url": "",
+              "altText": "",
+              "title": ""
+            }
+          }
+        },
+        "className": ""
+      }
+    }
+  }

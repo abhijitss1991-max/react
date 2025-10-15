@@ -1,0 +1,1023 @@
+{
+    "stateId": "GA",
+    "languageId": "en",
+    "screenName": "UserDashboard",
+    "pageId": "515",
+    "pageName": "UserDashboard page",
+    "config": {
+      "id": "42",
+      "align": "center",
+      "backgroundImage": {
+        "url": "/src/resources/images/white_tick.png",
+        "size": "",
+        "alt": "",
+        "position": ""
+      }
+    },
+    "content": {
+      "header": {
+        "config": {
+          "id": "43",
+          "align": "center",
+          "theme": "theme-background-light"
+        },
+        "content": {
+          "logoDetails": {
+            "items": [
+              {
+                "id": "4",
+                "url": "/src/resources/images/state_logo.png",
+                "altText": "State logo",
+                "title": "",
+                "textAlign": "center",
+                "href": "http://dhhs.ne.gov/Pages/default.aspx",
+                "target": "_blank"
+              }
+            ]
+          },
+          "welcomeMessage": {
+            "text": "Bienvenido"
+          },
+          "navigationDetails": {
+            "theme": "theme-background-light",
+            "textAlign": "right",
+            "items": [
+              {
+                "id": "2664",
+                "text": "Casa",
+                "href": "/home",
+                "highlight": false,
+                "target": "_self"
+              },
+              {
+                "id": "2665",
+                "text": "Ayuda",
+                "href": "/help",
+                "highlight": false,
+                "target": "_blank"
+              },
+              {
+                "id": "2666",
+                "text": "Sobre nosotros",
+                "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+                "highlight": false,
+                "target": "_blank"
+              },
+              {
+                "id": "2667",
+                "text": "Mi cuenta",
+                "href": "#",
+                "highlight": false,
+                "target": "_self",
+                "subMenu": [
+                  {
+                    "id": "2669",
+                    "text": "Mi perfil",
+                    "href": "/user/my-account",
+                    "target": "_self",
+                    "highlight": false
+                  },
+                  {
+                    "id": "2668",
+                    "text": "Cerrar sesión",
+                    "href": "/logout",
+                    "target": "_self",
+                    "highlight": false
+                  }
+                ]
+              }
+            ]
+          },
+          "languageDetails": {
+            "textAlign": "right",
+            "defaultLang": {
+              "value": "en",
+              "title": "English"
+            },
+            "options": [
+              {
+                "value": "en",
+                "title": "English"
+              },
+              {
+                "value": "vi",
+                "title": "Tiếng Việt"
+              },
+              {
+                "value": "uk",
+                "title": "АНГЛІЙСЬКА"
+              },
+              {
+                "value": "ru",
+                "title": "русский"
+              },
+              {
+                "value": "es",
+                "title": "ESPAÑOLA"
+              },
+              {
+                "value": "pt",
+                "title": "Português"
+              },
+              {
+                "value": "zh",
+                "title": "英语"
+              }
+            ]
+          }
+        }
+      },
+      "footer": {
+        "config": {
+          "id": "52",
+          "align": "center",
+          "theme": "theme-background-dark-grey"
+        },
+        "content": {
+          "mainContent": {
+            "textAlign": "left",
+            "headline": {
+              "text": "Información del estado"
+            },
+            "text": "El departamento de servicios sociales y familiares ayuda a los niños y las familias a tener éxito como adultos y ayuda a los ancianos y discapacitados a vivir con dignidad y respeto. Nuestro objetivo es promover familias más sanas y comunidades más seguras y prósperas."
+          },
+          "contactDetails": {
+            "textAlign": "right",
+            "items": [
+              {
+                "id": "9099",
+                "text": "Registro de votantes",
+                "iconDetails": {
+                  "url": "/src/resources/images/notes.png"
+                },
+                "altText": "Registro de votantes",
+                "title": "",
+                "href": "https://www.google.com/"
+              },
+              {
+                "id": "9100",
+                "text": "Chatear con nosotros",
+                "iconDetails": {
+                  "url": "/src/resources/images/chat_icon.png"
+                },
+                "altText": "Chatear con nosotros",
+                "title": "",
+                "href": "https://kog.chfs.ky.gov/public/contact/"
+              },
+              {
+                "id": "18",
+                "text": "Llámanos",
+                "iconDetails": {
+                  "url": "/src/resources/images/phone_icon.png"
+                },
+                "altText": "Llámanos",
+                "title": "",
+                "href": "https://kog.chfs.ky.gov/public/contact/"
+              },
+              {
+                "id": "20",
+                "text": "Envíanos un correo electrónico",
+                "iconDetails": {
+                  "url": "/src/resources/images/email_icon.png"
+                },
+                "altText": "Envíanos un correo electrónico",
+                "title": "",
+                "href": "https://kog.chfs.ky.gov/public/contact/"
+              }
+            ]
+          },
+          "policyLinks": {
+            "textAlign": "center",
+            "items": [
+              {
+                "id": "22",
+                "text": "Política de privacidad",
+                "href": "http://www.nebraska.gov/policies/",
+                "target": "_blank"
+              },
+              {
+                "id": "23",
+                "text": "Política de accesibilidad",
+                "href": "http://www.nebraska.gov/policies/",
+                "target": "_blank"
+              },
+              {
+                "id": "24",
+                "text": "Política de no discriminación",
+                "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+                "target": "_blank"
+              }
+            ]
+          },
+          "copyright": {
+            "textAlign": "center",
+            "text": "&copy; 2012-2019. All Rights Reserved."
+          }
+        }
+      },
+      "dashboard": {
+        "config": {
+          "id": "6120",
+          "align": "center",
+          "theme": "theme-background-light-grey",
+          "height": "tall"
+        },
+        "content": {
+          "dashboardHeaderLinks": [
+            {
+              "id": "6121",
+              "text": "Tutorial aplicación",
+              "href": "/src/resources/videos/instruction_video.mp4",
+              "target": "_blank",
+              "iconDetails": {
+                "url": "/src/resources/images/application_workthrough.png",
+                "altText": "Tutorial aplicación"
+              },
+              "show": true
+            },
+            {
+              "id": "6122",
+              "text": "Ayuda - Tablero de instrumentos",
+              "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+              "target": "_blank",
+              "iconDetails": {
+                "url": "/src/resources/images/help_dashboard.png",
+                "altText": "Help-Dashboard"
+              },
+              "show": true
+            },
+            {
+              "id": "6126",
+              "text": "¿Soy elegible?",
+              "href": "",
+              "target": "",
+              "iconDetails": {
+                "url": "/src/resources/images/dashboard_eligibility.png",
+                "altText": "¿Soy elegible?"
+              }
+            }
+          ],
+          "modal": [
+            {
+              "id": "16933",
+              "title": "Empecemos",
+              "paragraph": "Se trata de un análisis de la elegibilidad inicial de ayuda. Se le anima a solicitar programas especialmente si cree que alguien en su hogar podría ser elegible para recibir beneficios. Presentación de una solicitud es la única manera de saber si los miembros del hogar son elegibles para recibir beneficios.",
+              "primaryButton": {
+                "href": "#",
+                "text": "ENTIENDO",
+                "target": "_self"
+              },
+              "closeLink": {
+                "image_url": "/src/resources/images/modal_close.png",
+                "url": "#closelink",
+                "altText": "close",
+                "title": ""
+              }
+            }
+          ],
+          "menu": [
+            {
+              "id": "6123",
+              "text": "Casa",
+              "disabled": false,
+              "tabId": "home",
+              "bannerText": "Portal del Consumidor del tablero de instrumentos",
+              "showHeaderLinks": true,
+              "subMenu": []
+            },
+            {
+              "id": "6124",
+              "text": "Mis beneficios",
+              "disabled": false,
+              "tabId": "myBenefits",
+              "bannerText": "Mis beneficios",
+              "showHeaderLinks": true,
+              "subMenu": [
+                {
+                  "id": "6124_1",
+                  "text": "Cuidado de la salud",
+                  "disabled": false,
+                  "tabId": "healthcare",
+                  "bannerText": "Mis beneficios",
+                  "showHeaderLinks": true
+                },
+                {
+                  "id": "6124_2",
+                  "text": "SNAP",
+                  "disabled": false,
+                  "tabId": "snap",
+                  "bannerText": "Mis beneficios",
+                  "showHeaderLinks": false
+                },
+                {
+                  "id": "6124_3",
+                  "text": "TANF",
+                  "disabled": false,
+                  "tabId": "tanf",
+                  "bannerText": "Mis beneficios",
+                  "showHeaderLinks": false
+                }
+              ]
+            },
+            {
+              "id": "6125",
+              "text": "Selección del plan / proveedor",
+              "disabled": false,
+              "tabId": "planSelection",
+              "bannerText": "",
+              "showHeaderLinks": true,
+              "subMenu": []
+            },
+            {
+              "id": "6129",
+              "text": "Cambios informe",
+              "disabled": false,
+              "tabId": "reportChanges",
+              "bannerText": "Cambios informe",
+              "showHeaderLinks": true,
+              "subMenu": []
+            },
+            {
+              "id": "6130",
+              "text": "Bandeja de entrada",
+              "disabled": false,
+              "tabId": "inbox",
+              "bannerText": "",
+              "showHeaderLinks": true,
+              "subMenu": [
+                {
+                  "id": "6130",
+                  "text": "Notificaciones",
+                  "disabled": false,
+                  "tabId": "notifications",
+                  "bannerText": "",
+                  "showHeaderLinks": true
+                },
+                {
+                  "id": "6130",
+                  "text": "My Documents",
+                  "disabled": false,
+                  "tabId": "myDocuments",
+                  "bannerText": "My Documents",
+                  "showHeaderLinks": true
+                }
+              ]
+            }
+          ],
+          "pages": {
+            "home": {
+              "header": {
+                "theme": "theme-background-light",
+                "headline": {
+                  "text": "Bienvenido al portal de consumo"
+                },
+                "paragraph": {
+                  "text": "<strong>¡Te damos la bienvenida a tu Dashboard! Aquí podrá solicitar, gestionar y renovar sus beneficios 24 horas al día, 7 días a la semana. Para comenzar, primero debe:</strong><br><strong>1. </strong>Enlace a su (s) programa (s) de beneficios actual (es) si usted o miembros de su hogar están inscritos actualmente en todos o en Medicaid / SNAP / TANF. Haga clic en el mosaico Enlace a los beneficios a continuación para comenzar.<br><strong>2. </strong>Si usted y su hogar no están inscritos actualmente en Medicaid / SNAP / TANF, haga clic en el mosaico Solicitar ahora para comenzar con su solicitud."
+                }
+              },
+              "application": {
+                "theme": "theme-background-light-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_application.png",
+                  "altText": "Dashboard Application"
+                },
+                "headline": {
+                  "text": "Solicitudes pendientes, cambios y renovaciones"
+                },
+                "table": {
+                  "headers": [
+                    {
+                      "id": "6136",
+                      "text": "Nombre de la persona",
+                      "field": "personName"
+                    },
+                    {
+                      "id": "6137",
+                      "text": "Programa",
+                      "field": "programName"
+                    },
+                    {
+                      "id": "6138",
+                      "text": "La inscripción fecha de inicio",
+                      "field": "enrollBeginDate"
+                    },
+                    {
+                      "id": "6139",
+                      "text": "fecha de inscripción Fin",
+                      "field": "enrollEndDate"
+                    },
+                    {
+                      "id": "6140",
+                      "text": "Tipo de formulario",
+                      "field": "formType"
+                    },
+                    {
+                      "id": "6194",
+                      "text": "Estado",
+                      "field": "programStatus"
+                    },
+                    {
+                      "id": "16193",
+                      "text": "ACTIVIDAD",
+                      "field": "buttons"
+                    }
+                  ],
+                  "modal": [
+                    {
+                      "id": "16666",
+                      "title": "Renovar sus beneficios",
+                      "paragraph": "Todos los programas disponibles para renovación se combinarán en una sola solicitud y se enviarán a todos sus programas de renovación. Haga clic en \"Comprendo\" para continuar con la Solicitud de renovación.",
+                      "primaryButton": {
+                        "href": "#",
+                        "text": "ENTIENDO",
+                        "target": "_self"
+                      },
+                      "closeLink": {
+                        "image_url": "/src/resources/images/modal_close.png",
+                        "url": "#closelink",
+                        "altText": "close",
+                        "title": ""
+                      }
+                    },
+                    {
+                      "id": "16667",
+                      "title": "Renovar sus beneficios",
+                      "paragraph": "Ahora tiene una nueva Solicitud de renovación y otra ya en curso. Si desea combinar las dos solicitudes de renovación, haga clic en \"Sí\" para continuar. Si selecciona \"No\", primero envíe la solicitud de renovación en curso y luego podrá continuar con la solicitud de renovación de otro programa.",
+                      "primaryButton": {
+                        "href": "#",
+                        "text": "Yes",
+                        "target": "_self"
+                      },
+                      "secondaryButton": {
+                        "href": "#",
+                        "text": "No",
+                        "target": "_self"
+                      },
+                      "closeLink": {
+                        "image_url": "/src/resources/images/modal_close.png",
+                        "url": "#closelink",
+                        "altText": "close",
+                        "title": ""
+                      }
+                    },
+                    {
+                      "id": "16668",
+                      "title": "Renovar sus beneficios",
+                      "paragraph": "Ya tiene una solicitud de \"Informar un cambio\" en curso y si desea combinarla con la solicitud de renovación que está a punto de comenzar, haga clic en \"Sí\". Si selecciona \"No\", primero envíe la solicit\"Informar de un cambio\" en curso y luego podrá continuar con la Solicitud de renovación.",
+                      "primaryButton": {
+                        "href": "#",
+                        "text": "Yes",
+                        "target": "_self"
+                      },
+                      "secondaryButton": {
+                        "href": "#",
+                        "text": "No",
+                        "target": "_self"
+                      },
+                      "closeLink": {
+                        "image_url": "/src/resources/images/modal_close.png",
+                        "url": "#closelink",
+                        "altText": "close",
+                        "title": ""
+                      }
+                    }
+                  ],
+                  "secondaryButton": {
+                    "text": "CONTINUAR",
+                    "href": "#",
+                    "target": "_self"
+                  },
+                  "primaryButton": {
+                    "text": "RENOVAR",
+                    "href": "/renewal-program",
+                    "target": "_self"
+                  },
+                  "programStatus": [
+                    {
+                      "text": "En proceso",
+                      "value": "In Process"
+                    },
+                    {
+                      "text": "Cambiar",
+                      "value": "ReportAChange"
+                    },
+                    {
+                      "text": "RENOVAR",
+                      "value": "Renew"
+                    }
+                  ],
+                  "formType": [
+                    {
+                      "text": "Solicitud",
+                      "value": "Application"
+                    },
+                    {
+                      "text": "Cambiar",
+                      "value": "ReportAChange"
+                    },
+                    {
+                      "text": "RENOVAR",
+                      "value": "Renew"
+                    }
+                  ]
+                }
+              },
+              "reportChange": {
+                "popupTextReportAChange": {
+                  "text": "Ya tiene una aplicación en curso en curso y si desea informar un cambio, puede utilizar la aplicación en curso para informar sus cambios."
+                },
+                "popupTextRenew": {
+                  "text": "Ya tiene una Solicitud de renovación en curso y si desea informar un cambio, puede utilizar la Solicitud de renovación en curso para informar sus cambios."
+                },
+                "okMsg": {
+                  "text": "Okay"
+                }
+              },
+              "notifications": {
+                "theme": "theme-background-dark",
+                "message": "Usted no tiene ninguna notificación en este momento",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_notification.png",
+                  "altText": "Notificaciones"
+                },
+                "headline": {
+                  "text": "Notificaciones"
+                },
+                "pendingMessage": {
+                  "id": 6148,
+                  "headline": {
+                      "count": "2",
+                      "message": "notificaciones importantes y sensibles al tiempo están pendientes de su acción."
+                  },
+                  "link": {
+                      "text": "Ver más",
+                      "href": "#",
+                      "target": "_self"
+                  }
+                },
+                "details": [
+                  {
+                    "id": 6145,
+                    "iconDetails": {
+                      "url": "/src/resources/images/dashboard_inbox.png",
+                      "altText": "Bandeja de entrada"
+                    },
+                    "headline": {
+                      "count": "3",
+                      "text": "Bandeja de entrada",
+                      "message": "Mensajes no leídos"
+                    },
+                    "link": {
+                      "text": "Ver detalles",
+                      "href": "#",
+                      "target": "_self"
+                    }
+                  },
+                  {
+                    "id": 6146,
+                    "iconDetails": {
+                      "url": "/src/resources/images/dashboard_renewal.png",
+                      "altText": "renovaciones"
+                    },
+                    "headline": {
+                      "count": "2",
+                      "text": "renovaciones",
+                      "message": "Renovaciones pendientes"
+                    },
+                    "link": {
+                      "text": "Ver detalles",
+                      "href": "#",
+                      "target": "_self"
+                    }
+                  },
+                  {
+                    "id": 6147,
+                    "iconDetails": {
+                      "url": "/src/resources/images/dashboard_appointment.png",
+                      "altText": "Equipo"
+                    },
+                    "headline": {
+                      "count": "1",
+                      "text": "Equipo",
+                      "message": "Próxima cita"
+                    },
+                    "link": {
+                      "text": "Ver detalles",
+                      "href": "#",
+                      "target": "_self"
+                    }
+                  }
+                ]
+              },
+              "pendingRenewals": {
+                "theme": "theme-background-dark",
+                "message": "No es necesario que cualquier acción pendiente en este momento",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_pending_renewal.png",
+                  "altText": "Solicitudes pendientes, cambios y renovaciones"
+                },
+                "headline": {
+                  "text": "Solicitudes pendientes, cambios y renovaciones"
+                },
+                "paragraph": {
+                  "text": "<strong>En su Tablero ahora puede:</strong><br>\r\n<strong>a. </strong> Verificar el estado de la solicitud <strong>b. </strong>Informe cambios a su caso, <strong>c. </strong>Renueve sus beneficios, <strong>d. </strong>Ver avisos, <strong>e. </strong>Subir documentos, <strong>f. </strong>Realice sus pagos de prima, <strong>g. </strong>Seleccione su plan y proveedor"
+                }
+              },
+              "announcements": {
+                "theme": "theme-background-dark-green",
+                "message": "Usted no tiene ningún anuncio en este momento",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_announcement.png",
+                  "altText": "anuncios"
+                },
+                "headline": {
+                  "text": "anuncios"
+                },
+                "items": [
+                  {
+                    "id": 1,
+                    "text": "La inscripción abierta comienza pronto - Añadir o cambiar su cobertura de seguro para adaptarse mejor a su necesidades-XX / XX / XXXX (Fecha de publicación)"
+                  },
+                  {
+                    "id": 2,
+                    "text": "Cuidado con las estafas - Nunca dé su número de seguro social u otra información a las personas que llaman que dicen provenir de la SSA- XX / XX / XXXX (Fecha de publicación)"
+                  },
+                  {
+                    "id": 3,
+                    "text": "Nuevas iniciativas de programas para los beneficiarios de SNAP - SNAP ha ampliado la cobertura para llegar a más familias-XX / XX / XXXX (Fecha de publicación)"
+                  }
+                ],
+                "primaryButton": {
+                  "text": "Ver más",
+                  "href": "#",
+                  "target": "_self"
+                }
+              },
+              "authorizedRepresentatives": {
+                "theme": "theme-background-dark",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_authorized_representatives.png",
+                  "altText": "Representante autorizado"
+                },
+                "headline": {
+                  "text": "Representante autorizado"
+                },
+                "name": "Jemes Smith",
+                "items": [
+                  {
+                    "id": "38875",
+                    "text": "James Smith",
+                    "label": "Nombre:"
+                  },
+                  {
+                    "id": "6152",
+                    "text": "Individuals",
+                    "label": "Tipo:"
+                  },
+                  {
+                    "id": "6153",
+                    "text": "1010 Smitsonian St, Mclean, VA, 20102",
+                    "label": "Dirección:"
+                  },
+                  {
+                    "id": "6154",
+                    "text": "(100) 230-2030",
+                    "label": "Teléfono:"
+                  },
+                  {
+                    "id": "6155",
+                    "text": "james@gmail.com",
+                    "label": "Email:"
+                  }
+                ]
+              },
+              "programs": {
+                "theme": "theme-background-light-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_programs.png",
+                  "altText": "Solicitar beneficios"
+                },
+                "headline": {
+                  "text": "Solicitar beneficios"
+                },
+                "items": [
+                  {
+                    "id": "6157",
+                    "programId": "P01",
+                    "text": "Cuidado de la salud",
+                    "tooltipLink": {
+                      "text": "Aprende más",
+                      "href": "http://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx",
+                      "target": "_blank"
+                    }
+                  },
+                  {
+                    "id": "6158",
+                    "programId": "P03",
+                    "text": "Programa de Asistencia Nutricional Suplementaria",
+                    "tooltipLink": {
+                      "text": "Aprende más",
+                      "href": "http://dhhs.ne.gov/Pages/SNAP.aspx",
+                      "target": "_blank"
+                    }
+                  },
+                  {
+                    "id": "6159",
+                    "programId": "P02",
+                    "text": "Asistencia Temporal para Familias Necesitadas",
+                    "tooltipLink": {
+                      "text": "Aprende más",
+                      "href": "http://dhhs.ne.gov/Pages/TANF.aspx",
+                      "target": "_blank"
+                    }
+                  }
+                ],
+                "primaryButton": {
+                  "text": "APLICA YA",
+                  "href": "/user/welcome-introduction",
+                  "target": "_self"
+                },
+                "modal": [
+                  {
+                    "id": "14909",
+                    "title": null,
+                    "paragraph": "Por favor, seleccione al menos un programa que desea solicitar.",
+                    "primaryButton": {
+                      "id": "14911",
+                      "href": "#",
+                      "text": "Okay",
+                      "target": "_self"
+                    },
+                    "closeLink": {
+                      "id": "14912",
+                      "image_url": "/src/resources/images/modal_close.png",
+                      "url": null,
+                      "altText": "close",
+                      "title": ""
+                    }
+                  },
+                  {
+                    "id": "15957",
+                    "title": null,
+                    "paragraph": "Complete y envíe la solicitud que ya se inició. Es posible que no comience una nueva aplicación, pero si usa la aplicación que ya está en progreso, puede solicitar programas adicionales.",
+                    "primaryButton": {
+                      "id": "15959",
+                      "href": "#",
+                      "text": "Okay",
+                      "target": "_self"
+                    },
+                    "closeLink": {
+                      "id": "15960",
+                      "image_url": "/src/resources/images/modal_close.png",
+                      "url": null,
+                      "altText": "close",
+                      "title": ""
+                    }
+                  },
+                  {
+                    "id": "15992",
+                    "title": null,
+                    "paragraph": "Si ya está recibiendo beneficios Asegúrate de vincular a sus beneficios ya existentes antes de solicitar nuevos beneficios, seleccione 'Sí' para vincular a los beneficios existentes o 'NO' para solicitar nuevos beneficios.",
+                    "primaryButton": {
+                      "id": "15994",
+                      "href": "#",
+                      "text": "YES",
+                      "target": "_self"
+                    },
+                    "secondaryButton": {
+                      "id": "15995",
+                      "href": "#",
+                      "text": "NO",
+                      "target": "_self"
+                    },
+                    "closeLink": {
+                      "id": "15996",
+                      "image_url": "/src/resources/images/modal_close.png",
+                      "url": null,
+                      "altText": "close",
+                      "title": ""
+                    }
+                  }
+                ]
+              },
+              "eligibility": {
+                "theme": "theme-background-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_eligibility.png",
+                  "altText": "Am I Eligible"
+                },
+                "headline": {
+                  "text": "¿Soy elegible?"
+                },
+                "paragraph": {
+                  "text": "Los programas están disponibles para ayudar a los hogares elegibles con los <a href=\"http://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx\" class=\"inPageAnchor\" target=\"_blank\">costos del cuidado de salud</a>, <a href=\"http://dhhs.ne.gov/Pages/SNAP.aspx\" class=\"inPageAnchor\" target=\"_blank\">pago de servicios de alimentos</a> y <a href=\"http://dhhs.ne.gov/Pages/TANF.aspx\" class=\"inPageAnchor\" target=\"_blank\">efectivo de emergencia</a>\r\n"
+                },
+                "primaryButton": {
+                  "text": "Iniciar el estudio Cuestionario",
+                  "href": "/eligibility-questions",
+                  "target": "_self"
+                },
+                "modal": [
+                  {
+                    "id": "16931",
+                    "title": "Empecemos",
+                    "paragraph": "Se trata de un análisis de la elegibilidad inicial de ayuda. Se le anima a solicitar programas especialmente si cree que alguien en su hogar podría ser elegible para recibir beneficios. Presentación de una solicitud es la única manera de saber si los miembros del hogar son elegibles para recibir beneficios.",
+                    "primaryButton": {
+                      "href": "#",
+                      "text": "ENTIENDO",
+                      "target": "_self"
+                    },
+                    "closeLink": {
+                      "image_url": "/src/resources/images/modal_close.png",
+                      "url": "#closelink",
+                      "altText": "close",
+                      "title": ""
+                    }
+                  }
+                ]
+              },
+              "enrolled": {
+                "theme": "theme-background-light-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/dashboard_enrolled.png",
+                  "altText": "Para conectar mis beneficios actuales"
+                },
+                "paragraph": {
+                  "text": "Administrar sus beneficios mediante la vinculación de su información a su cuenta en el portal."
+                },
+                "headline": {
+                  "text": "Para conectar mis beneficios actuales"
+                },
+                "primaryButton": {
+                  "text": "Vincular mis beneficios",
+                  "href": "/user/link-my-benefits",
+                  "target": "_self"
+                }
+              },
+              "payPremium": {
+                "theme": "theme-background-light-grey",
+                "iconDetails": {
+                  "url": "/src/resources/images/credit-card.png",
+                  "altText": "Page su prima"
+                },
+                "paragraph": {
+                  "text": "Puede pagar su prima en línea con su tarjeta de crédito / débito o una transferencia bancaria"
+                },
+                "headline": {
+                  "text": "Page su prima"
+                },
+                "primaryButton": {
+                  "text": "PAGE AHORA",
+                  "href": "#",
+                  "target": "_self"
+                }
+              }
+            },
+            "inboxDocuments": {
+              "config": {
+                "theme": "theme-background-light",
+                "id": null,
+                "align": "center",
+                "height": "tall",
+                "columns": "2"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "config": {
+                      "theme": "theme-background-light-grey",
+                      "id": "6166",
+                      "align": "center",
+                      "height": "tall",
+                      "columns": "2"
+                    },
+                    "content": {
+                      "headline": {
+                        "text": "Upload and Submit Documents"
+                      },
+                      "iconDetails": {
+                        "url": "/src/resources/images/icon-Upload-Submit-Documents.png",
+                        "altText": "upload and submit documents icon",
+                        "title": ""
+                      },
+                      "paragraph": {
+                        "text": "<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Use your inbox to send the state documents they need to determine your eligibility for benefits.</p></div><div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Documents can be pictures, copies or word files.</p></div><div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Documents can be uploaded and submitted to the state using your computer or phone.</p></div><div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">You can upload the document once you link a program or have an application submitted or in progress.</p></div>"
+                      },
+                      "primaryButton": {
+                        "text": "SELECT DOCUMENTS TO UPLOAD",
+                        "href": "document-upload",
+                        "target": "_self"
+                      }
+                    }
+                  },
+                  {
+                    "config": {
+                      "theme": "theme-background-light-grey",
+                      "id": "6237",
+                      "align": "center",
+                      "height": "tall",
+                      "columns": "2"
+                    },
+                    "content": {
+                      "headline": {
+                        "text": "My Saved Documents"
+                      },
+                      "iconDetails": {
+                        "url": "/src/resources/images/icon-My-Saved-Documents.png",
+                        "altText": "my saved documents icon",
+                        "title": ""
+                      },
+                      "paragraph": {
+                        "text": "<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">All the documents you have uploaded are saved to your library.\r\n</p></div>\r\n<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Search your documents to view and submit them to the state.\r\n</p></div>\r\n<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Documents will be stored here for up to six months before they are deleted.\r\n</p></div>\r\n<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">You can view the document through My Saved Documents after uploading at least one document in the portal.</p></div>"
+                      },
+                      "primaryButton": {
+                        "text": "SEND DOCUMENTS TO STATE",
+                        "href": "#",
+                        "target": "_self"
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            "myBenefitsHealthCare": {
+              "config": {
+                "theme": "theme-background-light",
+                "id": null,
+                "align": "center",
+                "height": "tall",
+                "columns": "1"
+              },
+              "content": {
+                "sections": [
+                  {
+                    "name": "healthCareBenefitTable",
+                    "isCustom": true,
+                    "isAccordion": true,
+                    "restrictAddMore": "6",
+                    "accordionName": "Benefits Details",
+                    "id": "1.2",
+                    "api_key": "",
+                    "style": {
+                      "class": "className",
+                      "colWidth": "12"
+                    },
+                    "subFields": []
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "className": "dashboard"
+      },
+      "banner": {
+        "config": {
+          "id": "468",
+          "align": "right",
+          "theme": "theme-background-dark",
+          "bannerImage": {
+            "alt": "banner image",
+            "title": "",
+            "url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+          },
+          "height": "short"
+        },
+        "content": {
+          "headline": {
+            "text": "Portal del Consumidor del tablero de instrumentos"
+          },
+          "paragraph": {
+            "text": ""
+          },
+          "primaryButton": {
+            "id": "14672",
+            "href": "#",
+            "text": "",
+            "target": ""
+          },
+          "hatchText": {
+            "text": ""
+          },
+          "modal": {
+            "id": "14672",
+            "title": "",
+            "paragraph": "",
+            "primaryButton": {
+              "id": "14672",
+              "href": "#",
+              "text": "",
+              "target": ""
+            },
+            "closeLink": {
+              "image_url": "",
+              "url": "",
+              "altText": "",
+              "title": ""
+            }
+          }
+        },
+        "className": ""
+      }
+    }
+  }

@@ -1,0 +1,137 @@
+{
+    "headers": [
+      {
+        "header": "SELECT MEMBER NAME (ALL MEMBERS INCLUDING HOH)"
+      },
+      {
+        "header": "SELECT RELATIONSHIP TYPE – HOW YOU ARE RELATED?"
+      },
+      {
+        "header": "SELECT MEMBER NAME (ALL MEMBERS EXCLUDING SELF)"
+      }
+    ],
+    "summaryHeaders": [
+      {
+        "header": "Household Member (All members including HOH)"
+      },
+      {
+        "header": "Relationship Type"
+      },
+      {
+        "header": "Household member"
+      }
+    ],
+    "relationshipType": "Select Relationship Type",
+    "relationship": [
+      {
+        "title": "Adopted Son/Daughter",
+        "value": "Adopted Son/Daughter"
+      },
+      {
+        "title": "Aunt/Uncle",
+        "value": "Aunt/Uncle"
+      },
+      {
+        "title": "Boyfriend/Girlfriend",
+        "value": "Boyfriend/Girlfriend"
+      },
+      {
+        "title": "Brother/Sister",
+        "value": "Brother/Sister"
+      },
+      {
+        "title": "Court Appointed Guardian",
+        "value": "Court Appointed Guardian"
+      },
+      {
+        "title": "Dependent of Minor Dependent",
+        "value": "Dependent of Minor Dependent"
+      },
+      {
+        "title": "First Cousin",
+        "value": "First Cousin"
+      },
+      {
+        "title": "Former Spouse",
+        "value": "Former Spouse"
+      },
+      {
+        "title": "Foster Child",
+        "value": "Foster Child"
+      },
+      {
+        "title": "Grandchild",
+        "value": "Grandchild"
+      },
+      {
+        "title": "Grandparent",
+        "value": "Grandparent"
+      },
+      {
+        "title": "Guardian",
+        "value": "Guardian"
+      },
+      {
+        "title": "Half Brother/Half Sister",
+        "value": "Half Brother/Half Sister"
+      },
+      {
+        "title": "Legal Domestic Partner",
+        "value": "Legal Domestic Partner"
+      },
+      {
+        "title": "Nephew/Niece",
+        "value": "Nephew/Niece"
+      },
+      {
+        "title": "Not A Relative",
+        "value": "Not A Relative"
+      },
+      {
+        "title": "Other Relative",
+        "value": "Other Relative"
+      },
+      {
+        "title": "Parent",
+        "value": "Parent"
+      },
+      {
+        "title": "Parent's Domestic Partner",
+        "value": "Parent's Domestic Partner"
+      },
+      {
+        "title": "Son/Daughter",
+        "value": "Son/Daughter"
+      },
+      {
+        "title": "Sponsored Dependent",
+        "value": "Sponsored Dependent"
+      },
+      {
+        "title": "Spouse",
+        "value": "Spouse"
+      },
+      {
+        "title": "Stepbrother/Stepsister",
+        "value": "Stepbrother/Stepsister"
+      },
+      {
+        "title": "Stepparent",
+        "value": "Stepparent"
+      },
+      {
+        "title": "Unmarried Partner",
+        "value": "Unmarried Partner"
+      },
+      {
+        "title": "Ward",
+        "value": "Ward"
+      }
+    ],
+    "validations": [
+      {
+        "validation": "IsMandatory",
+        "relationshipError": "Please Select a Value"
+      }
+    ]
+  }

@@ -1,0 +1,94 @@
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+@import '../../resources/constants.less';
+
+.app-summary-container{
+	border: 1px solid @grey;
+	padding: 25px;
+	@media (max-width: 767px) {
+		padding: 0;
+	}
+	background: @white;
+	.react-collapsible thead{
+		background-color: @light-grey;
+		.column-selectAnotherMemberName {
+			text-transform: none;
+		}
+	}
+	.page-head{
+		background: @light-grey;
+		box-shadow: 4px 0px 0 @light-green inset;
+		font-weight: 700;
+		padding: @font-size-10 @font-size-15;
+		margin-bottom: @font-size-10;
+		color: @black;
+		font-size: @font-size-18;
+	}
+	.section-header:not(:first-child){
+		margin-top: @font-size-20;
+	}
+	.section-list{
+		.fieldLabel{
+			font-size: @font-size-18;
+			color: @dark-grey;
+		}
+		.fieldValue{
+			font-size: @font-size-18;
+			color: @black;
+			word-break: break-word;
+		}
+	}
+	//Collapsible table
+	thead {
+		background-color: @light-grey;
+		color: @black !important;
+		font-size: @font-size-18 !important;
+		letter-spacing: 0px  !important;
+		text-transform: capitalize  !important;
+		tr {
+			th {
+				padding: 10px  !important;
+				font-weight: 600 !important;
+			}
+			border: 1px solid @grey !important;
+		}
+	}
+	tbody {
+		tr {
+			border: 1px solid @grey !important;
+			td {
+				padding: 5px 10px !important;
+				font-size: @font-size-18 !important;
+				font-weight: 400 !important;
+				color: @black !important;
+				p.child-cell{
+					.child-label{
+						font-size: @font-size-18 !important;
+						color: @black !important;
+						flex-basis: 50%;
+						padding: 5px 10px;
+						margin-left: 0;
+						text-transform: none;
+						font-weight: 600;
+					}
+					.child-content{
+						font-size: @font-size-18 !important;
+						font-weight: 400;
+						color: @black !important;
+						flex-basis: 50%;
+						padding: 5px 10px;
+					}
+				}
+			}
+			td.relationshipType{
+				font-weight: 600 !important;
+			}
+		}
+		tr:first-child {
+			border-top: none !important;
+		}
+	}
+}

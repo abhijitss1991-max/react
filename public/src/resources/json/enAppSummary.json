@@ -1,0 +1,1080 @@
+{
+	"statusCode": 200,
+	"timestamp": 1566799524,
+	"message": "SUCCESSFULLY DATA FETCHED",
+	"data": {
+		"stateId": "GA",
+		"languageId": "en",
+		"screenName": "Application Summary",
+		"pageId": "page99",
+		"pageName": "Application Summary page",
+		"content": {
+			"header": {
+				"config": {
+					"id": "43",
+					"align": "center",
+					"theme": "theme-background-light"
+				},
+				"content": {
+					"logoDetails": {
+						"items": [
+							{
+								"id": "4",
+								"url": "/src/resources/images/state_logo.png",
+								"altText": "Test",
+								"title": "test",
+								"textAlign": "center",
+								"href": "http://dhhs.ne.gov/Pages/default.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"navigationDetails": {
+						"theme": "theme-background-light",
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "880",
+								"text": "HOME",
+								"href": "/home",
+								"highlight": true,
+								"target": "_self"
+							},
+							{
+								"id": "881",
+								"text": "LOGIN",
+								"href": "#",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "882",
+								"text": "CREATE ACCOUNT",
+								"href": "#",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "883",
+								"text": "HELP",
+								"href": "/help",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "884",
+								"text": "ABOUT US",
+								"href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+								"highlight": false,
+								"target": "_blank"
+							}
+						]
+					},
+					"languageDetails": {
+						"textAlign": "right",
+						"defaultLang": {
+							"value": "en",
+							"title": "English"
+						},
+						"options": [
+							{
+								"value": "en",
+								"title": "English"
+							},
+							{
+								"value": "vi",
+								"title": "Tiếng Việt"
+							},
+							{
+								"value": "uk",
+								"title": "АНГЛІЙСЬКА"
+							},
+							{
+								"value": "ru",
+								"title": "русский"
+							},
+							{
+								"value": "es",
+								"title": "ESPAÑOLA"
+							},
+							{
+								"value": "pt",
+								"title": "Português"
+							},
+							{
+								"value": "zh",
+								"title": "英语"
+							}
+						]
+					}
+				}
+			},
+			"footer": {
+				"config": {
+					"id": "52",
+					"align": "center",
+					"theme": "theme-background-dark-grey"
+				},
+				"content": {
+					"mainContent": {
+						"textAlign": "left",
+						"headline": {
+							"text": "State Information"
+						},
+						"text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+					},
+					"contactDetails": {
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "18",
+								"text": "Call Us",
+								"iconDetails": {
+									"url": "/src/resources/images/phone_icon.png"
+								},
+								"altText": "Call Us",
+								"title": "Call Us",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							},
+							{
+								"id": "20",
+								"text": "Email Us",
+								"iconDetails": {
+									"url": "/src/resources/images/email_icon.png"
+								},
+								"altText": "Email Us",
+								"title": "Email Us",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							}
+						]
+					},
+					"policyLinks": {
+						"textAlign": "center",
+						"items": [
+							{
+								"id": "22",
+								"text": "Privacy Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "23",
+								"text": "Accessibility Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "24",
+								"text": "Non-discrimination Policy",
+								"href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"copyright": {
+						"textAlign": "center",
+						"text": "&copy; 2012-2019. All Rights Reserved."
+					}
+				}
+			},
+			"banner": {
+				"config": {
+					"id": "152",
+					"align": "right",
+					"theme": "theme-background-dark",
+					"bannerImage": {
+						"alt": "banner image",
+						"title": "banner image",
+						"url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+					},
+					"height": "short"
+				},
+				"content": {
+					"headline": {
+						"text": "Review your answers and make any corrections before submitting."
+					},
+					"paragraph": {
+						"text": ""
+					},
+					"primaryButton": {
+						"id": "876",
+						"href": "#",
+						"text": "",
+						"target": "_self"
+					},
+					"hatchText": {
+						"text": ""
+					},
+					"modal": {
+						"id": "876",
+						"title": "",
+						"paragraph": "",
+						"primaryButton": {
+							"id": "876",
+							"href": "#",
+							"text": "",
+							"target": ""
+						},
+						"closeLink": {
+							"image_url": "",
+							"url": "",
+							"altText": "",
+							"title": ""
+						}
+					}
+				},
+				"className": ""
+			},
+			"summaryDetails": {
+				"config": {
+					"id": "146",
+					"align": "center",
+					"theme": "theme-background-light",
+					"height": "tall"
+				},
+				"content": {
+					"id": "211",
+					"headline": {
+						"text": "",
+						"iconDetails": {
+							"url": "",
+							"altText": ""
+						}
+					},
+					"pages": [
+						{
+							"id": "202",
+							"sections": [
+								{
+									"id": "101",
+									"name": "headHouseholdInfo",
+									"headline": {
+										"text": "Application Summary",
+										"iconDetails": {
+											"url": "",
+											"altText": ""
+										}
+									},
+									"subSections": [
+										{
+											"id": "101",
+											"name": "headHouseholdInfo",
+											"headline": {
+												"text": "Head of Household Information",
+												"link": {
+													"id": "102",
+													"href": "#",
+													"text": "Edit",
+													"target": "",
+													"name": "edit",
+													"iconDetails": {
+														"url": "/src/resources/images/icon-edit.png",
+														"altText": "edit"
+													}
+												}
+											},
+											"fields": [
+												{
+													"fieldType": "label",
+													"fieldName": "name",
+													"fieldLabel": "Name",
+													"fieldValue": "John H Smith",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "othersNames",
+													"fieldLabel": "Others Names known by (<span className=\"cst-muted-text\">MAIDEN, NICKNAMES, etc</span>)",
+													"fieldValue": "Jim",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "dateOfBirth",
+													"fieldLabel": "Date of Birth",
+													"fieldValue": "1/1/1980",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "gender",
+													"fieldLabel": "Gender",
+													"fieldValue": "Male",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "maritalStatus",
+													"fieldLabel": "Marital Status",
+													"fieldValue": "Married",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "preferredWrittenLang",
+													"fieldLabel": "Preferred Written Language",
+													"fieldValue": "English",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "preferredSpokenLang",
+													"fieldLabel": "Preferred Spoken Language",
+													"fieldValue": "English",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "race",
+													"fieldLabel": "Race",
+													"fieldValue": "Native Americans and Alaska Natives",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "ethnicity",
+													"fieldLabel": "Ethnicity",
+													"fieldValue": "Hispanic",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "emailId",
+													"fieldLabel": "Email",
+													"fieldValue": "johnsmith@gmail.com",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "wayToContact",
+													"fieldLabel": "What is the best way for us to contact you with information about this application?",
+													"fieldValue": "johnsmith@gmail.com",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "homeAddress",
+													"fieldLabel": "Home Address",
+													"fieldValue": "1651 Old Meadow Rd, Suite 102, Mclean, VA, 22102",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "mailingAddress",
+													"fieldLabel": "Mailing Address",
+													"fieldValue": "1651 Old Meadow Rd, Suite 102, Mclean, VA, 22102",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												}
+											]
+										},
+										{
+											"id": "101",
+											"name": "socialSecurityInfo",
+											"headline": {
+												"text": "Social Security Information",
+												"link": {
+													"id": "102",
+													"href": "#",
+													"text": "Edit",
+													"target": "",
+													"name": "edit",
+													"iconDetails": {
+														"url": "/src/resources/images/icon-edit.png",
+														"altText": "edit"
+													}
+												}
+											},
+											"fields": [
+												{
+													"fieldType": "label",
+													"fieldName": "socialSecurityNumber",
+													"fieldLabel": "Social Security Number",
+													"fieldValue": "078-12-3456",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "nameOnSocialSecurityCard",
+													"fieldLabel": "Name on the Social Security Number card",
+													"fieldValue": "John Smith",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												}
+											]
+										},
+										{
+											"id": "101",
+											"name": "socialSecurityInfo",
+											"headline": {
+												"text": "Citizenship Information",
+												"link": {
+													"id": "102",
+													"href": "#",
+													"text": "Edit",
+													"target": "",
+													"name": "edit",
+													"iconDetails": {
+														"url": "/src/resources/images/icon-edit.png",
+														"altText": "edit"
+													}
+												}
+											},
+											"fields": [
+												{
+													"fieldType": "label",
+													"fieldName": "isUSCitizenOrUSNaturalizedCitizen",
+													"fieldLabel": "PH - Are you a US Citizen or a US Naturalized Citizen",
+													"fieldValue": "No",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												}
+											]
+										},
+										{
+											"id": "101",
+											"name": "eligibleImmigrationStatus",
+											"headline": {
+												"text": "Eligible Immigration Status",
+												"link": {
+													"id": "102",
+													"href": "#",
+													"text": "Edit",
+													"target": "",
+													"name": "edit",
+													"iconDetails": {
+														"url": "/src/resources/images/icon-edit.png",
+														"altText": "edit"
+													}
+												}
+											},
+											"fields": [
+												{
+													"fieldType": "label",
+													"fieldName": "immigrationStatus",
+													"fieldLabel": "Immigration Status",
+													"fieldValue": "Lawful Permanent Residance",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "nonCitizenDocument",
+													"fieldLabel": "Non Citizen Document",
+													"fieldValue": "Certificate of Citizenship N-550",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "documentType",
+													"fieldLabel": "Document Type",
+													"fieldValue": "PH - text for Document Type",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "documentId",
+													"fieldLabel": "Document ID #",
+													"fieldValue": "PH - 09126789",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "IsSameNameBenefitApplication",
+													"fieldLabel": "Is the name on the document the same as the name for benefit application?",
+													"fieldValue": "Yes",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "doSponsorImmigration",
+													"fieldLabel": "PH - Do you have a Sponsor for your Immigration?",
+													"fieldValue": "No",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "haveContinuousResidentUS",
+													"fieldLabel": "Have you been a continuous resident in the US since 8-22-1996?",
+													"fieldValue": "Yes",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "bornCountry",
+													"fieldLabel": "Which country you are born in?",
+													"fieldValue": "United States of America",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "lastFiveYearImmigrationStatus",
+													"fieldLabel": "Have you had your current Immigration status for at least 5 years?",
+													"fieldValue": "Yes",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "isHonorablyDischargedVeteran",
+													"fieldLabel": "Are you a honorably discharged veteran or active duty member of the military?",
+													"fieldValue": "No",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "isCubianHaitianEntrant",
+													"fieldLabel": "Are you a Cubian/Haitian Entrant?",
+													"fieldValue": "No",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "isvictimHumanTrafficking",
+													"fieldLabel": "Are you a victim of human trafficking?",
+													"fieldValue": "No",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "isVAWA",
+													"fieldLabel": "Are you a Violence Against Women Act(VAWA) Self-petitioner or battered spouse, child, or parent?",
+													"fieldValue": "No",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												}
+											]
+										},
+										{
+											"id": "101",
+											"name": "snapQuestions",
+											"headline": {
+												"text": "SNAP Questions",
+												"link": {
+													"id": "102",
+													"href": "#",
+													"text": "Edit",
+													"target": "",
+													"name": "edit",
+													"iconDetails": {
+														"url": "/src/resources/images/icon-edit.png",
+														"altText": "edit"
+													}
+												}
+											},
+											"fields": [
+												{
+													"fieldType": "label",
+													"fieldName": "isHouseholdMonthlyIncome",
+													"fieldLabel": "PH - Is the household has income of $150 or more a month?",
+													"fieldValue": "Yes",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "isHouseholdSavingAccountStatus",
+													"fieldLabel": "PH - Is the household has $100 or more in cash, in checking and savings accounts?",
+													"fieldValue": "No",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "isHouseholdMonthlyRentMore",
+													"fieldLabel": "PH - Is the household's monthly rent and utility payments are more than their monthly income, cash and money in their bank accounts?",
+													"fieldValue": "No",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "isHouseholdMigrantOrSeasonalFarmWorker",
+													"fieldLabel": "PH - Is anyone in the household a migrant or seasonal farm worker?",
+													"fieldValue": "Yes",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												}
+											]
+										},
+										{
+											"id": "101",
+											"name": "householdMemberGrouping",
+											"headline": {
+												"text": "PH - Household Member Grouping",
+												"link": {
+													"id": "102",
+													"href": "#",
+													"text": "Edit",
+													"target": "",
+													"name": "edit",
+													"iconDetails": {
+														"url": "/src/resources/images/icon-edit.png",
+														"altText": "edit"
+													}
+												}
+											},
+											"fields": [
+												{
+													"fieldType": "label",
+													"fieldName": "isHouseholdNotFulltimeResidant",
+													"fieldLabel": "Is anyone in the Household member NOT a fulltime residant in the state where you are completing the application?",
+													"fieldValue": "Yes",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "disclaimer",
+													"fieldName": "disclaimerDetails",
+													"fieldLabel": "Details",
+													"fieldValue": "",
+													"table": null,
+													"disclaimerFields": [
+														{
+															"id": "101",
+															"name": "detailsSubField 1",
+															"fields": [
+																{
+																	"fieldType": "label",
+																	"fieldName": "member1Details",
+																	"fieldLabel": "<span class=\"details-label\">Member 1:</span> John Smith Jr - 011-03-0111",
+																	"fieldValue": "",
+																	"textAlign": "left"
+																},
+																{
+																	"fieldType": "label",
+																	"fieldName": "member2Details",
+																	"fieldLabel": "<span class=\"details-label\">Member 2:</span> John Smith Sr - 011-00-8760",
+																	"fieldValue": "",
+																	"textAlign": "left"
+																}
+															]
+														}
+													],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "isHouseholdMemberParentalControl",
+													"fieldLabel": "PH - Is the Household member has parental control? (Type of Relationship)",
+													"fieldValue": "No",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "memberLiveOutsideHome",
+													"fieldLabel": "Member live outside the home",
+													"fieldValue": "No",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "disclaimer",
+													"fieldName": "disclaimerDetails",
+													"fieldLabel": "Details",
+													"fieldValue": "",
+													"table": null,
+													"disclaimerFields": [
+														{
+															"id": "102",
+															"name": "detailsSubField 1",
+															"fields": [
+																{
+																	"fieldType": "label",
+																	"fieldName": "disclaimerDetails1",
+																	"fieldLabel": "<span class=\"details-label\">Samantha Smith - </span> 100 Old Meadow Rd, Suite 102, Mclean, VA, 22102",
+																	"fieldValue": "",
+																	"textAlign": "left"
+																},
+																{
+																	"fieldType": "label",
+																	"fieldName": "disclaimerDetails2",
+																	"fieldLabel": "<span class=\"details-label\">Jordon Smith Sr - </span> 12 Old Meadow Rd, Suite 102, Mclean, VA, 22102",
+																	"fieldValue": "",
+																	"textAlign": "left"
+																}
+															]
+														}
+													],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "isHouseholdParentLivingoutsideHome",
+													"fieldLabel": "PH - Do any of the minors in the household have a parent living outside the home",
+													"fieldValue": "No",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "anyoneHouseholdBlindOrDisabled",
+													"fieldLabel": "PH - Anyone in the household blind or disabled?",
+													"fieldValue": "No",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "label",
+													"fieldName": "anyoneHouseholdFoster Care",
+													"fieldLabel": "PH - Are you or anyone in the household in Foster Care?",
+													"fieldValue": "Yes",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": []
+												},
+												{
+													"fieldType": "disclaimer",
+													"fieldName": "disclaimerDetails",
+													"fieldLabel": "Details",
+													"fieldValue": "",
+													"table": null,
+													"disclaimerFields": [
+														{
+															"id": "102",
+															"name": "detailsSubField 1",
+															"fields": [
+																{
+																	"fieldType": "label",
+																	"fieldName": "memberName",
+																	"fieldLabel": "Member Name",
+																	"fieldValue": "<span class=\"details-label\">John Smith Sr -</span> 011-03-0111",
+																	"textAlign": "left"
+																},
+																{
+																	"fieldType": "label",
+																	"fieldName": "isMemberInFosterCare",
+																	"fieldLabel": "PH - Is the member still in foster care?",
+																	"fieldValue": "No",
+																	"textAlign": "left"
+																},
+																{
+																	"fieldType": "label",
+																	"fieldName": "enteredDate",
+																	"fieldLabel": "Entered date",
+																	"fieldValue": "01/15/1980",
+																	"textAlign": "left"
+																},
+																{
+																	"fieldType": "label",
+																	"fieldName": "leftDate",
+																	"fieldLabel": "Left date",
+																	"fieldValue": "01/15/1998",
+																	"textAlign": "left"
+																},
+																{
+																	"fieldType": "label",
+																	"fieldName": "isMemberReceivingMedicaid",
+																	"fieldLabel": "PH - Is the member receiving Medicaid from the State on their 18th bitrhday?",
+																	"fieldValue": "No",
+																	"textAlign": "left"
+																}
+															]
+														},
+														{
+															"id": "102",
+															"name": "detailsSubField 1",
+															"fields": [
+																{
+																	"fieldType": "label",
+																	"fieldName": "memberName",
+																	"fieldLabel": "Member Name",
+																	"fieldValue": "<span class=\"details-label\">John Smith Sr -</span> 011-03-0111",
+																	"textAlign": "left"
+																},
+																{
+																	"fieldType": "label",
+																	"fieldName": "isMemberInFosterCare",
+																	"fieldLabel": "PH - Is the member still in foster care?",
+																	"fieldValue": "No",
+																	"textAlign": "left"
+																},
+																{
+																	"fieldType": "label",
+																	"fieldName": "enteredDate",
+																	"fieldLabel": "Entered date",
+																	"fieldValue": "01/15/1980",
+																	"textAlign": "left"
+																},
+																{
+																	"fieldType": "label",
+																	"fieldName": "leftDate",
+																	"fieldLabel": "Left date",
+																	"fieldValue": "01/15/1998",
+																	"textAlign": "left"
+																},
+																{
+																	"fieldType": "label",
+																	"fieldName": "isMemberReceivingMedicaid",
+																	"fieldLabel": "PH - Is the member receiving Medicaid from the State on their 18th bitrhday?",
+																	"fieldValue": "No",
+																	"textAlign": "left"
+																}
+															]
+														}
+													],
+													"subFields": []
+												}
+											]
+										},
+										{
+											"id": "101",
+											"name": "familyMembersRelationship",
+											"headline": {
+												"text": "Relationship Between Family Members",
+												"link": {
+													"id": "102",
+													"href": "#",
+													"text": "Edit",
+													"target": "",
+													"name": "edit",
+													"iconDetails": {
+														"url": "/src/resources/images/icon-edit.png",
+														"altText": "edit"
+													}
+												}
+											},
+											"fields": [
+												{
+													"fieldType": "table",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "",
+													"subFields": [],
+													"disclaimerFields": [],
+													"table": {
+														"headers": [
+															{
+																"fieldType": "label",
+																"fieldName": "householdMember",
+																"fieldLabel": "",
+																"fieldValue": "Household Member"
+															},
+															{
+																"fieldType": "label",
+																"fieldName": "relationshipType",
+																"fieldLabel": "",
+																"fieldValue": "Relationship Type"
+															},
+															{
+																"fieldType": "label",
+																"fieldName": "otherHouseholdMember",
+																"fieldLabel": "",
+																"fieldValue": "Household Member"
+															}
+														],
+														"tbody": [
+															{
+																"id": "1",
+																"fields": [
+																	{
+																		"fieldType": "label",
+																		"fieldName": "householdMember",
+																		"fieldLabel": "",
+																		"fieldValue": "Samantha Jordon"
+																	},
+																	{
+																		"fieldType": "label",
+																		"fieldName": "relationshipType",
+																		"fieldLabel": "",
+																		"fieldValue": "Spouse of"
+																	},
+																	{
+																		"fieldType": "label",
+																		"fieldName": "otherHouseholdMember",
+																		"fieldLabel": "",
+																		"fieldValue": "Michelle Smith"
+																	}
+																]
+															},
+															{
+																"id": "2",
+																"fields": [
+																	{
+																		"fieldType": "label",
+																		"fieldName": "householdMember",
+																		"fieldLabel": "",
+																		"fieldValue": "Samantha Jordon"
+																	},
+																	{
+																		"fieldType": "label",
+																		"fieldName": "relationshipType",
+																		"fieldLabel": "",
+																		"fieldValue": "Daughter-in-law of"
+																	},
+																	{
+																		"fieldType": "label",
+																		"fieldName": "otherHouseholdMember",
+																		"fieldLabel": "",
+																		"fieldValue": "John Smith Jr"
+																	}
+																]
+															},
+															{
+																"id": "3",
+																"fields": [
+																	{
+																		"fieldType": "label",
+																		"fieldName": "householdMember",
+																		"fieldLabel": "",
+																		"fieldValue": "John Smith Jr"
+																	},
+																	{
+																		"fieldType": "label",
+																		"fieldName": "relationshipType",
+																		"fieldLabel": "",
+																		"fieldValue": "Son of"
+																	},
+																	{
+																		"fieldType": "label",
+																		"fieldName": "otherHouseholdMember",
+																		"fieldLabel": "",
+																		"fieldValue": "John Smith Sr"
+																	}
+																]
+															},
+															{
+																"id": "4",
+																"fields": [
+																	{
+																		"fieldType": "label",
+																		"fieldName": "householdMember",
+																		"fieldLabel": "",
+																		"fieldValue": "John Smith Jr"
+																	},
+																	{
+																		"fieldType": "label",
+																		"fieldName": "relationshipType",
+																		"fieldLabel": "",
+																		"fieldValue": "Spouse of"
+																	},
+																	{
+																		"fieldType": "label",
+																		"fieldName": "otherHouseholdMember",
+																		"fieldLabel": "",
+																		"fieldValue": "Samantha Jordon"
+																	}
+																]
+															},
+															{
+																"id": "5",
+																"fields": [
+																	{
+																		"fieldType": "label",
+																		"fieldName": "householdMember",
+																		"fieldLabel": "",
+																		"fieldValue": "John Smith Jr"
+																	},
+																	{
+																		"fieldType": "label",
+																		"fieldName": "relationshipType",
+																		"fieldLabel": "",
+																		"fieldValue": "Parent of"
+																	},
+																	{
+																		"fieldType": "label",
+																		"fieldName": "otherHouseholdMember",
+																		"fieldLabel": "",
+																		"fieldValue": "Samantha Jordon"
+																	}
+																]
+															}
+														]
+													}
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					],
+					"controls": [
+						{
+							"config": {
+								"theme": "outline-dark"
+							},
+							"content": {
+								"text": "Back",
+								"hatchText": ""
+							},
+							"className": "backButton"
+						},
+						{
+							"config": {
+								"theme": "dark"
+							},
+							"content": {
+								"text": "Next",
+								"hatchText": ""
+							},
+							"className": "nextButton"
+						}
+					]
+				}
+			}
+		}
+	}
+}

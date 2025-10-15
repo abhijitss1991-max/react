@@ -1,0 +1,36 @@
+@import '../../resources/constants.less';
+
+.addMore {
+    margin: 10px 0px;
+    .addMore-headline {
+        margin: 10px 0px;
+		font-weight: 600;
+		font-size: @font-size-18;
+        .bracket-text {
+			font-size: 14px;
+			font-weight: 400;
+        }
+    }
+    .addMore-content {
+        padding: 10px;
+        border: 1px dashed @dark-grey;
+        .addMore-input, .addMore-button span {
+            font-size: 14px;
+			text-transform: none;
+			max-width: max-content;
+		}
+
+		.addMore-button {
+			border: 1px solid @dark-blue;
+			// height: 24px;
+			background: @light-grey;
+			border-radius: 3px;
+			margin: 21px 0px 0px 27px;
+			span {
+				top: 0px;
+				color: @dark-blue;
+				position: absolute;
+			}
+		}
+    }
+}

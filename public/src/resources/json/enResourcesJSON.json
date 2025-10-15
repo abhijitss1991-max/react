@@ -1,0 +1,4692 @@
+{
+  "module": {
+    "id": "8",
+    "value": "resources",
+    "title": "Resources",
+    "name": "Resources",
+    "progressBar": true,
+    "enableRes": true
+  },
+  "steps": [
+    {
+      "name": "ResourceIntroductionPage",
+      "id": "40",
+      "sections": [
+        {
+          "name": "resourcesStartPage",
+          "id": "40.1",
+          "fields": [
+            {
+              "name": "resources",
+              "component": "welcomeAndIntroduction",
+              "id": "40.1.1",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "introductionPage": true,
+              "category": "resources"
+            }
+          ],
+          "styleName": "incomePage"
+        }
+      ],
+      "ShouldBeRendered": true
+    },
+    {
+      "name": "ResourcesQuestions",
+      "id": "41",
+      "sections": [
+        {
+          "name": "Step1Header",
+          "id": "41.1",
+          "summaryHeader": "Resources",
+          "text": "Resources Questions",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "41.8",
+          "style": "mainFrame2",
+          "text": "In this section you will be asked questions about different resource types and whether or not you or other members of your household own these types of resources."
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "41.9",
+          "style": "mainFrame2",
+          "text": "The Liquid Cash question refers to money you and your household members have on hand, in wallets, purses and at home."
+        },
+        {
+          "name": "hhMembersLiquidCashInd",
+          "id": "41.2",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Do any household members have cash on hand? ",
+              "id": "41.2.1",
+              "api_key": "resourcesInformation.hhMembersLiquidCashInd",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "41.3",
+          "summaryHeader": "Cash Details",
+          "fields": [
+            {
+              "name": "liquidCashDetails",
+              "component": "cashDetails",
+              "isAccordion": true,
+              "isNotCollapsed": true,
+              "accordionName": "Cash Details",
+              "id": "41.3.1",
+              "api_key": "resourcesInformation.cashAmountAsOfToday",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "cashAmountAsOfToday",
+                  "id": "41.3.1.1",
+                  "api_key": "resourcesInformation.cashAmountAsOfToday",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "currency",
+                  "dollarSymbolRequired": true,
+                  "placeholder": "Amount",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar Amount."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "41.2.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "41.10",
+          "style": "mainFrame2",
+          "text": "The questions below will ask you to disclose information about checking, savings and credit union accounts you and your household members may have."
+        },
+        {
+          "name": "hhMembersBankAccountInd",
+          "id": "41.4",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Do any household members hold bank accounts individually or jointly? ",
+              "id": "41.4.1",
+              "api_key": "resourcesInformation.hhMembersBankAccountInd",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "41.5",
+          "summaryHeader": "Bank Account Details",
+          "fields": [
+            {
+              "name": "bankAccountDetails",
+              "component": "bankAccountDetailsInfo",
+              "isAccordion": true,
+              "isNotCollapsed": true,
+              "isCustom": true,
+              "restrictAddMore": "6",
+              "accordionName": "Bank Account Details",
+              "api_key": "resourcesInformation.bankAccountDetails",
+              "id": "41.5.1",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "accountType",
+                  "id": "41.5.1.1",
+                  "api_key": "bankAccountDetails.accountType",
+                  "component": "select",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "placeholder": "Account Type",
+                  "options": [
+                    {
+                      "title": "Checking",
+                      "value": "Checking"
+                    },
+                    {
+                      "title": "Savings",
+                      "value": "Savings"
+                    }
+                  ]
+                },
+                {
+                  "name": "nameOfTheFinancialInstitution",
+                  "id": "41.5.1.2",
+                  "api_key": "bankAccountDetails.nameOfTheFinancialInstitution",
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Name of the financial institution",
+                  "initialValue": "",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter Institution Name"
+                    }
+                  ],
+                  "maxLength": "50"
+                },
+                {
+                  "name": "addressLine1",
+                  "id": "41.5.1.3",
+                  "api_key": "bankAccountDetails.addressInfo.addressLine1",
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "In order to complete your bank's information you must provide a valid street address or P.O. Box for your bank."
+                  },
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Address Line 1",
+                  "maxLength": "100",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Address Line 1 is required."
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "(?!^ +$)^.+$",
+                      "message": "Address Line 1 is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "addressLine2",
+                  "id": "41.5.1.4",
+                  "api_key": "bankAccountDetails.addressInfo.addressLine2",
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "Apartment/Suite/Building number"
+                  },
+                  "component": "input",
+                  "required": false,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Address Line 2",
+                  "initialValue": "",
+                  "maxLength": "100"
+                },
+                {
+                  "name": "city",
+                  "id": "41.5.1.5",
+                  "api_key": "bankAccountDetails.addressInfo.city",
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "City",
+                  "initialValue": "",
+                  "maxLength": "25",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "City is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "state",
+                  "id": "41.5.1.6",
+                  "api_key": "bankAccountDetails.addressInfo.state",
+                  "component": "select",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "State",
+                  "initialValue": "IL",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "title": "Illinois",
+                      "value": "IL"
+                    },
+                    {
+                      "title": "Alabama",
+                      "value": "AL"
+                    },
+                    {
+                      "title": "Alaska",
+                      "value": "AK"
+                    },
+                    {
+                      "title": "American Samoa",
+                      "value": "AS"
+                    },
+                    {
+                      "title": "Arizona",
+                      "value": "AZ"
+                    },
+                    {
+                      "title": "Arkansas",
+                      "value": "AR"
+                    },
+                    {
+                      "title": "California",
+                      "value": "CA"
+                    },
+                    {
+                      "title": "Colorado",
+                      "value": "CO"
+                    },
+                    {
+                      "title": "Connecticut",
+                      "value": "CT"
+                    },
+                    {
+                      "title": "Delaware",
+                      "value": "DE"
+                    },
+                    {
+                      "title": "District of Columbia",
+                      "value": "DC"
+                    },
+                    {
+                      "title": "Federated States of Micronesia",
+                      "value": "FM"
+                    },
+                    {
+                      "title": "Florida",
+                      "value": "FL"
+                    },
+                    {
+                      "title": "Georgia",
+                      "value": "GA"
+                    },
+                    {
+                      "title": "Guam",
+                      "value": "GM"
+                    },
+                    {
+                      "title": "Hawaii",
+                      "value": "HI"
+                    },
+                    {
+                      "title": "Idaho",
+                      "value": "ID"
+                    },
+                    {
+                      "title": "Indiana",
+                      "value": "IN"
+                    },
+                    {
+                      "title": "Iowa",
+                      "value": "IA"
+                    },
+                    {
+                      "title": "Kansas",
+                      "value": "KS"
+                    },
+                    {
+                      "title": "Kentucky",
+                      "value": "KY"
+                    },
+                    {
+                      "title": "Louisiana",
+                      "value": "LA"
+                    },
+                    {
+                      "title": "Maine",
+                      "value": "ME"
+                    },
+                    {
+                      "title": "Marshall Islands",
+                      "value": "MH"
+                    },
+                    {
+                      "title": "Maryland",
+                      "value": "MD"
+                    },
+                    {
+                      "title": "Massachusetts",
+                      "value": "MA"
+                    },
+                    {
+                      "title": "Michigan",
+                      "value": "MI"
+                    },
+                    {
+                      "title": "Minnesota",
+                      "value": "MN"
+                    },
+                    {
+                      "title": "Mississippi",
+                      "value": "MS"
+                    },
+                    {
+                      "title": "Missouri",
+                      "value": "MO"
+                    },
+                    {
+                      "title": "Montana",
+                      "value": "MT"
+                    },
+                    {
+                      "title": "Nebraska",
+                      "value": "NE"
+                    },
+                    {
+                      "title": "Nevada",
+                      "value": "NV"
+                    },
+                    {
+                      "title": "New Hampshire",
+                      "value": "NH"
+                    },
+                    {
+                      "title": "New Jersey",
+                      "value": "NJ"
+                    },
+                    {
+                      "title": "New Mexico",
+                      "value": "NM"
+                    },
+                    {
+                      "title": "New York",
+                      "value": "NY"
+                    },
+                    {
+                      "title": "North Carolina",
+                      "value": "NC"
+                    },
+                    {
+                      "title": "North Dakota",
+                      "value": "ND"
+                    },
+                    {
+                      "title": "Northern Mariana Islands",
+                      "value": "MP"
+                    },
+                    {
+                      "title": "Ohio",
+                      "value": "OH"
+                    },
+                    {
+                      "title": "Oklahoma",
+                      "value": "OK"
+                    },
+                    {
+                      "title": "Oregon",
+                      "value": "OR"
+                    },
+                    {
+                      "title": "Palau",
+                      "value": "PW"
+                    },
+                    {
+                      "title": "Pennsylvania",
+                      "value": "PA"
+                    },
+                    {
+                      "title": "Puerto Rico",
+                      "value": "PR"
+                    },
+                    {
+                      "title": "Rhode Island",
+                      "value": "RI"
+                    },
+                    {
+                      "title": "South Carolina",
+                      "value": "SC"
+                    },
+                    {
+                      "title": "South Dakota",
+                      "value": "SD"
+                    },
+                    {
+                      "title": "Tennessee",
+                      "value": "TN"
+                    },
+                    {
+                      "title": "Texas",
+                      "value": "TX"
+                    },
+                    {
+                      "title": "Utah",
+                      "value": "UT"
+                    },
+                    {
+                      "title": "Vermont",
+                      "value": "VT"
+                    },
+                    {
+                      "title": "Virgin Islands",
+                      "value": "VI"
+                    },
+                    {
+                      "title": "Virginia",
+                      "value": "VA"
+                    },
+                    {
+                      "title": "Washington",
+                      "value": "WA"
+                    },
+                    {
+                      "title": "West Virginia",
+                      "value": "WV"
+                    },
+                    {
+                      "title": "Wisconsin",
+                      "value": "WI"
+                    },
+                    {
+                      "title": "Wyoming",
+                      "value": "WY"
+                    }
+                  ]
+                },
+                {
+                  "name": "zipCode",
+                  "id": "41.5.1.7",
+                  "api_key": "bankAccountDetails.addressInfo.zipCode",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Zip Code",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Zip Code is required."
+                    },
+                    {
+                      "validation": "IsAddressValid",
+                      "message": ""
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "^\\d{5}(?:[-]\\d{4})?$",
+                      "message": "Zip Code is required."
+                    }
+                  ],
+                  "maxLength": "10"
+                },
+                {
+                  "name": "county",
+                  "id": "41.5.1.8",
+                  "api_key": "bankAccountDetails.addressInfo.county",
+                  "component": "input",
+                  "required": false,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "County",
+                  "maxLength": "25"
+                },
+                {
+                  "name": "accountValue",
+                  "id": "41.5.1.9",
+                  "api_key": "bankAccountDetails.accountValue",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "currency",
+                  "dollarSymbolRequired": true,
+                  "placeholder": "Account Value",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar Amount."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                },
+                {
+                  "name": "accountNumber",
+                  "id": "41.5.1.10",
+                  "api_key": "bankAccountDetails.accountNumber",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Enter Account number",
+                  "summaryCaption": "Account number",
+                  "type": "number",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a valid Bank Account Number"
+                    },
+                    {
+                      "validation": "minLength",
+                      "message": "Please enter a valid Bank Account Number",
+                      "minLength": "6"
+                    },
+                    {
+                      "validation": "StripChar",
+                      "striplength": "15"
+                    }
+                  ]
+                },
+                {
+                  "name": "ownerData",
+                  "api_key": "bankAccountDetails.ownerInformation",
+                  "required": true,
+                  "type": "ownerPercentage",
+                  "placeholder": "Household Member's Full Name",
+                  "caption": "Please Select all the joint owners",
+                  "component": "ownerInfo",
+                  "id": "41.5.1.11",
+                  "style": {
+                    "class": "",
+                    "colWidth": "12"
+                  },
+                  "customAttributes": [
+                    {
+                      "label": "",
+                      "value": "label",
+                      "disable": true
+                    },
+                    {
+                      "label": "Percentage of Ownership",
+                      "value": "percentageOfOwnership",
+                      "symbol": true,
+                      "symbolName": "percentage",
+                      "type": "number",
+                      "maxLength": "3"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "percentageCheck",
+                      "message": "Must equal 100%."
+                    },
+                    {
+                      "validation": "zeroPercCheck",
+                      "message": "Please enter a percentage Amount."
+                    },
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "addMember",
+                  "id": "41.5.1.12",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD MORE",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "41.5.1.13",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "41.4.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "41.11",
+          "style": "mainFrame2",
+          "text": "The questions below will ask you to disclose information about a home or any other realestate you and your household members own."
+        },
+        {
+          "name": "ownRealEstate",
+          "id": "41.6",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "confirmBeforeClear": true,
+              "caption": "Do any household members own real estate? ",
+              "id": "41.6.1",
+              "api_key": "resourcesInformation.hhMembersRealEstatePropertyInd",
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "41.7",
+          "summaryHeader": "Real Estate Details",
+          "fields": [
+            {
+              "name": "realEstateInfo",
+              "component": "realEstateDetails",
+              "isAccordion": true,
+              "isNotCollapsed": true,
+              "isCustom": true,
+              "restrictAddMore": "6",
+              "accordionName": "Real Estate Details",
+              "api_key": "resourcesInformation.realEstatesDetails",
+              "id": "41.7.1",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "realEstateTypes",
+                  "id": "41.7.1.1",
+                  "api_key": "realEstatesDetails.realEstateType",
+                  "component": "select",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Real Estate Type",
+                  "options": [
+                    {
+                      "title": "Land",
+                      "value": "Land"
+                    },
+                    {
+                      "title": "Building-Residential",
+                      "value": "Building-Residential"
+                    },
+                    {
+                      "title": "Building-Commercial",
+                      "value": "Building-Commercial"
+                    },
+                    {
+                      "title": "Mobile Home",
+                      "value": "Mobile Home"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "addressLine1",
+                  "id": "41.7.1.2",
+                  "component": "input",
+                  "placeholder": "Address Line 1",
+                  "required": true,
+                  "api_key": "realEstatesDetails.addressInfo.addressLine1",
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "In order to complete your Real Estate information, please provide a valid Street Address or PO Box for the Institution or Bank for the Real Estate."
+                  },
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "maxLength": "100",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Address Line 1 is required."
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "(?!^ +$)^.+$",
+                      "message": "Address Line 1 is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "addressLine2",
+                  "id": "41.7.1.3",
+                  "component": "input",
+                  "placeholder": "Address Line 2",
+                  "required": false,
+                  "api_key": "realEstatesDetails.addressInfo.addressLine2",
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "Apartment/Suite/Building number"
+                  },
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "maxLength": "100"
+                },
+                {
+                  "name": "city",
+                  "id": "41.7.1.4",
+                  "component": "input",
+                  "placeholder": "City",
+                  "required": true,
+                  "api_key": "realEstatesDetails.addressInfo.city",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "maxLength": "25",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "City is required."
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "(?!^ +$)^.+$",
+                      "message": "City is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "state",
+                  "id": "41.7.1.5",
+                  "component": "select",
+                  "placeholder": "State",
+                  "required": true,
+                  "api_key": "realEstatesDetails.addressInfo.state",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "IL",
+                  "options": [
+                    {
+                      "title": "Illinois",
+                      "value": "IL"
+                    },
+                    {
+                      "title": "Alabama",
+                      "value": "AL"
+                    },
+                    {
+                      "title": "Alaska",
+                      "value": "AK"
+                    },
+                    {
+                      "title": "American Samoa",
+                      "value": "AS"
+                    },
+                    {
+                      "title": "Arizona",
+                      "value": "AZ"
+                    },
+                    {
+                      "title": "Arkansas",
+                      "value": "AR"
+                    },
+                    {
+                      "title": "California",
+                      "value": "CA"
+                    },
+                    {
+                      "title": "Colorado",
+                      "value": "CO"
+                    },
+                    {
+                      "title": "Connecticut",
+                      "value": "CT"
+                    },
+                    {
+                      "title": "Delaware",
+                      "value": "DE"
+                    },
+                    {
+                      "title": "District of Columbia",
+                      "value": "DC"
+                    },
+                    {
+                      "title": "Federated States of Micronesia",
+                      "value": "FM"
+                    },
+                    {
+                      "title": "Florida",
+                      "value": "FL"
+                    },
+                    {
+                      "title": "Georgia",
+                      "value": "GA"
+                    },
+                    {
+                      "title": "Guam",
+                      "value": "GM"
+                    },
+                    {
+                      "title": "Hawaii",
+                      "value": "HI"
+                    },
+                    {
+                      "title": "Idaho",
+                      "value": "ID"
+                    },
+                    {
+                      "title": "Indiana",
+                      "value": "IN"
+                    },
+                    {
+                      "title": "Iowa",
+                      "value": "IA"
+                    },
+                    {
+                      "title": "Kansas",
+                      "value": "KS"
+                    },
+                    {
+                      "title": "Kentucky",
+                      "value": "KY"
+                    },
+                    {
+                      "title": "Louisiana",
+                      "value": "LA"
+                    },
+                    {
+                      "title": "Maine",
+                      "value": "ME"
+                    },
+                    {
+                      "title": "Marshall Islands",
+                      "value": "MH"
+                    },
+                    {
+                      "title": "Maryland",
+                      "value": "MD"
+                    },
+                    {
+                      "title": "Massachusetts",
+                      "value": "MA"
+                    },
+                    {
+                      "title": "Michigan",
+                      "value": "MI"
+                    },
+                    {
+                      "title": "Minnesota",
+                      "value": "MN"
+                    },
+                    {
+                      "title": "Mississippi",
+                      "value": "MS"
+                    },
+                    {
+                      "title": "Missouri",
+                      "value": "MO"
+                    },
+                    {
+                      "title": "Montana",
+                      "value": "MT"
+                    },
+                    {
+                      "title": "Nebraska",
+                      "value": "NE"
+                    },
+                    {
+                      "title": "Nevada",
+                      "value": "NV"
+                    },
+                    {
+                      "title": "New Hampshire",
+                      "value": "NH"
+                    },
+                    {
+                      "title": "New Jersey",
+                      "value": "NJ"
+                    },
+                    {
+                      "title": "New Mexico",
+                      "value": "NM"
+                    },
+                    {
+                      "title": "New York",
+                      "value": "NY"
+                    },
+                    {
+                      "title": "North Carolina",
+                      "value": "NC"
+                    },
+                    {
+                      "title": "North Dakota",
+                      "value": "ND"
+                    },
+                    {
+                      "title": "Northern Mariana Islands",
+                      "value": "MP"
+                    },
+                    {
+                      "title": "Ohio",
+                      "value": "OH"
+                    },
+                    {
+                      "title": "Oklahoma",
+                      "value": "OK"
+                    },
+                    {
+                      "title": "Oregon",
+                      "value": "OR"
+                    },
+                    {
+                      "title": "Palau",
+                      "value": "PW"
+                    },
+                    {
+                      "title": "Pennsylvania",
+                      "value": "PA"
+                    },
+                    {
+                      "title": "Puerto Rico",
+                      "value": "PR"
+                    },
+                    {
+                      "title": "Rhode Island",
+                      "value": "RI"
+                    },
+                    {
+                      "title": "South Carolina",
+                      "value": "SC"
+                    },
+                    {
+                      "title": "South Dakota",
+                      "value": "SD"
+                    },
+                    {
+                      "title": "Tennessee",
+                      "value": "TN"
+                    },
+                    {
+                      "title": "Texas",
+                      "value": "TX"
+                    },
+                    {
+                      "title": "Utah",
+                      "value": "UT"
+                    },
+                    {
+                      "title": "Vermont",
+                      "value": "VT"
+                    },
+                    {
+                      "title": "Virgin Islands",
+                      "value": "VI"
+                    },
+                    {
+                      "title": "Virginia",
+                      "value": "VA"
+                    },
+                    {
+                      "title": "Washington",
+                      "value": "WA"
+                    },
+                    {
+                      "title": "West Virginia",
+                      "value": "WV"
+                    },
+                    {
+                      "title": "Wisconsin",
+                      "value": "WI"
+                    },
+                    {
+                      "title": "Wyoming",
+                      "value": "WY"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "zipCode",
+                  "id": "41.7.1.6",
+                  "component": "input",
+                  "placeholder": "Zip Code",
+                  "required": true,
+                  "api_key": "realEstatesDetails.addressInfo.zipCode",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "maxLength": "10",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Zip Code is required."
+                    },
+                    {
+                      "validation": "IsAddressValid",
+                      "message": ""
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "^\\d{5}(?:[-]\\d{4})?$",
+                      "message": "Zip Code is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "county",
+                  "id": "41.7.1.7",
+                  "component": "input",
+                  "placeholder": "County",
+                  "required": false,
+                  "api_key": "realEstatesDetails.addressInfo.county",
+                  "style": {
+                    "class": "dynamic-cust-mrgn-oneLine",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "maxLength": "25"
+                },
+                {
+                  "name": "fairValue",
+                  "id": "41.7.1.8",
+                  "api_key": "realEstatesDetails.fairMarketValue",
+                  "component": "input",
+                  "required": true,
+                  "caption": "Fair Market Value",
+                  "summaryCaption": "Fair Market Value",
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "currency",
+                  "dollarSymbolRequired": true,
+                  "placeholder": "Enter Amount",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar amount."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                },
+                {
+                  "name": "type",
+                  "component": "radio",
+                  "required": true,
+                  "caption": "Is there a mortgage on this property? ",
+                  "id": "41.7.1.9",
+                  "api_key": "realEstatesDetails.mortgageOnthisProperty",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "12"
+                  },
+                  "options": [
+                    {
+                      "value": "Yes",
+                      "title": "Yes"
+                    },
+                    {
+                      "value": "No",
+                      "title": "No"
+                    }
+                  ],
+                  "initialValue": "",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select Yes or No."
+                    }
+                  ]
+                },
+                {
+                  "name": "payOffAmount",
+                  "id": "41.7.1.10",
+                  "api_key": "realEstatesDetails.enterPayOffAmount",
+                  "component": "input",
+                  "required": true,
+                  "caption": "Enter Pay-off Amount",
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayNextToCaption": true,
+                    "message": "Pay-off amount is how much you will actually have to pay to satisfy the terms of your mortgage loan and completely pay off your debt."
+                  },
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "currency",
+                  "dollarSymbolRequired": true,
+                  "placeholder": "Enter Amount",
+                  "summaryCaption": "Amount",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar amount."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "41.7.1.9",
+                      "DependencyType": "Visibility",
+                      "DependencyValue": "Yes"
+                    }
+                  ],
+                  "ShouldNotBeRendered": true
+                },
+                {
+                  "name": "type",
+                  "component": "radio",
+                  "required": true,
+                  "caption": "Is this property used as primary residence? ",
+                  "id": "41.7.1.11",
+                  "api_key": "realEstatesDetails.propertyUsedAsPrimaryResidence",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "12"
+                  },
+                  "options": [
+                    {
+                      "value": "Yes",
+                      "title": "Yes"
+                    },
+                    {
+                      "value": "No",
+                      "title": "No"
+                    }
+                  ],
+                  "initialValue": "",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select Yes or No."
+                    }
+                  ]
+                },
+                {
+                  "name": "otherNames34",
+                  "component": "checkBoxGroup",
+                  "initialValue": [],
+                  "id": "41.7.1.12",
+                  "placeholder": "Household Member's Full Name",
+                  "caption": "Who in your household resides at this property? ",
+                  "api_key": "realEstatesDetails.whoIsResidingInThisProperty",
+                  "style": {
+                    "snapClass": "label-design",
+                    "class": "",
+                    "colWidth": "12 mrgn-btm-2rem"
+                  },
+                  "required": true,
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "41.7.1.11",
+                      "DependencyType": "Visibility",
+                      "DependencyValue": "Yes"
+                    }
+                  ],
+                  "ShouldNotBeRendered": true
+                },
+                {
+                  "name": "ownerData",
+                  "api_key": "realEstatesDetails.ownerInformation",
+                  "type": "ownerPercentage",
+                  "required": true,
+                  "placeholder": "Household Member's Full Name",
+                  "caption": "Please Select all the joint owners",
+                  "component": "ownerInfo",
+                  "id": "41.7.1.13",
+                  "style": {
+                    "class": "",
+                    "colWidth": "12"
+                  },
+                  "customAttributes": [
+                    {
+                      "label": "",
+                      "value": "label",
+                      "disable": true
+                    },
+                    {
+                      "label": "Percentage of Ownership",
+                      "value": "percentageOfOwnership",
+                      "symbol": true,
+                      "symbolName": "percentage",
+                      "type": "number",
+                      "maxLength": "3"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "percentageCheck",
+                      "message": "Must equal 100%."
+                    },
+                    {
+                      "validation": "zeroPercCheck",
+                      "message": "Please enter a percentage Amount."
+                    },
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "addMember",
+                  "id": "41.7.1.14",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD MORE",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "41.7.1.15",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "41.6.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        }
+      ],
+      "ShouldBeRendered": true
+    },
+    {
+      "name": "ResourcesQuestionsPage2",
+      "id": "42",
+      "sections": [
+        {
+          "name": "Step1Header",
+          "id": "42.1",
+          "summaryHeader": "Resource - 2",
+          "text": "Resources - Questions",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "42.6",
+          "style": "mainFrame2",
+          "text": "In this section you will be asked questions about different resource types and whether or not you or other members of your household own these types of resources."
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "42.7",
+          "style": "mainFrame2",
+          "text": "The questions below will ask you to disclose information about vehicles such as cars,trucks, trailors, motorcycles, boats or motorhomes you and your household members own."
+        },
+        {
+          "name": "hhMembersVehiclesInd",
+          "id": "42.2",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Do any household members own vehicles? ",
+              "id": "42.2.1",
+              "api_key": "resourcesInformation.hhMembersVehiclesInd",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "42.3",
+          "summaryHeader": "Vehicle Details",
+          "fields": [
+            {
+              "name": "vehicleDetails",
+              "component": "vehicleDetailsInfo",
+              "isAccordion": true,
+              "isNotCollapsed": true,
+              "isCustom": true,
+              "restrictAddMore": "6",
+              "accordionName": "vehicle Details",
+              "api_key": "resourcesInformation.vehicleDetails",
+              "id": "42.3.1",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "typeOfVehicle",
+                  "id": "42.3.1.1",
+                  "api_key": "vehicleDetails.typeOfVehicle",
+                  "component": "select",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "placeholder": "Type of Vehicle",
+                  "options": [
+                    {
+                      "title": "Car/Truck/Van",
+                      "value": "Car/Truck/Van"
+                    },
+                    {
+                      "title": "Motorcycle",
+                      "value": "Motorcycle"
+                    },
+                    {
+                      "title": "Camper",
+                      "value": "Camper"
+                    },
+                    {
+                      "title": "Boat",
+                      "value": "Boat"
+                    },
+                    {
+                      "title": "Bus/Commercial Truck",
+                      "value": "Bus/Commercial Truck"
+                    },
+                    {
+                      "title": "Snowmobile",
+                      "value": "Snowmobile"
+                    },
+                    {
+                      "title": "Airplane",
+                      "value": "Airplane"
+                    },
+                    {
+                      "title": "Other Recreational vehicle",
+                      "value": "Other Recreational vehicle"
+                    }
+                  ]
+                },
+                {
+                  "name": "fairMarketValue",
+                  "id": "42.3.1.2",
+                  "api_key": "vehicleDetails.fairMarketValue",
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Fair market Value",
+                  "initialValue": "",
+                  "type": "currency",
+                  "dollarSymbolRequired": true,
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar Amount."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                },
+                {
+                  "name": "make",
+                  "id": "42.3.1.3",
+                  "api_key": "vehicleDetails.make",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Make",
+                  "maxLength": "30",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter the Make of the Vehicle."
+                    }
+                  ]
+                },
+                {
+                  "name": "model",
+                  "id": "42.3.1.4",
+                  "api_key": "vehicleDetails.model",
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Model",
+                  "initialValue": "",
+                  "maxLength": "30",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter the Model of the Vehicle."
+                    }
+                  ]
+                },
+                {
+                  "name": "year",
+                  "id": "42.3.1.5",
+                  "component": "input",
+                  "required": true,
+                  "api_key": "vehicleDetails.year",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "placeholder": "Year",
+                  "type": "date",
+                  "validations": [
+                    {
+                      "validation": "showMode",
+                      "minYear": "1901"
+                    },
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter the Year of the Vehicle."
+                    }
+                  ]
+                },
+                {
+                  "name": "primaryUse",
+                  "id": "42.3.1.6",
+                  "api_key": "vehicleDetails.primaryUse",
+                  "component": "select",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Primary Use",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "title": "Business",
+                      "value": "Business"
+                    },
+                    {
+                      "title": "Personal/Work",
+                      "value": "Personal/Work"
+                    }
+                  ]
+                },
+                {
+                  "name": "type",
+                  "component": "radio",
+                  "required": true,
+                  "caption": "Are you making payments for this vehicle? ",
+                  "id": "42.3.1.7",
+                  "api_key": "vehicleDetails.makingPaymentsForThisVehicle",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "12"
+                  },
+                  "options": [
+                    {
+                      "value": "Yes",
+                      "title": "Yes"
+                    },
+                    {
+                      "value": "No",
+                      "title": "No"
+                    }
+                  ],
+                  "initialValue": "",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select Yes or No."
+                    }
+                  ]
+                },
+                {
+                  "name": "amountStillOwed",
+                  "id": "42.3.1.8",
+                  "api_key": "vehicleDetails.amountStillOwed",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "currency",
+                  "dollarSymbolRequired": true,
+                  "placeholder": "Amount Still Owed",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar Amount."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "42.3.1.7",
+                      "DependencyType": "Visibility",
+                      "DependencyValue": "Yes"
+                    }
+                  ],
+                  "ShouldNotBeRendered": true
+                },
+                {
+                  "name": "ownerData",
+                  "api_key": "vehicleDetails.ownerInformation",
+                  "required": true,
+                  "type": "ownerPercentage",
+                  "placeholder": "Household Member's Full Name",
+                  "caption": "Please Select all the joint owners",
+                  "component": "ownerInfo",
+                  "id": "42.3.1.9",
+                  "style": {
+                    "class": "",
+                    "colWidth": "12"
+                  },
+                  "customAttributes": [
+                    {
+                      "label": "",
+                      "value": "label",
+                      "disable": true
+                    },
+                    {
+                      "label": "Percentage of Ownership",
+                      "value": "percentageOfOwnership",
+                      "symbol": true,
+                      "symbolName": "percentage",
+                      "type": "number",
+                      "maxLength": "3"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "percentageCheck",
+                      "message": "Must equal 100%."
+                    },
+                    {
+                      "validation": "zeroPercCheck",
+                      "message": "Please enter a percentage Amount."
+                    },
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "type",
+                  "component": "radio",
+                  "required": true,
+                  "caption": "Is this vehicle accessible to you? ",
+                  "id": "42.3.1.10",
+                  "api_key": "vehicleDetails.vehicleAccessible",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "12"
+                  },
+                  "options": [
+                    {
+                      "value": "Yes",
+                      "title": "Yes"
+                    },
+                    {
+                      "value": "No",
+                      "title": "No"
+                    }
+                  ],
+                  "initialValue": "",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select Yes or No."
+                    }
+                  ]
+                },
+                {
+                  "name": "accessibleReason",
+                  "id": "42.3.1.11",
+                  "api_key": "vehicleDetails.accessibleReason",
+                  "component": "select",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "placeholder": "Select Reason",
+                  "summaryCaption": "Reason",
+                  "options": [
+                    {
+                      "title": "Still have a loan on the vehicle.",
+                      "value": "Still have a loan on the vehicle."
+                    },
+                    {
+                      "title": "Vehicle not running, needs repairs.",
+                      "value": "Vehicle not running, needs repairs."
+                    },
+                    {
+                      "title": "The vehicle in impounded.",
+                      "value": "The vehicle in impounded."
+                    },
+                    {
+                      "title": "Other",
+                      "value": "Other"
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "42.3.1.10",
+                      "DependencyType": "Visibility",
+                      "DependencyValue": "No"
+                    }
+                  ],
+                  "ShouldNotBeRendered": true
+                },
+                {
+                  "name": "addMember",
+                  "id": "42.3.1.12",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD MORE",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "42.3.1.13",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "42.2.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "42.8",
+          "style": "mainFrame2",
+          "text": "The questions below will ask you to disclose information about Stocks, Bonds, Certificate of Deposits, and Mutual Funds accounts you and your household members may have."
+        },
+        {
+          "name": "Stocks/Bonds/Certificates",
+          "id": "42.4",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Do any household members own Stocks/Bonds/Certificates of Deposit or Mutual Funds? ",
+              "id": "42.4.1",
+              "api_key": "resourcesInformation.hhMembersStocksBondsMutualfundsInd",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "42.5",
+          "summaryHeader": "Stocks/Bonds/Certificates of Deposit or Mutual Funds Details",
+          "fields": [
+            {
+              "name": "stocksBondsMutualfundsInfo",
+              "isAccordion": true,
+              "isNotCollapsed": true,
+              "isCustom": true,
+              "restrictAddMore": "6",
+              "accordionName": "Stocks/Bonds/Certificates of Deposit or Mutual Funds Details",
+              "api_key": "resourcesInformation.stocksBondsMutualfundsDetails",
+              "id": "42.5.1",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "investmentType",
+                  "id": "42.5.1.1",
+                  "component": "select",
+                  "placeholder": "Investment Type",
+                  "required": true,
+                  "api_key": "stocksBondsMutualfundsDetails.selectType",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "options": [
+                    {
+                      "title": "Stocks",
+                      "value": "Stocks"
+                    },
+                    {
+                      "title": "Bonds",
+                      "value": "Bonds"
+                    },
+                    {
+                      "title": "Certificates on Deposit",
+                      "value": "Certificates on Deposit"
+                    },
+                    {
+                      "title": "Mutual Funds",
+                      "value": "Mutual Funds"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "enterNameOfHoldingInstitution",
+                  "id": "42.5.1.2",
+                  "api_key": "stocksBondsMutualfundsDetails.enterNameOfHoldingInstitution",
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "maxLength": "50",
+                  "placeholder": "Name of the Holding Institution",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter Holding Institution Name"
+                    }
+                  ]
+                },
+                {
+                  "name": "enterAmount",
+                  "id": "42.5.1.3",
+                  "api_key": "stocksBondsMutualfundsDetails.enterCurrentValue",
+                  "component": "input",
+                  "required": true,
+                  "caption": "",
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "currency",
+                  "dollarSymbolRequired": true,
+                  "placeholder": "Current Value",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar Amount."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                },
+                {
+                  "name": "enterAccountNumber",
+                  "id": "42.5.1.4",
+                  "api_key": "stocksBondsMutualfundsDetails.enterAccountNumber",
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "number",
+                  "initialValue": "",
+                  "summaryCaption": "Account number",
+                  "placeholder": "Enter Account number ",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter Account Number."
+                    },
+                    {
+                      "validation": "StripChar",
+                      "striplength": "15"
+                    }
+                  ]
+                },
+                {
+                  "name": "addressLine1",
+                  "id": "42.5.1.5",
+                  "api_key": "stocksBondsMutualfundsDetails.addressInfo.addressLine1",
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "In order to complete your Stocks/Bonds/Certificates of Deposit or Mutual Funds information you must provide a valid street address or P.O. Box for your finantial institution."
+                  },
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Address Line 1",
+                  "maxLength": "100",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Address Line 1 is required."
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "(?!^ +$)^.+$",
+                      "message": "Address Line 1 is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "addressLine2",
+                  "id": "42.5.1.6",
+                  "api_key": "stocksBondsMutualfundsDetails.addressInfo.addressLine2",
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "Apartment/Suite/Building number"
+                  },
+                  "component": "input",
+                  "required": false,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "placeholder": "Address Line 2",
+                  "maxLength": "100"
+                },
+                {
+                  "name": "city",
+                  "id": "42.5.1.7",
+                  "api_key": "stocksBondsMutualfundsDetails.addressInfo.city",
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "City",
+                  "maxLength": "25",
+                  "initialValue": "",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "City is required."
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "(?!^ +$)^.+$",
+                      "message": "City is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "state",
+                  "id": "42.5.1.8",
+                  "api_key": "stocksBondsMutualfundsDetails.addressInfo.state",
+                  "component": "select",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "State",
+                  "initialValue": "IL",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "title": "Illinois",
+                      "value": "IL"
+                    },
+                    {
+                      "title": "Alabama",
+                      "value": "AL"
+                    },
+                    {
+                      "title": "Alaska",
+                      "value": "AK"
+                    },
+                    {
+                      "title": "American Samoa",
+                      "value": "AS"
+                    },
+                    {
+                      "title": "Arizona",
+                      "value": "AZ"
+                    },
+                    {
+                      "title": "Arkansas",
+                      "value": "AR"
+                    },
+                    {
+                      "title": "California",
+                      "value": "CA"
+                    },
+                    {
+                      "title": "Colorado",
+                      "value": "CO"
+                    },
+                    {
+                      "title": "Connecticut",
+                      "value": "CT"
+                    },
+                    {
+                      "title": "Delaware",
+                      "value": "DE"
+                    },
+                    {
+                      "title": "District of Columbia",
+                      "value": "DC"
+                    },
+                    {
+                      "title": "Federated States of Micronesia",
+                      "value": "FM"
+                    },
+                    {
+                      "title": "Florida",
+                      "value": "FL"
+                    },
+                    {
+                      "title": "Georgia",
+                      "value": "GA"
+                    },
+                    {
+                      "title": "Guam",
+                      "value": "GM"
+                    },
+                    {
+                      "title": "Hawaii",
+                      "value": "HI"
+                    },
+                    {
+                      "title": "Idaho",
+                      "value": "ID"
+                    },
+                    {
+                      "title": "Indiana",
+                      "value": "IN"
+                    },
+                    {
+                      "title": "Iowa",
+                      "value": "IA"
+                    },
+                    {
+                      "title": "Kansas",
+                      "value": "KS"
+                    },
+                    {
+                      "title": "Kentucky",
+                      "value": "KY"
+                    },
+                    {
+                      "title": "Louisiana",
+                      "value": "LA"
+                    },
+                    {
+                      "title": "Maine",
+                      "value": "ME"
+                    },
+                    {
+                      "title": "Marshall Islands",
+                      "value": "MH"
+                    },
+                    {
+                      "title": "Maryland",
+                      "value": "MD"
+                    },
+                    {
+                      "title": "Massachusetts",
+                      "value": "MA"
+                    },
+                    {
+                      "title": "Michigan",
+                      "value": "MI"
+                    },
+                    {
+                      "title": "Minnesota",
+                      "value": "MN"
+                    },
+                    {
+                      "title": "Mississippi",
+                      "value": "MS"
+                    },
+                    {
+                      "title": "Missouri",
+                      "value": "MO"
+                    },
+                    {
+                      "title": "Montana",
+                      "value": "MT"
+                    },
+                    {
+                      "title": "Nebraska",
+                      "value": "NE"
+                    },
+                    {
+                      "title": "Nevada",
+                      "value": "NV"
+                    },
+                    {
+                      "title": "New Hampshire",
+                      "value": "NH"
+                    },
+                    {
+                      "title": "New Jersey",
+                      "value": "NJ"
+                    },
+                    {
+                      "title": "New Mexico",
+                      "value": "NM"
+                    },
+                    {
+                      "title": "New York",
+                      "value": "NY"
+                    },
+                    {
+                      "title": "North Carolina",
+                      "value": "NC"
+                    },
+                    {
+                      "title": "North Dakota",
+                      "value": "ND"
+                    },
+                    {
+                      "title": "Northern Mariana Islands",
+                      "value": "MP"
+                    },
+                    {
+                      "title": "Ohio",
+                      "value": "OH"
+                    },
+                    {
+                      "title": "Oklahoma",
+                      "value": "OK"
+                    },
+                    {
+                      "title": "Oregon",
+                      "value": "OR"
+                    },
+                    {
+                      "title": "Palau",
+                      "value": "PW"
+                    },
+                    {
+                      "title": "Pennsylvania",
+                      "value": "PA"
+                    },
+                    {
+                      "title": "Puerto Rico",
+                      "value": "PR"
+                    },
+                    {
+                      "title": "Rhode Island",
+                      "value": "RI"
+                    },
+                    {
+                      "title": "South Carolina",
+                      "value": "SC"
+                    },
+                    {
+                      "title": "South Dakota",
+                      "value": "SD"
+                    },
+                    {
+                      "title": "Tennessee",
+                      "value": "TN"
+                    },
+                    {
+                      "title": "Texas",
+                      "value": "TX"
+                    },
+                    {
+                      "title": "Utah",
+                      "value": "UT"
+                    },
+                    {
+                      "title": "Vermont",
+                      "value": "VT"
+                    },
+                    {
+                      "title": "Virgin Islands",
+                      "value": "VI"
+                    },
+                    {
+                      "title": "Virginia",
+                      "value": "VA"
+                    },
+                    {
+                      "title": "Washington",
+                      "value": "WA"
+                    },
+                    {
+                      "title": "West Virginia",
+                      "value": "WV"
+                    },
+                    {
+                      "title": "Wisconsin",
+                      "value": "WI"
+                    },
+                    {
+                      "title": "Wyoming",
+                      "value": "WY"
+                    }
+                  ]
+                },
+                {
+                  "name": "zipCode",
+                  "id": "42.5.1.9",
+                  "api_key": "stocksBondsMutualfundsDetails.addressInfo.zipCode",
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Zip Code",
+                  "initialValue": "",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Zip Code is required."
+                    },
+                    {
+                      "validation": "IsAddressValid",
+                      "message": ""
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "^\\d{5}(?:[-]\\d{4})?$",
+                      "message": "Zip Code is required."
+                    }
+                  ],
+                  "maxLength": "10"
+                },
+                {
+                  "name": "county",
+                  "id": "42.5.1.10",
+                  "api_key": "stocksBondsMutualfundsDetails.addressInfo.county",
+                  "component": "input",
+                  "required": false,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "County",
+                  "maxLength": "25"
+                },
+                {
+                  "name": "ownerData",
+                  "api_key": "stocksBondsMutualfundsDetails.ownerInformation",
+                  "required": true,
+                  "type": "ownerPercentage",
+                  "placeholder": "Household Member's Full Name",
+                  "caption": "Please Select all the joint owners",
+                  "component": "ownerInfo",
+                  "id": "42.5.1.11",
+                  "style": {
+                    "class": "",
+                    "colWidth": "12"
+                  },
+                  "customAttributes": [
+                    {
+                      "label": "",
+                      "value": "label",
+                      "disable": true
+                    },
+                    {
+                      "label": "Percentage of Ownership",
+                      "value": "percentageOfOwnership",
+                      "symbol": true,
+                      "symbolName": "percentage",
+                      "type": "number",
+                      "maxLength": "3"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "percentageCheck",
+                      "message": "Must equal 100%."
+                    },
+                    {
+                      "validation": "zeroPercCheck",
+                      "message": "Please enter a percentage Amount."
+                    },
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "addMember",
+                  "id": "42.5.1.12",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD MORE",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "42.5.1.13",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "42.4.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        }
+      ],
+      "ShouldBeRendered": true
+    },
+    {
+      "name": "ResourcesQuestionsPage3",
+      "id": "43",
+      "sections": [
+        {
+          "name": "Step1Header",
+          "id": "43.1",
+          "summaryHeader": "Resource - 3",
+          "text": "Resources - Questions",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "43.6",
+          "style": "mainFrame2",
+          "text": "In this section you will be asked questions about different resource types and whether or not you or other members of your household own these types of resources."
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "43.7",
+          "style": "mainFrame2",
+          "text": "The questions below will ask you to disclose information about Trust Fund accounts you and your household members may have."
+        },
+        {
+          "name": "hhMembersTrustFundInd",
+          "id": "43.2",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Do any household members have a trust fund?",
+              "id": "43.2.1",
+              "api_key": "resourcesInformation.hhMembersTrustFundInd",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "43.3",
+          "summaryHeader": "Trust Funds Details",
+          "fields": [
+            {
+              "name": "trustFundInfo",
+              "isAccordion": true,
+              "isNotCollapsed": true,
+              "isCustom": true,
+              "restrictAddMore": "6",
+              "accordionName": "Trust Funds Details",
+              "api_key": "resourcesInformation.trustFundDetails",
+              "id": "43.3.1",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "otherIncomePayementType",
+                  "id": "43.3.1.1",
+                  "component": "select",
+                  "placeholder": "Trust Fund Type",
+                  "required": true,
+                  "api_key": "trustFundDetails.trustFundType",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "options": [
+                    {
+                      "title": "Revocable",
+                      "value": "Revocable"
+                    },
+                    {
+                      "title": "Irrevocable",
+                      "value": "Irrevocable"
+                    },
+                    {
+                      "title": "Charity Remainder ",
+                      "value": "Charity Remainder "
+                    },
+                    {
+                      "title": "Testamentary",
+                      "value": "Testamentary"
+                    },
+                    {
+                      "title": "Discretionary",
+                      "value": "Discretionary"
+                    },
+                    {
+                      "title": "Incentive",
+                      "value": "Incentive"
+                    },
+                    {
+                      "title": "Family Trust",
+                      "value": "Family Trust"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "enterNameOfTrustee",
+                  "id": "43.3.1.2",
+                  "api_key": "trustFundDetails.enterNameOfTrustee",
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Enter Name of the Trustee/Institution",
+                  "summaryCaption": "Name of the Trustee/Institution",
+                  "maxLength": "50",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter Trustee/Institution Name."
+                    }
+                  ]
+                },
+                {
+                  "name": "enterAccountNumber",
+                  "id": "43.3.1.3",
+                  "api_key": "trustFundDetails.enterAccountNumber",
+                  "component": "input",
+                  "required": true,
+                  "summaryCaption": "Account number",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "number",
+                  "placeholder": "Enter Account number ",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter Account Number."
+                    },
+                    {
+                      "validation": "StripChar",
+                      "striplength": "15"
+                    }
+                  ]
+                },
+                {
+                  "name": "enterAmount",
+                  "id": "43.3.1.4",
+                  "api_key": "trustFundDetails.enterAmount",
+                  "component": "input",
+                  "required": true,
+                  "caption": "",
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "currency",
+                  "dollarSymbolRequired": true,
+                  "placeholder": "Value",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar Amount."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                },
+                {
+                  "name": "ownerData",
+                  "api_key": "stocksBondsMutualfundsDetails.ownerInformation",
+                  "type": "ownerPercentage",
+                  "required": true,
+                  "placeholder": "Household Member's Full Name",
+                  "caption": "Please Select all the joint owners",
+                  "component": "ownerInfo",
+                  "id": "43.3.1.5",
+                  "style": {
+                    "class": "",
+                    "colWidth": "12"
+                  },
+                  "customAttributes": [
+                    {
+                      "label": "",
+                      "value": "label",
+                      "disable": true
+                    },
+                    {
+                      "label": "Percentage of Ownership",
+                      "value": "percentageOfOwnership",
+                      "symbol": true,
+                      "symbolName": "percentage",
+                      "type": "number",
+                      "maxLength": "3"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "percentageCheck",
+                      "message": "Must equal 100%."
+                    },
+                    {
+                      "validation": "zeroPercCheck",
+                      "message": "Please enter a percentage Amount."
+                    },
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "type",
+                  "component": "radio",
+                  "required": true,
+                  "caption": "Is this account accessible to you? ",
+                  "id": "43.3.1.6",
+                  "api_key": "trustFundDetails.thisAccountAccessibleToYou",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "12"
+                  },
+                  "options": [
+                    {
+                      "value": "Yes",
+                      "title": "Yes"
+                    },
+                    {
+                      "value": "No",
+                      "title": "No"
+                    }
+                  ],
+                  "initialValue": "",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select Yes or No."
+                    }
+                  ]
+                },
+                {
+                  "name": "selectReason",
+                  "id": "43.3.1.7",
+                  "component": "select",
+                  "placeholder": "Select Reason",
+                  "summaryCaption": "Reason",
+                  "required": true,
+                  "api_key": "trustFundDetails.selectReason",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "options": [
+                    {
+                      "title": "Testamentary Trusts",
+                      "value": "Testamentary Trusts"
+                    },
+                    {
+                      "title": "Inheritance Age",
+                      "value": "Inheritance Age"
+                    },
+                    {
+                      "title": "Other",
+                      "value": "Other"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "43.3.1.6",
+                      "DependencyType": "Visibility",
+                      "DependencyValue": "No"
+                    }
+                  ],
+                  "ShouldNotBeRendered": true
+                },
+                {
+                  "name": "addMember",
+                  "id": "43.3.1.8",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD MORE",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "43.3.1.9",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "43.2.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "43.8",
+          "style": "mainFrame2",
+          "text": "The questions below will ask you to disclose information about Burial/Funeral Fund accounts you and your household members may have."
+        },
+        {
+          "name": "hhMembersBurialReservePrepaidInd",
+          "id": "43.4",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Does anyone in the household have a prepaid funeral fund? ",
+              "id": "43.4.1",
+              "api_key": "resourcesInformation.hhMembersBurialReservePrepaidInd",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "burialReserveInfo",
+          "id": "43.5",
+          "summaryHeader": "Burial Reserve/Funeral Fund  Details",
+          "fields": [
+            {
+              "name": "burialReserveInfo",
+              "isAccordion": true,
+              "isNotCollapsed": true,
+              "accordionName": "Burial Reserve/Funeral Fund  Details",
+              "api_key": "resourcesInformation.burialReserveInformation",
+              "id": "43.5.1",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "ownerFundInformation",
+                  "api_key": "resourcesInformation.burialReserveInformation",
+                  "type": "ownerFundInformation",
+                  "required": true,
+                  "placeholder": "Household Member's Full Name",
+                  "caption": "Select all household members who have the prepaid Funeral Fund.",
+                  "component": "ownerInfo",
+                  "id": "43.5.1.1",
+                  "style": {
+                    "class": "",
+                    "colWidth": "12"
+                  },
+                  "customAttributes": [
+                    {
+                      "label": "",
+                      "value": "label",
+                      "disable": true
+                    },
+                    {
+                      "label": "Fund Value",
+                      "value": "fundValue",
+                      "symbol": true,
+                      "symbolName": "dollar",
+                      "type": "currency",
+                      "currencylength": "9"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    },
+                    {
+                      "validation": "IsNotEmpty",
+                      "message": "Please enter a dollar Amount."
+                    }
+                  ],
+                  "initialValue": []
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "43.4.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        }
+      ],
+      "ShouldBeRendered": true
+    },
+    {
+      "name": "ResourcesQuestionsPage4",
+      "id": "44",
+      "sections": [
+        {
+          "name": "Step1Header",
+          "id": "44.1",
+          "summaryHeader": "Resource - 4",
+          "text": "Resources - Questions",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "44.6",
+          "style": "mainFrame2",
+          "text": "In this section you will be asked questions about different resource types and whether or not you or other members of your household own these types of resources."
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "44.7",
+          "style": "mainFrame2",
+          "text": "The questions below will ask you to disclose information about Annuity/Retirement accounts you and your household members may have."
+        },
+        {
+          "name": "hhMembersAnnuitiesRetirementAccountInd",
+          "id": "44.2",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Do any household members have Annuities or Retirement Accounts?",
+              "id": "44.2.1",
+              "api_key": "resourcesInformation.hhMembersAnnuitiesRetirementAccountInd",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "44.3",
+          "summaryHeader": "Annuity/Retirement Account Details",
+          "fields": [
+            {
+              "name": "annuitiesRetirementAccountAccordion",
+              "component": "annuitiesRetirementAccountDetails",
+              "isAccordion": true,
+              "isNotCollapsed": true,
+              "isCustom": true,
+              "restrictAddMore": "6",
+              "accordionName": "Annuity/Retirement Account Details",
+              "api_key": "resourcesInformation.annuitiesRetirementInformation",
+              "id": "44.3.1",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "typeofAccount",
+                  "id": "44.3.1.1",
+                  "api_key": "annuitiesRetirementInformation.typeOfAccount",
+                  "component": "select",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "placeholder": "Type of Account",
+                  "options": [
+                    {
+                      "title": "401(k) Retirement Account",
+                      "value": "401(k) Retirement Account"
+                    },
+                    {
+                      "title": "403(b) Retirement Plan",
+                      "value": "403(b) Retirement Plan"
+                    },
+                    {
+                      "title": "Individual Retirement Account",
+                      "value": "Individual Retirement Account"
+                    },
+                    {
+                      "title": "Pension Plan",
+                      "value": "Pension Plan"
+                    },
+                    {
+                      "title": "Annuity",
+                      "value": "Annuity"
+                    }
+                  ]
+                },
+                {
+                  "name": "enterNameOfTheInstitution",
+                  "id": "44.3.1.2",
+                  "api_key": "annuitiesRetirementInformation.enterNameOfTheInstitution",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "maxLength": "50",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Enter Name of the Institution",
+                  "summaryCaption": "Name of the Institution",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter Financial Institution Name."
+                    }
+                  ]
+                },
+                {
+                  "name": "bankAccountNumber",
+                  "id": "44.3.1.3",
+                  "api_key": "annuitiesRetirementInformation.enterAccountNumber",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "type": "number",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Enter Bank Account number",
+                  "summaryCaption": "Bank Account number",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a valid Bank Account Number"
+                    },
+                    {
+                      "validation": "minLength",
+                      "message": "Please enter a valid Bank Account Number",
+                      "minLength": "6"
+                    },
+                    {
+                      "validation": "StripChar",
+                      "striplength": "15"
+                    }
+                  ]
+                },
+                {
+                  "name": "enterAmount",
+                  "id": "44.3.1.4",
+                  "api_key": "annuitiesRetirementInformation.enterAmount",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "currency",
+                  "dollarSymbolRequired": true,
+                  "placeholder": "Enter Amount",
+                  "summaryCaption": "Amount",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar Amount."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                },
+                {
+                  "name": "addressLine1",
+                  "id": "44.3.1.5",
+                  "api_key": "annuitiesRetirementInformation.addressInfo.addressLine1",
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "In order to complete your Annuity/Retirement Account information you must provide a valid street address or P.O. Box for your finantial institution."
+                  },
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Address Line 1",
+                  "maxLength": "100",
+                  "initialValue": "",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Address Line 1 is required."
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "(?!^ +$)^.+$",
+                      "message": "Address Line 1 is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "addressLine2",
+                  "id": "44.3.1.6",
+                  "api_key": "annuitiesRetirementInformation.addressInfo.addressLine2",
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "Apartment/Suite/Building number"
+                  },
+                  "component": "input",
+                  "required": false,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Address Line 2",
+                  "maxLength": "100"
+                },
+                {
+                  "name": "city",
+                  "id": "44.3.1.7",
+                  "api_key": "annuitiesRetirementInformation.addressInfo.city",
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "City",
+                  "maxLength": "25",
+                  "initialValue": "",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "City is required."
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "(?!^ +$)^.+$",
+                      "message": "City is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "state",
+                  "id": "44.3.1.8",
+                  "api_key": "annuitiesRetirementInformation.addressInfo.state",
+                  "component": "select",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "State",
+                  "initialValue": "IL",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "title": "Illinois",
+                      "value": "IL"
+                    },
+                    {
+                      "title": "Alabama",
+                      "value": "AL"
+                    },
+                    {
+                      "title": "Alaska",
+                      "value": "AK"
+                    },
+                    {
+                      "title": "American Samoa",
+                      "value": "AS"
+                    },
+                    {
+                      "title": "Arizona",
+                      "value": "AZ"
+                    },
+                    {
+                      "title": "Arkansas",
+                      "value": "AR"
+                    },
+                    {
+                      "title": "California",
+                      "value": "CA"
+                    },
+                    {
+                      "title": "Colorado",
+                      "value": "CO"
+                    },
+                    {
+                      "title": "Connecticut",
+                      "value": "CT"
+                    },
+                    {
+                      "title": "Delaware",
+                      "value": "DE"
+                    },
+                    {
+                      "title": "District of Columbia",
+                      "value": "DC"
+                    },
+                    {
+                      "title": "Federated States of Micronesia",
+                      "value": "FM"
+                    },
+                    {
+                      "title": "Florida",
+                      "value": "FL"
+                    },
+                    {
+                      "title": "Georgia",
+                      "value": "GA"
+                    },
+                    {
+                      "title": "Guam",
+                      "value": "GM"
+                    },
+                    {
+                      "title": "Hawaii",
+                      "value": "HI"
+                    },
+                    {
+                      "title": "Idaho",
+                      "value": "ID"
+                    },
+                    {
+                      "title": "Indiana",
+                      "value": "IN"
+                    },
+                    {
+                      "title": "Iowa",
+                      "value": "IA"
+                    },
+                    {
+                      "title": "Kansas",
+                      "value": "KS"
+                    },
+                    {
+                      "title": "Kentucky",
+                      "value": "KY"
+                    },
+                    {
+                      "title": "Louisiana",
+                      "value": "LA"
+                    },
+                    {
+                      "title": "Maine",
+                      "value": "ME"
+                    },
+                    {
+                      "title": "Marshall Islands",
+                      "value": "MH"
+                    },
+                    {
+                      "title": "Maryland",
+                      "value": "MD"
+                    },
+                    {
+                      "title": "Massachusetts",
+                      "value": "MA"
+                    },
+                    {
+                      "title": "Michigan",
+                      "value": "MI"
+                    },
+                    {
+                      "title": "Minnesota",
+                      "value": "MN"
+                    },
+                    {
+                      "title": "Mississippi",
+                      "value": "MS"
+                    },
+                    {
+                      "title": "Missouri",
+                      "value": "MO"
+                    },
+                    {
+                      "title": "Montana",
+                      "value": "MT"
+                    },
+                    {
+                      "title": "Nebraska",
+                      "value": "NE"
+                    },
+                    {
+                      "title": "Nevada",
+                      "value": "NV"
+                    },
+                    {
+                      "title": "New Hampshire",
+                      "value": "NH"
+                    },
+                    {
+                      "title": "New Jersey",
+                      "value": "NJ"
+                    },
+                    {
+                      "title": "New Mexico",
+                      "value": "NM"
+                    },
+                    {
+                      "title": "New York",
+                      "value": "NY"
+                    },
+                    {
+                      "title": "North Carolina",
+                      "value": "NC"
+                    },
+                    {
+                      "title": "North Dakota",
+                      "value": "ND"
+                    },
+                    {
+                      "title": "Northern Mariana Islands",
+                      "value": "MP"
+                    },
+                    {
+                      "title": "Ohio",
+                      "value": "OH"
+                    },
+                    {
+                      "title": "Oklahoma",
+                      "value": "OK"
+                    },
+                    {
+                      "title": "Oregon",
+                      "value": "OR"
+                    },
+                    {
+                      "title": "Palau",
+                      "value": "PW"
+                    },
+                    {
+                      "title": "Pennsylvania",
+                      "value": "PA"
+                    },
+                    {
+                      "title": "Puerto Rico",
+                      "value": "PR"
+                    },
+                    {
+                      "title": "Rhode Island",
+                      "value": "RI"
+                    },
+                    {
+                      "title": "South Carolina",
+                      "value": "SC"
+                    },
+                    {
+                      "title": "South Dakota",
+                      "value": "SD"
+                    },
+                    {
+                      "title": "Tennessee",
+                      "value": "TN"
+                    },
+                    {
+                      "title": "Texas",
+                      "value": "TX"
+                    },
+                    {
+                      "title": "Utah",
+                      "value": "UT"
+                    },
+                    {
+                      "title": "Vermont",
+                      "value": "VT"
+                    },
+                    {
+                      "title": "Virgin Islands",
+                      "value": "VI"
+                    },
+                    {
+                      "title": "Virginia",
+                      "value": "VA"
+                    },
+                    {
+                      "title": "Washington",
+                      "value": "WA"
+                    },
+                    {
+                      "title": "West Virginia",
+                      "value": "WV"
+                    },
+                    {
+                      "title": "Wisconsin",
+                      "value": "WI"
+                    },
+                    {
+                      "title": "Wyoming",
+                      "value": "WY"
+                    }
+                  ]
+                },
+                {
+                  "name": "zipCode",
+                  "id": "44.3.1.9",
+                  "api_key": "annuitiesRetirementInformation.addressInfo.zipCode",
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Zip Code",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Zip Code is required."
+                    },
+                    {
+                      "validation": "IsAddressValid",
+                      "message": ""
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "^\\d{5}(?:[-]\\d{4})?$",
+                      "message": "Zip Code is required."
+                    }
+                  ],
+                  "maxLength": "10"
+                },
+                {
+                  "name": "county",
+                  "id": "44.3.1.10",
+                  "api_key": "annuitiesRetirementInformation.addressInfo.county",
+                  "component": "input",
+                  "required": false,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "County",
+                  "maxLength": "25",
+                  "initialValue": ""
+                },
+                {
+                  "name": "ownerData",
+                  "api_key": "annuitiesRetirementInformation.ownerInformation",
+                  "required": true,
+                  "type": "ownerPercentage",
+                  "placeholder": "Household Member's Full Name",
+                  "caption": "Please Select all the joint owners",
+                  "component": "ownerInfo",
+                  "id": "44.3.1.11",
+                  "style": {
+                    "class": "",
+                    "colWidth": "12"
+                  },
+                  "customAttributes": [
+                    {
+                      "label": "",
+                      "value": "label",
+                      "disable": true
+                    },
+                    {
+                      "label": "Percentage of Ownership",
+                      "value": "percentageOfOwnership",
+                      "symbol": true,
+                      "symbolName": "percentage",
+                      "type": "number",
+                      "maxLength": "3"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "percentageCheck",
+                      "message": "Must equal 100%."
+                    },
+                    {
+                      "validation": "zeroPercCheck",
+                      "message": "Please enter a percentage Amount."
+                    },
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "addMember",
+                  "id": "44.3.1.12",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD MORE",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "44.3.1.13",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "44.2.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "44.8",
+          "style": "mainFrame2",
+          "text": "The questions below will ask you to disclose information about Life Insureance Policies you and your household members may have."
+        },
+        {
+          "name": "lifeInsurance",
+          "id": "44.4",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Do any household members hold Life Insurance? ",
+              "id": "44.4.1",
+              "api_key": "resourcesInformation.hhMembersLifeInsuranceInd",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "44.5",
+          "summaryHeader": "Life Insurance Details",
+          "fields": [
+            {
+              "name": "lifeInsuranceAccordion",
+              "component": "lifeInsuranceDetails",
+              "isAccordion": true,
+              "isNotCollapsed": true,
+              "isCustom": true,
+              "restrictAddMore": "6",
+              "accordionName": "Life Insurance Details",
+              "api_key": "resourcesInformation.lifeInsuranceInformation",
+              "id": "44.5.1",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "insuranceCompanyName",
+                  "id": "44.5.1.1",
+                  "api_key": "lifeInsuranceInformation.insuranceCompanyName",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "maxLength": "25",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Enter insurance company Name",
+                  "summaryCaption": "Insurance Company Name",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter Insurance Company Name."
+                    }
+                  ]
+                },
+                {
+                  "name": "policyNumber",
+                  "id": "44.5.1.2",
+                  "api_key": "lifeInsuranceInformation.enterPolicyNumber",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "maxLength": "25",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Enter Policy Number",
+                  "summaryCaption": "Policy Number",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter Policy Number."
+                    },
+                    {
+                      "validation": "AlphaNum"
+                    }
+                  ]
+                },
+                {
+                  "name": "faceValue",
+                  "id": "44.5.1.4",
+                  "api_key": "lifeInsuranceInformation.faceValue",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "The face value is the death benefit. This is the stated dollar amount that the policy's beneficiaries receive upon the death of the insured."
+                  },
+                  "type": "currency",
+                  "dollarSymbolRequired": true,
+                  "placeholder": "Face Value",
+                  "summaryCaption": "Face Value Amount ",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar Amount."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                },
+                {
+                  "name": "cashValue",
+                  "id": "44.5.1.3",
+                  "api_key": "lifeInsuranceInformation.cashValue",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "The Cash Value is the cash amount offered to the policy owner by the issuing life insurance carrier upon cancellation of the contract"
+                  },
+                  "type": "currency",
+                  "dollarSymbolRequired": true,
+                  "placeholder": "Cash Value",
+                  "summaryCaption": "Cash Value Amount",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar Amount."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                },
+                {
+                  "name": "addressLine1",
+                  "id": "44.5.1.5",
+                  "api_key": "lifeInsuranceInformation.addressInfo.addressLine1",
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "In order to complete your Life Insurance information you must provide a valid street address or P.O. Box for your insurance company."
+                  },
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Address Line 1",
+                  "maxLength": "100",
+                  "initialValue": "",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Address Line 1 is required."
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "(?!^ +$)^.+$",
+                      "message": "Address Line 1 is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "addressLine2",
+                  "id": "44.5.1.6",
+                  "api_key": "lifeInsuranceInformation.addressInfo.addressLine2",
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "Apartment/Suite/Building number"
+                  },
+                  "component": "input",
+                  "required": false,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Address Line 2",
+                  "maxLength": "100"
+                },
+                {
+                  "name": "city",
+                  "id": "44.5.1.7",
+                  "api_key": "lifeInsuranceInformation.addressInfo.city",
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "City",
+                  "maxLength": "25",
+                  "initialValue": "",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "City is required."
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "(?!^ +$)^.+$",
+                      "message": "City is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "state",
+                  "id": "44.5.1.8",
+                  "api_key": "lifeInsuranceInformation.addressInfo.state",
+                  "component": "select",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "State",
+                  "initialValue": "IL",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "title": "Illinois",
+                      "value": "IL"
+                    },
+                    {
+                      "title": "Alabama",
+                      "value": "AL"
+                    },
+                    {
+                      "title": "Alaska",
+                      "value": "AK"
+                    },
+                    {
+                      "title": "American Samoa",
+                      "value": "AS"
+                    },
+                    {
+                      "title": "Arizona",
+                      "value": "AZ"
+                    },
+                    {
+                      "title": "Arkansas",
+                      "value": "AR"
+                    },
+                    {
+                      "title": "California",
+                      "value": "CA"
+                    },
+                    {
+                      "title": "Colorado",
+                      "value": "CO"
+                    },
+                    {
+                      "title": "Connecticut",
+                      "value": "CT"
+                    },
+                    {
+                      "title": "Delaware",
+                      "value": "DE"
+                    },
+                    {
+                      "title": "District of Columbia",
+                      "value": "DC"
+                    },
+                    {
+                      "title": "Federated States of Micronesia",
+                      "value": "FM"
+                    },
+                    {
+                      "title": "Florida",
+                      "value": "FL"
+                    },
+                    {
+                      "title": "Georgia",
+                      "value": "GA"
+                    },
+                    {
+                      "title": "Guam",
+                      "value": "GM"
+                    },
+                    {
+                      "title": "Hawaii",
+                      "value": "HI"
+                    },
+                    {
+                      "title": "Idaho",
+                      "value": "ID"
+                    },
+                    {
+                      "title": "Indiana",
+                      "value": "IN"
+                    },
+                    {
+                      "title": "Iowa",
+                      "value": "IA"
+                    },
+                    {
+                      "title": "Kansas",
+                      "value": "KS"
+                    },
+                    {
+                      "title": "Kentucky",
+                      "value": "KY"
+                    },
+                    {
+                      "title": "Louisiana",
+                      "value": "LA"
+                    },
+                    {
+                      "title": "Maine",
+                      "value": "ME"
+                    },
+                    {
+                      "title": "Marshall Islands",
+                      "value": "MH"
+                    },
+                    {
+                      "title": "Maryland",
+                      "value": "MD"
+                    },
+                    {
+                      "title": "Massachusetts",
+                      "value": "MA"
+                    },
+                    {
+                      "title": "Michigan",
+                      "value": "MI"
+                    },
+                    {
+                      "title": "Minnesota",
+                      "value": "MN"
+                    },
+                    {
+                      "title": "Mississippi",
+                      "value": "MS"
+                    },
+                    {
+                      "title": "Missouri",
+                      "value": "MO"
+                    },
+                    {
+                      "title": "Montana",
+                      "value": "MT"
+                    },
+                    {
+                      "title": "Nebraska",
+                      "value": "NE"
+                    },
+                    {
+                      "title": "Nevada",
+                      "value": "NV"
+                    },
+                    {
+                      "title": "New Hampshire",
+                      "value": "NH"
+                    },
+                    {
+                      "title": "New Jersey",
+                      "value": "NJ"
+                    },
+                    {
+                      "title": "New Mexico",
+                      "value": "NM"
+                    },
+                    {
+                      "title": "New York",
+                      "value": "NY"
+                    },
+                    {
+                      "title": "North Carolina",
+                      "value": "NC"
+                    },
+                    {
+                      "title": "North Dakota",
+                      "value": "ND"
+                    },
+                    {
+                      "title": "Northern Mariana Islands",
+                      "value": "MP"
+                    },
+                    {
+                      "title": "Ohio",
+                      "value": "OH"
+                    },
+                    {
+                      "title": "Oklahoma",
+                      "value": "OK"
+                    },
+                    {
+                      "title": "Oregon",
+                      "value": "OR"
+                    },
+                    {
+                      "title": "Palau",
+                      "value": "PW"
+                    },
+                    {
+                      "title": "Pennsylvania",
+                      "value": "PA"
+                    },
+                    {
+                      "title": "Puerto Rico",
+                      "value": "PR"
+                    },
+                    {
+                      "title": "Rhode Island",
+                      "value": "RI"
+                    },
+                    {
+                      "title": "South Carolina",
+                      "value": "SC"
+                    },
+                    {
+                      "title": "South Dakota",
+                      "value": "SD"
+                    },
+                    {
+                      "title": "Tennessee",
+                      "value": "TN"
+                    },
+                    {
+                      "title": "Texas",
+                      "value": "TX"
+                    },
+                    {
+                      "title": "Utah",
+                      "value": "UT"
+                    },
+                    {
+                      "title": "Vermont",
+                      "value": "VT"
+                    },
+                    {
+                      "title": "Virgin Islands",
+                      "value": "VI"
+                    },
+                    {
+                      "title": "Virginia",
+                      "value": "VA"
+                    },
+                    {
+                      "title": "Washington",
+                      "value": "WA"
+                    },
+                    {
+                      "title": "West Virginia",
+                      "value": "WV"
+                    },
+                    {
+                      "title": "Wisconsin",
+                      "value": "WI"
+                    },
+                    {
+                      "title": "Wyoming",
+                      "value": "WY"
+                    }
+                  ]
+                },
+                {
+                  "name": "zipCode",
+                  "id": "44.5.1.9",
+                  "api_key": "lifeInsuranceInformation.addressInfo.zipCode",
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Zip Code",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Zip Code is required."
+                    },
+                    {
+                      "validation": "IsAddressValid",
+                      "message": ""
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "^\\d{5}(?:[-]\\d{4})?$",
+                      "message": "Zip Code is required."
+                    }
+                  ],
+                  "maxLength": "10"
+                },
+                {
+                  "name": "county",
+                  "id": "44.5.1.10",
+                  "api_key": "lifeInsuranceInformation.addressInfo.county",
+                  "component": "input",
+                  "required": false,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "County",
+                  "maxLength": "25",
+                  "initialValue": ""
+                },
+                {
+                  "name": "addMember",
+                  "id": "44.5.1.11",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD MORE",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "44.5.1.12",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "44.4.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        }
+      ],
+      "ShouldBeRendered": true
+    },
+    {
+      "name": "ResourcesQuestionsPage5",
+      "id": "45",
+      "sections": [
+        {
+          "name": "Step1Header",
+          "id": "45.1",
+          "summaryHeader": "Resource - 5",
+          "text": "Resources - Questions",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "45.7",
+          "style": "mainFrame2",
+          "text": "In this section you will be asked questions about different resource types and whether or not you or other members of your household own these types of resources."
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "45.8",
+          "style": "mainFrame2",
+          "text": "The questions below will ask you to disclose information about Other Personal Property you and your household members may have."
+        },
+        {
+          "name": "otherResources",
+          "id": "45.2",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Do any of your household members own other resources not reported above, such as Jewelry, Antiques, valuables or Collectibles?",
+              "id": "45.2.1",
+              "api_key": "resourcesInformation.hhMembersOtherResourcesInd",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "45.3",
+          "summaryHeader": "Other Resource Details",
+          "fields": [
+            {
+              "name": "otherResourcesAccordion",
+              "component": "otherResourcesDetails",
+              "isAccordion": true,
+              "isNotCollapsed": true,
+              "isCustom": true,
+              "restrictAddMore": "6",
+              "accordionName": "Other Resource Details",
+              "api_key": "resourcesInformation.otherResourcesInformation",
+              "id": "45.3.1",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "resourceType",
+                  "id": "45.3.1.1",
+                  "api_key": "otherResourcesInformation.resourcesType",
+                  "component": "select",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "placeholder": "Resource Type",
+                  "options": [
+                    {
+                      "title": "Jewelry",
+                      "value": "Jewelry"
+                    },
+                    {
+                      "title": "Antiques",
+                      "value": "Antiques"
+                    },
+                    {
+                      "title": "Valuables or Collectibles",
+                      "value": "Valuables or Collectibles"
+                    },
+                    {
+                      "title": "Other",
+                      "value": "Other"
+                    }
+                  ]
+                },
+                {
+                  "name": "currentValue",
+                  "id": "45.3.1.2",
+                  "api_key": "otherResourcesInformation.currentValue",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "currency",
+                  "dollarSymbolRequired": true,
+                  "placeholder": "Current Value",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar Amount."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                },
+                {
+                  "name": "ownerData",
+                  "api_key": "otherResourcesInformation.ownerInformation",
+                  "required": true,
+                  "type": "ownerPercentage",
+                  "placeholder": "Household Member's Full Name",
+                  "caption": "Please Select all the joint owners",
+                  "component": "ownerInfo",
+                  "id": "45.3.1.3",
+                  "style": {
+                    "class": "",
+                    "colWidth": "12"
+                  },
+                  "customAttributes": [
+                    {
+                      "label": "",
+                      "value": "label",
+                      "disable": true
+                    },
+                    {
+                      "label": "Percentage of Ownership",
+                      "value": "percentageOfOwnership",
+                      "symbol": true,
+                      "symbolName": "percentage",
+                      "type": "number",
+                      "maxLength": "3"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "percentageCheck",
+                      "message": "Must equal 100%."
+                    },
+                    {
+                      "validation": "zeroPercCheck",
+                      "message": "Please enter a percentage Amount."
+                    },
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "addMember",
+                  "id": "45.3.1.4",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD MORE",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "45.3.1.5",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "45.2.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "45.9",
+          "style": "mainFrame2",
+          "text": "The questions below will ask you to disclose information about Property you and your household members may have Sold, Traded, or Donated."
+        },
+        {
+          "name": "soldDetails",
+          "id": "45.4",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Have any household members sold, traded, or given away resources in the past five years? ",
+              "id": "45.4.1",
+              "api_key": "resourcesInformation.hhMembersSoldTradedGivenAwayResourcesInd",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "45.5",
+          "summaryHeader": "Sold, Traded or Gifted Resource Details",
+          "fields": [
+            {
+              "name": "soldAccordion",
+              "component": "otherResourcesDetails",
+              "isAccordion": true,
+              "isNotCollapsed": true,
+              "isCustom": true,
+              "restrictAddMore": "6",
+              "accordionName": "Sold, Traded or Gifted Resource Details",
+              "api_key": "resourcesInformation.soldTradedGivenAwayResourcesInformation",
+              "id": "45.5.1",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "resourceType",
+                  "id": "45.5.1.1",
+                  "api_key": "soldTradedGivenAwayResourcesInformation.selectResourceType",
+                  "component": "select",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "placeholder": "Select Resource Type",
+                  "summaryCaption": "Resource Type",
+                  "options": [
+                    {
+                      "title": "Real Estate",
+                      "value": "Real Estate"
+                    },
+                    {
+                      "title": "Cash",
+                      "value": "Cash"
+                    },
+                    {
+                      "title": "Stocks/Bonds",
+                      "value": "Stocks/Bonds"
+                    },
+                    {
+                      "title": "Vehicle",
+                      "value": "Vehicle"
+                    },
+                    {
+                      "title": "Jewelry/Other Valuables",
+                      "value": "Jewelry/Other Valuables"
+                    }
+                  ]
+                },
+                {
+                  "name": "resourceValue",
+                  "id": "45.5.1.2",
+                  "api_key": "soldTradedGivenAwayResourcesInformation.resourceValue",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "currency",
+                  "dollarSymbolRequired": true,
+                  "placeholder": "Resource Value",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar Amount."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                },
+                {
+                  "name": "dateOfTransaction",
+                  "id": "45.5.1.3",
+                  "api_key": "soldTradedGivenAwayResourcesInformation.dateOfTransaction",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "type": "date",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Date of Transaction",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Date of Transaction is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "otherNames34",
+                  "component": "checkBoxGroup",
+                  "initialValue": [],
+                  "id": "45.5.1.4",
+                  "caption": "Who owned this resource?",
+                  "placeholder": "Household Member's Full Name",
+                  "api_key": "soldTradedGivenAwayResourcesInformation.memberDetails",
+                  "style": {
+                    "snapClass": "label-design",
+                    "class": "",
+                    "colWidth": 12
+                  },
+                  "required": true,
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "addMember",
+                  "id": "45.5.1.5",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD MORE",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "45.5.1.6",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "45.4.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "CustomComponent",
+          "id": "45.6",
+          "fields": [],
+          "style": "header-bg voterReg-bg",
+          "text": "Visit <a href = \"https://www.hhs.texas.gov/laws-regulations/forms/0-999/form-h0003-agreement-release-your-facts\" target=\"_blank\"><span style=\"color: #0054AD\">State Website</span></a> for Financial Release Statement form."
+        }
+      ],
+      "ShouldBeRendered": true
+    }
+  ]
+}

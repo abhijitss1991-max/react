@@ -1,0 +1,838 @@
+{
+    "data": {
+        "statusCode": 200,
+        "timestamp": 1574070743,
+        "message": "SUCCESSFULLY DATA FETCHED",
+    "data":{
+        "stateId":"GA",
+        "languageId":"en",
+        "screenName":"LinkMyBenefits",
+        "pageId":"102",
+        "pageName":"LinkMyBenefits page",
+        "config":{
+           "id":"42",
+           "align":"center",
+           "backgroundImage":{
+              "url":"\/src\/resources\/images\/white_tick.png",
+              "size":"",
+              "alt":"",
+              "position":""
+           }
+        },
+        "content":{
+           "header":{
+              "config":{
+                 "id":"43",
+                 "align":"center",
+                 "theme":"theme-background-light"
+              },
+              "content":{
+                 "logoDetails":{
+                    "items":[
+                       {
+                          "id":"4",
+                          "url":"\/src\/resources\/images\/state_logo.png",
+                          "altText":"State logo",
+                          "title":"",
+                          "textAlign":"center",
+                          "href":"http:\/\/dhhs.ne.gov\/Pages\/default.aspx",
+                          "target":"_blank"
+                       }
+                    ]
+                 },
+                 "welcomeMessage":{
+                    "text":"Welcome"
+                 },
+                 "navigationDetails":{
+                    "theme":"theme-background-light",
+                    "textAlign":"right",
+                    "items":[
+                       {
+                          "id":"880",
+                          "text":"HOME",
+                          "href":"\/home",
+                          "highlight":true,
+                          "target":"_self"
+                       },
+                       {
+                          "id":"881",
+                          "text":"LOGIN",
+                          "href":"\/login",
+                          "highlight":false,
+                          "target":"_self"
+                       },
+                       {
+                          "id":"882",
+                          "text":"CREATE AN ACCOUNT",
+                          "href":"\/create-account",
+                          "highlight":false,
+                          "target":"_self"
+                       },
+                       {
+                          "id":"883",
+                          "text":"HELP",
+                          "href":"https:\/\/gateway.ga.gov\/access\/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+                          "highlight":false,
+                          "target":"_blank"
+                       },
+                       {
+                          "id":"884",
+                          "text":"ABOUT US",
+                          "href":"http:\/\/dhhs.ne.gov\/Pages\/About-DHHS.aspx",
+                          "highlight":false,
+                          "target":"_blank"
+                       },
+                       {
+                          "id":"16987",
+                          "text":"MY ACCOUNT",
+                          "href":"#",
+                          "highlight":false,
+                          "target":"_self",
+                          "subMenu":[
+                             {
+                                "id":"16988",
+                                "text":"My Profile",
+                                "href":"\/user\/my-account",
+                                "target":"_self",
+                                "highlight":false
+                             },
+                             {
+                                "id":"16989",
+                                "text":"Logout",
+                                "href":"\/logout",
+                                "target":"_self",
+                                "highlight":false
+                             }
+                          ]
+                       }
+                    ]
+                 },
+                 "languageDetails":{
+                    "textAlign":"right",
+                    "defaultLang":{
+                       "value":"en",
+                       "title":"English"
+                    },
+                    "options":[
+                       {
+                          "value":"en",
+                          "title":"English"
+                       },
+                       {
+                          "value":"vi",
+                          "title":"Ti\u1ebfng Vi\u1ec7t"
+                       },
+                       {
+                          "value":"uk",
+                          "title":"\u0410\u041d\u0413\u041b\u0406\u0419\u0421\u042c\u041a\u0410"
+                       },
+                       {
+                          "value":"ru",
+                          "title":"\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+                       },
+                       {
+                          "value":"es",
+                          "title":"ESPA\u00d1OLA"
+                       },
+                       {
+                          "value":"pt",
+                          "title":"Portugu\u00eas"
+                       },
+                       {
+                          "value":"zh",
+                          "title":"\u82f1\u8bed"
+                       }
+                    ]
+                 }
+              }
+           },
+           "footer":{
+              "config":{
+                 "id":"52",
+                 "align":"center",
+                 "theme":"theme-background-dark-grey"
+              },
+              "content":{
+                 "mainContent":{
+                    "textAlign":"left",
+                    "headline":{
+                       "text":"State Information"
+                    },
+                    "text":"The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+                 },
+                 "contactDetails":{
+                    "textAlign":"right",
+                    "items":[
+                       {
+                          "id":"9100",
+                          "text":"Chat with Us",
+                          "iconDetails":{
+                             "url":"\/src\/resources\/images\/chat_icon.png"
+                          },
+                          "altText":"Chat with Us",
+                          "title":"",
+                          "href":"https:\/\/kog.chfs.ky.gov\/public\/contact\/"
+                       },
+                       {
+                          "id":"18",
+                          "text":"Call Us",
+                          "iconDetails":{
+                             "url":"\/src\/resources\/images\/phone_icon.png"
+                          },
+                          "altText":"Call Us",
+                          "title":"",
+                          "href":"https:\/\/kog.chfs.ky.gov\/public\/contact\/"
+                       },
+                       {
+                          "id":"20",
+                          "text":"Email Us",
+                          "iconDetails":{
+                             "url":"\/src\/resources\/images\/email_icon.png"
+                          },
+                          "altText":"Email Us",
+                          "title":"",
+                          "href":"https:\/\/kog.chfs.ky.gov\/public\/contact\/"
+                       }
+                    ]
+                 },
+                 "policyLinks":{
+                    "textAlign":"center",
+                    "items":[
+                       {
+                          "id":"22",
+                          "text":"Privacy Policy",
+                          "href":"http:\/\/www.nebraska.gov\/policies\/",
+                          "target":"_blank"
+                       },
+                       {
+                          "id":"23",
+                          "text":"Accessibility Policy",
+                          "href":"http:\/\/www.nebraska.gov\/policies\/",
+                          "target":"_blank"
+                       },
+                       {
+                          "id":"24",
+                          "text":"Non-discrimination Policy",
+                          "href":"http:\/\/dhhs.ne.gov\/Pages\/Non-Discrimination-Notice.aspx",
+                          "target":"_blank"
+                       }
+                    ]
+                 },
+                 "copyright":{
+                    "textAlign":"center",
+                    "text":"© 2012-2019. All Rights Reserved."
+                 }
+              }
+           },
+           "linkMyBenefits":{
+              "config":{
+                 "id":"3977",
+                 "align":"center",
+                 "theme":"theme-background-light",
+                 "height":"tall"
+              },
+              "content":{
+                 "id":"211",
+                 "headline":{
+                    "text":"Link My Benefits",
+                    "textAlign":"center"
+                 },
+                 "formHeaderText":[
+                    {
+                       "fieldType":"Paragraph",
+                       "dataType":"text",
+                       "textAlign":"right",
+                       "isRequired":0,
+                       "defaultValue":"All fields with <span class=\"MuiFormLabel-asterisk\">*<\/span> are mandatory",
+                       "href":""
+                    },
+                    {
+                       "fieldType":"Paragraph",
+                       "dataType":"text",
+                       "textAlign":"center",
+                       "defaultValue":"Complete the fields below to load your benefit information to your portal account. Repeat these steps for each program you are enrolled in.",
+                       "href":"",
+                       "isRequired":0,
+                       "className":"dotted-border"
+                    }
+                 ],
+                 "programTypeSelection":[
+                    {
+                       "fieldType":"select",
+                       "dataType":"",
+                       "fieldLabel":"Program Name",
+                       "placeHolder":"Program Name",
+                       "name":"programType",
+                       "isRequired":1,
+                       "options":[
+                          {
+                             "value":"HealthCare",
+                             "title":"HealthCare"
+                          },
+                          {
+                             "value":"SNAP",
+                             "title":"SNAP"
+                          },
+                          {
+                             "value":"TANF",
+                             "title":"TANF"
+                          }
+                       ],
+                       "validations":[
+                          {
+                             "type":"empty",
+                             "validationRule":"",
+                             "errorMessage":"Please select a program"
+                          }
+                       ],
+                       "textAlign":"left",
+                       "className":"extra-padding-right"
+                    }
+                 ],
+                 "primaryFields":[
+                    {
+                       "fieldType":"input",
+                       "dataType":"text",
+                       "fieldLabel":"First Name",
+                       "validations":[
+                          {
+                             "type":"empty",
+                             "validationRule":"",
+                             "errorMessage":"First Name is required"
+                          },
+                          {
+                             "type":"characterMismatch",
+                             "validationRule":"(?!^ +$)^.+$",
+                             "errorMessage":"First Name is required"
+                          }
+                       ],
+                       "placeHolder":"First Name",
+                       "maxLength":"40",
+                       "name":"firstName",
+                       "isRequired":1,
+                       "textAlign":"left",
+                       "className":"extra-padding-right"
+                    },
+                    {
+                       "fieldType":"input",
+                       "dataType":"text",
+                       "fieldLabel":"Middle Name",
+                       "placeHolder":"Middle Name",
+                       "maxLength":"40",
+                       "name":"middleName",
+                       "isRequired":0,
+                       "textAlign":"left",
+                       "className":"extra-padding-both"
+                    },
+                    {
+                       "fieldType":"input",
+                       "dataType":"text",
+                       "fieldLabel":"Last Name",
+                       "validations":[
+                          {
+                             "type":"empty",
+                             "validationRule":"",
+                             "errorMessage":"Last Name is required"
+                          },
+                          {
+                             "type":"characterMismatch",
+                             "validationRule":"(?!^ +$)^.+$",
+                             "errorMessage":"Last Name is required"
+                          }
+                       ],
+                       "placeHolder":"Last Name",
+                       "maxLength":"40",
+                       "name":"lastName",
+                       "isRequired":1,
+                       "textAlign":"left",
+                       "className":"extra-padding-left"
+                    },
+                    {
+                       "fieldType":"select",
+                       "dataType":"",
+                       "fieldLabel":"Suffix",
+                       "placeHolder":"Suffix",
+                       "name":"suffix",
+                       "isRequired":0,
+                       "options":[
+                          {
+                             "value":"I",
+                             "title":"I"
+                          },
+                          {
+                             "value":"II",
+                             "title":"II"
+                          },
+                          {
+                             "value":"III",
+                             "title":"III"
+                          },
+                          {
+                             "value":"IV",
+                             "title":"IV"
+                          },
+                          {
+                             "value":"Jr",
+                             "title":"Jr."
+                          },
+                          {
+                             "value":"Sr",
+                             "title":"Sr."
+                          },
+                          {
+                             "value":"V",
+                             "title":"V"
+                          }
+                       ],
+                       "textAlign":"left",
+                       "className":"extra-padding-right"
+                    },
+                    {
+                       "fieldType":"input",
+                       "dataType":"text",
+                       "fieldLabel":"Social Security Number",
+                       "validations":[
+                          {
+                             "type":"empty",
+                             "validationRule":"",
+                             "errorMessage":"Social Security Number is required"
+                          },
+                          {
+                             "type":"integer",
+                             "validationRule":"^\\d{9}$",
+                             "errorMessage":"Enter a valid SSN Number"
+                          }
+                       ],
+                       "placeHolder":"Social Security Number",
+                       "maxLength":"9",
+                       "name":"SSN",
+                       "isRequired":1,
+                       "textAlign":"left",
+                       "className":"extra-padding-both placeholder-tab-two-line"
+                    },
+                    {
+                       "fieldType":"input",
+                       "dataType":"date",
+                       "fieldLabel":"Date of Birth",
+                       "placeHolder":"Date of Birth",
+                       "maxLength":"12",
+                       "name":"dob",
+                       "isRequired":1,
+                       "textAlign":"left",
+                       "validations":[
+                          {
+                             "type":"empty",
+                             "validationRule":"",
+                             "errorMessage":"Date of Birth is required"
+                          },
+                          {
+                             "type":"validDate",
+                             "validationRule":"disableFuture",
+                             "errorMessage":"Future dates are not allowed"
+                          }
+                       ],
+                       "className":"extra-padding-left"
+                    },
+                    {
+                       "fieldType":"input",
+                       "dataType":"text",
+                       "fieldLabel":"Case\/App Id",
+                       "validations":[
+                          {
+                             "type":"empty",
+                             "validationRule":"",
+                             "errorMessage":"Case\/App Id is required"
+                          }
+                       ],
+                       "placeHolder":"Case\/App Id",
+                       "maxLength":"20",
+                       "name":"caseAppId",
+                       "isRequired":1,
+                       "textAlign":"left",
+                       "className":"extra-padding-right"
+                    },
+                    {
+                       "fieldType":"input",
+                       "dataType":"text",
+                       "fieldLabel":"Person Id",
+                       "placeHolder":"Person Id",
+                       "maxLength":"20",
+                       "name":"personId",
+                       "isRequired":0,
+                       "textAlign":"left",
+                       "className":"extra-padding-both"
+                    },
+                    {
+                       "fieldType":"input",
+                       "dataType":"text",
+                       "fieldLabel":"City",
+                       "validations":[
+                          {
+                             "type":"empty",
+                             "validationRule":"",
+                             "errorMessage":"City is required"
+                          }
+                       ],
+                       "placeHolder":"City",
+                       "maxLength":"40",
+                       "name":"city",
+                       "isRequired":1,
+                       "textAlign":"left",
+                       "className":"extra-padding-left"
+                    },
+                    {
+                       "fieldType":"select",
+                       "dataType":"",
+                       "fieldLabel":"State",
+                       "placeHolder":"State",
+                       "name":"state",
+                       "isRequired":1,
+                       "validations":[
+                          {
+                             "type":"empty",
+                             "validationRule":"",
+                             "errorMessage":"State is required"
+                          }
+                       ],
+                       "options":[
+                          {
+                             "title":"Illinois",
+                             "value":"IL"
+                          },
+                          {
+                             "title":"Alabama",
+                             "value":"AL"
+                          },
+                          {
+                             "title":"Alaska",
+                             "value":"AK"
+                          },
+                          {
+                             "title":"American Samoa",
+                             "value":"AS"
+                          },
+                          {
+                             "title":"Arizona",
+                             "value":"AZ"
+                          },
+                          {
+                             "title":"Arkansas",
+                             "value":"AR"
+                          },
+                          {
+                             "title":"California",
+                             "value":"CA"
+                          },
+                          {
+                             "title":"Colorado",
+                             "value":"CO"
+                          },
+                          {
+                             "title":"Connecticut",
+                             "value":"CT"
+                          },
+                          {
+                             "title":"Delaware",
+                             "value":"DE"
+                          },
+                          {
+                             "title":"District of Columbia",
+                             "value":"DC"
+                          },
+                          {
+                             "title":"Federated States of Micronesia",
+                             "value":"FM"
+                          },
+                          {
+                             "title":"Florida",
+                             "value":"FL"
+                          },
+                          {
+                             "title":"Georgia",
+                             "value":"GA"
+                          },
+                          {
+                             "title":"Guam",
+                             "value":"GM"
+                          },
+                          {
+                             "title":"Hawaii",
+                             "value":"HI"
+                          },
+                          {
+                             "title":"Idaho",
+                             "value":"ID"
+                          },
+                          {
+                             "title":"Indiana",
+                             "value":"IN"
+                          },
+                          {
+                             "title":"Iowa",
+                             "value":"IA"
+                          },
+                          {
+                             "title":"Kansas",
+                             "value":"KS"
+                          },
+                          {
+                             "title":"Kentucky",
+                             "value":"KY"
+                          },
+                          {
+                             "title":"Louisiana",
+                             "value":"LA"
+                          },
+                          {
+                             "title":"Maine",
+                             "value":"ME"
+                          },
+                          {
+                             "title":"Marshall Islands",
+                             "value":"MH"
+                          },
+                          {
+                             "title":"Maryland",
+                             "value":"MD"
+                          },
+                          {
+                             "title":"Massachusetts",
+                             "value":"MA"
+                          },
+                          {
+                             "title":"Michigan",
+                             "value":"MI"
+                          },
+                          {
+                             "title":"Minnesota",
+                             "value":"MN"
+                          },
+                          {
+                             "title":"Mississippi",
+                             "value":"MS"
+                          },
+                          {
+                             "title":"Missouri",
+                             "value":"MO"
+                          },
+                          {
+                             "title":"Montana",
+                             "value":"MT"
+                          },
+                          {
+                             "title":"Nebraska",
+                             "value":"NE"
+                          },
+                          {
+                             "title":"Nevada",
+                             "value":"NV"
+                          },
+                          {
+                             "title":"New Hampshire",
+                             "value":"NH"
+                          },
+                          {
+                             "title":"New Jersey",
+                             "value":"NJ"
+                          },
+                          {
+                             "title":"New Mexico",
+                             "value":"NM"
+                          },
+                          {
+                             "title":"New York",
+                             "value":"NY"
+                          },
+                          {
+                             "title":"North Carolina",
+                             "value":"NC"
+                          },
+                          {
+                             "title":"North Dakota",
+                             "value":"ND"
+                          },
+                          {
+                             "title":"Northern Mariana Islands",
+                             "value":"MP"
+                          },
+                          {
+                             "title":"Ohio",
+                             "value":"OH"
+                          },
+                          {
+                             "title":"Oklahoma",
+                             "value":"OK"
+                          },
+                          {
+                             "title":"Oregon",
+                             "value":"OR"
+                          },
+                          {
+                             "title":"Palau",
+                             "value":"PW"
+                          },
+                          {
+                             "title":"Pennsylvania",
+                             "value":"PA"
+                          },
+                          {
+                             "title":"Puerto Rico",
+                             "value":"PR"
+                          },
+                          {
+                             "title":"Rhode Island",
+                             "value":"RI"
+                          },
+                          {
+                             "title":"South Carolina",
+                             "value":"SC"
+                          },
+                          {
+                             "title":"South Dakota",
+                             "value":"SD"
+                          },
+                          {
+                             "title":"Tennessee",
+                             "value":"TN"
+                          },
+                          {
+                             "title":"Texas",
+                             "value":"TX"
+                          },
+                          {
+                             "title":"Utah",
+                             "value":"UT"
+                          },
+                          {
+                             "title":"Vermont",
+                             "value":"VT"
+                          },
+                          {
+                             "title":"Virgin Islands",
+                             "value":"VI"
+                          },
+                          {
+                             "title":"Virginia",
+                             "value":"VA"
+                          },
+                          {
+                             "title":"Washington",
+                             "value":"WA"
+                          },
+                          {
+                             "title":"West Virginia",
+                             "value":"WV"
+                          },
+                          {
+                             "title":"Wisconsin",
+                             "value":"WI"
+                          },
+                          {
+                             "title":"Wyoming",
+                             "value":"WY"
+                          }
+                       ],
+                       "defaultValue":"IL",
+                       "textAlign":"left",
+                       "className":"extra-padding-right"
+                    },
+                    {
+                       "fieldType":"input",
+                       "dataType":"text",
+                       "fieldLabel":"Zip Code",
+                       "validations":[
+                          {
+                             "type":"empty",
+                             "validationRule":"",
+                             "errorMessage":"Zip Code is required"
+                          },
+                          {
+                             "type":"integer",
+                             "validationRule":"^\\d{5}(?:[-]\\d{4})?$",
+                             "errorMessage":"Enter a Valid Zip Code"
+                          }
+                       ],
+                       "placeHolder":"Zip Code",
+                       "maxLength":"10",
+                       "name":"zipcode",
+                       "isRequired":1,
+                       "textAlign":"left",
+                       "className":"extra-padding-both"
+                    }
+                 ],
+                 "primaryButton":[
+                    {
+                       "id":"3992",
+                       "href":"\/user\/link-my-benefits-success",
+                       "name":"linkBenefits",
+                       "text":"LINK",
+                       "target":""
+                    }
+                 ],
+                 "showAlreadyLinkedModal":{
+                    "theme":"theme-background-grey",
+                    "modal":[
+                       {
+                          "id":"16931",
+                          "title":"",
+                          "paragraph":"You have already submitted a request to link to your benefits. Your request was successfully submitted to the state agency. Please allow the full 7 days for your information to appear in you Dashboard My Benefits program tab.",
+                          "primaryButton":{
+                             "href":"javascript:void(0)",
+                             "text":"OK",
+                             "target":"_self"
+                          },
+                          "closeLink":{
+                             "image_url":"\/src\/resources\/images\/modal_close.png",
+                             "url":"#closelink",
+                             "altText":"close",
+                             "title":""
+                          }
+                       },
+                       {
+                        "id": "16932",
+                        "title": "Are you sure you want to leave this page?",
+                        "paragraph": "If you do, any information you entered will be lost. Click \"OK\" to continue or click \"CANCEL\" to stay on the current page.",
+                        "primaryButton": {
+                            "href": "javascript:void(0)",
+                            "text": "OK",
+                            "target": "_self"
+                        },
+                        "secondaryButton": {
+                            "href": "javascript:void(0)",
+                            "text": "CANCEL",
+                            "target": "_self"
+                        },
+                        "closeLink": {
+                            "image_url": "\/src\/resources\/images\/modal_close.png",
+                            "url": "#closelink",
+                            "altText": "close",
+                            "title": ""
+                        }
+                    }
+                    ]
+                 }
+              }
+           },
+           "banner":{
+              "config":{
+                 "id":"434",
+                 "align":"right",
+                 "theme":"theme-background-dark",
+                 "bannerImage":{
+                    "alt":"Link to the Program",
+                    "title":"",
+                    "url":"\/src\/resources\/images\/other_program_photo_placeholder_2.jpg"
+                 },
+                 "height":"short"
+              },
+              "content":{
+                 "headline":{
+                    "text":"Welcome to <b>Link Program</b>"
+                 }
+              },
+              "className":""
+           }
+        }
+     }
+}
+}

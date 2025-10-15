@@ -1,0 +1,519 @@
+{
+  "stateId": "GA",
+  "languageId": "vi",
+  "screenName": "planproviderdashboard",
+  "pageId": "620",
+  "pageName": "Plan ",
+  "config": {
+    "id": "1",
+    "align": "center",
+    "backgroundImage": {
+      "url": "/src/resources/images/white_tick.png",
+      "size": "",
+      "alt": "",
+      "position": "",
+      "theme": "theme-background-light"
+    },
+    "className": "plan-provider-content",
+    "theme": "theme-background-light"
+  },
+  "content": {
+    "header": {
+      "config": {
+        "theme": "theme-background-light",
+        "id": "43",
+        "align": "center"
+      },
+      "content": {
+        "languageDetails": {
+          "textAlign": "right",
+          "options": [
+            {
+              "title": "English",
+              "value": "en"
+            },
+            {
+              "title": "Tiếng Việt",
+              "value": "vi"
+            },
+            {
+              "title": "АНГЛІЙСЬКА",
+              "value": "uk"
+            },
+            {
+              "title": "русский",
+              "value": "ru"
+            },
+            {
+              "title": "ESPAÑOLA",
+              "value": "es"
+            },
+            {
+              "title": "Português",
+              "value": "pt"
+            },
+            {
+              "title": "英语",
+              "value": "zh"
+            }
+          ],
+          "defaultLang": {
+            "title": "English",
+            "value": "en"
+          }
+        },
+        "logoDetails": {
+          "items": [
+            {
+              "altText": "Test",
+              "textAlign": "center",
+              "id": "4",
+              "href": "http://dhhs.ne.gov/Pages/default.aspx",
+              "title": "test",
+              "url": "/src/resources/images/state_logo.png",
+              "target": "_blank"
+            }
+          ]
+        },
+        "welcomeMessage": {
+          "text": "Chào mừng"
+        },
+        "navigationDetails": {
+          "textAlign": "right",
+          "theme": "theme-background-light",
+          "items": [
+            {
+              "highlight": true,
+              "id": "880",
+              "text": "Nhà",
+              "href": "/home",
+              "target": "_self"
+            },
+            {
+              "highlight": false,
+              "id": "883",
+              "text": "Cứu giúp",
+              "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+              "target": "_blank"
+            },
+            {
+              "highlight": false,
+              "id": "884",
+              "text": "Về chúng tôi",
+              "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+              "target": "_blank"
+            },
+            {
+              "highlight": false,
+              "id": "885",
+              "text": "Tài khoản của tôi",
+              "href": "#",
+              "target": "_blank",
+              "subMenu": [
+                {
+                  "highlight": false,
+                  "id": "886",
+                  "text": "Thông tin của tôi",
+                  "href": "/user/my-account",
+                  "target": "_self"
+                },
+                {
+                  "highlight": false,
+                  "id": "887",
+                  "text": "Đăng xuất",
+                  "href": "/logout",
+                  "target": "_self"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "footer": {
+      "config": {
+        "theme": "theme-background-dark-grey",
+        "id": "52",
+        "align": "center"
+      },
+      "content": {
+        "mainContent": {
+          "textAlign": "left",
+          "text": "Bộ Dịch vụ Xã hội và Gia đình giúp trẻ em và gia đình thành công khi trưởng thành và giúp người già và người khuyết tật sống với nhân phẩm và sự tôn trọng. Mục tiêu của chúng tôi là thúc đẩy các gia đình khỏe mạnh hơn và các cộng đồng thịnh vượng hơn, an toàn hơn.",
+          "headline": {
+            "text": "Thông tin nhà nước"
+          }
+        },
+        "contactDetails": {
+          "textAlign": "right",
+          "items": [
+            {
+              "id": "9099",
+              "text":"Đăng ký của cử tri",
+              "iconDetails": {
+                  "url": "/src/resources/images/notes.png"
+              },
+              "altText":"Đăng ký của cử tri",
+              "title": "",
+              "href": "https://www.google.com/"
+            },
+            {
+              "id": "9100",
+              "text": "Trò chuyện với chúng tôi",
+              "iconDetails": {
+                "url": "/src/resources/images/chat_icon.png"
+              },
+              "altText": "Trò chuyện với chúng tôi",
+              "title": "",
+              "href": "#"
+            },
+            {
+              "altText": "Gọi cho chúng tôi",
+              "iconDetails": {
+                "url": "/src/resources/images/phone_icon.png"
+              },
+              "id": "18",
+              "text": "Gọi cho chúng tôi",
+              "href": "https://kog.chfs.ky.gov/public/contact/",
+              "title": "Gọi cho chúng tôi"
+            },
+            {
+              "altText": "Gửi email cho chúng tôi",
+              "iconDetails": {
+                "url": "/src/resources/images/email_icon.png"
+              },
+              "id": "20",
+              "text": "Gửi email cho chúng tôi",
+              "href": "https://kog.chfs.ky.gov/public/contact/",
+              "title": "Gửi email cho chúng tôi"
+            }
+          ]
+        },
+        "policyLinks": {
+          "textAlign": "center",
+          "items": [
+            {
+              "id": "22",
+              "text": "Chính sách bảo mật",
+              "href": "http://www.nebraska.gov/policies/",
+              "target": "_blank"
+            },
+            {
+              "id": "23",
+              "text": "Chính sách tiếp cận",
+              "href": "http://www.nebraska.gov/policies/",
+              "target": "_blank"
+            },
+            {
+              "id": "24",
+              "text": "Chính sách không phân biệt đối xử",
+              "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+              "target": "_blank"
+            }
+          ]
+        },
+        "copyright": {
+          "textAlign": "center",
+          "text": "&copy; 2012-2019. All Rights Reserved."
+        }
+      }
+    },
+    "banner": {
+      "className": "",
+      "config": {
+        "bannerImage": {
+          "alt": "banner image",
+          "title": "banner image",
+          "url": "/src/resources/images/small_banner.jpg"
+        },
+        "theme": "theme-background-dark",
+        "id": "155",
+        "align": "right",
+        "height": "short"
+      },
+      "content": {
+        "paragraph": {
+          "text": ""
+        },
+        "primaryButton": {
+          "id": "958",
+          "href": "#",
+          "text": "",
+          "target": ""
+        },
+        "headline": {
+          "text": "Tài liệu đã lưu của tôi"
+        },
+        "modal": {
+          "paragraph": "",
+          "closeLink": {
+            "altText": "",
+            "image_url": "",
+            "title": "",
+            "url": ""
+          },
+          "primaryButton": {
+            "id": "958",
+            "href": "#",
+            "text": "",
+            "target": ""
+          },
+          "id": "958",
+          "title": ""
+        },
+        "hatchText": {
+          "text": ""
+        }
+      }
+    },
+    "planProviderDashboard": {
+      "config": {
+        "theme": "theme-background-light-grey",
+        "id": 717,
+        "align": "center",
+        "height": "tall"
+      },
+      "content": {
+        "dashboardHeaderLinks": [
+          {
+            "id": "6121",
+            "text": "Walkthrough ứng dụng",
+            "href": "/src/resources/videos/instruction_video.mp4",
+            "target": "_blank",
+            "iconDetails": {
+              "url": "/src/resources/images/application_workthrough.png",
+              "altText": "Walkthrough ứng dụng"
+            },
+            "show": true
+          },
+          {
+            "id": "6122",
+            "text": "Trợ giúp - Dashboard",
+            "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+            "target": "_blank",
+            "iconDetails": {
+              "url": "/src/resources/images/help_dashboard.png",
+              "altText": "Help-Dashboard"
+            },
+            "show": true
+          },
+          {
+            "id": "6126",
+            "text": "Tôi có đủ điều kiện không?",
+            "href": "",
+            "target": "",
+            "iconDetails": {
+              "url": "/src/resources/images/dashboard_eligibility.png",
+              "altText": "Tôi có đủ điều kiện không?"
+            }
+          }
+        ],
+        "menu": [
+          {
+            "id": "6123",
+            "text": "Nhà",
+            "disabled": false,
+            "tabId": "home",
+            "bannerText": "Bảng điều khiển Portal tiêu dùng",
+            "showHeaderLinks": true,
+            "subMenu": []
+          },
+          {
+            "id": "6124",
+            "text": "lợi ích của tôi",
+            "disabled": false,
+            "tabId": "myBenefits",
+            "bannerText": "lợi ích của tôi",
+            "showHeaderLinks": true,
+            "subMenu": [
+              {
+                "id": "6124_1",
+                "text": "Healthcare",
+                "disabled": false,
+                "tabId": "healthcare",
+                "bannerText": "lợi ích của tôi",
+                "showHeaderLinks": true
+              },
+              {
+                "id": "6124_2",
+                "text": "SNAP",
+                "disabled": false,
+                "tabId": "snap",
+                "bannerText": "lợi ích của tôi",
+                "showHeaderLinks": true
+              },
+              {
+                "id": "6124_3",
+                "text": "TANF",
+                "disabled": false,
+                "tabId": "tanf",
+                "bannerText": "lợi ích của tôi",
+                "showHeaderLinks": true
+              }
+            ]
+          },
+          {
+            "id": "6125",
+            "text": "Lựa chọn kế hoạch / nhà cung cấp",
+            "disabled": false,
+            "tabId": "planSelection",
+            "bannerText": "",
+            "showHeaderLinks": true,
+            "subMenu": []
+          },
+          {
+            "id": "6129",
+            "text": "báo cáo thay đổi",
+            "disabled": false,
+            "tabId": "reportChanges",
+            "bannerText": "báo cáo thay đổi",
+            "showHeaderLinks": true,
+            "subMenu": []
+          },
+          {
+            "id": "6130",
+            "text": "hộp thư đến",
+            "disabled": false,
+            "tabId": "inbox",
+            "bannerText": "hộp thư đến",
+            "showHeaderLinks": true,
+            "subMenu": [
+              {
+                "id": "6130",
+                "text": "thông báo",
+                "disabled": false,
+                "tabId": "notifications",
+                "bannerText": "hộp thư đến",
+                "showHeaderLinks": true
+              },
+              {
+                "id": "6130",
+                "text": "Tai liệu của tôi",
+                "disabled": false,
+                "tabId": "myDocuments",
+                "bannerText": "hộp thư đến",
+                "showHeaderLinks": true
+              }
+            ]
+          }
+        ],
+        "navigationButton": [
+          {
+            "className": "btn-dark small",
+            "href": "#",
+            "id": "300",
+            "isDisabled": false,
+            "name": "planchanges",
+            "ref": "planchanges",
+            "target": "",
+            "text": "THAY ĐỔI KẾ HOẠCH / NHÀ CUNG CẤP"
+          },
+          {
+            "id": "301",
+            "className": "btn-outline-dark small",
+            "href": "#",
+            "isDisabled": false,
+            "name": "printThisPage",
+            "target": "",
+            "text": "In trang này"
+          }
+        ],
+        "paragraph": {
+          "text": "Vui lòng chọn (các) thành viên trong gia đình của bạn và sau đó nhấp vào hộp lựa chọn phù hợp nhất với nhu cầu của bạn."
+        },
+        "benefitDetail": {
+          "config": {
+            "id": "400",
+            "align": "center",
+            "theme": "theme-background-light-grey",
+            "height": "tall",
+            "className": "theme-background-dark",
+            "headerText": "Chi tiết kế hoạch & nhà cung cấp"
+          },
+          "table": {
+            "headers": [
+              {
+                "id": "5001",
+                "text": "Tên thành viên",
+                "field": "memberName",
+                "nested": false,
+                "btn": false
+              },
+              {
+                "id": "5002",
+                "text": "Ngày sinh",
+                "field": "dateOfBirth",
+                "nested": false,
+                "btn": false
+              },
+              {
+                "id": "5003",
+                "text": "Trạng thái",
+                "field": "planAndProviderSelection",
+                "nested": false,
+                "btn": false
+              },
+              {
+                "id": "5004",
+                "text": "Kế hoạch",
+                "field": "plan",
+                "btn": false,
+                "nested": true,
+                "nestedData": {
+                  "id": "6001",
+                  "text": "Kế hoạch",
+                  "field": "planName"
+                }
+              },
+              {
+                "id": "5005",
+                "text": "Các nhà cung cấp",
+                "field": "provider",
+                "btn": false,
+                "nested": true,
+                "nestedData": {
+                  "id": "6002",
+                  "text": "Các nhà cung cấp",
+                  "field": "providerName"
+                }
+              }
+            ],
+            "isSelectableColumnRow": true,
+            "isExpandable": false
+          }
+        },
+        "planProviderDetails": [
+          {
+            "id": 600,
+            "title": "Tôi biết KẾ HOẠCH, giúp tôi với NHÀ CUNG CẤP.",
+            "content": "Nhấp vào đây nếu bạn biết HMO của mình, nhưng vẫn phải tìm Bác sĩ Chăm sóc Chính cho bản thân và / hoặc các thành viên trong gia đình của bạn.",
+            "targetId": 1
+          },
+          {
+            "id": 601,
+            "title": "Tôi biết NHÀ CUNG CẤP, giúp tôi với KẾ HOẠCH.",
+            "content": "Nhấp vào đây nếu bạn biết Bác sĩ Chăm sóc Chính của mình, nhưng vẫn phải quyết định chọn HMO cho các thành viên trong gia đình của bạn.",
+            "targetId": 2
+          },
+          {
+            "id": 602,
+            "title": "Giúp tôi với KẾ HOẠCH và NHÀ CUNG CẤP.",
+            "content": "Nhấp vào đây nếu bạn cần quyết định chọn HMO và tìm Bác sĩ Chăm sóc Chính cho bản thân và / hoặc các thành viên trong gia đình của bạn.",
+            "targetId": 1
+          }
+        ],
+        "errorMessage": {
+          "MSG001": "Vui lòng chọn (các) thành viên trong gia đình của bạn và sau đó nhấp vào hộp lựa chọn phù hợp nhất với nhu cầu của bạn.",
+          "MSG002": "Không có lựa chọn gói / nhà cung cấp"
+        },
+        "planStatus": {
+          "notEnrolled": "Không được đăng ký",
+          "enrolled": "Ghi danh",
+          "plan": "Không có gói nào được chọn",
+          "provider": "Không có nhà cung cấp nào được chọn",
+          "pendingStatus": "Submission Pending"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="49" height="56" viewBox="0 0 49 56">
+  <defs>
+    <pattern id="pattern" preserveAspectRatio="none" width="100%" height="100%" viewBox="0 0 46 52">
+      <image width="46" height="52" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC4AAAA0CAYAAAD19ArKAAAABHNCSVQICAgIfAhkiAAAA3lJREFUaEPtml+ITUEcx60/+ZP/DxIJefCnRCQvkofdZGVrlwdapRAvu/so5MFKeKBQQnmgPIj8Kfm3S0KUbFFKu3lgiyg2f4uI6/PVHE3X3D13Zu/dc+52p77NOXNmfvOZ350zZ+7vnIpMJtPPlWZUbZxH+X60GA1wVupZ4TOa17W3nugIMVPhAgd6NsYeoqEhRj3avKduNfCPPNr8rZoL/ALXan2NBdb/ajzf6tM+F/gbjIw3hprJT/oYjal7leszs+r85Hwtnj+bbz+5wD9iYJQxUovBS/kajKvHNHxCnTmOer8pa6KvI3E2upsqSYBHvM3A74yDT5PHbdajnDQygF+5BpBWcPGeM/P+hws+zeDivYV0j33Jhk87uHjbkNb6dzZ8KYCL9zmqAr4zgi8VcPG+RsuAf5rW5bC7lVDL9HLgH5SSx6MBfeNgZSmCawBdSYCfpuP6uCdj3PUkwEcDtR6NjIPLuq5N3+bEVhVP2H/V2ZzN5eRxGTzUg77tyh739VhP65c93lMP+rbv8x7fikeGGK+cYVPT7uuhQtfPy+OF7rQQ9v4Dn165YRiGVwc8gkN4Ovj1roU0dIG3YKgqxFhgm4Z8Yye2fRe4AjEVgRAhzVoAX+rb0AVuh2s/YHCXMdqfXDu5+ajalN0gv26OR5BPRnVojCm7S34xC0qB0z1W2R3AlxQavBOjUxhdDYbHoi50E+1A25HiiIeRritYqd2a4h730SR0yNRdZYHpHrLDakUFt+N7Ar6M9CdV4IojRttLBSsXoIXouAE/SP6iG48WFfweHStGrkCMNv0K7Gs1yAYXn6bBKaQAvTy+G+mFQJQWcTDNOi8euO0tps1UzjVvFWF1gQt2L3prwLeQz7Js6J5Z0SvgwCqGrc4HoQlWpy7wBq5r6mieaxCJTpVcMWyBn0eaSt8N7DryA2hTqsHt2DW/jJa6JrTP/CqJeVzx6FdmemiaZKdPFCiapDQYjUNa76Okm/kzmuhoGxUV7OZUR3qY9FbSbnONb2euJ6fmpm6oYr8aFOtLVBMFLn3gndtaCgdiZLiPoYC6GYA11YJS39mP53izrAB69LqwHk9dCXJTARvl5XEqFe11YehYyuChngtt1+c9XsyPEEKdrr97x0zjTBo++wgZSFvSH9qEQOvPfaUTXNZ64dMmX2gB60uibTxXbv8Bl1BI28hIrEAAAAAASUVORK5CYII="/>
+    </pattern>
+  </defs>
+  <rect id="Layer_54" data-name="Layer 54" width="49" height="56" fill="url(#pattern)"/>
+</svg>

@@ -1,0 +1,357 @@
+{   
+  "plans": [
+  { "planId": 1, 
+    "planName": "Aetna", 
+    "planRating": 5.0,
+    "planDescription": "Aetna Better Health® of New Jersey",
+    "planAvailable": "Available in ALL counties", 
+    "planCode": "1-855-232-3596 • TTY 711 (24/7)",
+    "planUrl": "www.aetnabetterhealth.com/nj", 
+       
+    "benefits": [
+      {
+        "id": "615712",
+        "name": "Copay",
+        "Rating": 5.0
+      },
+      {
+        "id": "615813",
+        "name": "Diabetic Care",
+        "Rating": 3.0
+      },
+      {
+        "id": "615914",
+        "name": "Healthy Living & Wellness Incentives",
+        "Rating": 5.0,
+        "Description":  "Earn rewards for health and wellness Our incentive program rewards members for completing eligible health screenings such as: <ul><li>Adolescent Well-Care (ages 12-21)</li><li>Mammogram - Breast Cancer Screening (every year from age 40-74) and Cervical Cancer Screening (pap test) (starting at age 20)</li><li>Lead Screening (ages 0-6)</li><li>Postpartum Care (21-56 days after having your baby. C-section may require two visits)</li></ul> Call Member Services to learn more about the program. Must be an Aetna Better Health member for one year to be eligible for program."
+      },
+      {
+        "id": "615915",
+        "name": "Help and Transportation",
+        "Rating": 3.0,
+        "Description": "Access to a 24/7 nurse line for health advice Call 1-855-232-3596 (TTY: 711) and press 4. Nurses are always ready to help."
+      },
+      {
+        "id": "615916",
+        "name": "Kids Health",
+        "Rating": 3.0,
+        "Description": "Dental Home Program from children 0-20 years old Your child gets a comprehensive dental package with us. A dental home is the office where your child will get his or her dental and oral health care. Your child’s dental home delivers care in a complete and family centered way. There is no co-payment for routine/preventive dental visits and no referral is needed to see a dentist or dental specialist."
+      },    
+      {
+        "id": "615917",
+        "name": "Pain Management",
+        "Rating": 5.0
+      },  
+      {
+        "id": "615918",
+        "name": "How much I have to pay for services",
+        "Rating": 3.0
+      },  
+      {
+        "id": "615919",
+        "name": "Pregnancy Care",
+        "Rating": 5.0,
+        "Description": "Maternity care is provided."
+      },
+      {
+        "id": "615920",
+        "name": "Vision Services",
+        "Rating": 5.0,
+        "Description": "Comprehensive dental care and vision care."
+      },
+      {
+        "id": "615921",
+        "name": "Renal Dialysis",
+        "Rating": 3.0
+      },
+      {
+        "id": "615922",
+        "name": "Mental Health Services",
+        "Rating": 5.0
+      },
+      {
+        
+        "id": "615923",
+        "name": "Prescription", 
+        "Rating": 5.0, 
+        "Description": "Pharmacy services. * *Co-pays may apply for some NJ FamilyCare members.",
+        "programId": "P014"
+      }
+    ],
+    
+    "Nurses Help Line": [
+      {
+         "Description": "Access to a 24/7 nurse line for health advice Call 1-855-232-3596 (TTY: 711) and press 4. Nurses are always ready to help."
+      }
+  ],
+  "Special Needs Care": [
+      {
+        "name": "Special Needs Care",
+        "Rating": 5.0
+      }
+  ] ,
+  "Other": [
+    {
+      
+      "Description": "Get more with PLAN A, rewards, and plan perks you won’t want to miss<ul> <li>Access top, local providers - no referrals needed</li><li>Comprehensive dental care and vision care,</li><li>Wellness exams</li><li>Maternity care, * and</li><li>Pharmacy services. * *Co-pays may apply for some NJ FamilyCare members.</li></ul>When health is on your mind, keep us top of mind."
+    }
+] 
+  },
+  {
+    "planId": 2,
+    "planName": "Horizon",
+    "planRating": 5.0,
+    "planDescription": "Horizon NJ Health",
+    "planAvailable": "Available in ALL counties",
+    "planCode": "1-800-682-9090 • TTY 711", 
+    "planUrl": "www.horizonnjhealth.com", 
+   
+    
+    "benefits": [
+      {
+        "name": "Copay",
+        "Rating": 3.0
+      },
+      {
+        "name": "Diabetic Care",
+        "Rating": 3.0
+      },
+      {
+        "name": "Healthy Living & Wellness Incentives",
+        "Rating": 5.0,
+        "Description":  "Throughout the year, Horizon Healthy Journey will remind you when it is time for your health screenings or services. You may here from us through live or automated calls, or we send you reminders in the mail."
+      },
+     {
+        "name": "Help and Transportation",
+        "Rating": 3.0
+      },
+      {
+          "name": "Kids Health",
+          "Rating": 3.0
+        },    
+        {
+          "name": "Pain Management",
+          "Rating": 5.0
+        },  
+        {
+          "name": "How much I have to pay for services",
+          "Rating": 3.0
+        },  
+        {
+          "name": "Pregnancy Care",
+          "Rating": 5.0,
+          "Description": "Healthy Pregnancy Program to support you all the way through to delivery and your baby’s first 60 days. Get routine Ob/Gyn visits, care management services, nutritional advice and breast-feeding help."
+        },
+        {
+          "name": "Vision Services",
+          "Rating": 5.0,
+          "Description": "Coverage for contact lenses and glasses plus other vision benefits."
+        },
+        {
+          "name": "Renal Dialysis",
+          "Rating": 3.0
+        },
+        {
+          "name": "Mental Health Services",
+          "Rating": 5.0
+        },
+        {
+          "name": "Prescription", 
+          "Rating": 5.0, 
+          "Description": "Prescription drug coverage for those provided by your doctor, as well as some over-the-counter medicines.",
+          "programId": "P014"
+        }          
+    ],
+    "Nurses Help Line": [
+        {
+           "Description": "Nurse Helpline to answer your medical questions and a Members Services Helpline to answer your questions about your plan, available to you 24 hours a day, seven days a week"
+        }
+    ],
+    "Special Needs Care": [
+        {
+          "name": "Special Needs Care",
+          "Rating": 5.0,
+          "Description": "Care Managers available to Members with Special Needs to help enhance the quality of our members’ care. Nothing is more important to us than your family’s good health. We are here for you when you need us the most."
+        }
+    ] ,
+    "Other": [
+      {
+        
+        "Description": "Keeping You and Your Family Healthy: The only NJ FamilyCare plan from Horizon Blue Cross Blue Shield of New Jersey. We are your hometown health plan. Get the benefits your family is looking for with Horizon NJ Health. Managed Long Term Services & Supports (MLTSS) program for people who need health and long-term care services like home and personal care to stay in their homes."
+      }
+  ] 
+  },
+  {
+    "planId": 3, 
+    "planName": "WellCare", 
+    "planRating": 5.0, 
+    "planDescription": "WellCare Health Plans of New Jersey",    
+    "planAvailable": "Available in ALL counties, except Hunterdon",
+    "planCode": "1-888-453-2534 • TTY 711", 
+    "planUrl": "www.wellcare.com/New-Jersey", 
+   
+    
+    "benefits": [
+      {
+        "name": "Copay",
+        "Rating": 3.0
+      },
+      {
+        "name": "Diabetic Care",
+        "Rating": 3.0
+      },
+      {
+        "name": "Healthy Living & Wellness Incentives",
+        "Rating": 5.0,
+        "Description": "Health and Wellness Website: This resource gives tips to help you and your loved ones stay healthy."
+      },
+       {                
+        "name": "Help and Transportation",
+        "Rating": 3.0,
+        "Description": "Member Assistance:<ul><li>Personal help arranging doctor appointments, social services, and more.</li><li>All materials are available in English, Spanish, and other languages upon request.</li><li>Translation services available to members who are hearing-impaired, or who speak a language other than English.</li></ul>Community Resources: Our dedicated CommUnity Assistance Line connects you with local, community-based services such as food, transportation, child care and more."
+       },
+    {
+      "name": "Kids Health",
+      "Rating": 3.0
+    },    
+    {
+      "name": "Pain Management",
+      "Rating": 5.0
+    },  
+    {
+      "name": "How much I have to pay for services",
+      "Rating": 3.0
+    },  
+    {
+      "name": "Pregnancy Care",
+      "Rating": 5.0,
+      "Description": "Prenatal Rewards Program: This program helps our moms-to-be focus on staying healthy and going to all their doctor visits during their pregnancy. Members who complete the program can earn a free gift."
+    },
+    {
+      "name": "Vision Services",
+      "Rating": 5.0
+    },
+    {
+      "name": "Renal Dialysis",
+      "Rating": 3.0
+    },
+    {
+      "name": "Mental Health Services",
+      "Rating": 5.0
+    } ,
+    {
+      "name": "Prescription", 
+      "Rating": 5.0, 
+      "Description": "Coverage for medicine provided by your providers.",
+      "programId": "P014"
+    }          
+],
+"Nurses Help Line": [
+    {
+       "Description": "24-Hour Nurse Advice Line: All members can call to receive medical advice from registered nurses 24 hours a day, 7 days a week, every day of the year."
+    }
+],
+"Special Needs Care": [
+    {
+      "name": "Special Needs Care",
+      "Rating": 5.0,
+      "Description": "Care Management: We offer targeted care management programs to children and adults. Some programs include:• Asthma • Diabetes • HIV/AIDS • High Risk Pregnancy Care managers are trained to help members, their family and their PCP’s arrange services (including referrals to special care facilities for highly specialized care) that may be needed to manage illnesses. Choosing a health care plan is a big decision and we want you to have the facts you need to make the choice that’s right for you."
+    }
+] ,
+"Other": [
+  {
+    
+    "Description": "Putting you first: At WellCare, we put you and your family first. This means you get the care and services you."
+  }
+] 
+   
+  },
+  {
+    "planId": 4, 
+    "planName": "Amerigroup",
+    "planRating": 5.0, 
+    "planDescription": "Amerigroup New Jersey, Inc.",    
+    "planAvailable": "Available in ALL counties",
+    "planCode": "1-877-453-4080 • TTY 711", 
+    "planUrl": "www.myamerigroup.com/nj", 
+    
+    
+    "benefits": 
+       [ {
+          "name": "Copay",
+          "Rating": 3.0
+        },
+        {
+          "name": "Diabetic Care",
+          "Rating": 3.0
+        },
+        {
+          "name": "Healthy Living & Wellness Incentives",
+          "Rating": 5.0,
+          "Description": "Gift cards for completing recommended health screenings, such as: lead screenings for children and diabetes services, such as an annual eye exam and Hemoglobin A1c testing."
+        },
+        {
+            "name": "Help and Transportation",
+            "Rating": 3.0,
+            "Description": "Free Online Resources: for members to help find food, jobs, housing and other things you may need in the community.<br>Community Events and Workshops: about asthma, diabetes, nutrition, stress relief, & more.</br>"
+          },
+          {
+              "name": "Kids Health",
+              "Rating": 3.0
+            },    
+            {
+              "name": "Pain Management",
+              "Rating": 5.0
+            },  
+            {
+              "name": "How much I have to pay for services",
+              "Rating": 3.0
+            },  
+            {
+              "name": "Pregnancy Care",
+              "Rating": 5.0,
+              "Description": "Extra Support to Moms: A program with healthy rewards to help support you through pregnancy, delivery, and your baby’s first few months."
+            },
+            {
+              "name": "Vision Services",
+              "Rating": 5.0,
+              "Description": "Eye and Dental Benefits: Get routine preventive vision and dental care, including a $100 credit toward contact lenses for qualifying members, selected frames and more."
+            },
+            {
+              "name": "Renal Dialysis",
+              "Rating": 3.0
+            },
+            {
+              "name": "Mental Health Services",
+              "Rating": 5.0
+            } ,
+            {"name": "Prescription", 
+              "Rating": 5.0, 
+              "Description": "Prescription Drug Coverage for the medicine you need to stay in good health.<br></br>Over-the-Counter Drugs: Money for OTC items every quarter — no prescription needed.",
+              "programId": "P014"
+            }           
+        ],
+        "Nurses Help Line": [
+            {
+               "Description": "24-Hour Nurse HelpLine: Get medical advice and information from a nurse 24 hours a day, 7 days a week."
+            }
+        ],
+        "Special Needs Care": [
+            {
+              "name": "Special Needs Care",
+              "Rating": 5.0,
+              "Description": "Special Needs Care Management: All members with special needs have a Care Manager to assist with an individualized plan of care, scheduling of appointments, and arranging transportation to appointments when needed."
+            }
+        ] ,
+        "Other": [
+          {
+            
+            "Description": "Since 1996, Amerigroup Community Care has proudly served NJ FamilyCare members in New Jersey. With our experience, we understand what you want from a health plan. Let us help you get the most from your NJ FamilyCare benefits!<br></br>No Referrals Needed: See any of our in-network providers, not just limited to primary care, dentists and OB/GYNs."
+          }
+      ] 
+   
+  }
+  ]
+
+
+}

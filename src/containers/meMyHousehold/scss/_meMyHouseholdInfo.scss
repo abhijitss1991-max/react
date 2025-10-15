@@ -1,0 +1,218 @@
+.workflow-engine {
+    .row {
+        &.sections {
+            .section{
+                
+                &.section-id-24411 {
+                    
+					@media (max-width:1024px) and (min-width:320px){
+						.section-fields {
+							.field.field-type-add_more.field-name-addmore {
+								.add-more-container {
+									.add-more-row {
+										.btn.remove-btn {
+											width: 110px; 
+										}
+									}
+								}
+							}
+						}
+					}
+					@media (max-width: 414px) and (min-width: 320px) {
+						.section-fields {
+							.field.field-type-select.field-name-suffix {
+								.form-group {
+									margin-top: -36px;
+								}
+							}
+							.field.field-type-select.field-name-maritalstatus {
+								.form-group {
+									margin-top: -28px;
+								}
+							}
+							.field.field-type-input.field-name-firstname {
+								.invalid-feedback.d-block {
+									margin-top: -9px;
+								}
+							}
+							.field.field-type-input.field-name-lastname {
+								.invalid-feedback.d-block {
+									margin-top: -9px;
+								}
+							}
+							.field.field-type-input.field-name-middlename {
+								.form-group {
+									margin-top: 8px;
+								}
+							}
+						}
+					}
+					@media (max-width: 1024px) and (min-width: 415px) {
+						.section-fields {
+							.field.field-type-select.field-name-suffix {
+								.form-group {
+									margin-top: -9px;
+								}
+							}
+						}
+					}
+                }
+                
+                &.section-id-24449 {
+                    
+                }
+
+                &.section-id-24454{
+                    
+                }
+
+                &.section-id-24478{
+
+                }
+
+                &.section-id-24483 {
+					.section-fields {
+						@media (max-width: 414px) and (min-width: 320px) {
+							.field.field-type-input.field-name-homephonenumber {
+								.form-group {
+									margin-top: 5px;
+								}
+								.invalid-feedback.d-block {
+									margin-top: -11px;
+								}
+							}
+							.field.field-type-input.field-name-emailaddress {
+									.invalid-feedback.d-block {
+										margin-top: -9px;
+									}
+							}
+						}
+					}
+                }
+                
+                &.section-id-24494 {
+					@media (max-width: 414px) and (min-width: 320px) {
+						.section-fields {
+							.field.field-type-radio.field-name-homeless {
+								.bmd-label-floating.false {
+									width: 328px;
+								}
+								.tooltip-link {
+									margin-right: -165px;
+								}
+							}
+						}
+					}
+                }
+
+                &.section-id-245071{
+                    .section-fields{
+                        color: #000;
+                        font-size: 18px;
+                    }
+                }
+
+                &.section-id-24523{
+                    .section-fields{
+                        .field-name-homeandmailingaddressessame{
+                                .form-group{
+                                   input[type=radio]:disabled{
+                          cursor: not-allowed;
+                                   }
+                               }
+                            }
+                        }
+                }
+
+                &.section-id-24532{
+                    .section-fields{
+                        color: #AAAFB9;
+                        font-size: 18px;
+    
+                        input[type=text]:enabled {
+                            color: #000;
+    
+                          }
+    
+                          input[type=text]:disabled {
+                            color: #AAAFB9;
+    
+                          }
+                          select:enabled{
+                            color: #000;
+                            border-bottom: 1px solid #AAAFB9;
+                          }
+                        select:disabled{
+                            color: #AAAFB9;
+                            border-bottom: 1px solid #AAAFB9;
+                        }
+                        .field {
+                                &.field-type-input.field-name-mailingaddressline1 {
+                                    @media (max-width: 414px) and (min-width: 320px) {
+                                        .invalid-feedback.d-block {
+                                            margin-top: -9px;
+                                        }
+                                    }
+                                }
+                                &.field-type-input.field-name-mailingaddressline2 {
+                                    @media (max-width: 414px) and (min-width: 320px) {
+                                        .form-group {
+                                            margin-top: 10px;
+                                        }
+                                    }
+                                }
+                                &.field-type-select.field-name-mailingstate{
+                                    @media (max-width: 414px) and (min-width: 320px) {
+                                        .form-group {
+                                            margin-top: 0px;
+                                        }
+                                    }
+                                }
+                                &.field-type-input.field-name-mailingcity {
+                                    @media (max-width: 414px) and (min-width: 320px) {
+                                        .form-group {
+                                            margin-top: 10px;
+                                        }
+                                        .invalid-feedback.d-block {
+                                            margin-top: -9px;
+                                        }
+                                    }
+                                }
+                                &.field-type-input.field-name-mailingzipcode {
+                                    @media (max-width: 414px) and (min-width: 320px) {
+                                        .form-group {
+                                            margin-top: 20px;
+                                        }
+                                        .invalid-feedback.d-block {
+                                            margin-top: -9px;
+                                        }
+                                    }
+                                }
+                                &.field-type-input.field-name-mailingcounty {
+                                    @media (max-width: 414px) and (min-width: 320px) {
+                                        .form-group {
+                                            margin-top: 10px;
+                                        }
+                                    }
+                                }
+                                &.field-type-select.field-name-mailingstate {
+                                    @media (max-width: 1024px) and (min-width: 415px) {
+                                        .form-group {
+                                            margin-top: -10px;
+                                        }
+                                    }
+                                }
+                         }
+                    }
+                }
+
+                &.section-id-38652 {	
+                }
+                
+                &.section-id-40881{
+                   
+                }
+        }
+    }
+}
+}

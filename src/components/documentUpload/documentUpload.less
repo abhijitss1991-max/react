@@ -1,0 +1,681 @@
+@import '../../resources/constants.less';
+
+.section-ph-text {
+    text-align: center;
+    font-size : 20px;
+}
+
+.section-docupload-header {
+    border-collapse: collapse;
+    text-align     : center;
+    font-size      : 150%;
+    font-weight    : bold;
+    padding        : 2%;
+
+}
+.section-uploaddoc-header{
+    border-collapse: collapse;
+    text-align     : center;
+    font-size      : 150%;
+    font-weight    : bold;
+    padding        : 4%;
+
+}
+
+.section-ph-info {
+    border-collapse : collapse;
+    text-align      : left;
+    font-size       : 16px;
+    width           : 2px;
+    border          : solid 0.5px @dark-grey;
+    font-weight     : 700;
+    padding         : 15px 0 15px 15px;
+    background-color: @dark-grey;
+    color           : @white;
+    height          : 60px;
+}
+
+.add-row-section {
+	border: solid 0.5px @light-grey;
+	@media (max-width: 767px) {
+		border: solid 0.5px @grey;
+    }
+    .delete-pad {
+        padding-left: 3rem;
+    }
+}
+
+.add-file {
+    border : solid 0.5px @black;
+    margin : 20px 0;
+    width  : 100%;
+    padding: 0px;
+}
+
+.browse-mini-section {
+    display  : inline-block;
+    padding  : 2%;
+    font-size: 15px;
+    img{
+        max-width: 20px;
+    }
+
+    ::-webkit-input-placeholder {
+        font-size: 20px;
+    }
+}
+
+.dropdown-section {
+    margin-top: 20px;
+}
+.form-dropdown
+{
+    width:100%;
+}
+
+.table-two-button {
+    display: inline-block;
+    width  : 300px;
+}
+
+.add-more-button {
+    padding: 10px 8px;
+    margin-top: 20px;
+}
+
+.delete-button {
+    cursor: pointer;
+    display: inline-block;
+    padding: 7px 0;
+    color: @black;
+    img{
+        height:25px;
+    }
+}
+
+.delete-button-one {
+    color           : @white;
+    background-color: @white;
+    border          : @white;
+}
+
+.browse-section {
+    border-collapse: collapse;
+    border         : solid 2px @light-grey;
+}
+
+
+
+.uploadtosubmit-button {
+    border-collapse: collapse;
+    border         : solid 1px @light-grey;
+    display        : flex;
+    justify-content: center;
+    align-content  : center;
+    padding        : 4%;
+}
+
+.second-button {
+    border-collapse: collapse;
+    display        : flex;
+    justify-content: center;
+    align-content  : center;
+    padding        : 2%;
+}
+
+.addmorebutton {
+    background-color: blue;
+    color           : white;
+}
+
+.upload-button {
+    background-color: @dark-blue;
+    font-size       : 18px;
+    padding         : 15px;
+    font-weight     : bold;
+}
+
+.upload-button-change {
+    background-color: @white;
+    width           : 270px;
+    font-size       : 18px;
+    padding         : 15px;
+    font-weight     : bold;
+    color           : @dark-blue;
+    border-color    : @dark-blue;
+}
+.fff{
+    padding:0%;
+    margin: 0%;
+}
+
+.rc-table-one {
+    display        : none;
+    //border-collapse: collapse;
+    border:  0.5px solid @light-grey;
+    margin-left: 1;
+    border-bottom-width: 0px;
+    border-left-width: 0px;
+    border-right-width: 0px;
+}
+
+.section-one {
+    .react-collapsible {
+        width: 150%;
+        thead {
+                background-color: @white;
+            tr {
+                th {
+                    border:  0.5px solid @white  !important;
+              }
+            }
+        }
+
+        tbody {
+            tr {
+                border: 0.5px solid @light-grey  !important;
+
+                td {
+                    padding    : 5px 10px !important;
+                    font-size  : 19px !important;
+                    font-weight: 400 !important;
+                    color      : @black  !important;
+
+                    p {
+                        &.child-cell {
+                            margin-bottom: 0px;
+                            padding      : 5px;
+
+                            .child-label {
+                                font-size     : 14px;
+                                font-weight   : 500;
+                                color         : @black;
+                                letter-spacing: 0px;
+                                margin-left   : 0px;
+                                flex-basis    : 50%;
+                                padding       : 5px;
+                                text-transform: capitalize;
+                            }
+
+                            .child-content {
+                                padding: 5px;
+                            }
+                        }
+                    }
+                }
+            }
+
+            tr:first-child {
+                border-top: 0.5px solid @dark-grey  !important;
+            }
+        }
+    }
+}
+
+.section-two {
+    padding: 0%;
+    margin: 0%;
+    .react-collapsible {
+
+        thead {
+            background-color: @grey;
+            color           : @black  !important;
+            font-size       : 20px !important;
+            letter-spacing  : 0px !important;
+            text-transform  : capitalize !important;
+
+            tr {
+
+                th {
+                    padding    : 10px !important;
+                    border     : 0.5px solid @light-grey  !important;
+                    font-weight: 500 !important;
+                    min-width: 2rem;
+                }
+            }
+        }
+
+        tbody {
+            tr {
+                border: 0.5px solid @light-grey  !important;
+
+                td {
+                    padding    : 5px 10px !important;
+                    font-size  : 19px !important;
+                    font-weight: 400 !important;
+                    color      : @black  !important;
+                    min-width: 2rem;
+                    p {
+                        &.child-cell {
+                            margin-bottom: 0px;
+                            padding      : 5px;
+
+                            .child-label {
+                                font-size     : 14px;
+                                font-weight   : 500;
+                                color         : @black;
+                                letter-spacing: 0px;
+                                margin-left   : 0px;
+                                flex-basis    : 50%;
+                                padding       : 5px;
+                                text-transform: capitalize;
+                            }
+
+                            .child-content {
+                                padding: 5px;
+                            }
+                        }
+                    }
+                }
+            }
+
+            tr:first-child {
+                border-top: 0.5px solid @dark-grey  !important;
+            }
+        }
+    }
+    .react-collapsible-page{
+        align-content: center;
+        text-align: center;
+        justify-content: center;
+        font-size: 20px;
+        border-color: @white;
+    }
+}
+.second-table{
+    margin:0%;
+    padding: 0%;
+}
+.view-button{
+    width: 60%;
+    font-size: 20px;
+    padding: 2%;
+}
+
+.current-page{
+    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-color: orange;
+}
+.file-label
+{
+    display: block;
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    padding: 5px 10px;
+}
+.file-text{
+    padding: 7px;
+    color: @dark-grey;
+    overflow: hidden;
+    label{
+        display: block;
+        margin: 0;
+        margin-left:10px;
+        text-overflow: ellipsis;
+        overflow: hidden;
+        white-space: nowrap;
+        cursor:pointer;
+    }
+}
+.column-text
+{
+    padding: 15px 0;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    &.date{
+        padding-left:15px;
+        color: @black;
+    }
+}
+button:disabled{
+    cursor: not-allowed;
+}
+.display-documents .react-collapsible-theme table.react-collapsible thead tr th {
+    padding-left: 8px;
+}
+
+.display-documents
+        {
+.react-collapsible-theme{
+    .react-collapsible-page {
+        font-size: 1.4rem;
+        font-weight: 200;
+        display: block;
+        margin: 19px 0;
+        text-align: center;
+        font-size: 16px;
+        font-weight: 500;
+        .arrow-left{
+            cursor: pointer;
+        }
+        .arrow-right{
+            cursor: pointer;
+        }
+    }
+    table{
+
+    	&.react-collapsible{
+            thead{
+                background-color: @dark-grey;
+                height: 60px;
+              }
+                th{
+                    border-collapse: collapse;
+                    text-align: left;
+                    font-size: 16px;
+                    width: auto;
+                    //border: solid 0.5px @light-grey;
+                    font-weight: 700;
+                    padding: 5px 0 5px 0px;
+                    //background-color: @light-grey;
+                    background-color: @dark-grey;
+                    text-transform: capitalize;
+                    min-width: auto;
+                    color: #fff  !important;
+                    @-moz-document url-prefix() {
+                        width: 0%;
+                    }
+                    @media all and (-ms-high-contrast: none), (-ms-high-contrast: active) {
+                        // IE10+ CSS here
+                        width: 0%;
+                    }
+                    &.column-programName {
+                        min-width: 10rem;
+                        color: @white;
+                    }
+                    &.column-personName {
+						max-width: 10rem !important;
+                        color: @white;
+                    }
+                    &.column-docType {
+                        color: @white;
+                    }
+                    &.column-uploadDate {
+                        color: @white;
+                    }
+                }
+                tr {
+                    border: solid 0.5px @light-grey;
+                    td{
+                            color: rgba(0, 0, 0, 0.54);
+                            padding: 15px 0;
+                            font-size: 1rem;
+                            font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+                            font-weight: 400;
+                            line-height: 1;
+                            letter-spacing: 0.00938em;
+                            text-align: "center";
+                            min-width: auto;
+                            padding-left:10px;
+                            &.programName {
+                                max-width: 10rem;
+                            }
+                            &.personName{
+								max-width: 10rem !important;
+                                span {
+                                    color: @black;
+                                }
+                            }
+                            &.docType{
+                                max-width: 10rem;
+                                overflow: hidden;
+                                white-space: nowrap;
+                                text-overflow: ellipsis;
+                                color: @black;
+                            }
+                            &.uploadDate{
+                                color: @black;
+                            }
+                            .form-dropdown{
+                                label{
+                                    top:-15px;
+                                    color: @black;
+                                }
+                            }
+                            .display-dropdown{
+                                width: 100%;
+                                margin-top:0;
+                                #select-programName{
+                                    color: @black;
+                                }
+                            }
+                            .delete-button-one{
+                                cursor: pointer;
+                                img{
+                                    height:25px;
+                                }
+                            }
+                            .btn{
+                                padding: 3px 20px;
+                                font-size: 15px;
+                                background: #0462fd !important; 
+                                border: none;
+                                @media all and (-ms-high-contrast: none), (-ms-high-contrast: active) {
+                                    // IE10+ CSS here
+                                    margin-left: -60px;
+                                }
+                                // @-moz-document url-prefix() {
+                                //     // CSS Property
+                                //     margin-left: -60px;
+                                // }
+                            }
+
+                    }
+                }
+             }
+		}
+		.accordion {
+				.card {
+					.card-header {
+						min-height: 70px;
+						background-color: @light-grey;
+						border-bottom: none;
+						border-bottom: 2px solid @grey;
+
+						.application-header-title {
+							color: @black;
+							font-size: 18px;
+							text-decoration: none;
+							line-height: 20px;
+							font-weight: 600;
+						}
+
+						.application-header-text {
+							color: @black;
+							font-size: 18px;
+							text-decoration: none;
+							line-height: 20px;
+							word-break: break-all;
+						}
+					}
+
+					.card-header:first-child {
+						border-top: 1px solid @grey;
+					}
+
+					.card-body {
+						border-bottom: 1px solid @grey;
+						.application-header-title {
+							color: @black;
+							font-size: 18px;
+							text-decoration: none;
+							line-height: 30px;
+							font-weight: 600;
+						}
+
+						.application-header-text {
+							color: @black;
+							font-size: 18px;
+							text-decoration: none;
+							line-height: 30px;
+						}
+
+						.btn-transperant-outline-dark {
+							color: #274463;
+							border: 2px solid #274463;
+							font-size: 14px;
+							padding: 8px 20px;
+							background-color: transparent;
+							width: 150px;
+						}
+
+						.btn-transperant-outline-dark:focus {
+							border: 2px solid @sky-blue;
+						}
+					}
+				}
+			}
+
+
+    }
+}
+
+.table-no-data {
+	&.display-documents {
+		.react-collapsible-theme {
+			table {
+
+				&.react-collapsible{
+					th {
+						&.column-programName {
+							min-width: auto;
+						}
+                    }
+				}
+			}
+		}
+	}
+}
+
+.mobile-label
+{
+    display: none;
+}
+
+.upload-btn-dark, .upload-btn-dark:hover {
+	background-color: @dark-blue !important;
+	border-color: @dark-blue !important;
+}
+
+@media (max-width: 991px) {
+	.view-btn-column {
+		width: 100px;
+	}
+}
+
+@media (min-width: 2000px) {
+    .container {
+        max-width: 1700px;
+    }
+}
+
+@media (max-width: 767px){
+    .section-ph-info{
+        display: none;
+    }
+    .mobile-label
+    {
+        display: block;
+        padding:0;
+        padding-top: 15px;
+        font-weight: bold;
+        font-size: 18px;
+        padding-bottom: 15px;
+    }
+    .dropdown-section
+    {
+        margin-top: 0;
+    }
+
+    .add-file
+    {
+        margin:0;
+    }
+    label + .MuiInput-formControl.MuiInput-underline{
+        margin-top:0;
+    }
+    .MuiInputLabel-animated.MuiInputLabel-formControl
+    {
+        top:-18px;
+    }
+    .mobile-hide
+    {
+        display: none;
+    }
+    .mobile-margin
+    {
+        margin-bottom: 20px;
+    }
+    .mobile-full
+    {
+        width:100%;
+        display: block;
+        margin-bottom:20px;
+    }
+    .second-button.col{
+        display: block;
+    }
+    .table-two-button
+    {
+        width:100%;
+    }
+    .react-collapsible
+    {
+        thead{
+            display:none;
+        }
+        tr{
+            display: flex;
+            flex-direction: column;
+            td{
+                width: 100%;
+                max-width:100%;
+                display:block;
+            }
+        }
+    }
+    .display-documents .react-collapsible-theme table.react-collapsible tr td
+    {
+        padding: 20px;
+        width: 100%;
+        max-width:100%;
+        display:block;
+        &.programName
+        {
+            width: 100%;
+            max-width:100%;
+            display:block;
+        }
+    }
+}
+
+.react-collapsible {
+	.no-results td{
+		display: none;
+	}
+}
+
+.MuiCheckbox-colorSecondary {
+	&.Mui-checked {
+		color: @dark-blue !important;
+	}
+	&.Mui-checked:hover, &.Mui-checked:focus {
+		background-color: @grey !important;
+	}
+}
+
+.MuiCheckbox-colorSecondary:hover, .MuiCheckbox-colorSecondary:focus {
+	background-color: @grey !important;
+}
+.first-row-bg-grey {
+	@media (max-width: 767px) {
+		background-color: @grey  !important;
+	}
+}
+.PrivateSwitchBase-root-177 {
+	padding: 3px 0 !important;
+}

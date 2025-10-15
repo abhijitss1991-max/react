@@ -1,0 +1,324 @@
+{
+	"statusCode": 200,
+	"timestamp": 1574856252,
+	"message": "SUCCESSFULLY DATA FETCHED",
+	"data": {
+		"stateId": "GA",
+		"languageId": "en",
+		"screenName": "ViewAnnouncement",
+		"pageId": "2907",
+		"pageName": "ViewAnnouncement page",
+		"config": {
+			"id": "42",
+			"align": "center",
+			"backgroundImage": {
+				"url": "\/src\/resources\/images\/white_tick.png",
+				"size": "",
+				"alt": "",
+				"position": ""
+			}
+		},
+		"content": {
+			"header": {
+				"config": {
+					"id": "43",
+					"align": "center",
+					"theme": "theme-background-light"
+				},
+				"content": {
+					"logoDetails": {
+						"items": [
+							{
+								"id": "4",
+								"url": "\/src\/resources\/images\/state_logo.png",
+								"altText": "State logo",
+								"title": "",
+								"textAlign": "center",
+								"href": "http:\/\/dhhs.ne.gov\/Pages\/default.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"welcomeMessage": {
+						"text": "Welcome"
+					},
+					"navigationDetails": {
+						"theme": "theme-background-light",
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "2664",
+								"text": "HOME",
+								"href": "\/home",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "2665",
+								"text": "HELP",
+								"href": "https:\/\/gateway.ga.gov\/access\/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "2666",
+								"text": "ABOUT US",
+								"href": "http:\/\/dhhs.ne.gov\/Pages\/About-DHHS.aspx",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "2667",
+								"text": "MY ACCOUNT",
+								"href": "#",
+								"highlight": false,
+								"target": "_self",
+								"subMenu": [
+									{
+										"id": "2669",
+										"text": "My Profile",
+										"href": "#myprofile",
+										"target": "_self",
+										"highlight": false
+									},
+									{
+										"id": "2668",
+										"text": "Logout",
+										"href": "\/logout",
+										"target": "_self",
+										"highlight": false
+									}
+								]
+							}
+						]
+					},
+					"languageDetails": {
+						"textAlign": "right",
+						"defaultLang": {
+							"value": "en",
+							"title": "English"
+						},
+						"options": [
+							{
+								"value": "en",
+								"title": "English"
+							},
+							{
+								"value": "vi",
+								"title": "Ti\u1ebfng Vi\u1ec7t"
+							},
+							{
+								"value": "uk",
+								"title": "\u0410\u041d\u0413\u041b\u0406\u0419\u0421\u042c\u041a\u0410"
+							},
+							{
+								"value": "ru",
+								"title": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+							},
+							{
+								"value": "es",
+								"title": "ESPA\u00d1OLA"
+							},
+							{
+								"value": "pt",
+								"title": "Portugu\u00eas"
+							},
+							{
+								"value": "zh",
+								"title": "\u82f1\u8bed"
+							}
+						]
+					}
+				}
+			},
+			"footer": {
+				"config": {
+					"id": "52",
+					"align": "center",
+					"theme": "theme-background-dark-grey"
+				},
+				"content": {
+					"mainContent": {
+						"textAlign": "left",
+						"headline": {
+							"text": "State Information"
+						},
+						"text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+					},
+					"contactDetails": {
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "9100",
+								"text": "Chat with Us",
+								"iconDetails": {
+									"url": "\/src\/resources\/images\/chat_icon.png"
+								},
+								"altText": "Chat with Us",
+								"title": "",
+								"href": "https:\/\/kog.chfs.ky.gov\/public\/contact\/"
+							},
+							{
+								"id": "18",
+								"text": "Call Us",
+								"iconDetails": {
+									"url": "\/src\/resources\/images\/phone_icon.png"
+								},
+								"altText": "Call Us",
+								"title": "",
+								"href": "https:\/\/kog.chfs.ky.gov\/public\/contact\/"
+							},
+							{
+								"id": "20",
+								"text": "Email Us",
+								"iconDetails": {
+									"url": "\/src\/resources\/images\/email_icon.png"
+								},
+								"altText": "Email Us",
+								"title": "",
+								"href": "https:\/\/kog.chfs.ky.gov\/public\/contact\/"
+							}
+						]
+					},
+					"policyLinks": {
+						"textAlign": "center",
+						"items": [
+							{
+								"id": "22",
+								"text": "Privacy Policy",
+								"href": "http:\/\/www.nebraska.gov\/policies\/",
+								"target": "_blank"
+							},
+							{
+								"id": "23",
+								"text": "Accessibility Policy",
+								"href": "http:\/\/www.nebraska.gov\/policies\/",
+								"target": "_blank"
+							},
+							{
+								"id": "24",
+								"text": "Non-discrimination Policy",
+								"href": "http:\/\/dhhs.ne.gov\/Pages\/Non-Discrimination-Notice.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"copyright": {
+						"textAlign": "center",
+						"text": "&copy; 2012-2019. All Rights Reserved."
+					}
+				}
+			},
+			"ViewAnnouncement": {
+				"config": {
+					"id": "ViewAnnouncement",
+					"align": "center",
+					"theme": "theme-background-light-grey"
+				},
+				"content": {
+					"headline": {
+						"text": "<strong>Welcome to State Announcements<\/strong>"
+					},
+					"announcements": [
+						{
+							"id": 1,
+							"headline": {
+								"title": "Open enrollment begins soon -",
+								"text": "Add or change your insurance coverage to better fit your needs- XX\/XX\/XXXX(Date Published)"
+							}
+						},
+						{
+							"id": 2,
+							"headline": {
+								"title": "Beware of Scams - ",
+								"text": "Never give your SSN or other information to callers claiming to be from the SSA- XX\/XX\/XXXX(Date Published)"
+							}
+						},
+						{
+							"id": 3,
+							"headline": {
+								"title": "New Program Initiatives for SNAP beneficiaries - ",
+								"text": "SNAP has expanded coverage to reach more families-XX\/XX\/XXXX(Date Published)"
+							}
+						},
+						{
+							"id": 4,
+							"headline": {
+								"title": "Improving Oral Health Care Delivery in Medicaid and CHIP - ",
+								"text": "A Toolkit for States, CMS is working with states to improve their data on children\u2019s oral health care services and develop oral health action plans that identify gaps, target interventions, and monitor progress. This toolkit was developed to help states achieve the goals of the CMS Oral Health Initiative through a data-driven quality improvement (QI) process that can be tailored to each state\u2019s needs and priorities-XX\/XX\/XXXX(Date Published)."
+							}
+						},
+						{
+							"id": 5,
+							"headline": {
+								"title": "Resources to Improve Medicaid for Children and Adolescents -",
+								"text": "The National Academy for State Health Policy (NASHP) resource page provides state policymakers, Medicaid officials, and other interested parties with state-specific information about strategies for delivering the Medicaid benefit for children and adolescents in states around the country-XX\/XX\/XXXX(Date Published)."
+							}
+						},
+						{
+							"id": 6,
+							"headline": {
+								"title": "Proposed Changes in Temporary Assistance For Needy Families (TANF) -",
+								"text": "8,000 State children, will be affected by proposed changes to a major state welfare program. It\u2019s called Temporary Assistance for Needy Families. It was part of the Governor\u2019s announcement Monday making changes to two of the state\u2019s major welfare programs. The Governor proposes two things for the Temporary Assistance for Needy Families program, or TANF-XX\/XX\/XXXX(Date Published)."
+							}
+						}
+					],
+					"primaryButton": {
+						"id": "16336",
+						"text": "BACK TO HOME",
+						"href": "#",
+						"target": "_blank"
+					}
+				}
+			},
+			"banner": {
+				"config": {
+					"id": "567",
+					"align": "right",
+					"theme": "theme-background-dark",
+					"bannerImage": {
+						"alt": "banner image",
+						"title": "",
+						"url": "\/src\/resources\/images\/small_banner.jpg"
+					},
+					"height": "short"
+				},
+				"content": {
+					"headline": {
+						"text": "Announcements"
+					},
+					"paragraph": {
+						"text": ""
+					},
+					"primaryButton": {
+						"id": "16338",
+						"href": "#",
+						"text": "",
+						"target": ""
+					},
+					"hatchText": {
+						"text": ""
+					},
+					"modal": {
+						"id": "16338",
+						"title": "",
+						"paragraph": "",
+						"primaryButton": {
+							"id": "16338",
+							"href": "#",
+							"text": "",
+							"target": ""
+						},
+						"closeLink": {
+							"image_url": "",
+							"url": "",
+							"altText": "",
+							"title": ""
+						}
+					}
+				},
+				"className": ""
+			}
+		}
+	}
+}

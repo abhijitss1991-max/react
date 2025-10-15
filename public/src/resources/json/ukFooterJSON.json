@@ -1,0 +1,88 @@
+{
+  "config": {
+    "id": "52",
+    "align": "center",
+    "theme": "theme-background-dark-grey"
+  },
+  "content": {
+    "mainContent": {
+      "textAlign": "left",
+      "headline": {
+        "text": "Державна інформація"
+      },
+      "text": "Of Департамент соціальних і сімейних послуг допомагає дітям і сім'ям досягти успіху як дорослі і допомагає людям похилого віку та інвалідам жити з гідністю та повагою. Наша мета - сприяти розвитку здорових сімей і безпечніших, процвітаючих громад"
+    },
+    "contactDetails": {
+      "textAlign": "right",
+      "items": [
+        {
+          "id": "9099",
+          "text": "Реєстрація виборців",
+          "iconDetails": {
+            "url": "/src/resources/images/notes.png"
+          },
+          "altText": "Реєстрація виборців",
+          "title": "",
+          "href": "https://www.google.com/"
+        },
+        {
+          "id": "9100",
+          "text": "Спілкуйтеся з нами",
+          "iconDetails": {
+            "url": "/src/resources/images/chat_icon.png"
+          },
+          "altText": "Спілкуйтеся з нами",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        },
+        {
+          "id": "18",
+          "text": "Зателефонуйте нам",
+          "iconDetails": {
+            "url": "/src/resources/images/phone_icon.png"
+          },
+          "altText": "Зателефонуйте нам",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        },
+        {
+          "id": "20",
+          "text": "Надішліть нам електронного листа",
+          "iconDetails": {
+            "url": "/src/resources/images/email_icon.png"
+          },
+          "altText": "Надішліть нам електронного листа",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        }
+      ]
+    },
+    "policyLinks": {
+      "textAlign": "center",
+      "items": [
+        {
+          "id": "22",
+          "text": "Політика конфіденційності",
+          "href": "http://www.nebraska.gov/policies/",
+          "target": "_blank"
+        },
+        {
+          "id": "23",
+          "text": "Політика доступності",
+          "href": "http://www.nebraska.gov/policies/",
+          "target": "_blank"
+        },
+        {
+          "id": "24",
+          "text": "Політика недискримінації",
+          "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+          "target": "_blank"
+        }
+      ]
+    },
+    "copyright": {
+      "textAlign": "center",
+      "text": "&copy; 2012-2019. All Rights Reserved."
+    }
+  }
+}

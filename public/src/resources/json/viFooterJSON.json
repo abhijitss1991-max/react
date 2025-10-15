@@ -1,0 +1,88 @@
+{
+  "config": {
+    "id": "52",
+    "align": "center",
+    "theme": "theme-background-dark-grey"
+  },
+  "content": {
+    "mainContent": {
+      "textAlign": "left",
+      "headline": {
+        "text": "Thông tin nhà nước"
+      },
+      "text": "Bộ Dịch vụ Xã hội và Gia đình giúp trẻ em và gia đình thành công khi trưởng thành và giúp người già và người khuyết tật sống với nhân phẩm và sự tôn trọng. Mục tiêu của chúng tôi là thúc đẩy các gia đình khỏe mạnh hơn và các cộng đồng thịnh vượng hơn, an toàn hơn."
+    },
+    "contactDetails": {
+      "textAlign": "right",
+      "items": [
+        {
+          "id": "9099",
+          "text": "Đăng ký của cử tri",
+          "iconDetails": {
+            "url": "/src/resources/images/notes.png"
+          },
+          "altText": "Đăng ký của cử tri",
+          "title": "",
+          "href": "https://www.google.com/"
+        },
+        {
+          "id": "9100",
+          "text": "Trò chuyện với chúng tôi",
+          "iconDetails": {
+            "url": "/src/resources/images/chat_icon.png"
+          },
+          "altText": "Trò chuyện với chúng tôi",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        },
+        {
+          "id": "18",
+          "text": "Gọi cho chúng tôi",
+          "iconDetails": {
+            "url": "/src/resources/images/phone_icon.png"
+          },
+          "altText": "Gọi cho chúng tôi",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        },
+        {
+          "id": "20",
+          "text": "Gửi email cho chúng tôi",
+          "iconDetails": {
+            "url": "/src/resources/images/email_icon.png"
+          },
+          "altText": "Gửi email cho chúng tôi",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        }
+      ]
+    },
+    "policyLinks": {
+      "textAlign": "center",
+      "items": [
+        {
+          "id": "22",
+          "text": "Chính sách bảo mật",
+          "href": "http://www.nebraska.gov/policies/",
+          "target": "_blank"
+        },
+        {
+          "id": "23",
+          "text": "Chính sách tiếp cận",
+          "href": "http://www.nebraska.gov/policies/",
+          "target": "_blank"
+        },
+        {
+          "id": "24",
+          "text": "Chính sách không phân biệt đối xử",
+          "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+          "target": "_blank"
+        }
+      ]
+    },
+    "copyright": {
+      "textAlign": "center",
+      "text": "&copy; 2012-2019. All Rights Reserved."
+    }
+  }
+}

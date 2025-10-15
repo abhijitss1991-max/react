@@ -1,0 +1,142 @@
+{
+    "stateId": "GA",
+    "languageId": "en",
+    "screenName": "Administrator Dashboard",
+    "pageId": "",
+    "pageName": "Administrator Dashboard",
+    "header": {
+      "config": {
+        "id": "1",
+        "welcomeHeaderText": "Welcome",
+        "logOutButton": "LOGOUT",
+        "ImageWithLink": "/src/resources/images/state_logo.png"
+      }
+    },
+    "content": {
+      "banner": {
+        "config": {
+          "id": "2",
+          "align": "right",
+          "theme": "theme-background-dark",
+          "bannerImage": {
+            "alt": "banner image",
+            "title": "",
+            "url": "/src/resources/images/clip.png"
+          },
+          "height": "short"
+        },
+        "content": {
+          "text": "Administrator Dashboard",
+          "breadCrumb": ""
+        }
+      },
+      "welcomeText": {
+        "mainText": "Welcome to Administrator Dashboard",
+        "subText": ""
+      },
+      "buttons": {
+        "config": {
+          "id": "3",
+          "viewReportButton": "VIEW REPORTS",
+          "viewUserButton": "VIEW USERS",
+          "modifyJSONButton": "MODIFY JSON"
+        }
+      },
+      "labels": {
+        "config": {
+          "id": "4",
+          "configTileText": "Configuration ",
+          "PublishTitleText": "Publisher",
+          "userAccountText": "User Account",
+          "managementText": "Management",
+          "reportText": "Reports and",
+          "Analytics": "Analytics",
+          "userAccountPh": "PH - Texts for User Account management",
+          "configPublishPh": "PH -  for JSON Files",
+          "reportPh": "PH - Texts for reports and Analytics",
+          "reportImg": "/src/resources/images/reports.png",
+          "userAccImg": "/src/resources/images/user_account.png",
+          "configPubImg": "/src/resources/images/json-file.svg"
+        }
+      }
+    },
+    "footer": {
+      "config": {
+        "id": "1",
+        "align": "center",
+        "theme": "theme-background-dark-grey"
+      },
+      "content": {
+        "mainContent": {
+          "textAlign": "left",
+          "headline": {
+            "text": "State Information"
+          },
+          "text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+        },
+        "contactDetails": {
+          "textAlign": "right",
+          "items": [
+            {
+              "id": "9100",
+              "text": "Chat with Us",
+              "iconDetails": {
+                "url": "/src/resources/images/chat_icon.png"
+              },
+              "altText": "Chat with Us",
+              "title": "",
+              "href": "https://kog.chfs.ky.gov/public/contact/"
+            },
+            {
+              "id": "18",
+              "text": "Call Us",
+              "iconDetails": {
+                "url": "/src/resources/images/phone_icon.png"
+              },
+              "altText": "Call Us",
+              "title": "",
+              "href": "https://kog.chfs.ky.gov/public/contact/"
+            },
+            {
+              "id": "20",
+              "text": "Email Us",
+              "iconDetails": {
+                "url": "/src/resources/images/email_icon.png"
+              },
+              "altText": "Email Us",
+              "title": "",
+              "href": "https://kog.chfs.ky.gov/public/contact/"
+            }
+          ]
+        },
+        "policyLinks": {
+          "textAlign": "center",
+          "items": [
+            {
+              "id": "22",
+              "text": "Privacy Policy",
+              "href": "http://www.nebraska.gov/policies/",
+              "target": "_blank"
+            },
+            {
+              "id": "23",
+              "text": "Accessibility Policy",
+              "href": "http://www.nebraska.gov/policies/",
+              "target": "_blank"
+            },
+            {
+              "id": "24",
+              "text": "Non-discrimination Policy",
+              "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+              "target": "_blank"
+            }
+          ]
+        },
+        "copyright": {
+          "textAlign": "centre",
+          "text": "&copy; 2012-2019. All Rights Reserved."
+        }
+      },
+      "className": "footer"
+    }
+  }

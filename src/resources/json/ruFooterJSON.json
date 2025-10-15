@@ -1,0 +1,88 @@
+{
+  "config": {
+    "id": "52",
+    "align": "center",
+    "theme": "theme-background-dark-grey"
+  },
+  "content": {
+    "mainContent": {
+      "textAlign": "left",
+      "headline": {
+        "text": "Государственная информация"
+      },
+      "text": "Департамент социальных и семейных услуг помогает детям и семьям преуспеть в зрелом возрасте и помогает пожилым людям и инвалидам жить с достоинством и уважением. Наша цель - продвигать более здоровые семьи и более безопасные и процветающие общины"
+    },
+    "contactDetails": {
+      "textAlign": "right",
+      "items": [
+        {
+          "id": "9099",
+          "text": "Регистрация избирателя",
+          "iconDetails": {
+            "url": "/src/resources/images/notes.png"
+          },
+          "altText": "Регистрация избирателя",
+          "title": "",
+          "href": "https://www.google.com/"
+        },
+        {
+          "id": "9100",
+          "text": "Поболтай с нами",
+          "iconDetails": {
+            "url": "/src/resources/images/chat_icon.png"
+          },
+          "altText": "Поболтай с нами",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        },
+        {
+          "id": "18",
+          "text": "Позвоните нам",
+          "iconDetails": {
+            "url": "/src/resources/images/phone_icon.png"
+          },
+          "altText": "Позвоните нам",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        },
+        {
+          "id": "20",
+          "text": "Свяжитесь с нами по электронной почте",
+          "iconDetails": {
+            "url": "/src/resources/images/email_icon.png"
+          },
+          "altText": "Свяжитесь с нами по электронной почте",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        }
+      ]
+    },
+    "policyLinks": {
+      "textAlign": "center",
+      "items": [
+        {
+          "id": "22",
+          "text": "политика конфиденциальности",
+          "href": "http://www.nebraska.gov/policies/",
+          "target": "_blank"
+        },
+        {
+          "id": "23",
+          "text": "Политика доступности",
+          "href": "http://www.nebraska.gov/policies/",
+          "target": "_blank"
+        },
+        {
+          "id": "24",
+          "text": "Политика недискриминации",
+          "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+          "target": "_blank"
+        }
+      ]
+    },
+    "copyright": {
+      "textAlign": "center",
+      "text": "&copy; 2012-2019. All Rights Reserved."
+    }
+  }
+}

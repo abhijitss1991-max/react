@@ -1,0 +1,54 @@
+
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+@import '../../resources/constants.less';
+
+.createAccount {
+  .create-account-left {
+    background-color: @dark-green;
+  }
+  .account-benefits {
+    background-color: @green;
+    padding: 50px;
+    background-image: url(/src/resources/images/big_arrow.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    .account-headline {
+      font-size: 24px;
+    }
+    .account-benefits-text {
+      font-size: 15px;
+      line-height: 40px;
+    }
+  }
+  @media (max-width: 767.98px) {
+    .account-benefits {
+      background-image: url(/src/resources/images/big-arrow-mobile.png);
+      background-position: bottom;
+    }
+  }
+  /* Ipad portrait */
+  @media (max-device-width: 768px) and (min-device-width: 415px) and (orientation: portrait) {
+      .account-benefits {
+        padding-left: 125px;
+      }
+  }
+  /* Ipad landscape */
+  @media (max-device-width: 1024px) and (min-device-width: 769px) and (orientation: landscape) {
+      .account-benefits {
+        padding-left: 125px;
+      }
+  }
+  /* Ipad pro portrait */
+  @media (max-device-width: 1024px) and (min-device-width: 769px) and (orientation: portrait) {
+      .account-benefits {
+        padding-left: 125px;
+      }
+  }
+  .create-account-mobile {
+    background-color: @dark-green;
+  }
+}

@@ -1,0 +1,972 @@
+{
+	"statusCode": 200,
+	"timestamp": 1566799524,
+	"message": "SUCCESSFULLY DATA FETCHED",
+	"data": {
+		"stateId": "GA",
+		"languageId": "en",
+		"screenName": "Submit Application",
+		"pageId": "page99",
+		"pageName": "Submit Application page",
+		"content": {
+			"header": {
+				"config": {
+					"id": "43",
+					"align": "center",
+					"theme": "theme-background-light"
+				},
+				"content": {
+					"logoDetails": {
+						"items": [{
+							"id": "4",
+							"url": "/src/resources/images/state_logo.png",
+							"altText": "Test",
+							"title": "test",
+							"textAlign": "center",
+							"href": "http://dhhs.ne.gov/Pages/default.aspx",
+							"target": "_blank"
+						}]
+					},
+                                       "welcomeMessage": {
+                                                       "text": "Welcome"
+                                       },
+					 "navigationDetails": {
+                        "theme": "theme-background-light",
+                        "textAlign": "right",
+                        "items": [
+                            {
+                                "id": "2664",
+                                "text": "HOME",
+                                "href": "\/home",
+                                "highlight": false,
+                                "target": "_self"
+                            },
+                            {
+                                "id": "2665",
+                                "text": "HELP",
+                                "href": "https:\/\/gateway.ga.gov\/access\/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+                                "highlight": false,
+                                "target": "_blank"
+                            },
+                            {
+                                "id": "2666",
+                                "text": "ABOUT US",
+                                "href": "http:\/\/dhhs.ne.gov\/Pages\/About-DHHS.aspx",
+                                "highlight": false,
+                                "target": "_blank"
+                            },
+                            {
+                                "id": "2667",
+                                "text": "MY ACCOUNT",
+                                "href": "#",
+                                "highlight": false,
+                                "target": "_self",
+                                "subMenu": [
+                                    {
+                                        "id": "2669",
+                                        "text": "My Profile",
+                                        "href": "/user/my-account",
+                                        "target": "_self",
+                                        "highlight": false
+                                    },
+                                    {
+                                        "id": "2668",
+                                        "text": "Logout",
+                                        "href": "\/logout",
+                                        "target": "_self",
+                                        "highlight": false
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+         	"languageDetails": {
+						"textAlign": "right",
+						"defaultLang": {
+							"value": "en",
+							"title": "English"
+						},
+						"options": [{
+								"value": "en",
+								"title": "English"
+							},
+							{
+								"value": "vi",
+								"title": "Tiáº¿ng Viá»‡t"
+							},
+							{
+								"value": "uk",
+								"title": "ÐÐÐ“Ð›Ð†Ð™Ð¡Ð¬ÐšÐ"
+							},
+							{
+								"value": "ru",
+								"title": "Ñ€ÑƒÑÑÐºÐ¸Ð¹"
+							},
+							{
+								"value": "es",
+								"title": "ESPAÃ‘OLA"
+							},
+							{
+								"value": "pt",
+								"title": "PortuguÃªs"
+							},
+							{
+								"value": "zh",
+								"title": "è‹±è¯­"
+							}
+						]
+					}
+				}
+			},
+			"footer": {
+				"config": {
+					"id": "52",
+					"align": "center",
+					"theme": "theme-background-dark-grey"
+				},
+				"content": {
+					"mainContent": {
+						"textAlign": "left",
+						"headline": {
+							"text": "State Information"
+						},
+						"text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+					},
+					"contactDetails": {
+						"textAlign": "right",
+						"items": [
+                                                        {
+								"id": "18",
+								"text": "Chat with Us",
+								"iconDetails": {
+									"url": "/src/resources/images/chat_icon.png"
+								},
+								"altText": "Chat with Us",
+								"title": "",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							},
+                                                      {
+								"id": "19",
+								"text": "Call Us",
+								"iconDetails": {
+									"url": "/src/resources/images/phone_icon.png"
+								},
+								"altText": "Call Us",
+								"title": "",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							},
+							{
+								"id": "20",
+								"text": "Email Us",
+								"iconDetails": {
+									"url": "/src/resources/images/email_icon.png"
+								},
+								"altText": "Email Us",
+								"title": "",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							}
+						]
+					},
+					"policyLinks": {
+						"textAlign": "center",
+						"items": [{
+								"id": "22",
+								"text": "Privacy Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "23",
+								"text": "Accessibility Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "24",
+								"text": "Non-discrimination Policy",
+								"href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"copyright": {
+						"textAlign": "center",
+						"text": "&copy; 2012-2019. All Rights Reserved."
+					}
+				}
+			},
+			"banner": {
+				"config": {
+					"id": "152",
+					"align": "right",
+					"theme": "theme-background-dark",
+					"bannerImage": {
+						"alt": "banner image",
+						"title": "banner image",
+						"url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+					},
+					"height": "short"
+				},
+				"content": {
+					"headline": {
+						"text": "Submit Application"
+					},
+					"paragraph": {
+						"text": ""
+					},
+					"primaryButton": {
+						"id": "876",
+						"href": "#",
+						"text": "",
+						"target": "_self"
+					},
+					"hatchText": {
+						"text": ""
+					},
+					"modal": {
+						"id": "876",
+						"title": "",
+						"paragraph": "",
+						"primaryButton": {
+							"id": "876",
+							"href": "#",
+							"text": "",
+							"target": ""
+						},
+						"closeLink": {
+							"image_url": "",
+							"url": "",
+							"altText": "",
+							"title": ""
+						}
+					}
+				},
+				"className": ""
+			},
+			"submitApplication": {
+				"config": {
+					"id": "146",
+					"align": "center",
+					"theme": "theme-background-light",
+					"height": "tall"
+				},
+				"content": {
+					"id": "211",
+					"headline": {
+						"text": "",
+						"iconDetails": {
+							"url": "",
+							"altText": ""
+						}
+					},
+					"pages": [{
+						"id": "202",
+						"sections": [{
+								"id": "101",
+								"name": "submitApplication",
+								"headline": {
+									"text": "",
+									"iconDetails": {
+										"url": "",
+										"altText": ""
+									}
+								},
+								"subSections": [{
+									"id": "101",
+									"name": "disclaimerSubSection",
+									"headline": {
+										"text": "",
+										"link": {
+											"id": "102",
+											"href": "#",
+											"text": "",
+											"target": "",
+											"name": "",
+											"iconDetails": {
+												"url": "",
+												"altText": ""
+											}
+										}
+									},
+									"fields": [{
+											"fieldType": "disclaimer",
+											"fieldName": "disclaimer",
+											"fieldLabel": "Disclaimer",
+											"fieldValue": "",
+											"table": null,
+											"disclaimerFields": [{
+												"id": "101",
+												"name": "detailsSubField1",
+												"fields": [{
+													"fieldType": "label",
+													"fieldName": "disclaimerText",
+													"fieldLabel": "We will keep your information private as required by law.Everything you enter in this application will be kept confidential and will be used to administer benefits only.As part of the application process,the state may need to retrieve information about you from third party electronic data sources.The state will use the information provided by you and the electronic data sources to check your eligibility for benefits only",
+													"fieldValue": "",
+													"textAlign": "center"
+												}]
+											}],
+											"subFields": []
+										},
+										{
+											"fieldType": "scrollbox",
+											"fieldName": "",
+											"fieldLabel": "",
+											"fieldValue": "Test Text",
+											"table": null,
+											"disclaimerFields": [],
+											"subFields": [{
+													"fieldType": "checkbox",
+													"dataType": "",
+													"fieldLabel": "I certify that all information that has been entered is true under penalty of perjury. I know that I may be subject to penalties under federal law if I knowingly provide false and/or untrue information",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "isAllInformationIsTrue",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "",
+													"minValue": "",
+													"maxValue": ""
+												},
+												{
+													"fieldType": "checkbox",
+													"dataType": "",
+													"fieldLabel": "I understand that the information entered in this application will be kept confidential and used only to administer benefits. I authorize the release of personal, financial and medical information for the purpose of determining eligibility",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "isAllInformationIsConfidential",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "",
+													"minValue": "",
+													"maxValue": ""
+												},
+												{
+													"fieldType": "checkbox",
+													"dataType": "",
+													"fieldLabel": "I understand that STATE XYZ receives information from other state and federal agencies to verify the information I give them. If I misrepresent, hide, or withhold facts which may affect my eligibility for benefits, I may be required to repay my benefits, and I may be prosecuted and disqualified from receiving certain future benefits",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "isAllInformationIsSharableWithinStates",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "",
+													"minValue": "",
+													"maxValue": ""
+												},
+												{
+													"fieldType": "checkbox",
+													"dataType": "",
+													"fieldLabel": "I understand that my situation is subject to verification from employers, financial sources, and other third parties.",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "mySituationIsSubjectToVerification",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "",
+													"minValue": "",
+													"maxValue": ""
+												},
+												{
+													"fieldType": "checkbox",
+													"dataType": "",
+													"fieldLabel": "I know that under federal law, discrimination isn't permitted on the basis of race, color, national origin, sex, age, sexual orientation, gender identity, or disability. I can file a complaint of discrimination by visiting www.hhs.gov/ocr/office/file.",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "discriminationIsnotPermitted",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "",
+													"minValue": "",
+													"maxValue": ""
+												},
+												{
+													"fieldType": "checkbox",
+													"dataType": "",
+													"fieldLabel": "I understand that any changes I am required to report must be reported within the first 10 days of the month following the month of change.",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "anyChangesReportedWithinFirst10DaysOfMonth",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "",
+													"minValue": "",
+													"maxValue": ""
+												},
+												{
+													"fieldType": "checkbox",
+													"dataType": "",
+													"fieldLabel": "I understand that the information provided in the application will be used to check your eligibility for the programs being applied for.  State XYZ will check the answers using information in their electronic databases and databases from the Internal Revenue Service (IRS), Social Security, Department of Homeland Security, and/or a consumer reporting agency.",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "informationCheckYourEligibilityForPrograms",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "",
+													"minValue": "",
+													"maxValue": ""
+												},
+												{
+													"fieldType": "checkbox",
+													"dataType": "",
+													"fieldLabel": "I understand that if my application is for SNAP benefits, failure to report or verify any of my expenses will be seen as a statement by my household that I do not want to receive a deduction for these expenses.",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "myApplicationIsForSNAPBenefits",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "",
+													"minValue": "",
+													"maxValue": ""
+												}, {
+													"fieldType": "checkbox",
+													"dataType": "",
+													"fieldLabel": "I understand that I will receive a written notice explaining benefits I am eligible for. If benefits are denied, changed, suspended, or stopped, the written notice will explain why.",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "iWillReceiveWrittenNoticeExplainingBenefits",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "",
+													"minValue": "",
+													"maxValue": ""
+												}, {
+													"fieldType": "checkbox",
+													"dataType": "",
+													"fieldLabel": "I understand that I will have 30 days from the date of the notice to request a hearing if I do not agree with the decision made on this application",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "iWillHave30DaysForHearingRequest",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "",
+													"minValue": "",
+													"maxValue": ""
+												}, {
+													"fieldType": "checkbox",
+													"dataType": "",
+													"fieldLabel": "I understand I may need to participate in an employment and training (E&T) or workforce program, if assigned",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "mayNeedParticipateInEmploymentAndTrainingOrWorkforceProgram",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "",
+													"minValue": "",
+													"maxValue": ""
+												}, {
+													"fieldType": "checkbox",
+													"dataType": "",
+													"fieldLabel": "I understand that unless I am  exempt from the work registration requirements I will be subject to sanctions if I voluntarily quit a job without good cause or voluntarily reduce my work effort to less than 30 hours per week.",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "exemptFromWorkRegistrationRequirements",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "",
+													"minValue": "",
+													"maxValue": ""
+												}, {
+													"fieldType": "checkbox",
+													"dataType": "",
+													"fieldLabel": "I will accept a bona fide offer of suitable employment at a wage not less than the higher of the applicable state or federal minimum wage",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "willAcceptBonaFideOfferOfSuitableEmployment",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "",
+													"minValue": "",
+													"maxValue": ""
+												}, {
+													"fieldType": "checkbox",
+													"dataType": "",
+													"fieldLabel": "I understand I may be responsible for making CHIP premium payments based on my coverage.",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "responsibleForMakingCHIPPremiumPayments",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "",
+													"minValue": "",
+													"maxValue": ""
+												}
+											]
+										}
+									]
+								}]
+							},
+							{
+								"id": "101",
+								"name": "eSignature",
+								"headline": {
+									"text": "Electronic Signature",
+									"iconDetails": {
+										"url": "",
+										"altText": ""
+									}
+								},
+								"subSections": [{
+									"id": "101",
+									"name": "eSignatureDetails",
+									"headline": {
+										"text": "",
+										"link": {
+											"id": "",
+											"href": "",
+											"text": "",
+											"target": "",
+											"name": "",
+											"iconDetails": {
+												"url": "",
+												"altText": ""
+											}
+										}
+									},
+									"fields": [{
+											"fieldType": "formFields",
+											"fieldName": "",
+											"fieldLabel": "",
+											"fieldValue": "",
+											"table": null,
+											"disclaimerFields": [],
+											"subFields": [{
+													"fieldType": "input",
+													"dataType": "text",
+													"fieldLabel": "Electronic Signature",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "Electronic Signature is required "
+													},
+													{
+														"type": "signatureMismatch",
+														"validationRule": "",
+														"errorMessage": "The Electronic Signature must match the first and last name entered as head of household in the first section of this application"
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "eSignature",
+													"isRequired": 1,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "101",
+													"minValue": "",
+													"maxValue": ""
+												},
+												{
+													"fieldType": "input",
+													"dataType": "text",
+													"fieldLabel": "Location",
+													"validations": [{
+														"type": "empty",
+														"validationRule": "",
+														"errorMessage": "Provide your location"
+													}],
+													"placeHolder": "",
+													"textAlign": "left",
+													"defaultValue": "",
+													"hint": "",
+													"name": "locationName",
+													"isRequired": 0,
+													"prefix": "",
+													"suffix": "",
+													"options": [],
+													"minLength": "",
+													"maxLength": "50",
+													"minValue": "",
+													"maxValue": ""
+												}
+											]
+										},
+										{
+											"fieldType": "paragraph",
+											"fieldName": "",
+											"fieldLabel": "",
+											"fieldValue": "",
+											"table": null,
+											"disclaimerFields": [],
+											"subFields": [{
+												"fieldType": "paragraph",
+												"dataType": "text",
+												"fieldLabel": "Date : ",
+												"validations": [],
+												"placeHolder": "",
+												"textAlign": "left",
+												"defaultValue": "07/29/2019, 10:40AM",
+												"hint": "",
+												"name": "",
+												"isRequired": 0,
+												"prefix": "",
+												"suffix": "",
+												"options": [],
+												"minLength": "",
+												"maxLength": "",
+												"minValue": "",
+												"maxValue": ""
+											}]
+										}
+									]
+								}]
+							}
+						]
+					}],
+					
+					"applicationDataSavedSuccessfulModal": {
+						"id": "14650",
+						"title": "Application data saved successfully.",
+						"paragraph": null,
+						"primaryButton": {
+							"id": "14652",
+							"href": "#",
+							"text": "OK",
+							"target": "_self"
+						},
+						"closeLink": {
+							"id": "14653",
+							"image_url": "/src/resources/images/modal_close.png",
+							"url": "#closelink",
+							"altText": "close",
+							"title": ""
+						}
+					},
+					"applicationDataDrafSavedSuccessfulModal": {
+						"id": "14650",
+						"title": "Application data saved successfully.",
+						"paragraph": null,
+						"primaryButton": {
+							"id": "14652",
+							"href": "#",
+							"text": "OK",
+							"target": "_self"
+						},
+						"closeLink": {
+							"id": "14653",
+							"image_url": "/src/resources/images/modal_close.png",
+							"url": "#closelink",
+							"altText": "close",
+							"title": ""
+						}
+					},
+					
+					
+					
+					
+					"controls": [{
+							"config": {
+								"theme": "light-grey"
+							},
+							"content": {
+								"text": "Save as draft",
+								"hatchText": "Last saved: "
+							},
+							"className": "saveAsDraftButton"
+						},
+						{
+							"config": {
+								"theme": "outline-dark"
+							},
+							"content": {
+								"text": "Back",
+								"hatchText": ""
+							},
+							"className": "backButton"
+						},
+						{
+							"config": {
+								"theme": "dark"
+							},
+							"content": {
+								"text": "Submit Application",
+								"hatchText": ""
+							},
+							"className": "nextButton"
+						}
+					]
+				}
+			},
+			"dashboardMainPanel": {
+				"config": {
+					"id": "dashboardMainPanel",
+					"align": "center",
+					"theme": "theme-background-light-grey",
+					"height": "short"
+				},
+				"content": {
+					"headerLinks": [
+						{
+							"id": "13842",
+							"text": "Application Walkthrough",
+							"href": "/src/resources/videos/instruction_video.mp4",
+							"target": "_blank",
+							"iconDetails": {
+								"url": "/src/resources/images/application_workthrough.png",
+								"altText": "Application Walkthrough"
+							},
+							"show": true
+						},
+						{
+							"id": "13843",
+							"text": "Help - Submit Application",
+							"href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+							"target": "_blank",
+							"iconDetails": {
+								"url": "/src/resources/images/help_dashboard.png",
+								"altText": "Help - Submit Application"
+							},
+							"show": true
+						}
+					],
+					"sidebar": {
+						"headline": {
+							"primaryText": "Application",
+							"secondaryText": "Progress"
+						},
+						"navigationDetails": [
+							{
+								"id": "4181",
+								"label": "Me and My Household",
+								"progressBar": true,
+								"complete": true,
+								"href": "/user/me-my-household",
+								"target": "_self"
+							},
+							{
+								"id": "4182",
+								"label": "Income Information",
+								"progressBar": true,
+								"complete": false,
+								"href": "/user/income-information",
+								"target": "_self"
+							},
+							{
+								"id": "14803",
+								"label": "Expenses",
+								"progressBar": true,
+								"complete": false,
+								"href": "",
+								"target": "_self"
+							},
+							{
+								"id": "14804",
+								"label": "Health Insurance Coverage",
+								"progressBar": true,
+								"complete": false,
+								"href": "",
+								"target": "_self"
+							},
+							{
+								"id": "14805",
+								"label": "Resources",
+								"progressBar": true,
+								"complete": false,
+								"href": "",
+								"target": "_self"
+							},
+							{
+								"id": "14806",
+								"label": "Education",
+								"progressBar": true,
+								"complete": false,
+								"href": "",
+								"target": "_self"
+							},
+							{
+								"id": "14807",
+								"label": "Additional Information",
+								"progressBar": true,
+								"complete": false,
+								"href": "",
+								"target": "_self"
+							},
+							{
+								"id": "4183",
+								"label": "Document Upload",
+								"progressBar": false,
+								"complete": false,
+								"href": "/user/document-upload",
+								"target": "_self"
+							},
+							{
+								"id": "4230",
+								"label": "Summary",
+								"progressBar": false,
+								"complete": false,
+								"href": "/user/application-summary",
+								"target": "_self"
+							},
+							{
+								"id": "4231",
+								"label": "Submit Application",
+								"progressBar": false,
+								"complete": false,
+								"href": "/user/submit-application",
+								"target": "_self"
+							},
+							{
+								"id": "4232",
+								"label": "What's next",
+								"progressBar": false,
+								"complete": false,
+								"href": "/user/whats-next",
+								"target": "_self"
+							},
+							{
+								"id": "4233",
+								"label": "Voter Registration",
+								"progressBar": false,
+								"complete": false,
+								"href": "/user/voter-registration",
+								"target": "_self"
+							}
+						]
+					}
+				},
+				"className": "dashboardMainPanel"
+			}			
+		}
+	}
+}

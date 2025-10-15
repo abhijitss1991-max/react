@@ -1,0 +1,592 @@
+{
+    "data": {
+        "statusCode": 200,
+        "timestamp": 1574070743,
+        "message": "SUCCESSFULLY DATA FETCHED",
+    "data":{
+    "stateId": "GA",
+    "languageId": "en",
+    "screenName": "ReportChanges",
+    "pageId": "516",
+    "pageName": "ReportChanges page",
+    "content": {
+        "header": {
+            "config": {
+                "id": "43",
+                "align": "center",
+                "theme": "theme-background-light"
+            },
+            "content": {
+                "logoDetails": {
+                    "items": [
+                        {
+                            "id": "4",
+                            "url": "/src/resources/images/state_logo.png",
+                            "altText": "State logo",
+                            "title": "",
+                            "textAlign": "center",
+                            "href": "http://dhhs.ne.gov/Pages/default.aspx",
+                            "target": "_blank"
+                        }
+                    ]
+                },
+                "welcomeMessage": {
+                    "text": "Welcome"
+                },
+                "navigationDetails": {
+                    "theme": "theme-background-light",
+                    "textAlign": "right",
+                    "items": [
+                        {
+                            "id": "2664",
+                            "text": "HOME",
+                            "href": "/home",
+                            "highlight": false,
+                            "target": "_self"
+                        },
+                        {
+                            "id": "2665",
+                            "text": "HELP",
+                            "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+                            "highlight": false,
+                            "target": "_blank"
+                        },
+                        {
+                            "id": "2666",
+                            "text": "ABOUT US",
+                            "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+                            "highlight": false,
+                            "target": "_blank"
+                        },
+                        {
+                            "id": "2667",
+                            "text": "MY ACCOUNT",
+                            "href": "#",
+                            "highlight": false,
+                            "target": "_self",
+                            "subMenu": [
+                                {
+                                    "id": "2669",
+                                    "text": "My Profile",
+                                    "href": "/user/my-account",
+                                    "target": "_self",
+                                    "highlight": false
+                                },
+                                {
+                                    "id": "2668",
+                                    "text": "Logout",
+                                    "href": "/logout",
+                                    "target": "_self",
+                                    "highlight": false
+                                }
+                            ]
+                        }
+                    ]
+                },
+                "languageDetails": {
+                    "textAlign": "right",
+                    "defaultLang": {
+                        "value": "en",
+                        "title": "English"
+                    },
+                    "options": [
+                        {
+                            "value": "en",
+                            "title": "English"
+                        },
+                        {
+                            "value": "vi",
+                            "title": "Tiếng Việt"
+                        },
+                        {
+                            "value": "uk",
+                            "title": "АНГЛІЙСЬКА"
+                        },
+                        {
+                            "value": "ru",
+                            "title": "русский"
+                        },
+                        {
+                            "value": "es",
+                            "title": "ESPAÑOLA"
+                        },
+                        {
+                            "value": "pt",
+                            "title": "Português"
+                        },
+                        {
+                            "value": "zh",
+                            "title": "英语"
+                        }
+                    ]
+                }
+            }
+        },
+        "footer": {
+            "config": {
+                "id": "52",
+                "align": "center",
+                "theme": "theme-background-dark-grey"
+            },
+            "content": {
+                "mainContent": {
+                    "textAlign": "left",
+                    "headline": {
+                        "text": "State Information"
+                    },
+                    "text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+                },
+                "contactDetails": {
+                    "textAlign": "right",
+                    "items": [
+                        {
+                            "id": "9099",
+                            "text": "Voter's Registration",
+                            "iconDetails": {
+                                "url": "/src/resources/images/notes.png"
+                            },
+                            "altText": "Voter's Registration",
+                            "title": "",
+                            "href": "https://www.google.com/"
+                        },
+                        {
+                            "id": "9100",
+                            "text": "Chat with Us",
+                            "iconDetails": {
+                                "url": "/src/resources/images/chat_icon.png"
+                            },
+                            "altText": "Chat with Us",
+                            "title": "",
+                            "href": "https://kog.chfs.ky.gov/public/contact/"
+                        },
+                        {
+                            "id": "18",
+                            "text": "Call Us",
+                            "iconDetails": {
+                                "url": "/src/resources/images/phone_icon.png"
+                            },
+                            "altText": "Call Us",
+                            "title": "",
+                            "href": "https://kog.chfs.ky.gov/public/contact/"
+                        },
+                        {
+                            "id": "20",
+                            "text": "Email Us",
+                            "iconDetails": {
+                                "url": "/src/resources/images/email_icon.png"
+                            },
+                            "altText": "Email Us",
+                            "title": "",
+                            "href": "https://kog.chfs.ky.gov/public/contact/"
+                        }
+                    ]
+                },
+                "policyLinks": {
+                    "textAlign": "center",
+                    "items": [
+                        {
+                            "id": "22",
+                            "text": "Privacy Policy",
+                            "href": "http://www.nebraska.gov/policies/",
+                            "target": "_blank"
+                        },
+                        {
+                            "id": "23",
+                            "text": "Accessibility Policy",
+                            "href": "http://www.nebraska.gov/policies/",
+                            "target": "_blank"
+                        },
+                        {
+                            "id": "24",
+                            "text": "Non-discrimination Policy",
+                            "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+                            "target": "_blank"
+                        }
+                    ]
+                },
+                "copyright": {
+                    "textAlign": "center",
+                    "text": "&copy; 2012-2019. All Rights Reserved."
+                }
+            }
+        },
+        "banner": {
+            "config": {
+                "id": "468",
+                "align": "right",
+                "theme": "theme-background-dark",
+                "bannerImage": {
+                    "alt": "banner image",
+                    "title": "",
+                    "url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+                },
+                "height": "short"
+            },
+            "content": {
+                "headline": {
+                    "text": "Consumer Portal Dashboard"
+                },
+                "paragraph": {
+                    "text": ""
+                },
+                "primaryButton": {
+                    "id": "14672",
+                    "href": "#",
+                    "text": "",
+                    "target": ""
+                },
+                "hatchText": {
+                    "text": ""
+                },
+                "modal": {
+                    "id": "14672",
+                    "title": "",
+                    "paragraph": "",
+                    "primaryButton": {
+                        "id": "14672",
+                        "href": "#",
+                        "text": "",
+                        "target": ""
+                    },
+                    "closeLink": {
+                        "image_url": "",
+                        "url": "",
+                        "altText": "",
+                        "title": ""
+                    }
+                }
+            },
+            "className": ""
+        },
+        "dashboard": {
+            "config": {
+                "id": "6120",
+                "align": "center",
+                "theme": "theme-background-light-grey",
+                "height": "tall"
+            },
+            "content": {
+                "dashboardHeaderLinks": [
+                    {
+                        "id": "6121",
+                        "text": "Application Walkthrough",
+                        "href": "/src/resources/videos/instruction_video.mp4",
+                        "target": "_blank",
+                        "iconDetails": {
+                            "url": "/src/resources/images/application_workthrough.png",
+                            "altText": "Application Walkthrough"
+                        },
+                        "show": true
+                    },
+                    {
+                        "id": "6122",
+                        "text": "Help - Dashboard",
+                        "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+                        "target": "_blank",
+                        "iconDetails": {
+                            "url": "/src/resources/images/help_dashboard.png",
+                            "altText": "Help-Dashboard"
+                        },
+                        "show": true
+                    },
+                    {
+                        "id": "6126",
+                        "text": "Am I Eligible?",
+                        "href": "",
+                        "target": "",
+                        "iconDetails": {
+                            "url": "/src/resources/images/dashboard_eligibility.png",
+                            "altText": "Am I Eligible?"
+                        }
+                    }
+                ],
+                "modal": [
+                    {
+                        "id": "16933",
+                        "title": "Let's Get Started",
+                        "paragraph": "This is a preliminary eligibility screening for assistance. You are encouraged to apply for programs especially if you think someone in your household might be eligible to receive benefits. Submitting an application is the only way to know if household members are eligible to receive benefits.",
+                        "primaryButton": {
+                            "href": "#",
+                            "text": "I UNDERSTAND",
+                            "target": "_self"
+                        },
+                        "closeLink": {
+                            "image_url": "/src/resources/images/modal_close.png",
+                            "url": "#closelink",
+                            "altText": "close",
+                            "title": ""
+                        }
+                    }
+                ],
+                "menu": [
+                    {
+                        "id": "6123",
+                        "text": "Home",
+                        "disabled": false,
+                        "tabId": "home",
+                        "bannerText": "Consumer Portal Dashboard",
+                        "showHeaderLinks": true,
+                        "target": "/user/dashboard",
+                        "subMenu": []
+                    },
+                    {
+                        "id": "6124",
+                        "text": "My Benefits",
+                        "disabled": false,
+                        "tabId": "myBenefits",
+                        "bannerText": "My Benefits",
+                        "showHeaderLinks": true,
+                        "subMenu": [
+                            {
+                                "id": "6124_1",
+                                "text": "Healthcare",
+                                "disabled": false,
+                                "tabId": "healthcare",
+                                "bannerText": "My Benefits",
+                                "showHeaderLinks": true
+                            },
+                            {
+                                "id": "6124_2",
+                                "text": "SNAP",
+                                "disabled": false,
+                                "tabId": "snap",
+                                "bannerText": "My Benefits",
+                                "showHeaderLinks": true
+                            },
+                            {
+                                "id": "6124_3",
+                                "text": "TANF",
+                                "disabled": false,
+                                "tabId": "tanf",
+                                "bannerText": "My Benefits",
+                                "showHeaderLinks": true
+                            }
+                        ]
+                    },
+                    {
+                        "id": "6125",
+                        "text": "Plan/Provider Selection",
+                        "disabled": false,
+                        "tabId": "planSelection",
+                        "bannerText": "",
+                        "showHeaderLinks": true,
+                        "subMenu": []
+                    },
+                    {
+                        "id": "6129",
+                        "text": "Report Changes",
+                        "disabled": false,
+                        "tabId": "reportChanges",
+                        "bannerText": "Report Changes",
+                        "showHeaderLinks": true,
+                        "subMenu": []
+                    },
+                    {
+                        "id": "6130",
+                        "text": "Inbox",
+                        "disabled": false,
+                        "tabId": "inbox",
+                        "bannerText": "Inbox",
+                        "showHeaderLinks": true,
+                        "subMenu": [
+                            {
+                                "id": "6130",
+                                "text": "Notifications",
+                                "disabled": false,
+                                "tabId": "notifications",
+                                "bannerText": "Inbox",
+                                "showHeaderLinks": true
+                            },
+                            {
+                                "id": "6130",
+                                "text": "My Documents",
+                                "disabled": false,
+                                "tabId": "myDocuments",
+                                "bannerText": "Inbox",
+                                "showHeaderLinks": true
+                            }
+                        ]
+                    }
+                ],
+                "pages": {
+                    "reportChanges": {
+                        "config": {
+                            "theme": "",
+                            "id": null,
+                            "align": "center",
+                            "height": "",
+                            "columns": ""
+                        },
+                        "content": {
+                            "sections": [
+                                {
+                                    "config": {
+                                        "theme": "",
+                                        "id": "6169",
+                                        "align": "center",
+                                        "height": "",
+                                        "columns": ""
+                                    },
+                                    "content": {
+                                        "headline": {
+                                            "text": ""
+                                        },
+                                        "paragraph": {
+                                            "text": "<div> You need to report to the state if your household has experienced any changes in address, family size, employment status, income, expenses and more. You can report all those changes easily and at any time  through your Account Dashboard.</div>"
+                                        },
+                                        "conditionalText": {
+                                            "text": "<div> Until you link your current Benefits or apply for Benefits, you will not be able to report any changes on your Dashboard.</div>"
+                                        },
+                                        "selectChangeType": {
+                                            "text": "Select change type"
+                                        },
+                                        "popupMessage": {
+                                            "text": "Currently there is no existing information available for you to perform this specific change."
+                                        },
+                                        "popupOk": {
+                                            "text": "OK"
+                                        },
+                                        "changeType": [{
+                                                "header":{
+                                                    "text": "Me and My Household"
+                                                },
+                                                "style":{
+                                                    "className": "meandmyhousehold"
+                                                },
+                                                "options": [
+                                                    {
+                                                        "reportLink": "4.1",
+                                                        "reportTarget": "Add or remove a household member"
+                                                    },
+                                                    {
+                                                        "reportLink": "1.2",
+                                                        "reportTarget": "Change address, phone number or email address"
+                                                    },
+                                                    {
+                                                        "reportLink": "10.2",
+                                                        "reportTarget": "Change of address for other household member"
+                                                    },
+                                                    {
+                                                        "reportLink": "8.2",
+                                                        "secondaryLink": "4.1",
+                                                        "reportTarget": "Add or Change Authorized Rep"
+                                                    },
+                                                    {
+                                                        "reportLink": "10.2",
+                                                        "reportTarget": "Change in AI /AN status"
+                                                    },
+                                                    {
+                                                        "reportLink": "2.7",
+                                                        "reportTarget": "Change in Immigration status"
+                                                    },
+                                                    {
+                                                        "reportLink": "2.7",
+                                                        "reportTarget": "Change in Citizenship"
+                                                    },
+                                                    {
+                                                        "reportLink": "10.2",
+                                                        "reportTarget": "Change in Disability or Blindness"
+                                                    },
+                                                    {
+                                                        "reportLink": "10.2",
+                                                        "reportTarget": "Change in Pregnancy"
+                                                    },
+                                                    {
+                                                        "reportLink": "10.24",
+                                                        "reportTarget": "Change in relationship between existing household members"
+                                                    }
+                                                ]
+                                        },
+                                        {
+                                            "header":{
+                                                "text": "Financials"
+                                            },
+                                            "style":{
+                                                "className": "financials"
+                                            },
+                                            "options": [
+                                                {
+                                                    "reportLink": "51.21",
+                                                    "secondaryLink": "51.1",
+                                                    "reportTarget": "Change in tax filing status of any household member"
+                                                },
+                                                {
+                                                    "reportLink": "14.2",
+                                                    "reportTarget": "Change in Household income"
+                                                },
+                                                {
+                                                    "reportLink": "14.2",
+                                                    "reportTarget": "Change in Employment status for any household member"
+                                                },
+                                                {
+                                                    "reportLink": "24.2",
+                                                    "reportTarget": "Change in tax deductions"
+                                                },
+                                                {
+                                                    "reportLink": "23.6",
+                                                    "secondaryLink": "23.2",
+                                                    "reportTarget": "Change in housing expenses"
+                                                },
+                                                {
+                                                    "reportLink": "23.10",
+                                                    "secondaryLink": "23.2",
+                                                    "reportTarget": "Change in utility expenses"
+                                                },
+                                                {
+                                                    "reportLink": "23.2",
+                                                    "reportTarget": "Change in child care expenses"
+                                                },
+                                                {
+                                                    "reportLink": "23.2",
+                                                    "reportTarget": "Change in healthcare expenses"
+                                                },
+                                                {
+                                                    "reportLink": "41.1",
+                                                    "name": "resources",
+                                                    "reportTarget": "Change in resources"
+                                                }
+                                            ]
+                                    },
+                                    {
+                                        "header":{
+                                            "text": "Other Information"
+                                        },
+                                        "style":{
+                                            "className": "otherinfo"
+                                        },
+                                        "options": [
+                                            {
+                                                "reportLink": "55.1",
+                                                "reportTarget": " Change in education status"
+                                            },
+                                            {
+                                                "reportLink": "51.1",
+                                                "reportTarget": "Change in Incarceration status of the any household member"
+                                            },
+                                            {
+                                                "reportLink": "55.1",
+                                                "reportTarget": "Change in work training status/program"
+                                            },
+                                            {
+                                                "reportLink": "10.27",
+                                                "reportTarget": "Addition of a program for any household member"
+                                            },
+                                            {
+                                                "reportLink": "10.27",
+                                                "reportTarget": "Termination of a program for any household member"
+                                            }
+                                        ]
+                                        }]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                }
+            },
+            "className": "dashboard"
+        }
+    }
+}
+}
+}

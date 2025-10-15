@@ -1,0 +1,326 @@
+.workflow-engine {
+    .row {
+        &.sections {
+            .section {
+                &.section-id-24549{
+                    .section-fields{
+                        .field-name-ssnstatus{
+                            .bmd-label-floating{
+                                color: #000000;
+                                font-size: 18px;
+                            }
+                            .form-group{
+                                // z-index: 200;
+                            }
+                        }
+                        .field-name-ssn{
+                            .field-placeholder {
+                                    color: #555B5A;
+                                    font-size: 18px;
+                                }
+                        }
+                        .field-name-reasonfornotprovidessn{
+                                .field-placeholder {
+                                    color: #555B5A;
+                                    font-size: 18px;
+                                }
+                                @media only screen and (max-width: 767px) and (min-width: 320px){
+                                .field-focused {
+                                    transform: scale(0.7) translateY(-50%) translateX(-20%);
+                                }
+                            }
+                            @media only screen and (max-width: 1024px) and (min-width: 768px){
+                                .field-focused {
+                                    transform: scale(0.7) translateY(-40%) translateX(-20%);
+                                }
+                            }
+                        }
+                    }
+                }
+                .section-id-24570 {
+                    .section-fields{
+                        .field-name-nameonapplicationmatchnameonsocialsecuritycard{
+                            @media only screen and (max-width: 1024px) and (min-width: 320px){
+                                .form-group{
+                                    // z-index: 200;
+                                }
+                            }
+                        }
+                    }
+                }
+                .section-id-24578 {
+                    .section-fields{
+                        .field-name-nameonsocialsecuritycard{
+                            @media only screen and (max-width: 1024px) and (min-width: 320px){
+                            .field-focused {
+                                transform: scale(0.7) translateY(-55%) translateX(-20%) !important;
+                            }
+                        }
+                        }
+                    }
+                }
+                &.section-id-24584 {
+                    .section-fields{
+                        .field-type-disclaimer{
+                            padding: 38px 10px !important;
+                        }
+                        .field-name-citizenshipdisclaimer{
+                            .citizenshipDisclaimer{
+                                color: #000000;
+                                font-size: 14px;
+                            }
+                        }
+                    }
+                }
+                .section-id-24584 {
+                    .section-fields{
+    
+                        .field-name-unitedstatescitizen{
+                            @media (max-width:375px){
+                                label.bmd-label-floating.false{
+                                    width: 90%;
+                                }
+    
+                            }
+                        }
+                        .form-group{
+                            // z-index: 200;
+                        }
+                    }
+                }
+                &.section-id-245931 {
+
+                }
+                &.section-id-24598 {
+    
+                }
+                .section-id-24598 {
+                    .section-fields {
+                        @media (max-width: 375px) and (min-width: 320px) {
+                            .field.field-type-select.field-name-noncitizendocumentation {
+                                .form-group {
+                                    .field-placeholder.field-focused {
+                                        width: 295px;
+                                        padding-top: 10px;
+                                    }
+                                }
+                            }
+                            .field.field-type-select.field-name-immigrationstatus {
+                                .form-group {
+                                    .field-placeholder.field-focused {
+                                        margin-bottom: -8px;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    .section-fields{
+                        .field-name-documentid{
+                            height: 96px;
+                            position: relative;
+                            .invalid-feedback{
+                                position: absolute;
+                                top: 100%;
+                                @media only screen and (max-width: 767px) and (min-width: 320px){
+                                    top: 80%;
+                                }
+                            }
+                        }
+                    }
+                    @media only screen and (max-width: 767px) and (min-width: 320px){
+                        .section-fields{
+                            display: grid;
+                            grid-template-columns: 100%;
+                            color: #555B5A;
+                            font-size: 18px;
+                            .field.field-type-date.field-name-dateofentry{
+                                color: #000;
+                            }
+                            @media (max-width:375px){
+                                .field-name-noncitizendocumentation{
+                                width: 100% !important;
+                            }
+    
+                            @media only screen and (max-width: 375px) and (min-width: 320px){
+                                .field-name-noncitizendocumentation{
+                                    .form-group{
+                                        .field-focused{
+                                            transform: scale(0.7) translateY(-55%) translateX(-20%) !important;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                        @media (max-width:1024px){
+                            .field-name-noncitizendocumentation{
+                                .field-placeholder {
+                                    //width: 95% !important;
+                                }
+                            }
+                        }
+                        .field-name-documentid{
+                            .form-group{
+                                @media only screen and (max-width: 768px) and (min-width: 320px){
+                                    .field-placeholder {
+                                        padding-bottom: 15px;
+                                    }
+                                    .field-focused {
+                                        transform: scale(0.7) translateY(-85%) translateX(-20%) ;
+                                    }
+                                }
+                            }
+                        }
+    
+                    }
+                    }	
+                }
+                &.section-id-24634 {
+
+                }
+                .section-id-24634{
+                    .section-fields{
+                        .field-name-aliennumber{
+                            .invalid-feedback{
+                                position: relative;
+                                top: 73%;
+                                @supports (-ms-ime-align:auto){
+                                    position: relative;
+                                    top: 95% !important;
+                                }
+                                
+                                @-moz-document url-prefix() {
+                                    position: relative;
+                                    top: 75%;
+                                }
+                            }
+                
+                        }
+                    }
+                    .section-fields{
+                        .field-name-aliennumber{
+                            height: 96px;
+                            .invalid-feedback{
+                                @media all and (-ms-high-contrast:none){
+                                    position: relative;
+                                    top: 76%;
+                                }
+            
+                            }
+            
+                        }
+                    }
+                    .section-fields{
+                        display: grid;
+                        grid-template-columns: 100%;
+                        .field-name-aliennumber{
+                            .field-placeholder {
+                                color: #555B5A;
+                                font-size: 18px;
+                            }
+    
+                        }
+                        .field-name-aliennumber{
+                            .form-group{
+                                @media only screen and (max-width: 768px) and (min-width: 320px){
+                                .field-placeholder {
+                                    padding-bottom: 15px !important;
+                                }
+                                .field-focused {
+                                    transform: scale(0.7) translateY(-85%) translateX(-20%) !important;
+                                }
+                            }
+                        }
+                            }
+                    }
+                }
+                &.section-id-24626 {
+                    .section-fields{
+                        .field-name-nameondocument{
+                            .field-placeholder {
+                                color: #555B5A;
+                                font-size: 18px;
+                            }
+                        }
+                    }
+                }
+                &.section-id-24646 {
+    
+                }
+                &.section-id-24654 {
+                    .section-fields{
+                        display: grid;
+                        grid-template-columns: 100%;
+                        color: #555B5A;
+                        font-size: 18px;
+                        .field-name-sponsorcompanyname{
+                            @media only screen and (max-width: 375px) and (min-width: 320px){
+                            .field-focused{
+                                transform: scale(0.7) translateY(-65%) translateX(-20%) !important;
+                            }
+                        }
+                            @media only screen and (max-width: 1024px) and (min-width: 376px){
+                                .field-focused{
+                                    transform: scale(0.7) translateY(-90%) translateX(-20%)  !important;
+                                }
+                        }
+                    }
+                        .field-name-sponsorphonenumber, .field-name-sponsoraddressline1,
+                        .field-name-sponsoraddressline2, .field-name-sponsorcity,
+                        .field-name-sponsorstate, .field-name-sponsorzipcode,
+                        .field-name-sponsorcounty{
+                        @media only screen and (max-width: 375px) and (min-width: 320px){
+                        .field-focused {
+                            transform: scale(0.7) translateY(-90%) translateX(-20%) !important;
+                        }
+    
+                    }
+                    @media only screen and (max-width: 1024px) and (min-width: 376px){
+                        .field-focused {
+                            transform: scale(0.7) translateY(-90%) translateX(-20%) !important;
+                        }
+    
+                    }
+                }
+    
+                    }
+                }
+                &.section-id-24673 {
+
+                }
+                &.section-id-24681 {
+                    .section-fields{
+                        .field-name-countryyouwereborn{
+    
+                                .field-placeholder {
+                                    color: #555B5A;
+                                    font-size: 18px;
+                                }
+                              @media (max-width:1024px) and (min-width: 360px){
+                                    .bmd-label-floating.invisible{
+                                            width: 294px;
+                                    }
+                                }	
+                        }
+                    }
+                }
+                &.section-id-24688 {
+
+                }
+                .section-id-24688{
+                    .section-fields{
+                        .field-name-cubanorhaitianentrant{
+                            @media (max-width:375px){
+                                .bmd-label-floating.false{
+                                    width: 95%;
+                                }
+                            }
+                        }
+                    }
+    
+    
+                }
+            }
+      
+        }
+    }
+}

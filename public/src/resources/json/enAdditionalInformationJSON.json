@@ -1,0 +1,1681 @@
+{
+  "module": {
+    "id": "9",
+    "value": "additional-information",
+    "title": "Additional Information",
+    "name": "Additional Information",
+    "progressBar": true
+  },
+  "steps": [
+    {
+      "name": "AddInfoIntroductionPage",
+      "id": "50",
+      "sections": [
+        {
+          "name": "additionalInformationStartPage",
+          "id": "50.1",
+          "fields": [
+            {
+              "name": "additionalInformation",
+              "component": "welcomeAndIntroduction",
+              "id": "50.1.1",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "introductionPage": true,
+              "category": "additionalInformation"
+            }
+          ],
+          "styleName": "incomePage"
+        }
+      ],
+      "ShouldBeRendered": true
+    },
+    {
+      "name": "AddInformationQuestions",
+      "id": "51",
+      "sections": [
+        {
+          "name": "Step1Header",
+          "id": "51.1",
+          "text": "Additional Information - Questions",
+          "summaryHeader": "Additional Information - Questions",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "someoneElseApplication",
+          "id": "51.2",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Is anyone in your household currently <Tooltip title=\"Serving a term in prison or jail. Incarceration doesn’t include being on probation, parole, or home confinement.\" placement=\"bottom\"><span style=\"color: #0054AD\"><u>incarcerated</u></span></Tooltip>? ",
+              "summaryCaption": "Is anyone in your household currently incarcerated?",
+              "id": "51.2.1",
+              "api_key": "additionalInfoQuestionaries.houseHoldIncarcerated",
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "confirmBeforeClear": true,
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "51.3",
+          "fields": [
+            {
+              "name": "otherNames34",
+              "component": "checkBoxGroup",
+              "initialValue": [],
+              "id": "51.3.1",
+              "placeholder": "Household Member's Full Name",
+              "caption": "Select all members of your household who are currently incarcerated.",
+              "api_key": "additionalInfoQuestionaries.incarceratedMembers",
+              "confirmBeforeClear": true,
+              "style": {
+                "snapClass": "label-design",
+                "class": "",
+                "colWidth": 12
+              },
+              "required": true,
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select a value."
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "51.2.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "Step1Header",
+          "id": "51.4",
+          "text": "",
+          "style": "horizontalLine",
+          "fields": []
+        },
+        {
+          "name": "someoneElseApplication",
+          "id": "51.5",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Is anyone in your household fleeing from Federal prosecution? ",
+              "id": "51.5.1",
+              "api_key": "additionalInfoQuestionaries.federalProsecution",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "51.6",
+          "fields": [
+            {
+              "name": "otherNames34",
+              "component": "checkBoxGroup",
+              "initialValue": [],
+              "id": "51.6.1",
+              "placeholder": "Household Member's Full Name",
+              "caption": "Select all members of your household who are fleeing from Federal prosecution.",
+              "api_key": "additionalInfoQuestionaries.federalProsecutionMembers",
+              "confirmBeforeClear": true,
+              "style": {
+                "snapClass": "label-design",
+                "class": "",
+                "colWidth": 12
+              },
+              "required": true,
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select a value."
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "51.5.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "Step1Header",
+          "id": "51.7",
+          "text": "",
+          "style": "horizontalLine",
+          "fields": []
+        },
+        {
+          "name": "someoneElseApplication",
+          "id": "51.8",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Has anyone in your household had their benefits stopped due to program sanctions? ",
+              "id": "51.8.1",
+              "api_key": "additionalInfoQuestionaries.programSanctions",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "51.9",
+          "fields": [
+            {
+              "name": "otherNames34",
+              "component": "checkBoxGroup",
+              "initialValue": [],
+              "id": "51.9.1",
+              "placeholder": "Household Member's Full Name",
+              "caption": "Select all members of your household whose benefits have been stopped.",
+              "api_key": "additionalInfoQuestionaries.programSanctionsMembers",
+              "confirmBeforeClear": true,
+              "style": {
+                "snapClass": "label-design",
+                "class": "",
+                "colWidth": 12
+              },
+              "required": true,
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select a value."
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "51.8.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "Step1Header",
+          "id": "51.10",
+          "text": "",
+          "style": "horizontalLine",
+          "fields": []
+        },
+        {
+          "name": "someoneElseApplication",
+          "id": "51.11",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Is anyone in your household receiving benefits from another State? ",
+              "id": "51.11.1",
+              "api_key": "additionalInfoQuestionaries.otherStateBenefits",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "51.12",
+          "fields": [
+            {
+              "name": "otherNames34",
+              "component": "checkBoxGroup",
+              "initialValue": [],
+              "id": "51.12.1",
+              "placeholder": "Household Member's Full Name",
+              "caption": "Select all members of your household who are receiving benefits from another State.",
+              "api_key": "additionalInfoQuestionaries.otherStateBenefitsMembers",
+              "confirmBeforeClear": true,
+              "style": {
+                "snapClass": "label-design",
+                "class": "",
+                "colWidth": 12
+              },
+              "required": true,
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select a value."
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "51.11.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "Step1Header",
+          "id": "51.13",
+          "text": "",
+          "style": "horizontalLine",
+          "fields": []
+        },
+        {
+          "name": "someoneElseApplication",
+          "id": "51.14",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Has anyone in your household been out of the Country for the last 30 days? ",
+              "id": "51.14.1",
+              "api_key": "additionalInfoQuestionaries.outOftheCountryLastThirtyDays",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "51.15",
+          "fields": [
+            {
+              "name": "otherNames34",
+              "component": "checkBoxGroup",
+              "initialValue": [],
+              "id": "51.15.1",
+              "placeholder": "Household Member's Full Name",
+              "caption": "Select all the members of your household who have been out of the Country for the last 30 days.",
+              "api_key": "additionalInfoQuestionaries.outOftheCountryMembers",
+              "confirmBeforeClear": true,
+              "style": {
+                "snapClass": "label-design",
+                "class": "",
+                "colWidth": 12
+              },
+              "required": true,
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select a value."
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "51.14.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "Step1Header",
+          "id": "51.16",
+          "text": "",
+          "style": "horizontalLine",
+          "fields": []
+        },
+        {
+          "name": "someoneElseApplication",
+          "id": "51.17",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Has anyone in your household served in the Military, past or present? ",
+              "id": "51.17.1",
+              "api_key": "additionalInfoQuestionaries.servedMilitaryPastPresent",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "51.18",
+          "fields": [
+            {
+              "name": "otherNames34",
+              "component": "checkBoxGroup",
+              "initialValue": [],
+              "id": "51.18.1",
+              "placeholder": "Household Member's Full Name",
+              "caption": "Select all members of your household who have served in the Military.",
+              "api_key": "additionalInfoQuestionaries.servedMilitaryPastPresentMembers",
+              "confirmBeforeClear": true,
+              "style": {
+                "snapClass": "label-design",
+                "class": "",
+                "colWidth": 12
+              },
+              "required": true,
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select a value."
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "51.17.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "Step1Header",
+          "id": "51.19",
+          "text": "",
+          "style": "horizontalLine",
+          "fields": []
+        },
+        {
+          "name": "someoneElseApplication",
+          "id": "51.20",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Does anyone in your household file taxes or are being claimed as a Tax dependent? ",
+              "id": "51.20.1",
+              "api_key": "additionalInfoQuestionaries.federalTaxReturnThisYear",
+              "confirmBeforeClear": true,
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "taxFillingStatus",
+          "id": "51.21",
+          "isAccordion": true,
+          "summaryHeader": "Tax Filing Status",
+          "accordionName": "Tax Filing Status",
+          "isLoop": true,
+          "isNotCollapsed": true,
+          "fields": [
+            {
+              "name": "taxData",
+              "isCustom": true,
+              "api_key": "additionalInfoQuestionaries.federalTaxReturnMembers",
+              "id": "51.21.1",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "Step1Header",
+                  "id": "51.21.1.1",
+                  "subFieldHeader": "Household Member",
+                  "style": {
+                    "class": "header-bg health-insur-sub-header",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "federalTaxFilingStatus",
+                  "id": "51.21.1.2",
+                  "api_key": "taxFillingStatus.federalTaxFilingStatus",
+                  "component": "select",
+                  "required": true,
+                  "caption": "",
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn placeholder-style-two-line-mobile",
+                    "colWidth": "12"
+                  },
+                  "placeholder": "What is your federal tax filing status?",
+                  "options": [
+                    {
+                      "title": "Head of Household",
+                      "value": "Head of Household"
+                    },
+                    {
+                      "title": "Married filing Jointly",
+                      "value": "Married filing Jointly"
+                    },
+                    {
+                      "title": "Married filing separately",
+                      "value": "Married filing separately"
+                    },
+                    {
+                      "title": "Single",
+                      "value": "Single"
+                    },
+                    {
+                      "title": "Tax Dependent of someone in the household",
+                      "value": "Tax Dependent of someone in the household"
+                    },
+                    {
+                      "title": "Tax Dependent of someone outside household",
+                      "value": "Tax Dependent of someone outside household"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "statusTheSameLastYear",
+                  "component": "radio",
+                  "required": true,
+                  "caption": "Was your federal tax filing status the same last year?",
+                  "id": "51.21.1.3",
+                  "api_key": "taxFillingStatus.statusTheSameLastYear",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "12"
+                  },
+                  "options": [
+                    {
+                      "value": "Yes",
+                      "title": "Yes"
+                    },
+                    {
+                      "value": "No",
+                      "title": "No"
+                    }
+                  ],
+                  "initialValue": "",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select Yes or No."
+                    }
+                  ]
+                },
+                {
+                  "name": "federalTaxFilingStatusLastYear",
+                  "id": "51.21.1.4",
+                  "api_key": "taxFillingStatus.federalTaxFilingStatusLastYear",
+                  "component": "select",
+                  "required": true,
+                  "caption": "",
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn placeholder-style-two-line-mobile",
+                    "colWidth": "12"
+                  },
+                  "placeholder": "What was your federal tax filing status last year.",
+                  "options": [
+                    {
+                      "title": "Head of Household",
+                      "value": "Head of Household"
+                    },
+                    {
+                      "title": "Married filing Jointly",
+                      "value": "Married filing Jointly"
+                    },
+                    {
+                      "title": "Married filing separately",
+                      "value": "Married filing separately"
+                    },
+                    {
+                      "title": "Single",
+                      "value": "Single"
+                    },
+                    {
+                      "title": "Tax Dependent of someone in the household",
+                      "value": "Tax Dependent of someone in the household"
+                    },
+                    {
+                      "title": "Tax Dependent of someone outside household",
+                      "value": "Tax Dependent of someone outside household"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "51.21.1.3",
+                      "DependencyType": "Visibility",
+                      "DependencyValue": "No"
+                    }
+                  ],
+                  "ShouldNotBeRendered": true
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "51.20.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        }
+      ],
+      "ShouldBeRendered": true
+    },
+    {
+      "name": "AdditionalInformationDetails",
+      "id": "52",
+      "sections": [
+        {
+          "name": "Step1Header",
+          "id": "52.1",
+          "text": "Additional Information Details – ",
+          "summaryHeader": "Additional Information Details – ",
+          "DisplayHHMemberName": true,
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "incarcerationDetailsInformation",
+          "id": "52.2",
+          "summaryHeader": "Incarceration Details",
+          "fields": [
+            {
+              "name": "incarcerationDetailsInfo",
+              "isAccordion": true,
+              "isNotCollapsed": false,
+              "restrictAddMore": "6",
+              "accordionName": "Incarceration Details",
+              "id": "52.2.1",
+              "api_key": "additionalInfo.additionalInfo",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "startDateofIncarceration",
+                  "id": "52.2.1.1",
+                  "api_key": "additionalInfo.startDateOfIncarceration",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "date",
+                  "placeholder": "Start date of Incarceration",
+                  "validations": [
+                    {
+                      "validation": "CheckDateRange",
+                      "message": "The \"Expected release date\" must be after the \"Start date of Incarceration\"."
+                    },
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please choose a date."
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "52.2.1.2",
+                      "DependencyType": "Compare",
+                      "DependencyValue": "isGreater"
+                    }
+                  ]
+                },
+                {
+                  "name": "expectedReleaseDateDetails",
+                  "id": "52.2.1.2",
+                  "api_key": "additionalInfo.expectedReleaseDate",
+                  "component": "input",
+                  "required": false,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "date",
+                  "placeholder": "Expected release date",
+                  "validations": [
+                    {
+                      "validation": "CheckDateRange",
+                      "message": "The \"Expected release date\" must be after the \"Start date of Incarceration\"."
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "52.2.1.1",
+                      "DependencyType": "Compare",
+                      "DependencyValue": "isLesser"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "51.3.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "",
+              "DependsOn": "HouseholdMember"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "fleeingFromAFederalProsecution",
+          "id": "52.3",
+          "summaryHeader": "Fleeing from a Federal Prosecution",
+          "fields": [
+            {
+              "name": "fleeingFromAFederalProsecutionInfo",
+              "isAccordion": true,
+              "isNotCollapsed": false,
+              "restrictAddMore": "6",
+              "accordionName": "Fleeing from a Federal Prosecution",
+              "id": "52.3.1",
+              "api_key": "additionalInfo.additionalInfo",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "fleeingFromAFederalProsecutionDetails",
+                  "id": "52.3.1.1",
+                  "api_key": "additionalInfo.dateFederalProsecution",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn placeholder-style-two-line-calender date-device-margin",
+                    "colWidth": "6"
+                  },
+                  "type": "date",
+                  "placeholder": "Date household member started fleeing Federal prosecution",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please choose a date."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "51.6.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "",
+              "DependsOn": "HouseholdMember"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "stoppedBenefitDetailsInfo",
+          "id": "52.4",
+          "summaryHeader": "Stopped Benefit Details",
+          "fields": [
+            {
+              "name": "stoppedBenefitDetailsInformation",
+              "isCustom": true,
+              "isAccordion": true,
+              "isNotCollapsed": false,
+              "restrictAddMore": "6",
+              "accordionName": "Stopped Benefit Details",
+              "id": "52.4.1",
+              "api_key": "additionalInfo.stoppedBenefitsDetails",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "selectBenefitType",
+                  "id": "52.4.1.1",
+                  "api_key": "stoppedBenefitsDetails.stoppedBenefitsdetails",
+                  "component": "select",
+                  "required": true,
+                  "caption": "",
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Stopped Benefit Details",
+                  "options": [
+                    {
+                      "title": "Medicaid",
+                      "value": "Medicaid"
+                    },
+                    {
+                      "title": "SNAP",
+                      "value": "SNAP"
+                    },
+                    {
+                      "title": "TANF",
+                      "value": "TANF"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "checkboxlist",
+                  "id": "52.4.1.2",
+                  "component": "checkBoxList",
+                  "api_key": "stoppedBenefitsDetails.reasonBenefitsStoppedInd",
+                  "caption": "Reason Benefits Stopped",
+                  "style": {
+                    "class": "",
+                    "colWidth": "12"
+                  },
+                  "type": "checkbox",
+                  "options": [
+                    {
+                      "value": "Intentional Program Violation/Fraud",
+                      "label": "Intentional Program Violation/Fraud",
+                      "checked": false
+                    },
+                    {
+                      "value": "Work Sanctions",
+                      "label": "Work Sanctions",
+                      "checked": false
+                    },
+                    {
+                      "value": "Non-compliance with Able-Bodied adults without Dependent (ABAWD) requirements",
+                      "label": "Non-compliance with Able-Bodied adults without Dependent (ABAWD) requirements",
+                      "checked": false
+                    },
+                    {
+                      "value": "Other",
+                      "label": "Other",
+                      "checked": false
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select at least one reason."
+                    }
+                  ],
+                  "initialValue": []
+                },
+                {
+                  "name": "dateBenefitsStoppedInfo",
+                  "id": "52.4.1.3",
+                  "api_key": "stoppedBenefitsDetails.dateBenefitsStopped",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "date",
+                  "placeholder": "Date Benefits Stopped",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please choose a date."
+                    }
+                  ]
+                },
+                {
+                  "name": "addMember",
+                  "id": "52.4.1.5",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD ANOTHER BENEFIT",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "52.4.1.6",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "51.9.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "",
+              "DependsOn": "HouseholdMember"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "benefitsReceivedFromAnotherStateInfo",
+          "id": "52.5",
+          "summaryHeader": "Benefits received from another State Details",
+          "fields": [
+            {
+              "name": "benefitsReceivedFromAnotherStateDetails",
+              "isCustom": true,
+              "isAccordion": true,
+              "isNotCollapsed": false,
+              "restrictAddMore": "6",
+              "accordionName": "Benefits received from another State Details",
+              "id": "52.5.1",
+              "api_key": "additionalInfo.benefitsFromOtherStateDetails",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "selectBenefitTypeDetails",
+                  "id": "52.5.1.1",
+                  "api_key": "benefitsFromOtherStateDetails.selectBenefitType",
+                  "component": "select",
+                  "required": true,
+                  "caption": "",
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Select Benefit Type",
+                  "summaryCaption": "Benefit Type",
+                  "options": [
+                    {
+                      "title": "CHIP",
+                      "value": "CHIP"
+                    },
+                    {
+                      "title": "Medicaid",
+                      "value": "Medicaid"
+                    },
+                    {
+                      "title": "SNAP",
+                      "value": "SNAP"
+                    },
+                    {
+                      "title": "TANF",
+                      "value": "TANF"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "selectStateDetails",
+                  "id": "52.5.1.2",
+                  "component": "select",
+                  "placeholder": "Select State ",
+                  "summaryCaption": "State",
+                  "required": true,
+                  "api_key": "benefitsFromOtherStateDetails.selectState",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "IL",
+                  "options": [
+                    {
+                      "title": "Illinois",
+                      "value": "IL"
+                    },
+                    {
+                      "title": "Alabama",
+                      "value": "AL"
+                    },
+                    {
+                      "title": "Alaska",
+                      "value": "AK"
+                    },
+                    {
+                      "title": "American Samoa",
+                      "value": "AS"
+                    },
+                    {
+                      "title": "Arizona",
+                      "value": "AZ"
+                    },
+                    {
+                      "title": "Arkansas",
+                      "value": "AR"
+                    },
+                    {
+                      "title": "California",
+                      "value": "CA"
+                    },
+                    {
+                      "title": "Colorado",
+                      "value": "CO"
+                    },
+                    {
+                      "title": "Connecticut",
+                      "value": "CT"
+                    },
+                    {
+                      "title": "Delaware",
+                      "value": "DE"
+                    },
+                    {
+                      "title": "District of Columbia",
+                      "value": "DC"
+                    },
+                    {
+                      "title": "Federated States of Micronesia",
+                      "value": "FM"
+                    },
+                    {
+                      "title": "Florida",
+                      "value": "FL"
+                    },
+                    {
+                      "title": "Georgia",
+                      "value": "GA"
+                    },
+                    {
+                      "title": "Guam",
+                      "value": "GM"
+                    },
+                    {
+                      "title": "Hawaii",
+                      "value": "HI"
+                    },
+                    {
+                      "title": "Idaho",
+                      "value": "ID"
+                    },
+                    {
+                      "title": "Indiana",
+                      "value": "IN"
+                    },
+                    {
+                      "title": "Iowa",
+                      "value": "IA"
+                    },
+                    {
+                      "title": "Kansas",
+                      "value": "KS"
+                    },
+                    {
+                      "title": "Kentucky",
+                      "value": "KY"
+                    },
+                    {
+                      "title": "Louisiana",
+                      "value": "LA"
+                    },
+                    {
+                      "title": "Maine",
+                      "value": "ME"
+                    },
+                    {
+                      "title": "Marshall Islands",
+                      "value": "MH"
+                    },
+                    {
+                      "title": "Maryland",
+                      "value": "MD"
+                    },
+                    {
+                      "title": "Massachusetts",
+                      "value": "MA"
+                    },
+                    {
+                      "title": "Michigan",
+                      "value": "MI"
+                    },
+                    {
+                      "title": "Minnesota",
+                      "value": "MN"
+                    },
+                    {
+                      "title": "Mississippi",
+                      "value": "MS"
+                    },
+                    {
+                      "title": "Missouri",
+                      "value": "MO"
+                    },
+                    {
+                      "title": "Montana",
+                      "value": "MT"
+                    },
+                    {
+                      "title": "Nebraska",
+                      "value": "NE"
+                    },
+                    {
+                      "title": "Nevada",
+                      "value": "NV"
+                    },
+                    {
+                      "title": "New Hampshire",
+                      "value": "NH"
+                    },
+                    {
+                      "title": "New Jersey",
+                      "value": "NJ"
+                    },
+                    {
+                      "title": "New Mexico",
+                      "value": "NM"
+                    },
+                    {
+                      "title": "New York",
+                      "value": "NY"
+                    },
+                    {
+                      "title": "North Carolina",
+                      "value": "NC"
+                    },
+                    {
+                      "title": "North Dakota",
+                      "value": "ND"
+                    },
+                    {
+                      "title": "Northern Mariana Islands",
+                      "value": "MP"
+                    },
+                    {
+                      "title": "Ohio",
+                      "value": "OH"
+                    },
+                    {
+                      "title": "Oklahoma",
+                      "value": "OK"
+                    },
+                    {
+                      "title": "Oregon",
+                      "value": "OR"
+                    },
+                    {
+                      "title": "Palau",
+                      "value": "PW"
+                    },
+                    {
+                      "title": "Pennsylvania",
+                      "value": "PA"
+                    },
+                    {
+                      "title": "Puerto Rico",
+                      "value": "PR"
+                    },
+                    {
+                      "title": "Rhode Island",
+                      "value": "RI"
+                    },
+                    {
+                      "title": "South Carolina",
+                      "value": "SC"
+                    },
+                    {
+                      "title": "South Dakota",
+                      "value": "SD"
+                    },
+                    {
+                      "title": "Tennessee",
+                      "value": "TN"
+                    },
+                    {
+                      "title": "Texas",
+                      "value": "TX"
+                    },
+                    {
+                      "title": "Utah",
+                      "value": "UT"
+                    },
+                    {
+                      "title": "Vermont",
+                      "value": "VT"
+                    },
+                    {
+                      "title": "Virgin Islands",
+                      "value": "VI"
+                    },
+                    {
+                      "title": "Virginia",
+                      "value": "VA"
+                    },
+                    {
+                      "title": "Washington",
+                      "value": "WA"
+                    },
+                    {
+                      "title": "West Virginia",
+                      "value": "WV"
+                    },
+                    {
+                      "title": "Wisconsin",
+                      "value": "WI"
+                    },
+                    {
+                      "title": "Wyoming",
+                      "value": "WY"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "selectBenefitStatusInfo ",
+                  "id": "52.5.1.3",
+                  "api_key": "benefitsFromOtherStateDetails.selectBenefitStatus",
+                  "component": "select",
+                  "required": true,
+                  "caption": "",
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn-oneLine",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Select Benefit Status ",
+                  "summaryCaption": "Benefit Status",
+                  "options": [
+                    {
+                      "title": "No longer receiving benefits from other State",
+                      "value": "No longer receiving benefits from other State"
+                    },
+                    {
+                      "title": "Still receiving benefits from other State",
+                      "value": "Still receiving benefits from other State"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "lastMonthBbenefitsReceivedFromState",
+                  "id": "52.5.1.4",
+                  "api_key": "benefitsFromOtherStateDetails.lastMonthBenefitsReceivedState",
+                  "component": "input",
+                  "required": true,
+                  "summaryCaption": "Amount",
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn-oneLine placeholder-style-two-line-mobile",
+                    "colWidth": "6"
+                  },
+                  "type": "currency",
+                  "dollarSymbolRequired": true,
+                  "placeholder": "Last month benefits received from this State.",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar amount enter 0.00 for zero dollars."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                },
+                {
+                  "name": "addMember",
+                  "id": "52.5.1.5",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD ANOTHER BENEFIT",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "52.5.1.6",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "51.12.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "",
+              "DependsOn": "HouseholdMember"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "detailsAboutMemberOutOfTheCountryInLast30Days",
+          "id": "52.6",
+          "summaryHeader": "Details about member out of the Country in last 30 days",
+          "fields": [
+            {
+              "name": "detailsHouseholdOutOfLastThirtyDays",
+              "isAccordion": true,
+              "isNotCollapsed": false,
+              "restrictAddMore": "6",
+              "accordionName": "Details about member out of the Country in last 30 days",
+              "id": "52.6.1",
+              "api_key": "additionalInfo.additionalInfo",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "dateLeftUnitedStatesOfAmerica",
+                  "id": "52.6.1.1",
+                  "api_key": "additionalInfo.dateLeftUnitedStatesOfAmerica",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn placeholder-style-two-line-mobile",
+                    "colWidth": "6"
+                  },
+                  "type": "date",
+                  "placeholder": "Date left United States of America",
+                  "validations": [
+                    {
+                      "validation": "CheckDateRange",
+                      "message": "The \"Date returned to the Country (USA)\" must be after the \"Date left the Country (USA)\"."
+                    },
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please choose a date."
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "52.6.1.2",
+                      "DependencyType": "Compare",
+                      "DependencyValue": "isGreater"
+                    }
+                  ]
+                },
+                {
+                  "name": "dateReturnedUnitedStatesOfAmerica",
+                  "id": "52.6.1.2",
+                  "api_key": "additionalInfo.dateReturnedUnitedStatesOfAmerica",
+                  "component": "input",
+                  "required": false,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn placeholder-style-two-line-mobile",
+                    "colWidth": "6"
+                  },
+                  "type": "date",
+                  "placeholder": "Date returned to United States of America",
+                  "validations": [
+                    {
+                      "validation": "CheckDateRange",
+                      "message": "The \"Date returned to the Country (USA)\" must be after the \"Date left the Country (USA)\"."
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "52.6.1.1",
+                      "DependencyType": "Compare",
+                      "DependencyValue": "isLesser"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "51.15.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "",
+              "DependsOn": "HouseholdMember"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "militaryServiceDetails",
+          "id": "52.7",
+          "summaryHeader": "Military Service Details",
+          "fields": [
+            {
+              "name": "militaryServiceDetails",
+              "isAccordion": true,
+              "isNotCollapsed": false,
+              "restrictAddMore": "6",
+              "accordionName": "Military Service Details",
+              "id": "52.7.1",
+              "api_key": "additionalInfo.additionalInfo",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "selectBranchOfService",
+                  "id": "52.7.1.1",
+                  "api_key": "additionalInfo.selectBranchOfService",
+                  "component": "select",
+                  "required": true,
+                  "caption": "",
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "12"
+                  },
+                  "placeholder": "Select Branch of Service",
+                  "summaryCaption": "Branch of Service",
+                  "options": [
+                    {
+                      "title": "Air Force ",
+                      "value": "Air Force "
+                    },
+                    {
+                      "title": "Army ",
+                      "value": "Army "
+                    },
+                    {
+                      "title": "Coast Guard",
+                      "value": "Coast Guard"
+                    },
+                    {
+                      "title": "Marines ",
+                      "value": "Marines "
+                    },
+                    {
+                      "title": "National Guard ",
+                      "value": "National Guard "
+                    },
+                    {
+                      "title": "Navy",
+                      "value": "Navy"
+                    },
+                    {
+                      "title": "Navy Reserves",
+                      "value": "Navy Reserves"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "enlistedDate",
+                  "id": "52.7.1.2",
+                  "api_key": "additionalInfo.enlistedDate",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "date",
+                  "placeholder": "Enlisted Date",
+                  "validations": [
+                    {
+                      "validation": "CheckDateRange",
+                      "message": "The \"Discharge Date\" must be after the \"Enlisted Date\"."
+                    },
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please choose a date."
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "52.7.1.3",
+                      "DependencyType": "Compare",
+                      "DependencyValue": "isGreater"
+                    }
+                  ]
+                },
+                {
+                  "name": "dischargeDate",
+                  "id": "52.7.1.3",
+                  "api_key": "additionalInfo.dischargeDate",
+                  "component": "input",
+                  "required": false,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "date",
+                  "placeholder": "Discharge Date",
+                  "validations": [
+                    {
+                      "validation": "CheckDateRange",
+                      "message": "The \"Discharge Date\" must be after the \"Enlisted Date\"."
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "52.7.1.2",
+                      "DependencyType": "Compare",
+                      "DependencyValue": "isLesser"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "51.18.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "",
+              "DependsOn": "HouseholdMember"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        }
+      ],
+      "Dependency": [
+        {
+          "DependencyID": "4.6.1",
+          "DependencyType": "Count",
+          "DependencyValue": ""
+        }
+      ],
+      "ShouldBeRendered": true,
+      "linkRequired": true
+    }
+  ]
+}

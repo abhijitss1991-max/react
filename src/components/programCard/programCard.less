@@ -1,0 +1,99 @@
+
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+@import '../../resources/constants.less';
+
+.card-container {
+    border-radius: 0px;
+    border: 3px solid @white;
+    &.card-border{
+        border-color: @yellow;
+	}
+	.mat-checkbox {
+		position: absolute;
+		width: 36px;
+		height: 36px;
+		border-radius: 50%;
+		background-color: @white;
+		top: 2px;
+    	left: 3px;
+		&:hover {
+			background-color: @light-grey;
+		}
+	}
+    .custom-checkbox {
+		top: 3px !important;
+		left: 7px !important;
+      .custom-control-label::before{
+        border-radius: 0;
+        width: 22.4px;
+        height: 22.4px;
+      }
+
+      .custom-control-label::after{
+        width: 22.4px;
+        height: 22.4px;
+        background-image: url('/src/resources/images/white_tick.png') !important;
+        background-size: 15px 15px;
+      }
+
+      .custom-control-input:checked + .custom-control-label::before{
+        background-color: @dark-blue;
+        border: 0px;
+	  }
+
+	  .custom-control-input:focus + .custom-control-label::before{
+        background-color: none;
+        border: @checkbox-focus-border;
+      }
+    }
+
+    .card-content{
+      padding-right: 40px;
+      padding-left: 40px;
+      .card-content-title {
+        margin-bottom: 5px;
+        font-size: 18px;
+        line-height: 26px;
+        .card-content-title-text {
+		  margin-bottom: 0px;
+          font-weight: bolder;
+          color: @black;
+          text-align: left;
+          word-break: break-word;
+        }
+      }
+      .card-content-body {
+        font-size: 16px;
+        line-height: 20px;
+        color: @black;
+      }
+    }
+    .card-link {
+      font-weight: bold;
+      color: @dark-blue;
+      font-size: 14px;
+      text-decoration: underline;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .card-container {
+      width: 100% !important;
+      .card-content{
+        .card-content-title {
+          margin-bottom: 15px;
+        }
+      }
+    }
+}
+
+@media (max-width: 991.98px) and (min-width: 768px) {
+    .card-container {
+        height: 320px;
+        padding: 80px;
+    }
+}

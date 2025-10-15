@@ -1,0 +1,68 @@
+#customPlanAndProviderPopup .modal-body p {
+    font-weight: normal !important;
+}
+
+.plan-provider-card-wrap .card-body .d-flex.justify-content-between {
+    display: flex !important;
+}
+.review-change-warpper .btn.small {
+    width: 155px;
+}
+
+.review-change-container .section-data p {
+    font-size: 16px;
+    color: #000;
+    font-weight: 700;
+}
+
+.review-page-btn{
+    margin-right: 20px;
+}
+@media only screen and (max-width: 768px){
+    .review-change-warpper .show-mobile.mobile-block .btn.small {
+        margin-left: auto !important;
+        margin-right: auto;
+        width: 190px;
+        height: auto;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    } 
+    .review-change-warpper .plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root tr td {
+        padding: 6px 10px 0px 10px;
+    } 
+    .tab-btn-align{
+        justify-content: center ;
+        display: flex;
+    }     
+}
+
+@media only screen and (max-width: 767px){
+    #customPlanAndProviderPopup .modal-content .modal-footer .btn-outline-dark {
+        margin-bottom: 0px !important;
+        margin-top: 0;
+    }
+    #customPlanAndProviderPopup .modal .modal-content .modal-footer .btn {
+        width: 130px !important;
+        padding: 8px 0px;
+    }
+    .justify-content-end {
+        -ms-flex-pack: center !important;
+        justify-content: center !important;
+    }
+    .review-change-warpper .btn.small {
+        width: 120px;
+        padding: 8px 15px !important;
+        height: 45px;
+    }
+    
+    
+    .review-page-btn {
+        margin-right: 0px;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px){
+    .review-page-btn {
+        margin-right: 30px;
+    }
+}

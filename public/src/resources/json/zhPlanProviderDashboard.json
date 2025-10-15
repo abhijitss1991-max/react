@@ -1,0 +1,519 @@
+{
+  "stateId": "GA",
+  "languageId": "zh",
+  "screenName": "planproviderdashboard",
+  "pageId": "620",
+  "pageName": "Plan ",
+  "config": {
+    "id": "1",
+    "align": "center",
+    "backgroundImage": {
+      "url": "/src/resources/images/white_tick.png",
+      "size": "",
+      "alt": "",
+      "position": "",
+      "theme": "theme-background-light"
+    },
+    "className": "plan-provider-content",
+    "theme": "theme-background-light"
+  },
+  "content": {
+    "footer": {
+      "config": {
+        "theme": "theme-background-dark-grey",
+        "id": "52",
+        "align": "center"
+      },
+      "content": {
+        "copyright": {
+          "textAlign": "center",
+          "text": "&copy; 2012-2019. All Rights Reserved."
+        },
+        "policyLinks": {
+          "textAlign": "center",
+          "items": [
+            {
+              "id": "22",
+              "text": "隐私政策",
+              "href": "http://www.nebraska.gov/policies/",
+              "target": "_blank"
+            },
+            {
+              "id": "23",
+              "text": "无障碍政策",
+              "href": "http://www.nebraska.gov/policies/",
+              "target": "_blank"
+            },
+            {
+              "id": "24",
+              "text": "不歧视政策",
+              "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+              "target": "_blank"
+            }
+          ]
+        },
+        "mainContent": {
+          "textAlign": "left",
+          "text": "“社会和家庭服务部帮助儿童和家庭成年后成功，帮助老年人和残疾人过上有尊严和尊重的生活。我们的目标是促进更健康的家庭和更安全，更繁荣的社区",
+          "headline": {
+            "text": "国家信息"
+          }
+        },
+        "contactDetails": {
+          "textAlign": "right",
+          "items": [
+            {
+              "id": "9000",
+              "text":"選民登記",
+              "iconDetails": {
+                  "url": "/src/resources/images/notes.png"
+              },
+              "altText":"選民登記",
+              "title": "",
+              "href": "https://www.google.com/"
+          },
+            {
+              "id": "9100",
+              "text": "與我們聊天",
+              "iconDetails": {
+                "url": "/src/resources/images/chat_icon.png"
+              },
+              "altText": "與我們聊天",
+              "title": "",
+              "href": "#"
+            },
+            {
+              "altText": "給我們打電話",
+              "iconDetails": {
+                "url": "/src/resources/images/phone_icon.png"
+              },
+              "id": "18",
+              "text": "給我們打電話",
+              "href": "https://kog.chfs.ky.gov/public/contact/",
+              "title": "給我們打電話"
+            },
+            {
+              "altText": "給我們發電子郵件",
+              "iconDetails": {
+                "url": "/src/resources/images/email_icon.png"
+              },
+              "id": "20",
+              "text": "給我們發電子郵件",
+              "href": "https://kog.chfs.ky.gov/public/contact/",
+              "title": "給我們發電子郵件"
+            }
+          ]
+        }
+      }
+    },
+    "header": {
+      "config": {
+        "theme": "theme-background-light",
+        "id": "43",
+        "align": "center"
+      },
+      "content": {
+        "languageDetails": {
+          "textAlign": "right",
+          "options": [
+            {
+              "title": "English",
+              "value": "en"
+            },
+            {
+              "title": "Tiếng Việt",
+              "value": "vi"
+            },
+            {
+              "title": "АНГЛІЙСЬКА",
+              "value": "uk"
+            },
+            {
+              "title": "русский",
+              "value": "ru"
+            },
+            {
+              "title": "ESPAÑOLA",
+              "value": "es"
+            },
+            {
+              "title": "Português",
+              "value": "pt"
+            },
+            {
+              "title": "英语",
+              "value": "zh"
+            }
+          ],
+          "defaultLang": {
+            "title": "English",
+            "value": "en"
+          }
+        },
+        "logoDetails": {
+          "items": [
+            {
+              "altText": "Test",
+              "textAlign": "center",
+              "id": "4",
+              "href": "http://dhhs.ne.gov/Pages/default.aspx",
+              "title": "test",
+              "url": "/src/resources/images/state_logo.png",
+              "target": "_blank"
+            }
+          ]
+        },
+        "welcomeMessage": {
+          "text": "欢迎"
+        },
+        "navigationDetails": {
+          "textAlign": "right",
+          "theme": "theme-background-light",
+          "items": [
+            {
+              "highlight": true,
+              "id": "880",
+              "text": "家",
+              "href": "/home",
+              "target": "_self"
+            },
+            {
+              "highlight": false,
+              "id": "883",
+              "text": "救命",
+              "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+              "target": "_blank"
+            },
+            {
+              "highlight": false,
+              "id": "884",
+              "text": "关于我们",
+              "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+              "target": "_blank"
+            },
+            {
+              "highlight": false,
+              "id": "885",
+              "text": "我的帐户",
+              "href": "#",
+              "target": "_blank",
+              "subMenu": [
+                {
+                  "highlight": false,
+                  "id": "886",
+                  "text": "我的简历",
+                  "href": "/user/my-account",
+                  "target": "_self"
+                },
+                {
+                  "highlight": false,
+                  "id": "887",
+                  "text": "登出",
+                  "href": "/logout",
+                  "target": "_self"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "banner": {
+      "className": "",
+      "config": {
+        "bannerImage": {
+          "alt": "banner image",
+          "title": "banner image",
+          "url": "/src/resources/images/small_banner.jpg"
+        },
+        "theme": "theme-background-dark",
+        "id": "155",
+        "align": "right",
+        "height": "short"
+      },
+      "content": {
+        "paragraph": {
+          "text": ""
+        },
+        "primaryButton": {
+          "id": "958",
+          "href": "#",
+          "text": "",
+          "target": ""
+        },
+        "headline": {
+          "text": "我保存的文档"
+        },
+        "modal": {
+          "paragraph": "",
+          "closeLink": {
+            "altText": "",
+            "image_url": "",
+            "title": "",
+            "url": ""
+          },
+          "primaryButton": {
+            "id": "958",
+            "href": "#",
+            "text": "",
+            "target": ""
+          },
+          "id": "958",
+          "title": ""
+        },
+        "hatchText": {
+          "text": ""
+        }
+      }
+    },
+    "planProviderDashboard": {
+      "config": {
+        "theme": "theme-background-light-grey",
+        "id": 717,
+        "align": "center",
+        "height": "tall"
+      },
+      "content": {
+        "dashboardHeaderLinks": [
+          {
+            "id": "6121",
+            "text": "应用程序演练",
+            "href": "/src/resources/videos/instruction_video.mp4",
+            "target": "_blank",
+            "iconDetails": {
+              "url": "/src/resources/images/application_workthrough.png",
+              "altText": "应用程序演练"
+            },
+            "show": true
+          },
+          {
+            "id": "6122",
+            "text": "帮助 - 仪表板",
+            "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+            "target": "_blank",
+            "iconDetails": {
+              "url": "/src/resources/images/help_dashboard.png",
+              "altText": "Help-Dashboard"
+            },
+            "show": true
+          },
+          {
+            "id": "6126",
+            "text": "我有资格吗？",
+            "href": "",
+            "target": "",
+            "iconDetails": {
+              "url": "/src/resources/images/dashboard_eligibility.png",
+              "altText": "我有资格吗？"
+            }
+          }
+        ],
+        "menu": [
+          {
+            "id": "6123",
+            "text": "家",
+            "disabled": false,
+            "tabId": "home",
+            "bannerText": "消费者门户网站仪表盘",
+            "showHeaderLinks": true,
+            "subMenu": []
+          },
+          {
+            "id": "6124",
+            "text": "我的优势",
+            "disabled": false,
+            "tabId": "myBenefits",
+            "bannerText": "我的优势",
+            "showHeaderLinks": true,
+            "subMenu": [
+              {
+                "id": "6124_1",
+                "text": "Healthcare",
+                "disabled": false,
+                "tabId": "healthcare",
+                "bannerText": "我的优势",
+                "showHeaderLinks": true
+              },
+              {
+                "id": "6124_2",
+                "text": "SNAP",
+                "disabled": false,
+                "tabId": "snap",
+                "bannerText": "我的优势",
+                "showHeaderLinks": true
+              },
+              {
+                "id": "6124_3",
+                "text": "TANF",
+                "disabled": false,
+                "tabId": "tanf",
+                "bannerText": "我的优势",
+                "showHeaderLinks": true
+              }
+            ]
+          },
+          {
+            "id": "6125",
+            "text": "计划/提供者选择",
+            "disabled": false,
+            "tabId": "planSelection",
+            "bannerText": "",
+            "showHeaderLinks": true,
+            "subMenu": []
+          },
+          {
+            "id": "6129",
+            "text": "报告变化",
+            "disabled": false,
+            "tabId": "reportChanges",
+            "bannerText": "报告变化",
+            "showHeaderLinks": true,
+            "subMenu": []
+          },
+          {
+            "id": "6130",
+            "text": "收件箱",
+            "disabled": false,
+            "tabId": "inbox",
+            "bannerText": "收件箱",
+            "showHeaderLinks": true,
+            "subMenu": [
+              {
+                "id": "6130",
+                "text": "通知",
+                "disabled": false,
+                "tabId": "notifications",
+                "bannerText": "收件箱",
+                "showHeaderLinks": true
+              },
+              {
+                "id": "6130",
+                "text": "我的文档",
+                "disabled": false,
+                "tabId": "myDocuments",
+                "bannerText": "收件箱",
+                "showHeaderLinks": true
+              }
+            ]
+          }
+        ],
+        "navigationButton": [
+          {
+            "className": "btn-dark small",
+            "href": "#",
+            "id": "300",
+            "isDisabled": false,
+            "name": "planchanges",
+            "ref": "planchanges",
+            "target": "",
+            "text": "计划/提供者更改"
+          },
+          {
+            "id": "301",
+            "className": "btn-outline-dark small",
+            "href": "#",
+            "isDisabled": false,
+            "name": "printThisPage",
+            "target": "",
+            "text": "打印此页"
+          }
+        ],
+        "paragraph": {
+          "text": "請選擇您的家庭成員，然後單擊最適合您需要的選擇框。"
+        },
+        "benefitDetail": {
+          "config": {
+            "id": "400",
+            "align": "center",
+            "theme": "theme-background-light-grey",
+            "height": "tall",
+            "className": "theme-background-dark",
+            "headerText": "計劃和提供者詳細信息"
+          },
+          "table": {
+            "headers": [
+              {
+                "id": "5001",
+                "text": "成員名字",
+                "field": "memberName",
+                "nested": false,
+                "btn": false
+              },
+              {
+                "id": "5002",
+                "text": "出生日期",
+                "field": "dateOfBirth",
+                "nested": false,
+                "btn": false
+              },
+              {
+                "id": "5003",
+                "text": "地位",
+                "field": "planAndProviderSelection",
+                "nested": false,
+                "btn": false
+              },
+              {
+                "id": "5004",
+                "text": "計劃",
+                "field": "plan",
+                "btn": false,
+                "nested": true,
+                "nestedData": {
+                  "id": "6001",
+                  "text": "計劃",
+                  "field": "planName"
+                }
+              },
+              {
+                "id": "5005",
+                "text": "提供者",
+                "field": "provider",
+                "btn": false,
+                "nested": true,
+                "nestedData": {
+                  "id": "6002",
+                  "text": "提供者",
+                  "field": "providerName"
+                }
+              }
+            ],
+            "isSelectableColumnRow": true,
+            "isExpandable": false
+          }
+        },
+        "planProviderDetails": [
+          {
+            "id": 600,
+            "title": "我了解PLAN，請提供PROVIDER來幫助我。",
+            "content": "如果您了解自己的HMO，但請單擊此處，但仍必須為您自己和/或您的家庭成員找到一名初級保健醫師。",
+            "targetId": 1
+          },
+          {
+            "id": 601,
+            "title": "我知道提供者，請幫助我制定計劃。",
+            "content": "如果您認識您的初級保健醫師，但仍然需要為家庭成員決定是否使用HMO，請單擊此處。",
+            "targetId": 2
+          },
+          {
+            "id": 602,
+            "title": "幫助我制定計劃和提供者。",
+            "content": "如果您需要確定HMO並為您自己和/或您的家庭成員找到初級保健醫師，請單擊此處。",
+            "targetId": 1
+          }
+        ],
+        "errorMessage": {
+          "MSG001": "請選擇您的家庭成員，然後單擊最適合您需要的選擇框。",
+          "MSG002": "沒有可用的計劃/提供商選擇"
+        },
+        "planStatus": {
+          "notEnrolled": "未註冊",
+          "enrolled": "注册",
+          "plan": "未選擇計劃",
+          "provider": "未選擇提供者",
+          "pendingStatus": "Submission Pending"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,293 @@
+
+  .help-btn.btn-grey{
+    color: #000 !important;
+    background-color: #a9a9a9 !important;
+    border-color: #a9a9a9 !important;
+    margin-left: 2rem !important;
+    width: auto;
+    margin-top: 0px;
+  }
+  .help-btn.btn-dark{
+    width:auto;
+    border:none !important;
+    &.disabled{
+      cursor: not-allowed !important;
+      pointer-events: unset !important;
+    }
+  }
+  .navbartextfield.help{
+    width:420px;
+  }
+  
+  .innerform {
+    .help-container {
+      .help-navbar {
+        .navbarcontent{
+          margin-left: 25px !important;
+          margin-right: 25px !important;
+        }
+      }
+      
+      .helpTable tr td:first-child img {
+        width: auto !important;
+        height: auto !important;
+        max-width: 100%;
+      }
+      .navbaritems:first-child {
+        margin-left: 10px !important
+      }
+      .navbaritems:last-child {
+        margin-right: 10px !important
+      }
+
+      .breadcrumb, .headline {
+        padding-left: 26px !important;
+        padding-right: 26px !important;
+      }
+      .welcome_message ,
+      .tileCarousel .row .desktop-tile-block{
+        padding-left: 14px !important;
+        padding-right: 14px !important;
+      }
+      .accordionSpace,
+      .accordianoptiondetails {
+        padding-left: 25px !important;
+        padding-right: 25px !important;
+      }
+      .accordiontable {
+        padding: 0 !important;
+      }
+      .accordianoptiondetails{
+        p {
+          span.color-idecator {
+            width: 45px;
+            height: 32px;
+            display: inline-block;
+            border: 1px solid;
+            margin-bottom: -10px;
+            margin-right: 10px;
+          }
+          span.gray.color-idecator {
+            background-color: #f4f4f4;
+          }
+          span.amber.color-idecator {
+            background-color: #ffcc00;
+          }
+          span.green.color-idecator {
+            background-color: #00b4a0;
+          }
+        }
+        ol {
+          padding-left: 15px;
+          li {
+            margin-bottom: 0.5rem;
+          }
+        }
+      }
+    }
+  }
+@media (min-width: 917.9px) {
+  .innerform {
+    .innerelements {
+      .navbar.help-navbar{
+        .navbarcontent{
+          width: 100%;
+          padding-left: 10px;
+          padding-right: 10px;
+          .navbaritems {
+            margin-left: 10px;
+            margin-right: 10px;
+            button {
+              line-height: 1.5px;
+            }
+            .navsearchbar {
+              width: 100%;
+              .navbartextfield.help {
+                width: 100% !important
+              }
+            }
+          }
+          .navbaritems:first-child {
+            min-width: 167px;
+          }
+          .navbaritems:nth-child(2) {
+            width: 100%;
+          }
+          .navbaritems:nth-child(3) {
+            min-width: 180px;
+          }
+          .navbaritems:last-child {
+            min-width: 92px;
+          }
+        }
+      }
+    }
+  }
+}
+@media (min-width: 1300px) {
+  .innerelements {
+    .navbar.help-navbar{
+      .navbarcontent{
+        .navbaritems {
+          margin-left: 20px !important;
+          margin-right: 20px !important;
+        }
+        .navbaritems:first-child {
+          margin-left: 10px !important
+        }
+        .navbaritems:last-child {
+          margin-right: 10px !important
+        }
+      }
+    }
+  }
+}
+@media (min-width: 540.9px) and (max-width: 917px) {
+  .innerform {
+    .innerelements {
+      .navbar.help-navbar{
+        .navbarcontent{
+          flex-direction: column !important;
+          width: 100%;
+          margin-left: 25px !important;
+          margin-right: 25px !important;
+          .navsearchbar {
+            margin-top: 0 !important; 
+          }
+          .navbaritems {
+            margin-bottom: 10px !important;
+            button {
+              line-height: 1.5px;
+            }
+          }
+         
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 767px) {
+  .innerform {
+    .innerelements {
+      .navbar.help-navbar{
+        .navbarcontent{
+          .navbaritems {
+            .navsearchbar {
+              .navbartextfield.help {
+                width: 100% !important;
+              }
+            }
+            button {
+              width:100%;
+              line-height: 1.5px;
+            }
+          }
+          .navbaritems:nth-child(3){
+            button {
+              width: 100%;
+            }
+            button.help-btn.btn.btn-grey {
+              margin-left: 0 !important;
+              margin-top: 10px !important;
+            }
+            
+          }
+          .navbaritems:first-child {
+            margin-left: 20px !important;
+          }
+          .navbaritems:last-child {
+            margin-right: 20px !important;
+          }
+        }
+      }
+    }
+  }
+}
+  /* Mobile portrait */
+  @media (max-device-width: 414px) and (orientation: portrait) {
+    .innerform{ 
+      .innerelements{ 
+        .navbar{ 
+          .navbarcontent{
+            margin: 0 !important;
+            padding: 0 !important;
+            padding-top: 20px !important;
+            width: calc(100% - 40px);
+          }
+        }
+      }
+    }
+    .navbaritems{
+        padding-bottom: 20px;
+        button {
+          line-height: 1.5px;
+        }
+    }
+    .innerform .help-container .navbaritems:first-child {
+      margin-left: 20px !important;
+    }
+    .innerform .help-container .navbaritems:last-child {
+      margin-right: 20px !important;
+    }
+    .navbartextfield.help {
+        width: auto;
+      }
+    // Button{
+    //     width: 200px;
+    // }
+}
+
+@media (min-device-width: 768px) and (max-device-width: 1023px){
+  .innerform{ 
+    .innerelements{ 
+      .navbar{ 
+        margin-left: 0;
+        .navbarcontent{
+          margin: 0 5px !important;
+          padding: 0 !important;
+          padding-top: 20px !important;
+          padding-bottom: 40px !important;
+          .navbaritems{
+            padding-bottom: 20px;
+            button {
+              line-height: 1.5px;
+            }
+            .navbartextfield.help{
+              width: auto;
+            }
+          }
+          .navbaritems:nth-child(3){
+            display: flex;
+            button {
+              width: 200px;
+            }
+            .help-btn.btn-grey {
+              margin-left: 1.4rem!important;
+              width: 200px;
+            }
+          }
+          .navbaritems:nth-child(4){
+            position: absolute;
+            bottom: -5px;
+            left: 25px;
+            display: inline-flex;
+            button{
+              width: 200px;
+              line-height: 1.5px;
+            }
+          }
+          .navbaritems:nth-child(5){
+            position: absolute;
+            bottom: -5px !important;
+            left: 245px !important;
+            display: inline-block;
+            button{
+              width: 200px;
+              line-height: 1.5px;
+            }
+          }
+        }
+      }
+}
+  }
+}

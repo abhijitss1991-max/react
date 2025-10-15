@@ -1,0 +1,57 @@
+{
+	"statusCode": 200,
+	"timestamp": 1566799524,
+	"message": "SUCCESSFULLY DATA FETCHED",
+	"data": {
+		"stateId": "GA",
+		"languageId": "en",
+		"screenName": "Dashboard - IdleTimeout",
+		"pageId": "page88",
+		"pageName": "Dashboard - IdleTimeout",
+		"content": {
+			"modal": {
+				"config": {
+					"id": "146",
+					"align": "center",
+					"theme": "theme-background-light",
+					"height": "tall"
+				},
+				"content": {
+					"id": "211",
+					"timeoutModal": {
+						"id": "14692",
+						"title": "PH - Profile timeout",
+						"iconDetails": {
+							"url": "/src/resources/images/timeout_icon.png",
+							"altText": "timeout icon"
+						},
+						"guidelineInfo": null,
+						"primaryControlFirst": true,
+						"primaryButton": {
+							"id": "14693",
+							"href": "/user/my-account",
+							"name": "",
+							"text": "KEEP ME LOGGED IN",
+							"target": "_self"
+						},
+						"secondaryButton": {
+							"id": "14694",
+							"href": "/logout",
+							"name": "",
+							"text": "LOGOUT",
+							"target": "_self"
+						},
+						"closeLink": {
+							"id": "14695",
+							"url": "#closelink",
+							"title": "",
+							"altText": "close",
+							"image_url": "/src/resources/images/modal_close.png"
+						},
+						"paragraph": "You have been inactive for more than 15 minutes. You will be logged out automatically if you do not perform any other action."
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,195 @@
+{
+    "data": {
+        "statusCode": 200,
+        "timestamp": 1564664557,
+        "message": "SUCCESSFULLY DATA FETCHED",
+        "data": {
+    "stateId": "GA",
+    "languageId": "en",
+    "screenName": "dashboardNotificationList",
+    "pageId": "600",
+    "pageName": "Dashboard Notification List",
+    "config": {
+      "theme": "theme-background-light",
+      "id": "601",
+      "align": "center",
+      "height": "tall",
+      "columns": "12"
+    },
+    "content": {
+        "sections": [
+            {
+                "config": {
+                    "theme": "theme-background-light",
+                    "id": "6167",
+                    "align": "center",
+                    "columns": "12"
+                },
+                "content": {
+                    "paragraph": {
+                        "text": "Use your inbox to read  messages sent to you by the State.  Notices will be deleted from your inbox 6 months after they are sent. "
+                    }
+                    
+                }
+            }, 
+            {
+                "config": {
+                    "theme": "theme-background-light-grey",
+                    "id": "6167",
+                    "align": "left",
+                    "columns": "12"
+                },
+                "content": {
+                    "headline": {
+                        "text": "Search"
+                    },
+                    "primaryFields":[
+                        {
+                            "config": {
+                                "theme": "theme-background-light",
+                                "id": "6168",
+                                "align": "left",
+                                "columns": "10"
+                            }
+                        },
+                        {
+                          "fieldType":"input",
+                          "dataType":"text",
+                          "fieldLabel":"From",
+                          "maxLength":"50",
+                          "name":"from",
+                          "isRequired":0,
+                          "textAlign":"left",
+                          "className":"padding-right-3"
+                        },
+                        {
+                            "fieldType":"input",
+                            "dataType":"text",
+                            "fieldLabel":"Subject",
+                            "maxLength":"255",
+                            "name":"subject",
+                            "isRequired":0,
+                            "textAlign":"left",
+                            "className":"padding-right-3"
+                        },
+                        {
+                            "fieldType":"input",
+                            "dataType":"date",
+                            "fieldLabel":"From Date",
+                            "maxLength":"12",
+                            "name":"fromDate",
+                            "isRequired":0,
+                            "textAlign":"left",
+                            "validations":[
+                              {
+                                  "type": "validDate",
+                                  "validationRule": "dateRange",
+                                  "errorMessage": "The \"To Date\" must be later than the \"From Date\"."
+                              },
+                              {
+                                 "type": "validDate",
+                                 "validationRule": "disableFuture",
+                                 "errorMessage": "Future dates are not allowed"
+                              }
+                            ],
+                            "className":"padding-right-1_5"
+                        },
+                        {
+                            "fieldType":"input",
+                            "dataType":"date",
+                            "fieldLabel":"To Date",
+                            "maxLength":"12",
+                            "name":"toDate",
+                            "isRequired":0,
+                            "textAlign":"left",
+                            "validations":[
+                              {
+                                  "type": "validDate",
+                                  "validationRule": "dateRange",
+                                  "errorMessage": "The \"To Date\" must be later than the \"From Date\"."
+                              },
+                              {
+                                 "type": "validDate",
+                                 "validationRule": "disableFuture",
+                                 "errorMessage": "Future dates are not allowed"
+                              }
+                            ],
+                            "className":"padding-left-1_5"
+                        }
+                    ],
+                    "primaryButton": {
+                        "text": "SEARCH",
+                        "href": "#",
+                        "target": "_self",
+                        "align": "right"
+                    },
+                    "clearButton": {
+                      "text": "CLEAR",
+                      "href": "#",
+                      "target": "_self",
+                      "align": "right"
+                  }                                     
+                }
+            },
+            {
+                "config": {
+                  "id": "612",
+                  "align": "center",
+                  "theme": "theme-background-light",
+                  "height": "tall",
+                  "className" : "theme-background-dark"
+                },
+                "content": {
+                  "table": {
+                    "headers": [
+                      {
+                        "text": "From",
+                        "field": "sender"
+                      },
+                      {
+                        "text": "Subject",
+                        "field": "subject"
+                      },
+                      {
+                        "text": "Received Date",
+                        "field": "receivedDate"
+                      },
+                      {
+                        "text": "Attachments",
+                        "field": "attachmentInd"
+                      }
+                    ],
+                    "forAttachments":[
+                      {
+                        "hasAttachment":true,
+                        "icon":"/src/resources/images/attachment_icon.png",
+                        "attachmentText": "VIEW NOTICE"
+                      }
+                    ],
+                    "isRowClickable": true,
+                    "mblExpandIcon":"/src/resources/images/accordion_plus.png",
+                    "mblCollapseIcon":"/src/resources/images/accordion_minus.png",
+                    "isCustomPagination": true,
+                    "paginNextIcon": ">",
+                    "paginPrevIcon": "<",
+                    "rowsEachPage": 4,
+                    "isNewText": "New",
+                    "hideAfterSecs": 2,
+                    "impTagIcon":"/src/resources/images/imp-tag.png",
+                    "datanotfound":{
+                      "text" : "No records found",
+                      "id" : "1.3",
+                      "style": "info-section",
+                      "type" : "info"
+                    }
+                  }
+                },
+                "className": "healthcare"
+            }
+        ]
+        
+    }
+  }
+}
+}
+  

@@ -1,0 +1,67 @@
+{
+    "config": [
+      {
+        "highlight": false,
+        "href": "/home",
+        "id": "2664",
+        "target": "_self",
+        "text": "HOME"
+      },
+      {
+        "highlight": false,
+        "href": "/help",
+        "id": "2665",
+        "target": "_blank",
+        "text": "HELP"
+      },
+      {
+        "highlight": false,
+        "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+        "id": "2666",
+        "target": "_blank",
+        "text": "ABOUT US"
+      },
+      {
+        "highlight": false,
+        "href": "#",
+        "id": "2667",
+        "subMenu": [
+          {
+            "highlight": false,
+            "href": "/user/my-account",
+            "id": "2669",
+            "target": "_self",
+            "text": "My Profile"
+          },
+          {
+            "highlight": false,
+            "href": "/logout",
+            "id": "2668",
+            "target": "_self",
+            "text": "Logout"
+          }
+        ],
+        "target": "_self",
+        "text": "MY ACCOUNT"
+      },
+      {
+        "text": "Welcome"
+      },
+      {
+        "logoDetails": {
+          "items": [
+            {
+              "id": "1",
+              "url": "/src/resources/images/state_logo.png",
+              "altText": "State logo",
+              "title": "",
+              "textAlign": "center",
+              "href": "http://dhhs.ne.gov/Pages/default.aspx",
+              "target": "_blank",
+              "type": "logo"
+            }
+          ]
+        }
+      }
+    ]
+  }

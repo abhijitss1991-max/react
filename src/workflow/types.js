@@ -1,0 +1,2 @@
+export const UPDATE_WORKFLOW = 'UPDATE_WORKFLOW';
+export const UPDATE_PAGE = 'UPDATE_PAGE'

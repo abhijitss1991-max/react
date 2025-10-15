@@ -1,0 +1,75 @@
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+@import '../../resources/constants.less';
+.my-account-wrap{
+	background: @white;
+	border: 1px solid @grey;
+	.card-title{
+        color: @black;
+		font-size: 18px;
+		.userInfo {
+			flex: 1;
+			.userName{
+				font-size: 30px;
+				font-weight: 600;
+				word-break: break-all;
+				padding-right: 10px;
+			}
+			.userId{
+				font-weight: 600;
+			}
+		}
+		.header-row{
+			padding-bottom: 8px;
+			padding-top: 8px;
+		}
+		.custom-link {
+			text-decoration: underline;
+			padding: 0;
+			font-size: @font-size-18;
+			color: @dark-blue;
+			line-height: 1.4;
+			@media (max-width: 767px) {
+				display: block;
+			}
+		}
+    }
+    .card-header{
+        background: @light-grey;
+		border-bottom: 1px solid @grey;
+    }
+    .card-body {
+		.form-label {
+			font-size: @font-size-18;
+		}
+		.custom-link {
+			text-decoration: none;
+			padding: 0;
+			font-size: @font-size-18;
+			color: @light-green;
+			line-height: 1.4;
+			@media (max-width: 767px) {
+				display: block;
+			}
+			span{
+				color: @dark-blue;
+			}
+		}
+    }
+	.section-header:not(:first-child){
+		margin-top: @font-size-20;
+	}
+	.section-list{
+		.fieldLabel{
+			font-size: @font-size-18;
+			color: @dark-grey;
+		}
+		.fieldValue{
+			font-size: @font-size-18;
+			color: @black;
+		}
+	}
+}

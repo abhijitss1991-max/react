@@ -1,0 +1,4025 @@
+
+.workflow-engine {
+	
+	.field.field-type-select {
+		padding: 0px;
+		margin-bottom: 10px;
+		width: 45%;
+
+
+
+		&.field-name-typeofpersonhelpingyoucompletetheapplication {
+			.bmd-label-floating {
+				color: #000000;
+				font-size: 18px;
+				font-weight: 600;
+
+				&.invisible {
+					visibility: visible !important;
+					width: 552px;
+				}
+			}
+
+			.form-group {
+				.field-placeholder {
+					color: #555B5A;
+
+					&.field-focused {
+
+						display: none;
+					}
+				}
+
+				#typeOfPersonHelpingYouCompleteTheApplication {
+					width: 500px;
+				}
+			}
+		}
+		&.field-name-sizeofhouseholdincludingyou {
+			@media (max-width: 411px) {
+				.bmd-label-floating {
+					&.invisible {
+						width: 256px;
+					}
+				}
+			}
+			// @media (max-width: 411px) {
+			// 	.bmd-label-floating {
+			// 		&.invisible {
+			// 			width: 256;
+			// 		}
+			// 	}
+			// }
+			.form-group {
+				@media (max-width: 360px) {
+					#sizeOfHouseholdIncludingYou {
+						width:300px;
+					}
+				}
+				@media (max-width:375px) and (min-width:361px) {
+					#sizeOfHouseholdIncludingYou {
+						width: 318px;
+					}
+				}
+				@media (max-width: 414px) and (min-width: 376px) {
+					#sizeOfHouseholdIncludingYou {
+						width:356px;
+					}
+				}
+				@media (max-width: 823px) and (min-width: 415px) {
+					#sizeOfHouseholdIncludingYou {
+						width:682px;
+					}
+				}
+			}
+		}
+		&.field-name-sizeofhouseholdexcludingyou {
+			.bmd-label-floating {
+				color: #000000;
+				font-size: 18px;
+				font-weight: 600;
+
+				&.invisible {
+					visibility: visible !important;
+					width: 545px;
+				}
+			}
+
+			.form-group {
+				.field-placeholder {
+					&.field-focused {
+						display: none;
+					}
+				}
+
+				#sizeOfHouseholdExcludingYou {
+					width: 490px;
+				}
+			}
+		}
+	}
+
+	.page {
+		padding: 20px;
+		background-color: #fff;
+
+		@media only screen and (max-width: 767.98px) {
+			padding: 20px 0px 20px 0px;
+		}
+	}
+	
+	/****Css issues**/
+	.row {
+		&.sections {
+			.section-id-24549{
+				.section-fields{
+					.field-name-reasonfornotprovidessn{
+						.form-group{
+							select{
+								option{
+									line-height: 10px;
+									padding-bottom: 2%;
+								}
+							}
+							@media (max-width: 320px) {	
+								#reasonForNotProvideSSN {
+									width: 265px;
+								}
+							}
+							@media (max-width: 375px) and (min-width: 360px) {	
+								#reasonForNotProvideSSN {
+									width: 320px;
+								}
+							}
+							@media (max-width: 414px) and (min-width: 376px) {	
+								#reasonForNotProvideSSN {
+									width: 355px;
+								}
+							}
+						}
+						@media (max-width: 768px) and (min-width: 415px) {
+							.form-group {
+								padding-top: 0px;
+									.field-placeholder.field-focused {
+										margin-bottom: 0px;
+										width: 360px;
+									}
+							}
+						}
+					}
+				}
+			}
+			.section-id-40881 {
+				.section-fields {
+					@media (max-width: 414px) and (min-width: 320px) {
+						.field {
+							&.field-type-label.field-name-lastsaved {
+								.text-content.text-left.lastSaved {
+									margin-bottom: -24px
+								}
+							}
+						}
+					}
+				}
+			}
+	}
+}
+/****alignment issues ssn page**/
+.row {
+	&.sections {
+			.section-id-25103{
+				.section-fields{
+					.field-name-householdmemberdocumentid{
+						height: 96px;
+						position: relative;
+
+						.invalid-feedback{
+							position: absolute;
+							top: 100%;
+						}
+					}
+				}
+			}
+			.section-id-24549{
+				.section-fields{
+					.field-name-reasonfornotprovidessn{
+						.form-group{
+							width: 130%;
+						}
+					}
+				}
+			}
+		
+	
+		
+	
+	
+	.section-id-25138{
+		.section-fields{
+			.field-name-householdmemberaliennumber{
+				.invalid-feedback{
+					position: relative;
+					top: 73%;
+					@supports (-ms-ime-align:auto){
+						position: relative;
+						top: 95% !important;
+					}
+					
+					@-moz-document url-prefix() {
+						position: relative;
+						top: 75%;
+					}
+				}
+			}
+		}
+	}
+	.section-id-25138{
+		.section-fields{
+			.field-name-householdmemberaliennumber{
+				height: 96px;
+				.invalid-feedback{
+					@media all and (-ms-high-contrast:none){
+						position: relative;
+						top: 76%;
+					}
+
+				}
+
+			}
+		}
+	}
+}
+
+}
+/************/
+
+	/**************/
+
+	/****Social Security Mobile Responsive Css***/
+	.row {
+		&.sections {
+				/*****************************/
+				.section-id-24756{
+					.section-fields{
+						.field-name-haveanauthorizedrepresentative{
+							@media only screen and (max-width: 1024px) and (min-width: 320px) {
+							.form-group{
+								// z-index: 200;
+							}
+						}
+						}
+					}
+				}
+
+				&.section-id-38332, &.section-id-38662{
+					@media (width:768px){
+						.section-fields{
+							display: grid;
+							grid-template-columns: 50% 25% 25%;
+							grid-column-gap: 5px;
+							.field-name-backbutton{
+								button{
+									padding: 15px 43px;
+								}
+							}
+							.field-name-nextbutton{
+								button{
+									padding: 15px 43px;
+								}
+							}
+						}
+					}
+						.section-fields{
+						@media (max-width:320px){
+						.field-name-savedraft{
+							margin: 0px 33px;
+							button{
+
+									margin: 17px auto 0px auto;
+									padding: 18px;
+								}
+
+						}
+					}
+
+					}
+				}
+				.section-id-24756{
+					.section-fields{
+						.field-name-someoneelsecompletingapplicationonyourbehalf{
+							@media only screen and (max-width: 1024px) and (min-width: 320px) {
+							.form-group{
+								// z-index: 200;
+							}
+						}
+						}
+					}
+				}
+			/***********************************/
+		}
+	}
+	/**ends**/
+
+	/*********assistant information mobile responsive css***********/
+
+	.row {
+		&.sections {
+			.section-id-24838{
+				.section-fields{
+					.field-type-disclaimer{
+						padding: 30px 18px;
+							.text-content{
+								color: #000000;
+								font-size: 14px;
+							}
+					}
+				}
+			}
+
+			.section-id-24843{
+				.section-fields{
+					color: #555B5A;
+					font-size: 18px;
+				}
+			}
+ 
+	 			.section-id-38682{
+				@media only screen and (max-width: 1020px) and (min-width: 768px) {
+					.section-fields{
+						display: grid;
+						grid-template-columns: 50% 25% 25%;
+						.field-name-savedraft{
+							order: 1;
+							margin: 0;
+							text-align: left;
+							button{
+								margin:  0 !important;
+								}
+						}
+						.field-name-backbutton{
+							order: 2;
+							button{
+								padding: 20px 40px;
+							}
+						}
+						.field-name-nextbutton{
+							order: 3;
+							button{
+								padding: 20px 40px;
+							}
+						}
+					}
+
+				}
+				.section-fields{
+					@media only screen and (max-width: 360px) and (min-width: 320px) {
+
+						.field-name-savedraft{
+							width: 80% !important;
+							button{
+								padding: 20px 16px;
+								margin-left: 15px;
+								margin-top: 0px;
+							}
+						}
+
+					}
+					@media(width: 375px) {
+						.field-name-savedraft{
+							width: 80% !important;
+							button{
+								padding: 20px 16px;
+								margin-left: 15px;
+								margin-top: 0px;
+							}
+						}
+
+					}
+
+					@media only screen and (max-width: 767px) and (min-width: 426px) {
+						.field-name-savedraft{
+							width: 95% !important;
+							button{
+								padding: 20px 16px;
+								margin: 25px auto !important;
+							}
+						}
+
+					}
+
+				}
+			}
+		}
+	}
+
+	/***********************/
+
+	.row {
+
+
+		&.sections {
+
+			.section {
+				.section-fields {
+					.field.field-type-button.field-name-savedraft {
+						.btn.saveDraft {
+							width: 170px;
+							padding: 5px;
+							height: 66px;
+						}
+					}
+					.field.field-type-button.field-name-backbutton {
+						.btn.backButton {
+							width: 216px;
+							height: 66px;
+						}
+					}
+					.field.field-type-button.field-name-nextbutton {
+						.btn.nextButton {
+							width: 216px;
+							height: 66px;
+						}
+					}
+				 }
+				.invalid-feedback {
+					color: #C92500;
+					font-size: 12px;
+				}
+
+				.section-header {
+					margin-top: 20px;
+					padding: .5rem;
+					border-left: 4px solid #00B4A0;
+					margin-bottom: 24px;
+
+					.section-header-text {
+						font-weight: 700;
+						font-size: 18px;
+						color: #000;
+					}
+				}
+
+				&:first-child {
+					.section-header {
+						margin-top: 0;
+					}
+				}
+
+				.section-fields {
+					padding: 0px;
+					max-width: 90%;
+				}
+				
+				
+				&.section-id-38652 {
+					@media (max-width:375px) and (min-width:360px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 292px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 292px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 292px;
+								}
+							}
+						}
+					}
+					@media (max-width:320px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 256px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 256px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 256px;
+								}
+							}
+						}
+					}
+					@media (max-width:414px) and (min-width:411px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 342px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 342px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 342px;
+								}
+							}
+						}
+					}
+					@media (max-width:1024px) and (min-width:769px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -4px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 246px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 470px;
+							}
+						}
+					}
+					@media (max-width:768px) and (min-width:415px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -15px;
+							 top: -30px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 190px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 412px;
+							}
+						}
+					}
+				}
+				
+				
+				&.section-id-38332 {
+					@media (max-width:320px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 256px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 256px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 256px;
+								}
+							}
+						}
+					}
+					@media (max-width:414px) and (min-width:411px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 342px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 342px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 342px;
+								}
+							}
+						}
+					}
+					@media (max-width:1024px) and (min-width:769px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -4px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 246px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 470px;
+							}
+						}
+					}
+					@media (max-width:768px) and (min-width:415px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -15px;
+							 top: -30px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 190px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 412px;
+							}
+						}
+					}
+					@media (max-width:375px) and (min-width:360px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 292px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 292px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 292px;
+								}
+							}
+						}
+					}
+				}
+				&.section-id-38662 {
+					@media (max-width:320px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 256px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 256px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 256px;
+								}
+							}
+						}
+					}
+					@media (max-width:414px) and (min-width:411px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 342px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 342px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 342px;
+								}
+							}
+						}
+					}
+					@media (max-width:1024px) and (min-width:769px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -4px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 246px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 470px;
+							}
+						}
+					}
+					@media (max-width:768px) and (min-width:415px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -15px;
+							 top: -30px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 190px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 412px;
+							}
+						}
+					}
+					@media (max-width:375px) and (min-width:360px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 292px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 292px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 292px;
+								}
+							}
+						}
+					}
+				}
+				&.section-id-38692 {
+					@media (max-width:320px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 256px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 256px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 256px;
+								}
+							}
+						}
+					}
+					@media (max-width:414px) and (min-width:411px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 342px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 342px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 342px;
+								}
+							}
+						}
+					}
+					@media (max-width:1024px) and (min-width:769px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -4px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 246px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 470px;
+							}
+						}
+					}
+					@media (max-width:768px) and (min-width:415px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -15px;
+							 top: -30px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 190px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 412px;
+							}
+						}
+					}
+					@media (max-width:375px) and (min-width:360px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 292px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 292px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 292px;
+								}
+							}
+						}
+					}
+				}
+				&.section-id-38672 {
+					@media (max-width:320px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 256px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 256px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 256px;
+								}
+							}
+						}
+					}
+					@media (max-width:414px) and (min-width:411px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 342px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 342px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 342px;
+								}
+							}
+						}
+					}
+					@media (max-width:1024px) and (min-width:769px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -4px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 246px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 470px;
+							}
+						}
+					}
+					@media (max-width:768px) and (min-width:415px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -15px;
+							 top: -30px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 190px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 412px;
+							}
+						}
+					}
+					@media (max-width:375px) and (min-width:360px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 292px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 292px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 292px;
+								}
+							}
+						}
+					}
+				}
+				&.section-id-38722 {
+					@media (max-width:320px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 256px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 256px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 256px;
+								}
+							}
+						}
+					}
+					@media (max-width:414px) and (min-width:411px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 342px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 342px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 342px;
+								}
+							}
+						}
+					}
+					@media (max-width:1024px) and (min-width:769px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -4px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 246px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 470px;
+							}
+						}
+					}
+					@media (max-width:768px) and (min-width:415px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -15px;
+							 top: -30px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 190px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 412px;
+							}
+						}
+					}
+					@media (max-width:375px) and (min-width:360px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 292px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 292px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 292px;
+								}
+							}
+						}
+					}
+				}
+				&.section-id-38682 {
+					@media (max-width:320px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 256px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 256px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 256px;
+								}
+							}
+						}
+					}
+					@media (max-width:414px) and (min-width:411px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 342px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 342px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 342px;
+								}
+							}
+						}
+					}
+					@media (max-width:1024px) and (min-width:769px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -4px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 246px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 470px;
+							}
+						}
+					}
+					@media (max-width:768px) and (min-width:415px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -15px;
+							 top: -30px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 190px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 412px;
+							}
+						}
+					}
+					@media (max-width:375px) and (min-width:360px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 292px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 292px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 292px;
+								}
+							}
+						}
+					}
+				}
+				&.section-id-38712 {
+					@media (max-width:320px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 256px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 256px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 256px;
+								}
+							}
+						}
+					}
+					@media (max-width:414px) and (min-width:411px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 342px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 342px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 342px;
+								}
+							}
+						}
+					}
+					@media (max-width:1024px) and (min-width:769px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -4px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 246px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 470px;
+							}
+						}
+					}
+					@media (max-width:768px) and (min-width:415px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -15px;
+							 top: -30px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 190px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 412px;
+							}
+						}
+					}
+					@media (max-width:375px) and (min-width:360px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 292px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 292px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 292px;
+								}
+							}
+						}
+					}
+				}
+				&.section-id-38702 {
+					@media (max-width:320px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 256px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 256px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 256px;
+								}
+							}
+						}
+					}
+					@media (max-width:414px) and (min-width:411px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 342px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 342px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 342px;
+								}
+							}
+						}
+					}
+					@media (max-width:1024px) and (min-width:769px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -4px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 246px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 470px;
+							}
+						}
+					}
+					@media (max-width:768px) and (min-width:415px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -15px;
+							 top: -30px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 190px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 412px;
+							}
+						}
+					}
+					@media (max-width:375px) and (min-width:360px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 292px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 292px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 292px;
+								}
+							}
+						}
+					}
+				}
+				&.section-id-38457 {
+					@media (max-width:320px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 256px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 256px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 256px;
+								}
+							}
+						}
+					}
+					@media (max-width:414px) and (min-width:411px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 342px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 342px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 342px;
+								}
+							}
+						}
+					}
+					@media (max-width:1024px) and (min-width:769px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -4px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 246px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 470px;
+							}
+						}
+					}
+					@media (max-width:768px) and (min-width:415px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -15px;
+							 top: -30px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 190px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 412px;
+							}
+						}
+					}
+					@media (max-width:375px) and (min-width:360px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 292px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 292px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 292px;
+								}
+							}
+						}
+					}
+				
+				}
+				&.section-id-38457 {
+					@media (max-width:320px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 256px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 256px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 256px;
+								}
+							}
+						}
+					}
+					@media (max-width:414px) and (min-width:411px) {
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 342px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 342px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 342px;
+								}
+							}
+						}
+					}
+					@media (max-width:1024px) and (min-width:769px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -4px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 246px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 470px;
+							}
+						}
+					}
+					@media (max-width:768px) and (min-width:415px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 left: -15px;
+							 top: -30px;
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								left: 190px;
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								left: 412px;
+							}
+						}
+					}
+					@media (max-width:375px) and (min-width:360px){
+						.section-fields {
+							position: relative;
+							height: 200px;
+							.field.field-type-button.field-name-savedraft {
+							 position: absolute;
+							 bottom: 134px;
+							 left: -38px;
+							 .btn.saveDraft {
+								 width: 292px;
+							 }
+							}
+							.field.field-type-button.field-name-backbutton {
+								position: absolute;
+								top: 74px;
+								.btn.backButton {
+									width: 292px;
+								}
+							}
+							.field.field-type-button.field-name-nextbutton {
+								position: absolute;
+								top: 160px;
+								.btn.nextButton {
+									width: 292px;
+								}
+							}
+						}
+					}
+					// @media (max-width: 360px) {
+					// 	.section-fields
+					// 	{
+					// 		.field.field-type-button.field-name-savedraft
+					// 		{
+					// 			margin-right: 54px;
+					// 		}
+					// 	}
+					// }
+					// @media (max-width:823px) and (min-width:412px) {
+					// 	.section-fields
+					// 	{
+					// 		position: relative;
+					// 		.field.field-type-button.field-name-savedraft
+					// 		{
+					// 			position: absolute;
+					// 			left: 250px;
+					// 			top: 65px;
+					// 		}
+					// 		.field.field-type-button.field-name-nextbutton
+					// 		{
+					// 			position: absolute;
+					// 			right: -56px;
+					// 		}
+					// 	}
+					// }
+				}
+				&.section-id-24756 {
+					@media (max-width: 360px) {
+						.section-fields
+						{
+							.field.field-type-disclaimer.field-name-authorizedrepresentativedisclaimer
+							{
+								margin-right:-30px;
+							}
+						}
+					}
+					@media (max-width: 411px) and (min-width: 361px) {
+						.section-fields
+						{
+							.field{
+								&.field-type-disclaimer {
+									padding: 28px;
+									&.field-name-authorizedrepresentativedisclaimer
+									{
+										margin-right:-37px;
+									}
+								}
+
+							}
+						}
+					}
+					@media (max-width: 823px) and (min-width: 412px) {
+						.section-fields
+						{
+							.field{
+								&.field-type-disclaimer {
+									padding: 28px;
+									&.field-name-authorizedrepresentativedisclaimer
+									{
+										margin-right:-65px;
+									}
+								}
+								&.field-type-select.field-name-typeofpersonhelpingyoucompletetheapplication{
+									.form-group{
+										.field-placeholder{
+											margin-right: -62px;
+										}
+									}
+								}
+							}
+						}
+					}
+					@media (max-width: 1024px) and (min-width: 769px) {
+						.section-fields
+						{
+							.field{
+								&.field-type-disclaimer {
+									padding: 28px;
+									&.field-name-authorizedrepresentativedisclaimer
+									{
+										margin-right:-65px;
+									}
+								}
+								&.field-type-select.field-name-typeofpersonhelpingyoucompletetheapplication{
+									.form-group{
+										.field-placeholder{
+											margin-right: -62px;
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+				&.section-id-24900 {
+					.section-fields {
+						.field {
+							&.field-type-select.field-name-authorizedrepresentativetype {
+								.form-group {
+									.field-placeholder.field-focused {
+										display: inline;
+									}
+								}
+							}
+							&.field-type-select.field-name-authorizedrepresentativeaction {
+								.form-group {
+									@media (max-width: 375px) and (min-width: 320px) {
+										height: 65px;
+									}
+									.field-placeholder.field-focused {
+										margin-bottom: 0px;
+										width: 600px;
+										@media (max-width: 375px) and (min-width: 320px) {
+											width: 265px;
+										}
+
+									}
+								}
+							}
+						}
+					}
+					@media (max-width: 414px) and (min-width: 321px) {
+						.section-fields {
+							.field {
+								&.field-type-select.field-name-authorizedrepresentativetype {
+									.form-group {
+										.field-placeholder.field-focused {
+											display: inline;
+										}
+									}
+								}
+								&.field-type-select.field-name-authorizedrepresentativeaction {
+									.form-group {
+										.field-placeholder.field-focused {
+											margin-bottom: 2px;
+										}
+									}
+								}
+							}
+						}
+					}
+					@media (max-width: 320px) {
+						.section-fields {
+							.field {
+								&.field-type-select.field-name-authorizedrepresentativetype {
+									.form-group {
+										.field-placeholder.field-focused {
+											display: inline;
+											margin-bottom: 3px;
+											width: 264px;
+										}
+									}
+								}
+								&.field-type-select.field-name-authorizedrepresentativeaction {
+									.form-group {
+										.field-placeholder.field-focused {
+											margin-bottom: 2px;
+										}
+									}
+								}
+							}
+						}
+					}
+					@media (max-width: 1024px) and (min-width: 415px){
+						.section-fields {
+							.field {
+								&.field-type-select.field-name-authorizedrepresentativetype {
+									.form-group {
+										.field-placeholder.field-focused {
+											display: inline;
+										}
+									}
+								}
+								&.field-type-select.field-name-authorizedrepresentativeaction {
+									.form-group {
+										.field-placeholder.field-focused {
+											margin-bottom: 0px;
+										}
+									}
+								}
+							}
+						}
+					}
+				}
+				&.section-id-24915 {
+					.section-fields {
+						.field {
+							&.field-type-select.field-name-authorizedrepresentativesuffix {
+								.form-group {
+									.field-placeholder.field-focused {
+										margin-bottom: -11px;
+									}
+								}
+							}
+						}
+					}
+					@media (max-width: 414px) and (min-width: 320px) {
+						.section-fields {
+							.field {
+								&.field-type-select.field-name-authorizedrepresentativestate {
+									.form-group {
+										margin-top: -26px;
+										.field-placeholder.field-focused {
+											margin-bottom: -10px;
+										}
+									}
+								}
+								&.field-type-input.field-name-authorizedrepresentativezipcode {
+									.form-group {
+										margin-top: 0px;
+									}
+								}
+								&.field-type-select.field-name-authorizedrepresentativesuffix {
+									.form-group {
+										margin-top: -30px;
+										.field-placeholder.field-focused {
+											margin-bottom: -11px;
+										}
+									}
+								}
+								&.field-type-input.field-name-authorizedrepresentativeaddressline1 {
+									.form-group {
+										margin-top: 0px;
+									}
+								}
+							}
+						}
+					}
+					@media (max-width: 1024px) and (min-width:415px) {
+						.section-fields {
+							.field {
+								&.field-type-select.field-name-authorizedrepresentativestate {
+									.form-group {
+										margin-top: 10px;
+										.field-placeholder.field-focused {
+											margin-bottom: -11px;
+										}
+									}
+								}
+								&.field-type-input.field-name-authorizedrepresentativezipcode {
+									.form-group {
+										margin-top: -8px;
+									}
+								}
+								&.field-type-select.field-name-authorizedrepresentativesuffix {
+									.form-group {
+										margin-top: 10px;
+										.field-placeholder.field-focused {
+											margin-bottom: -11px;
+										}
+									}
+								}
+								&.field-type-input.field-name-authorizedrepresentativeaddressline2 {
+									.form-group {
+										margin-top: -1px;
+									}
+								}
+								&.field-type-input.field-name-authorizedrepresentativecounty {
+									.form-group {
+										margin-top: -9px;
+									}
+								}
+							}
+						}
+					}
+				}
+				&.section-id-24959 {
+					.section-fields {
+						.field {
+							&.field-type-e_signature.field-name-authorizedrepresentativeesignature {
+								.form-group {
+									.field-placeholder.esignature-placeholder {
+										margin-bottom: -12px;
+									}
+								}
+								.invalid-feedback.d-block {
+									margin-top: 8px;
+								}
+							}
+						}
+					}
+					@media (max-width: 414px) and (min-width:320px) {
+						.section-fields {
+							.field {
+								&.field-type-e_signature.field-name-authorizedrepresentativeesignature {
+									.form-group {
+										.field-placeholder.esignature-placeholder {
+											margin-bottom: -12px;
+										}
+									}
+									.invalid-feedback.d-block {
+										margin-top: 8px;
+									}
+								}
+								&.field-type-input.field-name-authorizedrepresentativelocation {
+									.form-group {
+										margin-top: 14px;
+									}
+								}
+							}
+						}
+					}
+					@media (max-width: 1024px) and (min-width:415px) {
+						.section-fields {
+							.field {
+								&.field-type-e_signature.field-name-authorizedrepresentativeesignature {
+									.form-group {
+										.field-placeholder.esignature-placeholder {
+											margin-bottom: -12px;
+										}
+									}
+									.invalid-feedback.d-block {
+										margin-top: 8px;
+									}
+								}
+							}
+						}
+					}
+				}
+				&.section-id-24743 {
+					.section-fields {
+						.field {
+							&.field.field-type-e_signature.field-name-snapesignature {
+								.form-group {
+									.field-placeholder.esignature-placeholder {
+										margin-bottom: -12px;
+										font-size: 16px;									
+										color: #555b5a;
+										font-family: "Open Sans", Arial, sans-serif;
+										font-weight: 400;
+									}
+								}
+							}
+							&.field.field-type-input.field-name-snaplocation {
+								.form-group {
+									.field-placeholder.field-focused {
+										margin-bottom: 5px;
+									}
+								}
+							}
+ 						}
+					}
+					@media (max-width: 414px) and (min-width:320px) {
+						.section-fields {
+							.field {
+								&.field.field-type-e_signature.field-name-snapesignature {
+									.form-group {
+										.field-placeholder.esignature-placeholder {
+											margin-bottom: -12px;
+										}
+									}
+								}
+								&.field.field-type-input.field-name-snaplocation {
+									.form-group {
+										margin-top: 20px;
+									}
+								}
+							}
+						}
+					}
+				}
+				&.section-id-38702 {
+					
+				}
+				&.section-id-24951 {
+					@media (max-width:414px) and (min-width:411px){
+						.section-fields {
+							.field {
+								&.field-type-legal.field-name-snaplegal {
+									margin-right: -32px;
+								}
+							}
+						}
+					}
+					@media (max-width:1024px) and (min-width:415px){
+						.section-fields {
+							.field {
+								&.field-type-legal.field-name-snaplegal {
+									margin-right: -64px;
+								}
+							}
+						}
+					}
+				}
+				&.section-column-4.section-height-tall.section-align-center.theme-background-light-hld-mem {
+					@media (max-width:375px) and (min-width:320px){
+						height: 474px;
+						width: 320px;
+						.section-fields {
+							position: relative;
+							div[class^="field field-type-input field-name-householdmemberfirstname-39069"]{
+								position: absolute;
+								left: 0px;
+								top: 20px;
+								.form-group {
+									width: 280px;
+								}
+							}
+							div[class^="field field-type-input field-name-householdmembermiddlename-39069"] {
+								position: absolute;
+								left: 0px;
+								top: 98px;
+								.form-group {
+									width: 280px;
+								}
+							}
+							div[class^="field field-type-input field-name-householdmemberlastname-39069"] {
+								position: absolute;
+								left: 0px;
+								top: 180px;
+								.form-group {
+									width: 280px;
+								}
+							}
+							div[class^="field field-type-select field-name-householdmembersuffix-39069"] {
+								position: absolute;
+								left: 0px;
+								top: 248px;
+								.form-group {
+									width: 280px;
+								}
+							}
+							div[class^="field field-type-button field-name-removemember-39069"] {
+								position: absolute;
+								left: 60px;
+								top: 408px;
+							}
+						}
+					}
+					@media (max-width:414px) and (min-width:376px){
+						height: 474px;
+						width: 358px;
+						.section-fields {
+							position: relative;
+							div[class^="field field-type-input field-name-householdmemberfirstname-39069"]{
+								position: absolute;
+								left: 0px;
+								top: 20px;
+								.form-group {
+									width: 280px;
+								}
+							}
+							div[class^="field field-type-input field-name-householdmembermiddlename-39069"] {
+								position: absolute;
+								left: 0px;
+								top: 98px;
+								.form-group {
+									width: 280px;
+								}
+							}
+							div[class^="field field-type-input field-name-householdmemberlastname-39069"] {
+								position: absolute;
+								left: 0px;
+								top: 180px;
+								.form-group {
+									width: 280px;
+								}
+							}
+							div[class^="field field-type-select field-name-householdmembersuffix-39069"] {
+								position: absolute;
+								left: 0px;
+								top: 248px;
+								.form-group {
+									width: 280px;
+								}
+							}
+							div[class^="field field-type-button field-name-removemember-39069"] {
+								position: absolute;
+								left: 80px;
+								top: 408px;
+							}
+						}
+					}
+					@media (max-width:1024px) and (min-width: 768px) {
+						height: 160px;
+						width: 684px;
+						.section-fields {
+							position: relative;
+							div[class^="field field-type-input field-name-householdmemberfirstname-39069"]{
+								position: absolute;
+								left: 0px;
+								//top: 20px;
+								.form-group {
+									width: 150px;
+								}
+							}
+							div[class^="field field-type-input field-name-householdmembermiddlename-39069"] {
+								position: absolute;
+								left: 167px;
+								//top: 98px;
+								.form-group {
+									width: 150px;
+								}
+							}
+							div[class^="field field-type-input field-name-householdmemberlastname-39069"] {
+								position: absolute;
+								left: 334px;
+								//top: 180px;
+								.form-group {
+									width: 150px;
+								}
+							}
+							div[class^="field field-type-select field-name-householdmembersuffix-39069"] {
+								position: absolute;
+								left: 503px;
+								top: -10px;
+								.form-group {
+									width: 150px;
+								}
+							}
+							div[class^="field field-type-button field-name-removemember-39069"] {
+								position: absolute;
+								right: 22px;
+								top: 94px;
+							}
+						}
+					}
+				}
+				&.section-column-1 {
+					.field:not(.field-type-legal) {
+						margin-bottom: 14px;
+						margin-top: 5px;
+					}
+				}
+
+				&.section-column-2 {
+					.col-sm {
+						padding: 0;
+					}
+
+					.section-fields {
+						padding: 0px;
+						max-width: 90%;
+						justify-content: space-between;
+
+						.field:not(.field-type-button).field:not(.field-type-date_label).field:not(.field-type-select) {
+							width: 47%;
+							padding: 0;
+							margin-bottom: 10px;
+							margin-top: 0px;
+
+							@media only screen and (max-width: 767.98px) {
+								width: 45%;
+								padding: 0;
+								margin-bottom: -11px;
+							}
+						}
+
+						@media (max-width: 767.98px) {
+							.field:not(.field-type-button).field:not(.field-type-date_label).field:not(.field-type-select) {
+								width: 100%;
+								z-index:200;
+							}
+						}
+
+						.field.field-type-select {
+							padding: 0px;
+							margin-bottom: 10px;
+							width: 47%;
+
+							select#authorizedRepresentativeSuffix {
+								top: 9px;
+							}
+						}
+
+						select#authorizedRepresentativeState {
+							top: 8px;
+						}
+
+						.field.field-type-select.field-name-suffix {
+							margin-top: 10px;
+						}
+
+						.field.field-type-select.field-name-householdmembersuffix {
+							margin-top: 10px;
+						}
+
+
+
+						.field.field-type-select.field-name-sponsorstate {
+							padding-top: 10px;
+						}
+
+						.field.field-type-select.field-name-maritalstatus {
+							margin: 39px 0px 0px 0px;
+						}
+
+						.field.field-type-select.field-name-householdmembermaritalstatus {
+							margin: 39px 0px 0px 0px;
+						}
+
+						@media only screen and (max-width: 767.98px) {
+							.field:not(.field-type-button).field:not(.field-type-date_label) {
+								width: 100%;
+							}
+						}
+
+						.field {
+
+							&.field-type-button,
+							&.field-type-date_label {
+								width: auto;
+							}
+						}
+					}
+
+				}
+
+				&.section-id-40881,
+				&.section-id-40886,
+				&.section-id-40891,
+				&.section-id-40896,
+				&.section-id-40921,
+				&.section-id-40926 {
+					margin-bottom: 38px;
+
+					.field-name-lastsaved {
+						position: absolute;
+						bottom: 32px;
+					}
+					
+				}
+
+				/* Agent Broker */
+				&.section-id-24799,
+				&.section-id-24808,
+				/* grouping Questions */
+				&.section-id-24860,
+				&.section-id-24870,
+				&.section-id-24885,
+				&.section-id-25218,
+				&.section-id-25271,
+				&.section-id-25306,
+				&.section-id-25389,
+				&.section-id-25425,
+				&.section-id-25430,
+				&.section-id-25438,
+				&.section-id-25447,
+				&.section-id-25352 {
+					.section-header {
+						margin-bottom: 3px;
+					}
+
+					.section-fields {
+						.field {
+							label {
+								margin-top: 3px;
+							}
+
+						}
+						.field:not(.field-type-button).field:not(.field-type-date_label).field:not(.field-type-select) {
+							@media (max-width: 767px) {
+								margin-top: 16px;
+							}
+						}
+						.field.field-type-multi_select {
+							label {
+								font-weight: 400;
+								margin-bottom: 3px;
+							}
+							select {
+								margin: 19px 0px 0px 0px;
+							}
+
+						}
+						.checkbox input {
+							visibility: hidden;
+							@media all and (-ms-high-contrast: none),
+							(-ms-high-contrast: active) {
+								visibility: visible;
+							}
+						}
+						.checkbox label {
+							margin-top: 0px;
+						}
+						@supports (-moz-appearance:none) {
+							.checkbox input {
+								visibility: visible;
+								outline:none;
+							}
+						}
+
+
+					}
+
+					&.section-column-1 {
+						.field:not(.field-type-legal) {
+							margin-bottom: 14px;
+							margin-top: 5px;
+						}
+					}
+				}
+				&.section-id-24714{
+				.section-fields {
+						 	margin-right: 68px;
+					 }
+					 .text-content.text-.expeditedSNAPDisclaimer {
+						font-size: 18px;
+						padding: 0px 22px;
+				}
+					}
+				&.section-id-24719 {
+					.field-type-legal{
+						height:1078px;
+					}
+				}
+
+				&.section-id-24714,
+				&.section-id-24743,
+				&.section-id-24719 {
+					.section-header {
+						margin-bottom: 24px;
+					}
+
+					.section-header-id-24719 {
+						margin-bottom: 5px;
+					}
+					
+				
+					
+					.section-fields {
+						max-width: 100%;
+
+						.field {
+							margin-bottom: 0px;
+
+
+							.lastSaved {
+								padding-top: 10px;
+							}
+						}
+
+						.field.field-type-input.field-name-snaplocation #snapLocation {
+							padding-bottom: 24px;
+						}
+
+						.field.field-name-expeditedsnapdisclaimer {
+							padding: 16px 38px;
+							text-align: left;
+						}
+					}
+				}
+
+				&.section-id-40926 {
+					padding-top: 30px;
+				}
+				&.section-id-24951,
+				&.section-id-24719 {
+					.field {
+						&.field-type-legal {
+							height: 250px;
+						}
+					}
+				}
+			}
+
+			.section.repeating-section.section-column-2 {
+				border: 1px dashed #AAAFB9;
+				margin-bottom: 35px;
+				padding: 0px 10px;
+				.section-fields {
+					padding: 10px 0px 0px 10px;
+					.field.field-type-select {
+						&:first-child {
+							width: 100%;
+						}
+					}
+					.field:not(.field-type-button).field:not(.field-type-date_label).field:not(.field-type-select).field.field-type-label {
+						&:nth-child(2) {
+							width: 100%;
+							font-weight: 600;
+							.text-content {
+								padding: 0px;
+							}
+						}
+					}
+					.field-type-button {
+						margin: 10px 15px;
+						width: 100%;
+						    display: flex;
+							flex-flow: row wrap;
+							justify-content: flex-end;
+						.btn {
+							position: absolute;
+							color: #fff;
+							background: #468CFF;
+							border-radius: 3px;
+							opacity: 1;
+							height: 35px;
+							padding: 0px 20px;
+							border: 3px;
+							font-size: 16px;
+							margin-left: 25px;
+						}
+					}
+				}
+			}
+
+			.theme-background-light-btn {
+				.section-fields {
+					margin: 40px 0;
+					@media (max-width: 767.98px) {
+						margin: 10px;
+						margin-top: 32px;
+					}
+
+					.field {
+						&.field-type-button {
+							padding: 0;
+						}
+
+						@media (max-width: 767.98px) {
+							margin-bottom: 12px;
+						}
+
+						&.field-name-savedraft {
+							@media (min-width: 768px) {
+								padding-right: 16px;
+								margin-right: auto;
+							}
+						}
+
+						&.field-name-nextbutton {
+							@media (min-width: 768px) {
+								padding-left: 16px;
+							}
+						}
+
+						&.field-name-backbutton {
+							@media (min-width: 768px) {
+								padding-right: 16px;
+								padding-left: 16px;
+							}
+						}
+					}
+				}
+			}
+
+			.section.theme-background-light-hld-mem {
+				border: 1px dashed #AAAFB9;
+				width: 90%;
+				margin-top: 35px;
+
+				.section-fields {
+					max-width: 100%;
+					width: 100%;
+					display: flex;
+					flex-flow: row wrap;
+					justify-content: flex-end;
+
+					.field {
+						margin: 10px 15px;
+						width: 21%;
+
+						button {
+					    position: absolute;
+              color: #fff;
+             background: #468CFF;
+             border-radius: 3px;
+             opacity: 1;
+             width: 180px;
+             height: 45px;
+             padding: 0px 10px;
+             border: 3px;
+             font-size: 16px;
+            margin-top: -12px;
+						}
+					}
+				}
+
+				.section-header {
+					margin: 0;
+					border: 0;
+				}
+			}
+
+			.section.theme-background-light-auth-prsns {
+				padding-bottom: 25px;
+				border-bottom: 4px solid #DADDDC;
+			}
+
+			.section.theme-background-light-esignature {
+				.section-fields {
+					display: flex;
+					justify-content: space-between;
+					flex-wrap: wrap;
+
+					.field {
+
+						&.field-type-e_signature,
+						&.field-type-input {
+							width: 45%;
+						}
+
+						@media (max-width: 767.98px) {
+
+							&.field-type-e_signature,
+							&.field-type-input {
+								width: 100%;
+							}
+						}
+
+						&.field-type-date_label {
+							width: 100%;
+							padding-left: 0;
+
+							div {
+								padding-left: 0;
+							}
+						}
+
+						&.field-type-button {
+							padding-left: 0;
+						}
+					}
+				}
+			}
+
+		}
+	}
+
+	.field-type-radio,
+	.field-type-checkbox {
+		.form-group {
+			display: flex;
+
+			label {
+				margin-right: 50px;
+			}
+
+			input {
+				box-sizing: border-box;
+				width: 20px;
+				height: 25px;
+				vertical-align: middle;
+				margin-right: 5px;
+				-webkit-appearance: none;
+				outline: none;
+			}
+		}
+	}
+
+
+	.field-type-checkbox {
+		label {
+			margin-right: 10px;
+		}
+
+		input {
+			box-sizing: border-box;
+			width: 20px;
+			height: 20px;
+			vertical-align: middle;
+			margin-right: 5px;
+		}
+	}
+
+	.field-type-select {
+		select {
+			&.form-control {
+				background-image: none;
+			}
+		}
+	}
+
+	.field {
+		.bmd-label-floating {
+			font-weight: 600;
+			margin-left: 1px;
+		}
+
+		label.bmd-label-floating.invisible {
+			font-size: 18px;
+			font-weight: 600;
+			color: #000;
+		}
+
+		.invisible {
+			visibility: visible !important;
+		}
+
+		.row {
+			padding-left: 5px;
+		}
+	}
+
+	.form-group {
+		margin-bottom: 0px;
+
+		.field-placeholder {
+			z-index: 0;
+			padding-bottom: 5px;
+		}
+
+		// // .field-focused{
+		// / 	// display: none;
+		//  }
+		.form-control {
+			background-color: transparent;
+			z-index: 1;
+			position: relative;
+
+			@media (min-width: 376px) {
+				&#homeState {
+					margin-top: 19px;
+				}
+
+				&#mailingState {
+					margin-top: 19px;
+				}
+			}
+
+			@media (max-width: 375px) {
+				&#homeState {
+					margin-top: 20px;
+				}
+				&#homeZipCode{
+					margin-top: -18px;
+				}
+
+				&#mailingState {
+					margin-top: 20px;
+				}
+
+				&#mailingZipCode {
+					margin-top: -18px;
+				}
+			}
+
+			@media (max-width: 425px) {
+				&#homeZipCode{
+					margin-top: -18px;
+				}
+
+				&#mailingZipCode {
+					margin-top: -18px;
+				}
+			}
+		}
+	}
+
+	.react-datepicker-popper {
+		z-index: 2;
+	}
+	.react-datepicker-popper[data-placement="top-start"] {
+		transform: translateY(-230px) !important
+	}
+	.react-datepicker-popper[data-placement="bottom-start"] {
+		margin-top: 8px;
+	}
+
+	.btn {
+		text-transform: uppercase;
+		font-family: "Open Sans", Arial, sans-serif;
+		font-size: 18px;
+
+		background-color: #f4f4f4;
+		border: 2px solid #f4f4f4;
+		font-weight: 700;
+		color: #274463;
+	}
+
+	.saveDraft {
+		padding: 15px 29px;
+	}
+
+	.nextButton {
+		padding: 15px 59px;
+		color: #fff;
+		background-color: #274463;
+		border: 2px solid #274463;
+	}
+
+	.backButton {
+		padding: 15px 59px;
+		border: 2px solid #274463;
+		color: #274463;
+		background-color: #F0F0F000;
+	}
+
+	.expeditedSnapSubmitButton {
+		padding: 15px 59px;
+		border: 2px solid #274463;
+		color: #274463;
+		background-color: #F0F0F000;
+		margin-bottom: 15px;
+		margin-top: 15px;
+	}
+	
+
+	
+	@media only screen and (max-width: 767.98px) {
+		.saveDraft {
+			padding: 24px 36px;
+			margin-top: 17px;
+			margin-left: 22px;
+		}
+
+		.nextButton,
+		.backButton {
+			padding: 14px 32px;
+		}
+
+		.expeditedSnapSubmitButton {
+			padding: 15px 79px;
+			margin-left: 10px;
+		}
+	}
+	@media (orientation:landscape) and (max-width: 767.98px){
+		.saveDraft {
+			padding: 24px 36px;
+			margin-top: 0px;
+			margin-left: 0px;
+		}
+	}
+	@media (orientation:landscape) and (max-width: 668px){
+		.saveDraft {
+			position: absolute;
+			left: -22px;
+			margin-top: 0px;
+			margin-left: 0;
+		}
+		.backButton{
+			position: absolute;
+			left: -38px;
+		}
+		.nextButton{
+			position: absolute;
+			left: -38px;
+		}
+	}
+	@media (orientation:landscape) and (max-width: 568px){
+		.saveDraft {
+			position: absolute;
+			left: -22px;
+			margin-top: 0px;
+			margin-left: 0;
+			width: 160px !important;
+		}
+		.backButton{
+			position: absolute;
+			left: -20px;
+			width: 160px !important;
+		}
+		.nextButton{
+			position: absolute;
+			left: -55px;
+    	width: 160px !important;
+		}
+	}
+
+	@media (orientation:landscape) and (width: 375px){
+		.saveDraft {
+			padding: 24px 36px;
+			margin-top: 0px;
+			margin-left: 25px;
+		}
+	}
+
+	.field-type-date_label {
+		font-weight: 700;
+		font-size: 16px;
+		color: #000000;
+		margin-bottom: 15px;
+		margin-top: 15px;
+	}
+
+	.field-type-add_more {
+		.btn {
+			text-transform: uppercase;
+			font-family: "Open Sans", Arial, sans-serif;
+			border: 1px solid #111;
+			margin: 10px 10px 10px 0;
+			background-color: #f1f1f1;
+			font-size: 14px;
+			padding: 5px 10px;
+			font-weight: normal;
+		}
+	}
+
+	.field-type-table {
+		&.field-name-householdmemberprogram {
+			.table {
+				.thead-light {
+					tr {
+						th:not(:nth-child(1)) {
+							width: 15%;
+							text-align: center;
+						}
+					}
+				}
+
+				tbody {
+					tr {
+						td:not(:nth-child(1)) {
+							/* padding-left: 62px; */
+							text-align: center;
+							.checkbox {
+								margin: 0 auto;
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+	.field-type-table {
+		tbody {
+			tr {
+				td {
+					.field-focused {
+						display: none;
+					}
+
+					.form-group {
+						.form-control {
+							background-image: none;
+							border: 0;
+							border-bottom: 1px solid #AAAFB9;
+							border-radius: 0;
+							box-shadow: none;
+							padding: 6px 0px 0px 0px; // v2 styling match
+							color: #555b5a;
+							;
+							font-size: 18px;
+							margin: 9px 0px 0px 0px; // v2 styling match
+
+							&::placeholder {
+								// font-size: 18px;
+								color: #555b5a;
+							}
+						}
+					}
+
+					.checkbox {
+						input {
+							position: relative;
+							margin-right: 10px;
+
+							&:checked::before,
+							&:not(:checked)::before {
+								content: '';
+								position: absolute;
+								left: 0px;
+								top: 0px;
+								width: 18px;
+								height: 18px;
+								visibility: visible;
+								outline: none;
+								background-image: url(/src/resources/images/checkbox_normal.svg);
+								cursor: pointer;
+								border-radius: 17%;
+							}
+
+							&:checked::after,
+							&:not(:checked)::after {
+								content: '';
+								width: 18px;
+								height: 18px;
+								position: absolute;
+								top: 0px;
+								visibility: visible;
+								left: 0px;
+								-webkit-transition: all 0.2s ease;
+								transition: all 0.2s ease;
+								background-image: url(/src/resources/images/checkbox_selected.svg);
+								cursor: pointer;
+								border-radius: 17%;
+							}
+
+							&:not(:checked)::after {
+								opacity: 0;
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+	.field {
+		label {
+			margin-top: 20px;
+		}
+
+		.text-content {
+			padding: 0 10px;
+			font-size: 16px;
+		}
+
+		.required {
+			color: #C92500;
+			padding-left: 6px;
+		}
+
+		&.field-type-input {
+			input {
+				border: 0;
+				border-bottom: 1px solid #AAAFB9;
+				border-radius: 0;
+				box-shadow: none;
+				height: 50px;
+				padding: 25px 0px 11px 0px; // v2 styling match
+				color: #000000;
+				font-size: 18px;
+				position: relative;
+				transition: box-shadow 150ms ease-out;
+
+				@media only screen and (max-width: 767.98px) {
+					border: 0;
+					border-bottom: 1px solid #AAAFB9;
+					border-radius: 0;
+					box-shadow: none;
+					height: 50px;
+					padding: 25px 0px 11px 0px; // v2 styling match
+					color: #000000;
+					font-size: 18px;
+					position: relative;
+					transition: box-shadow 150ms ease-out;
+					width: 100%;
+					margin-bottom:16px;
+				}
+
+				&::placeholder {
+					font-size: 18px;
+					color: #555b5a;
+					position: absolute;
+					z-index: 10;
+					transition: transform 200ms ease-out, font-size 200ms ease-out;
+				}
+
+				&:focus {
+					border-bottom: 1px solid #000000;
+
+					&::placeholder {
+						font-size: 14px;
+						color: #555b5a;
+						transform: translateY(-150%);
+					}
+				}
+
+				&:after {
+					border-bottom: 1px solid #000000;
+				}
+			}
+
+			label {
+				color: #555b5a;
+				font-size: 14px;
+				font-weight: normal;
+				margin: 0;
+			}
+
+			&.field-name-snaplocation {
+				#snapLocation {
+					height: 41px;
+				}
+			}
+
+			&.field-name-ssn,
+			&.field-name-nameondocument,
+			&.field-name-householdmemberssn,
+			&.field-name-householdmembernameondocument {
+				width: 45%;
+			}
+
+			@media only screen and (max-width: 767.98px) {
+
+				&.field-name-ssn,
+				&.field-name-nameondocument,
+				&.field-name-householdmemberssn,
+				&.field-name-householdmembernameondocument {
+					width: 100%;
+				}
+			}
+
+			&.field-name-documentid,
+			&.field-name-aliennumber,
+			&.field.field-name-householdmemberdocumentid,
+			&.field.field-name-householdmemberaliennumber {
+				display: flex;
+				flex-direction: column-reverse;
+			}
+
+			&.field-name-homeaddressline1,
+			&.field-name-homeaddressline2,
+			&.field-name-mailingaddressline1,
+			&.field-name-mailingaddressline2 {
+				position: relative;
+
+				.tooltip-link {
+					display: inline-block;
+					position: absolute;
+					bottom: 10px;
+					right: -30px;
+				}
+			}
+		}
+
+		&.field-type-e_signature {
+			.form-group {
+				.field-placeholder {
+					z-index: 0;
+				}
+
+				.form-control {
+					background-color: transparent;
+					z-index: 1;
+					position: relative;
+				}
+			}
+
+			margin-top: 20px;
+
+			input {
+				border: 0;
+				border-bottom: 1px solid #AAAFB9;
+				border-radius: 0;
+				box-shadow: none;
+				padding: 6px 0;
+				color: #000000;
+				font-size: 18px;
+				top: 10px;
+
+				&::placeholder {
+					font-size: 18px;
+				}
+
+				&:focus {
+					border-bottom: 1px solid #000000;
+
+					&::placeholder {
+						color: transparent;
+					}
+				}
+			}
+
+			label {
+				color: #555b5a;
+				font-size: 14px;
+				font-weight: normal;
+				margin: 0;
+			}
+		}
+
+		&.field-type-select {
+			&.field-name-authorizedrepresentativetype {
+				.form-group>.field-placeholder {
+					&.field-focused {
+						display: none;
+					}
+				}
+
+			}
+
+			.form-group {
+				.field-placeholder {
+					z-index: 0;
+				}
+
+				.form-control {
+					background-color: transparent;
+					z-index: 1;
+					position: relative;
+					cursor: pointer;
+					background-image: none;
+				}
+			}
+
+			@supports (-moz-appearance:none) {
+				select {
+					-webkit-appearance: none;
+					-moz-appearance: none;
+					background-position: right 50%;
+					background-repeat: no-repeat;
+					background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAMCAYAAABSgIzaAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyJpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNSBNYWNpbnRvc2giIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6NDZFNDEwNjlGNzFEMTFFMkJEQ0VDRTM1N0RCMzMyMkIiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6NDZFNDEwNkFGNzFEMTFFMkJEQ0VDRTM1N0RCMzMyMkIiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDo0NkU0MTA2N0Y3MUQxMUUyQkRDRUNFMzU3REIzMzIyQiIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDo0NkU0MTA2OEY3MUQxMUUyQkRDRUNFMzU3REIzMzIyQiIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PuGsgwQAAAA5SURBVHjaYvz//z8DOYCJgUxAf42MQIzTk0D/M+KzkRGPoQSdykiKJrBGpOhgJFYTWNEIiEeAAAMAzNENEOH+do8AAAAASUVORK5CYII=) !important;
+					padding: .5em;
+					padding-right: 1.5em
+				}
+			}
+			@media not all and (min-resolution:.001dpcm) {
+				@supports (-webkit-appearance:none) and (stroke-color:transparent) {
+					select {
+						-webkit-appearance: none;
+						-moz-appearance: none;
+						background-position: right 50%;
+						background-size: 20px	!important;
+						background-repeat: no-repeat;
+						background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAMCAYAAABSgIzaAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyJpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNSBNYWNpbnRvc2giIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6NDZFNDEwNjlGNzFEMTFFMkJEQ0VDRTM1N0RCMzMyMkIiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6NDZFNDEwNkFGNzFEMTFFMkJEQ0VDRTM1N0RCMzMyMkIiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDo0NkU0MTA2N0Y3MUQxMUUyQkRDRUNFMzU3REIzMzIyQiIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDo0NkU0MTA2OEY3MUQxMUUyQkRDRUNFMzU3REIzMzIyQiIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/PuGsgwQAAAA5SURBVHjaYvz//z8DOYCJgUxAf42MQIzTk0D/M+KzkRGPoQSdykiKJrBGpOhgJFYTWNEIiEeAAAMAzNENEOH+do8AAAAASUVORK5CYII=) !important;
+						padding: .5em;
+						padding-right: 1.5em
+					}
+				}
+			}
+			select {
+				border: 0;
+				border-bottom: 1px solid #AAAFB9;
+				border-radius: 0;
+				box-shadow: none;
+				padding: 6px 0px 0px 0px; // v2 styling match
+				color: #555b5a;
+				font-size: 18px;
+				margin: 8px 0px 0px 0px; // v2 styling match
+				@media (max-width: 767px) {
+					margin-top: 40px;
+				}
+				&::placeholder {
+					font-size: 18px;
+					color: #555b5a;
+				}
+
+				&:focus {
+					border-bottom: 1px solid #000000;
+
+					&::placeholder {
+						color: transparent;
+					}
+				}
+			}
+
+			label {
+				color: #555b5a;
+				font-size: 14px;
+				font-weight: normal;
+				margin: 0;
+			}
+
+			&.field-name-reasonfornotprovidessn,
+			&.field-name-typeofpersonhelpingyoucompletetheapplication,
+			&.field-name-sizeofhouseholdexcludingyou,
+			&.field-name-householdmemberreasonfornotprovidessn {
+				width: 47%;
+			}
+
+			&.field.field-type-select.field-name-sizeofhouseholdincludingyou {
+				width: 63%;
+			}
+
+			@media only screen and (max-width: 767.98px) {
+
+				&.field-name-reasonfornotprovidessn,
+				&.field-name-typeofpersonhelpingyoucompletetheapplication,
+				&.field-name-sizeofhouseholdexcludingyou,
+				&.field-name-householdmemberreasonfornotprovidessn {
+					width: 100%;
+				}
+			}
+		}
+
+		&.field-type-multi_select {
+			.form-group {
+				.form-control {
+					border: 0;
+					border-bottom: 1px solid #AAAFB9;
+					border-radius: 0;
+					box-shadow: none;
+					padding: 6px 0px 0px 0px; // v2 styling match
+					color: #555b5a;
+					;
+					font-size: 18px;
+					margin: 9px 0px 0px 0px; // v2 styling match
+
+					&::placeholder {
+						font-size: 18px;
+						color: #555b5a;
+					}
+				}
+			}
+
+			.bmd-label-floating {
+				font-size: 18px;
+			}
+
+			.invisible {}
+		}
+
+		&.field-type-date {
+			width: 47%;
+
+			@supports (-ms-ime-align:auto) {
+				width: 47%;
+			}
+
+			@media all and (-ms-high-contrast: none),
+			(-ms-high-contrast: active) {
+				width: 47%;
+			}
+
+			@-moz-document url-prefix() {
+				width: 48%;
+			}
+
+			.form-group {
+				position: relative;
+
+				.date-calendar {
+					position: absolute;
+					float: right;
+					display: inline-block;
+					right: -7px; // v2 styling change
+					bottom: 1px;
+					cursor: pointer;
+					fill-opacity: 0.5;
+                      top:25px;
+					svg {
+						position: absolute;
+						right: 7px;
+						bottom: 7px;
+					}
+				}
+				&:hover {
+						svg{
+							-webkit-filter: drop-shadow(0px 3px 8px rgb(0,0,0));
+							filter: drop-shadow(0px 3px 8px rgb(0,0,0));
+						}
+					}
+			}
+
+			.react-datepicker-wrapper {
+				display: block;
+			}
+
+			input {
+				border: 0;
+				border-bottom: 1px solid #AAAFB9;
+				border-radius: 0;
+				box-shadow: none;
+				padding: 6px 0;
+				color: #000000;
+				font-size: 18px;
+				cursor: pointer;
+
+				&::placeholder {
+					font-size: 18px;
+				}
+
+				&:focus {
+					border-bottom: 1px solid #000000;
+
+					&::placeholder {
+						color: transparent;
+					}
+				}
+			}
+
+			label {
+				font-size: 18px;
+			}
+
+			@media only screen and (max-width: 767.98px) {
+				&.field-name-dateapplicationcreated {
+					width: 100%;
+				}
+			}
+		}
+
+
+		&.field-type-add_more {
+			.add-more-container {
+				border: 1px dashed #D4D4D4;
+				background-color: #f4f4f4;
+				margin: 12px 0px 0px 0px;
+
+				.add-more-row {
+					padding: 16px;
+					color: #555b5a;
+					display: flex;
+					justify-content: space-between;
+
+					.form-group {
+						.field-placeholder {
+							padding: 6px 0px;
+						}
+					}
+
+					.add-btn {
+						display: none;
+					}
+
+					.btn {
+						border: 1px solid #274463;
+						background: #f4f4f4;
+						border-radius: 3px;
+						padding: 3px 15px;
+						font-size: 0.875rem;
+						text-transform: none;
+						min-width: 110px;
+						color: #274463;
+						font-weight: 600;
+					}
+
+					&:first-child {
+						.add-btn {
+							display: inline-block;
+						}
+
+						.remove-btn {
+							display: none;
+						}
+
+						@media (max-width: 767.98px) {
+							&:first-child {
+								.add-btn {
+									display: inline-block;
+									width: 20%;
+								}
+							}
+						}
+					}
+				}
+
+				@media (max-width: 767.98px) {
+					.add-more-row {
+						flex-direction: column;
+					}
+				}
+			}
+
+			input {
+				border: 0;
+				background-color: transparent;
+				border-bottom: 1px solid #AAAFB9;
+				border-radius: 0;
+				box-shadow: none;
+				padding: 6px 0;
+				color: #000000;
+				font-size: 18px;
+
+				&::placeholder {
+					font-size: 14px;
+				}
+
+				&:focus {
+					border-bottom: 1px solid #000000;
+
+					&::placeholder {
+						color: transparent;
+					}
+				}
+			}
+
+			label {
+				font-size: 18px;
+
+				span {
+					font-size: 14px;
+					font-weight: 400;
+				}
+			}
+
+		}
+
+		&.field-type-radio {
+
+			@supports (-ms-ime-align:auto){
+					input {
+						box-sizing: border-box;
+						width: 14px !important;
+						height: 14px !important;
+						vertical-align: middle;
+						margin-right: 8px;
+						-webkit-appearance: radio;
+						outline: none;
+						position: relative;
+						bottom: 2px;
+					}
+			}
+			@media all and (-ms-high-contrast:none) {
+					input {
+						box-sizing: border-box;
+						width: 17px !important;
+						height: 16px !important;
+						vertical-align: middle;
+						margin-right: 8px;
+						-webkit-appearance: radio;
+						outline: none;
+						position: relative;
+						bottom: 2px;
+					}
+				}
+				input {
+					position: relative;
+
+					// visibility: hidden;
+					&:checked::before,
+					&:not(:checked)::before {
+						content: '';
+						position: absolute;
+						left: 0;
+						top: 4px;
+						width: 16px;
+						height: 16px;
+						border: 1.5px solid #274463 !important;
+						visibility: visible;
+						border-radius: 100%;
+						outline: none;
+						background: #fff;
+					}
+
+					&:not(:checked)::before {
+						border: 1.5px solid rgba(0, 0, 0, 0.54);
+					}
+
+					&:checked::after,
+					&:not(:checked)::after {
+						content: '';
+						width: 8px;
+						height: 8px;
+						background: #274463;
+						position: absolute;
+						top: 8px;
+						visibility: visible;
+						left: 4px;
+						border-radius: 100%;
+						-webkit-transition: all 0.2s ease;
+						transition: all 0.2s ease;
+					}
+
+					&:not(:checked)::after {
+						opacity: 0;
+						-webkit-transform: scale(0);
+						transform: scale(0);
+					}
+				}
+
+
+			label {
+				font-size: 18px;
+			}
+
+			.radio {
+				label {
+					cursor: pointer;
+					margin-top: 0;
+					color: #555B5A;
+					font-size: 18px;
+				}
+			}
+
+			&.field-name-homeless,
+			&.field-name-memberhouseholdpreparemealtogether {
+				.tooltip-link {
+					margin-left: 10px;
+				}
+			}
+		}
+
+		&.field-type-checkbox {
+			.form-group {
+				margin-left: 18px;
+			}
+
+			input {
+				position: relative;
+                background: transparent;
+                -webkit-appearance: none;
+				margin-right: 10px;
+				outline: none;
+
+				@supports (-ms-ime-align:auto) {
+					visibility: visible;
+
+				}
+
+				@media all and (-ms-high-contrast: none),
+				(-ms-high-contrast: active) {
+					visibility: visible;
+				}
+
+				@-moz-document url-prefix() {
+					visibility: visible;
+					outline: none;
+				}
+
+				&:checked::before,
+				&:not(:checked)::before {
+					content: '';
+					position: absolute;
+					left: 0px;
+					top: 0px;
+					width: 18px;
+					height: 18px;
+					visibility: visible;
+					outline: none;
+					background-image: url(/src/resources/images/checkbox_normal.svg);
+					cursor: pointer;
+					border-radius: 17%;
+				}
+
+				&:checked::after,
+				&:not(:checked)::after {
+					content: '';
+					width: 18px;
+					height: 18px;
+					position: absolute;
+					top: 0px;
+					visibility: visible;
+					left: 0px;
+					-webkit-transition: all 0.2s ease;
+					transition: all 0.2s ease;
+					background-image: url(/src/resources/images/checkbox_selected.svg);
+					cursor: pointer;
+					border-radius: 17%;
+				}
+
+				&:not(:checked)::after {
+					opacity: 0;
+				}
+			}
+
+			label {
+				font-size: 18px;
+			}
+
+			.checkbox {
+
+				@media (max-width: 767.98px) {
+					label {
+						cursor: pointer;
+						font-size: 15px;
+						color: #000000;
+						margin: 0;
+						margin-left: 4px;
+					}
+				}
+
+				label {
+					cursor: pointer;
+					margin-top: 0;
+					font-size: 16px;
+					color: #000000;
+					margin-left: -6%;
+				}
+
+			}
+
+			.checkbox:last-child {
+				margin-left: 20px;
+			}
+		}
+		&.field-type-radio{
+
+			input{
+					&:hover {
+						&::before,&::after{
+							box-shadow: 0 0 20px rgba(0, 0, 0, 0.90);
+						}
+					}
+			}
+			@media (max-width: 768px) and (min-width: 320px){
+				input{
+					&:hover {
+						&::before,&::after{
+						box-shadow: none;
+					}
+				}
+			}
+		}
+			@media all and (-ms-high-contrast:none) {
+				input{
+					&:hover {
+							box-shadow: 0 0 20px rgba(0, 0, 0, 0.90);
+							border-radius: 100%;
+						}
+					}
+			}
+			@supports (-ms-ime-align:auto){
+				input{
+					&:hover {
+							box-shadow: 0 0 20px rgba(0, 0, 0, 0.90);
+							border-radius: 100%;
+						}
+					}
+			}
+			}
+
+
+		&.field-type-label {
+			&.field-name-lastsaved {
+				position: absolute;
+				bottom: -2px;
+
+				.lastSaved {
+					color: #000000;
+					font-size: 16px;
+					padding-left: 0px;
+				}
+			}
+
+			&.field-name-yourrights {
+				font-weight: 700;
+				font-size: 16px;
+				color: #000000;
+
+				.yourRights {
+					padding-left: 0;
+					padding-top: 10px;
+				}
+			}
+		}
+	}
+
+	.field {
+		&.field-type-disclaimer {
+			padding: 38px;
+			border: 1px dashed #AAAFB9;
+			font-size: 14px;
+			text-align: left;
+			margin: 15px 0;
+			color: #000;
+			background: #fff;
+
+			&.field-name-expeditedsnapdisclaimer {
+				margin-top: 40px;
+				margin-bottom: 40px;
+				text-align: left;
+			}
+		}
+
+		&.field-type-legal {
+			height: 250px;
+			overflow-y: auto;
+			overflow-x: hidden;
+			width: auto;
+			border: 1px solid #AAAFB9;
+			padding: 20px 15px;
+			background-color: #ffffff;
+			font-size: 16px;
+			position: static;
+			line-height: 24px;
+			margin: 13px 0;
+
+			&::-webkit-scrollbar {
+				width: 5px;
+				background-color: #fff;
+			}
+
+			&::-webkit-scrollbar-track {
+				-webkit-box-shadow: inset 0 0 6px #ccc;
+				box-shadow: inset 0 0 6px #ccc;
+				background-color: #fff;
+			}
+
+			&::-webkit-scrollbar-thumb {
+				border-radius: 10px;
+				-webkit-box-shadow: inset 0 0 6px #555;
+				box-shadow: inset 0 0 6px #555;
+				background-color: #fff;
+			}
+		}
+	}
+
+	.form-control:disabled,
+	.form-control[readonly] {
+		background-color: transparent;
+		cursor: not-allowed;
+	}
+}
+
+
+@import "meMyHouseholdInfo";
+@import "groupQuestionaire";
+@import "socialSecurityInfo";
+@import "wfe-modal";
+
+// Dashboard Main Panel For Tab View
+.theme-background-light-btn {
+	.section-fields {
+		.field-name-savedraft {
+			@media only screen and (max-width: 790.98px) {
+				order: 3;
+				margin-top: 30px;
+				margin-left: 15px;
+				display: block;
+				text-align: center;
+				width: 100%;
+			}
+		}
+		.field-name-nextbutton {
+			@media only screen and (max-width: 790.98px) {
+				order: 2;
+			}
+		}
+	}
+}
+// Dashboard Main Panel For Mobile View
+
+.dashboard-main-content-container {
+	.text-right {
+		text-align: right!important;
+		font-size: 18px;
+
+	}
+
+	@media only screen and (max-width: 767.98px) {
+		.main-panel {
+			padding: 20px 10px 35px 10px;
+		}
+
+		.text-right {
+			text-align: center !important;
+			// margin-left: 19px;
+
+		}
+	}
+}
+
+
+// ESNAP Page For Mobile View
+@media only screen and (max-width: 767.98px) {
+
+	.instructions24711,
+	.section-id-24714,
+	.section-id-24719,
+	.section-id-24743 {
+		width: 55%;
+	}
+
+	.field-name-gender {
+		.radio {
+			label {
+				display: flex;
+			}
+		}
+	}
+
+	.field-name-mailingaddressline1,
+	.field-name-homeaddressline1,
+	.field-name-homeaddressline2,
+	.field-name-mailingaddressline2 {
+		position: relative;
+
+		input {
+			width: 90%;
+		}
+
+		.tooltip-link {
+			position: absolute;
+			display: inline-block;
+			right: 1px;
+			bottom: 8px;
+		}
+	}
+
+	.field-name-homeless {
+		position: relative;
+
+		.tooltip-link {
+			position: absolute;
+			display: inline-block;
+			right: 115px;
+			bottom: 45px;
+		}
+	}
+
+	.theme-background-light-btn {
+		.section-fields {
+			display: flex;
+
+			.field-name-savedraft {
+				order: 3;
+
+				@media only screen and (max-width: 767.98px) {
+					order: 3;
+					display: block;
+					text-align: center;
+					width: 100%;
+				}
+			}
+
+			.field-name-backbutton {
+				order: 1;
+			}
+
+			.field-name-nextbutton {
+				order: 2;
+
+				// margin-right: 194px;
+				@media only screen and (max-width: 767.98px) {
+					order: 2;
+				}
+			}
+		}
+	}
+
+	.section-id-38457 {
+		@media only screen and (max-width: 767.98px) {
+			.field-name-nextbutton {
+				order: 2;
+			}
+		}
+
+	}
+	
+	.field.field-type-radio.field-name-householdmembercubanorhaitianentrant {
+		@media (max-width: 767px){
+	width: 99%;
+		}
+}
+.field.field-type-radio.field-name-householdmemberunitedstatescitizen {
+    width: 99%;
+}
+}
+.sidebar-mobile.d-block.d-lg-none {
+	.sidebar-container{
+		display: none;
+	}
+}
+.sidebar-mobile.d-block.d-lg-none.slide-in {
+	z-index: 1000;
+	.sidebar-container{
+		display: inline;
+	}
+}
+

@@ -1,0 +1,382 @@
+{
+  "module": {
+    "id": "7",
+    "value": "submit-application",
+    "title": "Submit Application",
+    "name": "Submit Application",
+    "progressBar": false
+  },
+  "steps": [
+    {
+      "name": "submitApplication",
+      "id": "31",
+      "sections": [
+        {
+          "name": "SubmitDisclaimerHeader",
+          "id": "31.1",
+          "text": "Disclaimer",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "submitDisclaimerText",
+          "fields": [],
+          "id": "31.2",
+          "style": "mainFrame2 submitApp",
+          "text": "We will keep your information private as required by law. Everything you enter in this application will be kept confidential and will be used to administer benefits only. As part of the application process, the state may need to retrieve information about you from third party electronic data sources. The state will use the information provided by you and the electronic data sources to check your eligibility for benefits only."
+        },
+        {
+          "name": "submitAppData",
+          "id": "31.3",
+          "style": "termsBox submitApp",
+          "fields": [
+            {
+              "name": "submitCheckbox1",
+              "id": "31.3.1",
+              "component": "input",
+              "api_key": "submitAppData.isAllInformationIsTrue",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "caption": "I certify that all information that has been entered is true under penalty of perjury. I know that I may be subject to penalties under federal law if I knowingly provide false and/or untrue information",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+                }
+              ],
+              "required": true
+            },
+            {
+              "name": "submitCheckbox2",
+              "id": "31.3.2",
+              "component": "input",
+              "api_key": "submitAppData.isAllInformationIsConfidential",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "caption": "I understand that the information entered in this application will be kept confidential and used only to administer benefits. I authorize the release of personal, financial and medical information for the purpose of determining eligibility",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+                }
+              ],
+              "required": true
+            },
+            {
+              "name": "submitCheckbox3",
+              "id": "31.3.3",
+              "component": "input",
+              "api_key": "submitAppData.isAllInformationIsSharableWithinStates",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "caption": "I understand that STATE XYZ receives information from other state and federal agencies to verify the information I give them. If I misrepresent, hide, or withhold facts which may affect my eligibility for benefits, I may be required to repay my benefits, and I may be prosecuted and disqualified from receiving certain future benefits",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+                }
+              ],
+              "required": true
+            },
+            {
+              "name": "submitCheckbox4",
+              "id": "31.3.4",
+              "component": "input",
+              "api_key": "submitAppData.mySituationIsSubjectToVerification",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "caption": "I understand that my situation is subject to verification from employers, financial sources, and other third parties.",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+                }
+              ],
+              "required": true
+            },
+            {
+              "name": "submitCheckbox5",
+              "id": "31.3.5",
+              "component": "input",
+              "api_key": "submitAppData.discriminationIsnotPermitted",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "caption": "I know that under federal law, discrimination isn’t permitted on the basis of race, color, national origin, sex, age, sexual orientation, gender identity, or disability. I can file a complaint of discrimination by visiting www.hhs.gov/ocr/office/file.",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+                }
+              ],
+              "required": true
+            },
+            {
+              "name": "submitCheckbox6",
+              "id": "31.3.6",
+              "component": "input",
+              "api_key": "submitAppData.anyChangesReportedWithinFirst10DaysOfMonth",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "caption": "I understand that any changes I am required to report must be reported within the first 10 days of the month following the month of change.",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+                }
+              ],
+              "required": true
+            },
+            {
+              "name": "submitCheckbox7",
+              "id": "31.3.7",
+              "component": "input",
+              "api_key": "submitAppData.informationCheckYourEligibilityForPrograms",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "caption": "I understand that the information provided in the application will be used to check your eligibility for the programs being applied for.  State XYZ will check the answers using information in their electronic databases and databases from the Internal Revenue Service (IRS), Social Security, Department of Homeland Security, and/or a consumer reporting agency.",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+                }
+              ],
+              "required": true
+            },
+            {
+              "name": "submitCheckbox8",
+              "id": "31.3.8",
+              "component": "input",
+              "api_key": "submitAppData.myApplicationIsForSNAPBenefits",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "caption": "I understand that if my application is for SNAP benefits, failure to report or verify any of my expenses will be seen as a statement by my household that I do not want to receive a deduction for these expenses.",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+                }
+              ],
+              "required": true
+            },
+            {
+              "name": "submitCheckbox9",
+              "id": "31.3.9",
+              "component": "input",
+              "api_key": "submitAppData.iWillReceiveWrittenNoticeExplainingBenefits",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "caption": "I understand that I will receive a written notice explaining benefits I am eligible for. If benefits are denied, changed, suspended, or stopped, the written notice will explain why.",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+                }
+              ],
+              "required": true
+            },
+            {
+              "name": "submitCheckbox10",
+              "id": "31.3.10",
+              "component": "input",
+              "api_key": "submitAppData.iWillHave30DaysForHearingRequest",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "caption": "I understand that I will have 30 days from the date of the notice to request a hearing if I do not agree with the decision made on this application",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+                }
+              ],
+              "required": true
+            },
+            {
+              "name": "submitCheckbox11",
+              "id": "31.3.11",
+              "component": "input",
+              "api_key": "submitAppData.mayNeedParticipateInEmploymentAndTrainingOrWorkforceProgram",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "caption": "I understand I may need to participate in an employment and training (E&T) or workforce program, if assigned",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+                }
+              ],
+              "required": true
+            },
+            {
+              "name": "submitCheckbox12",
+              "id": "31.3.12",
+              "component": "input",
+              "api_key": "submitAppData.exemptFromWorkRegistrationRequirements",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "caption": "I understand that unless I am  exempt from the work registration requirements I will be subject to sanctions if I voluntarily quit a job without good cause or voluntarily reduce my work effort to less than 30 hours per week.",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+                }
+              ],
+              "Dependency": [
+                {
+                  "DependencyType": "SNAPorTANF"
+                }
+              ],
+              "required": true,
+              "ShouldNotBeRendered": true
+            },
+            {
+              "name": "submitCheckbox13",
+              "id": "31.3.13",
+              "component": "input",
+              "api_key": "submitAppData.willAcceptBonaFideOfferOfSuitableEmployment",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "caption": "I will accept a bona fide offer of suitable employment at a wage not less than the higher of the applicable state or federal minimum wage",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+                }
+              ],
+              "Dependency": [
+                {
+                  "DependencyType": "SNAPorTANF"
+                }
+              ],
+              "required": true,
+              "ShouldNotBeRendered": true
+            },
+            {
+              "name": "submitCheckbox14",
+              "id": "31.3.14",
+              "component": "input",
+              "api_key": "submitAppData.responsibleForMakingCHIPPremiumPayments",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "type": "checkbox",
+              "caption": "I understand I may be responsible for making CHIP premium payments based on my coverage.",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "You must read and accept each statement by selecting the corresponding checkbox before you can submit this application."
+                }
+              ],
+              "Dependency": [
+                {
+                  "DependencyType": "SNAPorTANF"
+                }
+              ],
+              "required": true,
+              "ShouldNotBeRendered": true
+            }
+          ]
+        },
+        {
+          "name": "SubmitSignatureHeader",
+          "id": "31.4",
+          "text": "Electronic Signature",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "SubmitSignatureSection",
+          "id": "31.5",
+          "fields": [
+            {
+              "name": "submitESignature",
+              "id": "31.5.1",
+              "component": "input",
+              "api_key": "clearFields",
+              "type": "text",
+              "style": {
+                "class": "cursive-text-field",
+                "colWidth": "6"
+              },
+              "initialValue": "",
+              "maxLength": "101",
+              "placeholder": "Electronic Signature",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Electronic Signature is required."
+                },
+                {
+                  "validation": "NameMatch",
+                  "message": "The Electronic Signature must match the first and last name entered as head of household in the first section of this application"
+                }
+              ],
+              "required": true
+            },
+            {
+              "name": "submitlocation",
+              "id": "31.5.2",
+              "component": "input",
+              "api_key": "clearFields",
+              "type": "text",
+              "style": {
+                "class": "text-field",
+                "colWidth": "6"
+              },
+              "initialValue": "",
+              "maxLength": "50",
+              "required": true,
+              "placeholder": "Location",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Location is required"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "ShouldBeRendered": true
+    }
+  ]
+}

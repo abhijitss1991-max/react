@@ -1,0 +1,247 @@
+@import '../../resources/constants.less';
+.appeal-wizard-dashboard-container {
+  font-family: @font-family;
+  .container {
+    background-color: #fff;
+  }
+  .mainFrame2 {
+    width: 100% !important;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .appeal-contact-preference-list .MuiFormControl-root .MuiFormGroup-root {
+    flex-direction: row;
+    margin-bottom: 0 !important;
+    justify-content: space-between;
+  }
+  .appeal-wizard-dashboard-col {
+    background-color: #f4f4f4;
+    padding: 80px;
+    flex: 16;
+    font-family: @font-family;
+  }
+  .mainDivContainer.appeal-div-container.row {
+    font-family: @font-family;
+  }
+
+  .termsBox.appeal-termsBox {
+    font-family: @font-family;
+    padding: 10px 30px;
+    color: #000;
+    height: 300px;
+  }
+
+  .termsBox.appeal-termsBox ul, .termsBox.appeal-termsBox ol {
+    font-family: @font-family;
+  }
+  .termsBox.appeal-termsBox ul {
+    margin-left: 25px;
+    list-style: disc;
+    color: #000;
+  }
+  .appeal-reason-list .MuiFormControl-root .MuiFormControlLabel-root {
+    vertical-align: bottom;
+    align-items: flex-start;
+    margin-bottom: 12px;
+  }
+  .appeal-contact-preference-list .errormessageclass span {
+    margin-right: 15px !important;
+  } 
+  .type-response-block .MuiFormControl-root.MuiFormControl-fullWidth .MuiInput-underline.Mui-error:before ,
+  .type-response-block .MuiFormControl-root.MuiFormControl-fullWidth .MuiInput-underline.Mui-error:hover:not(.Mui-disabled):before {
+    border-bottom: none !important;
+  }
+  .enable-expedited-appeal.frmwrk_field_mrgn.col {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+  } 
+  .enable-expedited-appeal.frmwrk_field_mrgn.col .MuiFormGroup-root.MuiFormGroup-row, .enable-expedited-appeal.frmwrk_field_mrgn.col .MuiFormGroup-root.MuiFormGroup-row .MuiFormControlLabel-root {
+    margin-bottom: 0 !important;
+  }
+
+  .termsText {
+    color: #000;
+    font-size:18px;
+  }
+  .termsBox.appeal-termsBox ol li {
+    line-height: 31px;
+  }
+  .termsBox.appeal-termsBox ul li{
+    line-height: 31px;
+  }
+  .hide-label-textarea .MuiInputBase-formControl.MuiInput-formControl {
+    margin-top: 0;
+  }
+  .appeal-reason-list .MuiFormControl-root .MuiFormControlLabel-root span.MuiButtonBase-root {
+    padding: 0 9px;
+  }
+  .select-appeal-reason-block {
+    margin-top: 10px;
+  }
+  .mainDivContainer .appeal-hide-div {
+    display: none;
+  }
+  /*
+.termsBox.appeal-termsBox::-webkit-scrollbar {width: 12px;height: 20px;}
+.termsBox.appeal-termsBox::-webkit-scrollbar-track {border-radius: 100vh;background: #f7f4ed; margin: 9px 0;}
+.termsBox.appeal-termsBox::-webkit-scrollbar-thumb {background: #dbdada;border-radius: 100vh;border: 3px solid #f6f7ed;}
+.termsBox.appeal-termsBox::-webkit-scrollbar-thumb:hover {background: #dbdada;}
+*/
+  @media only screen and (max-width: 1200px)  {
+    .checkBoxMargin.col-md-2.appeal-check-marg {
+      max-width: 30%;
+      flex: 30%;
+    }
+  }
+  @media only screen and (max-width: 991px)  {
+    .appeal-wizard-dashboard-container .container {
+      background-color: #fff;
+      max-width: 90%;
+    }
+  }
+  @media only screen and (max-width: 768px)  {
+    .appeal-wizard-dashboard-col {
+      padding: 40px 30px;
+    }
+    .termsBox.appeal-termsBox {
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .terms-check-align span.MuiCheckbox-colorPrimary  {
+      padding: 0;
+      margin-right: 9px;
+      margin-left: 9px;
+    }
+    .terms-check-align label.MuiFormControlLabel-root {
+      align-items: flex-start;
+    }
+  }
+  @media only screen and (max-width: 767px)  {
+    .mainDivContainer.appeal-div-container.row {
+      margin-top: 50px !important;
+    }
+
+    .back-button.appeal-back-btn {
+      margin-top: 5px !important;
+    }
+
+    .mainDivContainer.appeal-div-container .next-button.appeal-next-btn {
+      margin-top: -68px !important;
+    }
+    .appeal-wizard-dashboard-col .container {
+      max-width: 100%;
+    }
+    
+    /* .appeal-contact-preference-list .MuiFormControl-root .MuiFormGroup-root {
+      flex-direction: column;
+    } */
+    
+  }
+  @media only screen and (max-width: 580px)  {
+    .appeal-wizard-dashboard-col {
+      padding: 20px;
+    }
+    .mainDivContainer.appeal-div-container.row {
+      margin-top: 50px !important;
+      display: flex !important;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .mainDivContainer.appeal-div-container .back-button.appeal-back-btn {
+      margin-top: 5px   !important;
+      position: relative !important;
+    }
+    .mainDivContainer.appeal-div-container .next-button.appeal-next-btn {
+      margin-top: 6px!important;
+      position: relative !important;
+    }
+    .mainDivContainer.appeal-div-container.row .col-md-5, .mainDivContainer.appeal-div-container.row .col-md-2,
+    .mainDivContainer.appeal-div-container.row .col-md-3,
+    .mainDivContainer.appeal-div-container.row .col-md-4 {
+      width: auto !important;
+      max-width: auto !important;
+      text-align: left !important;
+    }
+    .checkBoxMargin.col-md-2.appeal-check-marg {
+      max-width: 100%;
+      flex: 100%;
+    }
+    .appeal-member-list .MuiSelect-select.MuiSelect-select {
+      margin-bottom: 5px;
+      margin-top: 10px;
+    }
+  }
+}
+.request-appeal-block label.cust-caption:empty {
+  margin: 0;
+}
+.request-appeal-block .MuiFormGroup-row {
+  margin-bottom: 0 !important;
+}
+.request-appeal-block .frmwrk_field_mrgn {
+  margin: 0 !important;
+}
+.appeal-reason-list .MuiFormGroup-root {
+  border: 1px solid #AAAFB9;
+  padding: 10px 15px;
+}
+.type-response-block .MuiInput-underline.Mui-focused::before, 
+.type-response-block .MuiInput-underline:hover:not(.Mui-disabled):before,
+.type-response-block .MuiFormLabel-root.MuiInputLabel-shrink + .MuiInput-underline:before,
+.type-response-block .MuiInput-underline::before {
+  border-bottom: none !important;
+}
+.type-response-block .MuiFormControl-root.MuiFormControl-fullWidth {
+  border: 1px solid #AAAFB9;
+  padding: 5px;
+}
+.hide-label-textarea label.MuiFormLabel-root.MuiInputLabel-animated {
+  margin-left: 15px;
+  display: none;
+}
+.terms-check-block .MuiFormGroup-root {
+  margin-bottom: 0 !important;
+  display: inline-flex;
+  width: auto;
+}
+.terms-check-block .errormessageclass span.error-icon {
+  margin-right: 10px;
+}
+.add-asterisk span.MuiTypography-root::after {
+  content: "*";
+  color: rgb(201, 37, 0);
+}
+.header-tooltip {
+  margin-left: 15px;
+}
+
+.terms-check-block label.MuiFormControlLabel-root {
+  margin-bottom: 0;
+  color: #000;
+}
+@media (max-width: 767px)  {
+  .MuiMenuItem-root{
+    font-size: 12px !important;
+  }
+}
+/* Media Query */
+#appealsuccesspopup .modal-content img.max-width {
+  max-width: unset;
+}
+#appealsuccesspopup .modal-content .modal-title {
+  flex-direction: column;
+  /* margin-bottom: 12px; */
+}
+#appealsuccesspopup .modal-content .modal-title figure {
+  margin-right: 0;
+  margin-bottom: 20px;
+}
+#appealsuccesspopup .appealSuccessSubmitTick{
+  margin-bottom: 12px;
+}
+.appeal-contact-preference-list label.form-label ,
+.hide-label-of-appealReasons label.form-label,
+.hide-label-of-enable-expedited label.MuiFormLabel-root {
+  display: none;
+}

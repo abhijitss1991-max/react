@@ -1,0 +1,202 @@
+.custom-memberlist {
+    width: 100%;
+    padding: 12px;
+}
+.customFormContainer {
+    padding: 12px 17px !important;
+    max-width: 100% !important;
+}
+.customButton {
+    padding: 10px 40px 10px 40px;
+}
+.custom-first-title-section {
+    width: 100%;
+    border: 1px dashed rgb(170, 175, 185);
+    text-align: center;
+    padding: 30px;
+}
+
+.custom-memberlist .col-lg-3 {
+    vertical-align: top;
+    min-height: 40px;
+    float: left;
+}
+.custom-planList{
+    width: 100%;
+    padding: 20px 0;
+}
+.custom-title-section p.headline {
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+}
+.provider-filter-select-label-es label.MuiFormLabel-root.MuiInputLabel-root.MuiInputLabel-formControl.MuiInputLabel-animated {
+    width: max-content;
+}
+.custom-benefits-button {
+    justify-content: center;
+}
+.custom-benefits-button button {
+    padding: 10px 30px;
+    font-size: 12px;
+}
+/*#benefit-615922 {
+    width: 100% !important;
+    float: left;
+    max-width: 100% !important;
+}*/
+.custom-benefit-title-section p.headline {
+    color: #000;
+    font-weight: bold;
+}
+.custom-checkbox-planandprovider .custom-control-label::after {
+    width: 22.4px;
+    height: 22.4px;
+    background-image: url(/src/resources/images/white_tick.png) !important;
+    background-size: 12px 10px;
+    background-position: top 3px left 2px;
+}
+.clear-button-class{
+  color: #000;
+  background-color: #a9a9a9 !important;
+  border-color: #a9a9a9 !important;
+  margin-left: 2rem !important;
+  padding:10px 40px !important; 
+  
+}
+.custome-full-width{
+    width:100%;
+}
+.custom-control-input:checked + .custom-control-label::before {
+    background-color: #eef1f5;
+    border: 0px;
+}
+.custom-compare-button-section.custom-benefits-button {
+    justify-content: flex-end;
+}
+.custom-compare-button-section p.headline {
+    margin-right: 47px;
+}
+.card-body{
+    background-color: #ffffff
+}
+/* btn Class*/
+.back-btn, .next-btn {
+   font-size: 0.875rem;
+   font-weight: 700;
+   padding: 20px 35px;
+}
+.select-btn{
+    font-size: 0.75rem;
+   padding: 5px 20px;
+}
+.customFormContainer .link-benefits-card-wrap form .col { 
+    padding-right: 50px;
+
+}
+.customFormContainer .link-benefits-card-wrap form .check-label.col { 
+    padding-right: 0px;
+    max-width: 260px;
+
+}
+/*.plan-select-btn .back-btn.provider-next-btn {
+    text-transform: uppercase;
+    padding: 10px 30px !important;
+    line-height: 0.2;
+}*/
+.paginationDiv {
+    display: flex;
+    justify-content: center;
+}
+.check-label .MuiFormControlLabel-label {
+    font-family: 'Open Sans';
+    color: #555b5a !important;
+    font-size: 18px !important;
+    font-weight: 400 !important;
+    
+}
+.link-benefits-card-wrap.section-style.card .provider-search-btn .provider-btn {
+    padding: 10px 30px 10px 30px;
+    margin-left: 0 !important;
+    float: left;
+    font-weight: 600;
+}
+button.provider-btn.clear-button-class.btn.btn-dark {
+    color: #000;
+    font-weight: 600;
+}
+
+.provider-search-btn.provider-filter-select-label label {
+    font-size: 18px !important;
+}
+.check-label .MuiFormControlLabel-root {
+    margin-top: 17px;
+}
+.report-block-container {
+    width: 100%;
+    float: left;
+    margin-bottom: 16px !important;
+}
+.custom-planList .MuiPaginationItem-sizeSmall .MuiPaginationItem-icon {
+    font-size: 2.01rem;
+    font-weight: normal !important;
+}
+
+.custom-planList button.MuiButtonBase-root.MuiPaginationItem-root.MuiPaginationItem-page {
+    padding: 0 12px;
+    height: 32px;
+    text-align: center;
+    margin: auto 4px;
+    color: rgba(0, 0, 0, 0.87);
+    display: flex;
+    box-sizing: border-box;
+    align-items: center;
+    letter-spacing: 0.01071em;
+    border-radius: 0px;
+    line-height: 1.43;
+    font-size: 1rem;
+    min-width: 32px;
+}
+.custom-planList button.MuiButtonBase-root.MuiPaginationItem-root.MuiPaginationItem-page.Mui-selected {
+    background-color: transparent;
+    border-bottom: 1.5px solid #FFCC00;
+    color: #000;
+    font-weight: 600;
+    min-width: 12px;
+    font-size: 1rem;
+    padding: 0px;
+}
+.input-root.col-md-6.col-lg-4.col-12.primary-fields.provider-search-btn.provider-filter-select-label.provider-filter-select-label-es.form-group.col {
+    padding-right: 30px;
+}
+.form-row .check-label .MuiFormControlLabel-label {
+    font-family: 'Open Sans';
+    color: #555b5a !important;
+    font-size: 18px !important;
+    font-weight: 400 !important;
+  
+}
+.distance-lastname {
+    font-size: 14px;
+    font-weight: normal;
+    text-decoration: underline;
+}
+
+.custom-provider-form.custom-memberlist .MuiFormControlLabel-root {
+    align-items: baseline;
+}
+.check-label.\.MuiFormControlLabel-label.form-group.col span.MuiButtonBase-root.MuiIconButton-root {
+    top: 4px;
+}
+
+@media only screen and (max-width: 768px) {
+    .link-benefits-card-wrap.section-style.card .provider-search-btn button.provider-btn.clear-button-class.btn.btn-dark{
+        margin-left: 35px !important;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    .link-benefits-card-wrap.section-style.card .provider-search-btn button.provider-btn.clear-button-class.btn.btn-dark{
+        margin-left: 0px !important;
+    }
+  }
+

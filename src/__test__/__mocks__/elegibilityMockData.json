@@ -1,0 +1,386 @@
+{
+	"statusCode": 200,
+	"success": true,
+	"timestamp": 1574681335,
+	"message": "DATA FETCHED SUCCESSFULLY",
+	"data": {
+		"stateId": "GA",
+		"languageId": "en",
+		"screenName": "EligibilityResult",
+		"pageId": "60",
+		"pageName": "EligibilityResult page",
+		"config": {
+			"id": "42",
+			"align": "center",
+			"backgroundImage": {
+				"url": "/src/resources/images/white_tick.png",
+				"size": "",
+				"alt": "",
+				"position": ""
+			}
+		},
+		"content": {
+			"header": {
+				"config": {
+					"id": "43",
+					"align": "center",
+					"theme": "theme-background-light"
+				},
+				"content": {
+					"logoDetails": {
+						"items": [
+							{
+								"id": "4",
+								"url": "/src/resources/images/state_logo.png",
+								"altText": "State logo",
+								"title": "",
+								"textAlign": "center",
+								"href": "http://dhhs.ne.gov/Pages/default.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"welcomeMessage": {
+						"text": "Welcome"
+					},
+					"navigationDetails": {
+						"theme": "theme-background-light",
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "880",
+								"text": "HOME",
+								"href": "/home",
+								"highlight": true,
+								"target": "_self"
+							},
+							{
+								"id": "881",
+								"text": "LOGIN",
+								"href": "/login",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "882",
+								"text": "CREATE AN ACCOUNT",
+								"href": "/create-account",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "883",
+								"text": "HELP",
+								"href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "884",
+								"text": "ABOUT US",
+								"href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "16987",
+								"text": "MY ACCOUNT",
+								"href": "#",
+								"highlight": false,
+								"target": "_self",
+								"subMenu": [
+									{
+										"id": "16988",
+										"text": "My Profile",
+										"href": "#myprofile",
+										"target": "_self",
+										"highlight": false
+									},
+									{
+										"id": "16989",
+										"text": "Logout",
+										"href": "/logout",
+										"target": "_self",
+										"highlight": false
+									}
+								]
+							}
+						]
+					},
+					"languageDetails": {
+						"textAlign": "right",
+						"defaultLang": {
+							"value": "en",
+							"title": "English"
+						},
+						"options": [
+							{
+								"value": "en",
+								"title": "English"
+							},
+							{
+								"value": "vi",
+								"title": "Tiếng Việt"
+							},
+							{
+								"value": "uk",
+								"title": "АНГЛІЙСЬКА"
+							},
+							{
+								"value": "ru",
+								"title": "русский"
+							},
+							{
+								"value": "es",
+								"title": "ESPAÑOLA"
+							},
+							{
+								"value": "pt",
+								"title": "Português"
+							},
+							{
+								"value": "zh",
+								"title": "英语"
+							}
+						]
+					}
+				}
+			},
+			"footer": {
+				"config": {
+					"id": "52",
+					"align": "center",
+					"theme": "theme-background-dark-grey"
+				},
+				"content": {
+					"mainContent": {
+						"textAlign": "left",
+						"headline": {
+							"text": "State Information"
+						},
+						"text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+					},
+					"contactDetails": {
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "9100",
+								"text": "Chat with Us",
+								"iconDetails": {
+									"url": "/src/resources/images/chat_icon.png"
+								},
+								"altText": "Chat with Us",
+								"title": "",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							},
+							{
+								"id": "18",
+								"text": "Call Us",
+								"iconDetails": {
+									"url": "/src/resources/images/phone_icon.png"
+								},
+								"altText": "Call Us",
+								"title": "",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							},
+							{
+								"id": "20",
+								"text": "Email Us",
+								"iconDetails": {
+									"url": "/src/resources/images/email_icon.png"
+								},
+								"altText": "Email Us",
+								"title": "",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							}
+						]
+					},
+					"policyLinks": {
+						"textAlign": "center",
+						"items": [
+							{
+								"id": "22",
+								"text": "Privacy Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "23",
+								"text": "Accessibility Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "24",
+								"text": "Non-discrimination Policy",
+								"href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"copyright": {
+						"textAlign": "center",
+						"text": "&copy; 2012-2019. All Rights Reserved."
+					}
+				}
+			},
+			"modal": [
+				{
+					"warningModal": {
+						"id": "1454",
+						"title": "Are you sure you want to leave this page?",
+						"paragraph": "If you do, any information you entered will be lost. Click \"<strong>OK</strong>\" to continue or click \"<strong>CANCEL</strong>\" to stay on the current page.",
+						"primaryButton": {
+							"id": "1456",
+							"href": "#",
+							"text": "OK",
+							"target": "_self"
+						},
+						"secondaryButton": {
+							"id": "6113",
+							"href": "#",
+							"text": "CANCEL",
+							"target": "_self"
+						},
+						"closeLink": {
+							"id": "6114",
+							"image_url": "/src/resources/images/modal_close.png",
+							"url": "#closelink",
+							"altText": "close",
+							"title": ""
+						}
+					}
+				}
+			],
+			"programPanel": {
+				"config": {
+					"id": "154",
+					"align": "center",
+					"theme": "theme-background-light-grey"
+				},
+				"content": {
+					"headline": {
+						"textAlign": "center",
+						"text": "Household members may be eligible for programs marked with a checkbox. Even if a program is not marked, someone in your household may still be eligible for those benefits.  You may apply for any combination of programs by selecting the program checkbox an",
+						"noEligibilityText":"You may apply for any combination of programs by selecting the program checkbox and clicking apply now.  Submitting an application is the only way to know which benefits household members may be eligible for. ",
+						"eligibilityText":"Household members may be eligible for programs marked with a checkbox. Even if a program is not marked, someone in your household may still be eligible for those benefits.</p><p>You may apply for any combination of programs by selecting the program checkbox and clicking apply now.  Submitting an application is the only way to know which benefits household members may be eligible for."
+					},
+					"programs": {
+						"textAlign": "center",
+						"items": [
+							{
+								"id": "952",
+								"programId": "P01",
+								"iconDetails": {
+									"url": "/src/resources/images/icon-Health-Coverage.png",
+									"altText": "Health Coverage",
+									"title": ""
+								},
+								"theme": "theme-background-light",
+								"text": "HEALTH COVERAGE",
+								"programContent": "Federal and State programs that help pay for health care costs",
+								"tooltipLink": {
+									"text": "Learn More",
+									"target": "_blank",
+									"href": "http://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx",
+									"title": ""
+								},
+								"tooltipContent": ""
+							},
+							{
+								"id": "953",
+								"programId": "P03",
+								"iconDetails": {
+									"url": "/src/resources/images/icon-Help-Paying-for-Food.png",
+									"altText": "Help Paying for Food",
+									"title": ""
+								},
+								"theme": "theme-background-light",
+								"text": "HELP PAYING FOR FOOD",
+								"programContent": "Supplemental Nutrition Assistance Program",
+								"tooltipLink": {
+									"text": "Learn More",
+									"target": "_blank",
+									"href": "http://dhhs.ne.gov/Pages/SNAP.aspx",
+									"title": ""
+								},
+								"tooltipContent": ""
+							},
+							{
+								"id": "954",
+								"programId": "P02",
+								"iconDetails": {
+									"url": "/src/resources/images/icon-Emergency-Cash-Assistance.png",
+									"altText": "Emergency Cash Assistance",
+									"title": ""
+								},
+								"theme": "theme-background-light",
+								"text": "EMERGENCY CASH ASSISTANCE",
+								"programContent": "Temporary Assistance for Needy Families",
+								"tooltipLink": {
+									"text": "Learn More",
+									"target": "_blank",
+									"href": "http://dhhs.ne.gov/Pages/TANF.aspx",
+									"title": ""
+								},
+								"tooltipContent": ""
+							}
+						]
+					},
+					"applyButton": {
+						"textAlign": "center",
+						"buttonText": "APPLY NOW"
+					}
+				}
+			},
+			"banner": {
+				"config": {
+					"id": "155",
+					"align": "right",
+					"theme": "theme-background-dark",
+					"bannerImage": {
+						"alt": "banner image",
+						"url": "/src/resources/images/small_banner.jpg",
+						"title": ""
+					},
+					"height": "short"
+				},
+				"content": {
+					"headline": {
+						"text": "Review the results of your screening below."
+					},
+					"paragraph": {
+						"text": "We encourage you to apply for any combination of programs. Submitting an application is the only way to know if your household members are eligible to receive benefits"
+					},
+					"primaryButton": {
+						"id": "958",
+						"href": "#",
+						"text": "",
+						"target": ""
+					},
+					"hatchText": {
+						"text": ""
+					},
+					"modal": {
+						"id": "958",
+						"title": "",
+						"paragraph": "",
+						"primaryButton": {
+							"id": "958",
+							"href": "#",
+							"text": "",
+							"target": ""
+						},
+						"closeLink": {
+							"image_url": "",
+							"url": "",
+							"altText": "",
+							"title": ""
+						}
+					}
+				},
+				"className": ""
+			}
+		}
+	}
+}

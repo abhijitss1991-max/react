@@ -1,0 +1,61 @@
+@import '../../resources/constants.less';
+
+.dashboard-inbox-documents-content-container {
+	padding: 30px 0px;
+	.uploadDocsIntro-content {
+		padding: 20px;
+		margin: 5px;
+		border: 1px solid @grey;
+		min-height: 650px;
+		
+		.uploadDocsIntro-header {
+			padding: 5px;
+			min-height: 70px;
+			.uploadDocsIntro-header-icon {
+				padding: 5px;
+			}
+			.uploadDocsIntro-header-text {
+				color: @black;
+				font-family: @font-family;
+				font-size: 24px;
+				font-weight: 600;
+				line-height: 28px;
+				padding: 5px;
+			}
+		}
+		.uploadDocsIntro-paragraph {
+			padding: 5px;
+			.uploadDocsIntro-paragraph-text {
+				color: @black;
+				font-family: @font-family;
+				font-size: 18px;
+				line-height: 28px;
+				min-height: auto;
+				font-weight: 500;
+				text-align: left;
+			}
+		}
+		.uploadDocsIntro-button {
+			padding: 5px;
+			.inbox-document-button {
+				padding: 10px 16px;
+				font-size: 18px;
+				font-weight: 600;
+			}
+			@media (max-width: 575.98px) {
+				.inbox-document-button {
+					padding: 10px 10px;
+				}
+			}
+			
+		}
+	}
+	
+}
+
+
+@media only screen and (min-width: 768px) and (max-width: 1023.7px) {
+    .dashboard-inbox-documents-content-container .uploadDocsIntro-content{
+        min-height: auto;
+	}
+}

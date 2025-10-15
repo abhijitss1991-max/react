@@ -1,0 +1,425 @@
+
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+@import "./constants.less";
+@import "../../node_modules/css-ripple-effect/dist/ripple.min.css";
+
+/*html {
+  scroll-behavior: smooth;
+}*/
+
+body {
+  padding-top: 104px;
+  position: relative;
+  min-height: 100vh;
+	font-family: 'Open Sans', sans-serif;
+}
+
+.theme-background-dark-green {
+	background-color: @darker-green;
+	color: @white;
+}
+
+.theme-background-dark {
+  background-color: @green;
+  color: @white;
+}
+
+.theme-background-light {
+  background-color: @white;
+  color: @black;
+}
+.theme-background-light-btn {
+  background-color: @white;
+  color: @black;
+}
+
+.theme-background-light-grey {
+  background-color: @light-grey;
+  color: @dark-grey;
+}
+
+.theme-background-grey {
+  background-color: @grey;
+  color: @black;
+}
+
+.theme-background-dark-grey {
+  background-color: @dark-grey;
+  color: @light-grey;
+}
+
+@media (max-width: 767.98px) {
+  body {
+    padding-top: 80px;
+  }
+}
+
+/******* Disabled Button *******/
+.btn-disabled {
+  cursor: not-allowed;
+}
+
+/*********** Input type number default arrow romove *****/
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.custom-select {
+  background: url(/src/resources/images/drop-down-arrow.svg) no-repeat right
+    0.25rem center / 10px 10px;
+	border: 1px solid @dark-grey;
+	&:focus{
+		border: 1px solid @orange;
+	}
+}
+.form-control {
+  border: 1px solid @dark-grey;
+  &:focus{
+		border: 1px solid @orange;
+	}
+}
+.form-control.is-invalid,
+.was-validated .form-control:invalid {
+  background-image: none;
+  border-color: @error-red;
+}
+.custom-select.is-invalid,
+.was-validated .custom-select:invalid {
+  background: url(/src/resources/images/drop-down-arrow.svg) no-repeat right
+	0.25rem center / 10px 10px;
+	border-color: @error-red;
+}
+
+/*******************Button **START***************************/
+//button with white background and border
+.btn-outline-dark {
+  	.button(
+		@font-color: @dark-blue,
+		@background-color: @white,
+		@border: @btn-outline-dark-border,
+		@focus-background-color: @white,
+		@focus-font-color: @dark-blue,
+		@active-border: @btn-outline-dark-border,
+		@font-weight: @btn-font-weight,
+    	@font-size: @btn-font-size
+  	);
+}
+//button with white background and without border
+.btn-light {
+  	.button(
+		@font-color: @black,
+		@background-color: @white,
+		@border: 2px solid @white,
+		@focus-background-color: @white,
+		@focus-font-color: @black,
+		@focus-border: @btn-focus-border,
+		@active-border: 2px solid @white,
+		@font-weight: @btn-light-font-weight,
+    	@font-size: @btn-font-size
+  	);
+  	padding: 18px 25px 18px;
+}
+//button with dark background and border
+.btn-dark {
+  	.button(
+		@border: 2px solid @dark-blue,
+  	);
+}
+// button with light-grey backgroud and no border.
+.btn-light-grey {
+  .button(
+    @font-color: @dark-blue,
+    @background-color: @grey,
+    @border: @grey,
+    @focus-background-color: @grey,
+    @focus-font-color: @dark-blue,
+    @focus-border: @grey,
+    @font-weight: @btn-light-font-weight,
+    @font-size: @btn-font-size
+  );
+  padding: 18px 25px 18px;
+}
+// transperant button light border
+.btn-transperant-outline-light {
+	.button(
+		@font-color: @btn-transperant-outline-light-font-color,
+		@border: @btn-transperant-outline-light-border,
+		@focus-font-color: @btn-transperant-outline-light-font-color,
+		@font-weight: bold,
+		@focus-border: @btn-focus-border,
+		@active-border: 2px solid @white,
+		@font-size: @btn-transperant-outline-light-font-size
+	);
+
+	font-size: 18px;
+	padding: 8px 20px;
+	background-color: transparent;
+	&:focus, &:active, &:hover, &:active:focus,
+	&:not(:disabled):not(.disabled).active,
+	&:not(:disabled):not(.disabled):active{
+		box-shadow: none !important;
+		background-color: transparent;
+		color: @btn-transperant-outline-light-font-color;
+	}
+}
+// transperant button dark border
+.btn-transperant-outline-dark {
+	.button(
+		@font-color: @btn-transperant-outline-dark-font-color,
+		@border: @btn-transperant-outline-dark-border,
+		@focus-font-color: @btn-transperant-outline-dark-font-color,
+		@font-weight: bold,
+		@focus-border: @btn-focus-border,
+		@font-size: @btn-transperant-outline-dark-font-size
+	);
+
+	font-size: 18px;
+	padding: 8px 20px;
+	background-color: transparent;
+	&:focus, &:active, &:hover, &:active:focus,
+	&:not(:disabled):not(.disabled).active,
+	&:not(:disabled):not(.disabled):active{
+		box-shadow: none !important;
+		background-color: transparent;
+		color: @btn-transperant-outline-dark-font-color;
+	}
+}
+
+// dark secondary button
+.btn-secondary-outline-dark {
+	.button(
+		@font-color: @btn-transperant-outline-light-font-color,
+		@border: 0,
+		@focus-font-color: @btn-transperant-outline-light-font-color,
+		@font-weight: bold,
+		@font-size: @btn-transperant-outline-dark-font-size
+	);
+
+	font-size: 14px;
+	padding: 8px 20px;
+	&:focus, &:active, &:hover, &:active:focus,
+	&:not(:disabled):not(.disabled).active,
+	&:not(:disabled):not(.disabled):active{
+		box-shadow: none !important;
+    background-color: #274463;
+		color: @white;
+		border: 0;
+	}
+}
+
+/********************Button **END**************************/
+
+/************************Card***********************************/
+.card{
+  border-radius: 0px;
+}
+.card-header:first-child {
+  border-radius: 0px;
+}
+.MuiFormLabel-root {
+	font-family: @font-family !important;
+	// color : @dark-grey !important;
+}
+
+.MuiFormLabel-asterisk {
+	color: @error-red;
+}
+
+.MuiFormLabel-asterisk.Mui-error {
+	color: @error-red !important;
+}
+.MuiInput-underline{
+  &:hover:not(.Mui-disabled):before {
+    border-bottom: 1px solid @grey-border !important;
+  }
+  &:before {
+    border-bottom: 1px solid @grey-border !important;
+  }
+  &:after {
+    display: none;
+  }
+}
+.MuiInput-underline.Mui-focused,
+ .MuiFormLabel-root.MuiInputLabel-shrink + .MuiInput-underline {
+	&:before {
+		border-bottom: 1px solid @black !important;
+	}
+}
+.MuiInput-underline.Mui-error{
+  color: @error-red !important;
+  &:hover:not(.Mui-disabled):before {
+    border-bottom: 1px solid @error-red !important;
+  }
+  &:before {
+    border-bottom: 1px solid @error-red !important;
+  }
+}
+
+.MuiFormGroup-root {
+	margin-bottom: @font-size-16;
+}
+.MuiFormHelperText-root.Mui-error{
+	color: @error-red !important;
+}
+.input-root{
+  .MuiFormLabel-root {
+    color: @dark-grey;
+    font-size: @font-size-18;
+  }
+  .MuiFormLabel-root.Mui-focused, .MuiFormLabel-root.MuiInputLabel-shrink {
+    color: @dark-grey !important;
+    font-size: @font-size-14 !important;
+  }
+  .MuiInputBase-root{
+    color: @black !important;
+    font-size: @font-size-18 !important;
+  }
+}
+
+.MuiCheckbox-colorPrimary.Mui-checked, .MuiRadio-colorPrimary.Mui-checked {
+	color: @dark-blue !important;
+}
+.checkbox-root{
+	.MuiTypography-body1 {
+		color: @black !important;
+		font-size: @font-size-14 !important;
+	}
+	.MuiFormLabel-root {
+		color: @black !important;
+		font-size: @font-size-18 !important;
+	}
+}
+.p-root{
+	.form-label{
+		font-size: @font-size-18;
+	}
+}
+.sq-root, .multiSelect{
+	.MuiFormLabel-root {
+		color: @black !important;
+		font-size: @font-size-18 !important;
+		font-weight: 500 !important;
+	}
+}
+.tc-root{
+	.MuiFormLabel-root {
+		color: @black !important;
+		font-size: @font-size-16 !important;
+		font-weight: 500 !important;
+	}
+}
+.MuiFormLabel-root.Mui-error {
+	color: @dark-grey;
+}
+// Collapsible React Table
+.react-collapsible {
+	font-family: @font-family;
+	.primary-button {
+		padding: 4px 10px;
+		font-size: 14px;
+		min-width: 90px;
+		height: 35px;
+	}
+	.secondary-button {
+		padding: 4px 10px;
+		font-size: 14px;
+		color: @light-grey;
+		min-width: 90px;
+		height: 35px;
+	}
+	.minus-button {
+		border-radius: 50%;
+		position: relative;
+		background-color: @dark-grey;
+		height: 15px;
+		width: 15px;
+		display: inline-block;
+		margin-right: 5px;
+		&:after {
+			position: absolute;
+			content: '-';
+			transform: translate(-50%, -50%);
+			left: 50%;
+			top: 30%;
+			color: #fff;
+		}
+	}
+	.plus-button {
+		border-radius: 50%;
+		position: relative;
+		background-color: @black;
+		height: 15px;
+		width: 15px;
+		display: inline-block;
+		margin-right: 5px;
+		&:after {
+			position: absolute;
+			content: '+';
+			transform: translate(-50%, -50%);
+			left: 50%;
+			top: 40%;
+			color: #fff;
+		}
+	}
+
+	// thead {
+	// 	background-color: @dark-grey;
+	// 	color: @white !important;
+	// 	font-size: 18px !important;
+	// 	letter-spacing: 0px  !important;
+	// 	text-transform: capitalize  !important;
+	// 	tr {
+	// 		th {
+	// 			padding: 6px 10px !important;
+	// 			border-left: 0.5px solid @dark-grey  !important;
+	// 			border-right: 0.5px solid @dark-grey  !important;
+	// 			font-weight: bold !important;
+	// 		}
+	// 		border-bottom: 0.5px solid @dark-grey  !important;
+	// 	}
+	// }
+	// tbody {
+	// 	tr {
+	// 		border-left: 0.5px solid @dark-grey !important;
+	// 		border-right: 0.5px solid @dark-grey !important;
+	// 		border-bottom: 0.5px solid @dark-grey !important;
+	// 		td {
+	// 			padding: 5px 10px !important;
+	// 			font-size: 18px !important;
+	// 			font-weight: 500 !important;
+	// 			color: @black !important;
+	// 			p {
+	// 				&.child-cell {
+	// 					margin-bottom: 0px;
+	// 					padding: 5px;
+	// 					.child-label {
+	// 						font-size: 18px;
+	// 						font-weight: bold;
+	// 						color: @black;
+	// 						letter-spacing: 0px;
+	// 						margin-left: 0px;
+	// 						flex-basis: 50%;
+	// 						padding: 5px;
+	// 						text-transform: capitalize;
+	// 					}
+	// 					.child-content {
+	// 						padding: 5px;
+	// 					}
+	// 				}
+	// 			}
+	// 		}
+	// 	}
+	// 	tr:first-child {
+	// 		border-top: 0.5px solid @dark-grey !important;
+	// 	}
+	// }
+}
+
+.section-style{
+  box-shadow: 0px 110px 90px -125px @dark-grey;
+}

@@ -1,0 +1,1111 @@
+{
+  "statusCode": 200,
+  "timestamp": 1564658782,
+  "message": "SUCCESSFULLY DATA FETCHED",
+  "data": {
+    "stateId": "23",
+    "languageId": "en",
+    "screenName": "EligibilityQuestions",
+    "pageId": "49",
+    "pageName": "Eligibility Questions page",
+    "config": {
+      "id": "42",
+      "align": "center",
+      "backgroundImage": {
+        "url": "\/src\/resources\/images\/white_tick.png",
+        "size": "",
+        "alt": "test-fr",
+        "position": "test123"
+      }
+    },
+    "content": {
+      "header": {
+        "config": {
+          "id": "43",
+          "align": "center",
+          "theme": "theme-background-light"
+        },
+        "content": {
+          "logoDetails": {
+            "items": [
+              {
+                "id": "4",
+                "url": "\/src\/resources\/images\/state_logo.png",
+                "altText": "Test",
+                "title": "test",
+                "textAlign": "center"
+              }
+            ]
+          },
+          "navigationDetails": {
+            "theme": "theme-background-light",
+            "textAlign": "right",
+            "items": [
+              {
+                "id": "880",
+                "text": "HOME",
+                "href": "\/home",
+                "highlight": true,
+                "target": "_self"
+              },
+              {
+                "id": "881",
+                "text": "LOGIN",
+                "href": "#",
+                "highlight": false,
+                "target": "_self"
+              },
+              {
+                "id": "882",
+                "text": "CREATE ACCOUNT",
+                "href": "#",
+                "highlight": false,
+                "target": "_self"
+              },
+              {
+                "id": "883",
+                "text": "HELP",
+                "href": "https:\/\/gateway.ga.gov\/access\/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+                "highlight": false,
+                "target": "_blank"
+              },
+              {
+                "id": "884",
+                "text": "ABOUT US",
+                "href": "http:\/\/dhhs.ne.gov\/Pages\/About-DHHS.aspx",
+                "highlight": false,
+                "target": "_blank"
+              }
+            ]
+          },
+          "languageDetails": {
+            "textAlign": "right",
+            "defaultLang": {
+              "value": "en",
+              "title": "English"
+            },
+            "options": [
+              {
+                "value": "en",
+                "title": "English"
+              },
+              {
+                "value": "vi",
+                "title": "Ti\u1ebfng Vi\u1ec7t"
+              },
+              {
+                "value": "uk",
+                "title": "\u0410\u041d\u0413\u041b\u0406\u0419\u0421\u042c\u041a\u0410"
+              },
+              {
+                "value": "ru",
+                "title": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+              },
+              {
+                "value": "es",
+                "title": "Espa\u00f1ol"
+              },
+              {
+                "value": "pt",
+                "title": "Portugu\u00eas"
+              },
+              {
+                "value": "zh-hant",
+                "title": "\u82f1\u8bed"
+              }
+            ]
+          }
+        }
+      },
+      "footer": {
+        "config": {
+          "id": "52",
+          "align": "center",
+          "theme": "theme-background-dark-grey"
+        },
+        "content": {
+          "mainContent": {
+            "textAlign": "left",
+            "headline": {
+              "text": "State Information"
+            },
+            "text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+          },
+          "contactDetails": {
+            "textAlign": "right",
+            "items": [
+              {
+                "id": "18",
+                "text": "Call Us",
+                "iconDetails": {
+                  "url": "\/src\/resources\/images\/phone_icon.png"
+                },
+                "altText": "Call Us",
+                "title": "Call Us",
+                "href": "https:\/\/kog.chfs.ky.gov\/public\/contact\/"
+              },
+              {
+                "id": "20",
+                "text": "Email Us",
+                "iconDetails": {
+                  "url": "\/src\/resources\/images\/email_icon.png"
+                },
+                "altText": "Email Us",
+                "title": "Email Us",
+                "href": "https:\/\/kog.chfs.ky.gov\/public\/contact\/"
+              }
+            ]
+          },
+          "policyLinks": {
+            "textAlign": "center",
+            "items": [
+              {
+                "id": "22",
+                "text": "Privacy Policy",
+                "href": "http:\/\/www.nebraska.gov\/policies\/",
+                "target": "_blank"
+              },
+              {
+                "id": "23",
+                "text": "Accessibility Policy",
+                "href": "http:\/\/www.nebraska.gov\/policies\/",
+                "target": "_blank"
+              },
+              {
+                "id": "24",
+                "text": "Non-discrimination Policy",
+                "href": "http:\/\/dhhs.ne.gov\/Pages\/Non-Discrimination-Notice.aspx",
+                "target": "_blank"
+              }
+            ]
+          },
+          "copyright": {
+            "textAlign": "center",
+            "text": "&copy; 2012-2019. All Rights Reserved."
+          }
+        }
+      },
+      "summary": {
+        "content": {
+          "headline": {
+            "text": "Review your answers and make any corrections before submitting."
+          },
+          "banner": {
+            "paragraph": {
+              "text": "Check your responses and make any corrections needed."
+            }
+          },
+          "primaryButton": {
+            "id": "1208",
+            "href": "#",
+            "text": "VIEW RESULTS",
+            "target": "_self",
+            "name": "NA"
+          }
+        }
+      },
+      "banner": {
+        "config": {
+          "id": "152",
+          "align": "right",
+          "theme": "theme-background-dark",
+          "bannerImage": {
+            "alt": "banner image",
+            "title": "banner image",
+            "url": "\/src\/resources\/images\/other_program_photo_placeholder_2.jpg"
+          },
+          "height": "short"
+        },
+        "content": {
+          "headline": {
+            "text": ""
+          },
+          "paragraph": {
+            "text": ""
+          },
+          "primaryButton": {
+            "id": "876",
+            "href": "#",
+            "text": "",
+            "target": "_self"
+          },
+          "hatchText": {
+            "text": ""
+          },
+          "modal": {
+            "id": "876",
+            "title": "",
+            "paragraph": "",
+            "primaryButton": {
+              "id": "876",
+              "href": "#",
+              "text": "",
+              "target": ""
+            },
+            "closeLink": {
+              "image_url": "",
+              "url": "",
+              "altText": "",
+              "title": ""
+            }
+          }
+        },
+        "className": ""
+      },
+      "modal": [
+        {
+          "submitModal": {
+            "id": "47",
+            "title": "What you are about to see.",
+            "paragraph": "Select View Results to see the results of your screening.  Household members may be eligible for programs marked with a checkbox. Even if a program is not marked, someone in your household may still be eligible for those benefits.<br/><br/>You may apply for any combination of programs by selecting the program checkbox and clicking apply now. Submitting an application is the only way to know which benefits household members may be eligible for.",
+            "primaryButton": {
+              "id": "47",
+              "href": "#",
+              "text": "CONTINUE",
+              "target": "_self"
+            },
+            "closeLink": {
+              "image_url": "/src/resources/images/modal_close.png",
+              "url": "#closelink",
+              "altText": "close",
+              "title": "close"
+            }
+          }
+        },
+        {
+          "warningModal": {
+            "id": "47",
+            "title": "Are you sure you want to leave this page?",
+            "paragraph": "If you do, any information you entered will be lost. Click \"<strong>OK</strong>\" to continue or click \"<strong>CANCEL</strong>\" to stay on the current page.a",
+            "primaryButton": {
+              "id": "47",
+              "href": "#",
+              "text": "CANCEL",
+              "target": "_self"
+            },
+            "secondaryButton": {
+              "id": "47",
+              "href": "#",
+              "text": "OK",
+              "target": "_self"
+            },
+            "closeLink": {
+              "image_url": "/src/resources/images/modal_close.png",
+              "url": "#closelink",
+              "altText": "close",
+              "title": "close"
+            }
+          }
+        }
+      ],
+      "eligibilityQuestions": {
+        "config": {
+          "id": "146",
+          "align": "center",
+          "theme": "theme-background-light",
+          "icon": {
+            "url": "\/src\/resources\/images\/white_tick.png",
+            "alt": "banner image",
+            "title": "banner image"
+          },
+          "height": "tall"
+        },
+        "content": {
+          "headline": {
+            "text": "Page"
+          },
+          "pages": [
+            {
+              "id": "page1",
+              "banner": {
+                "paragraph": {
+                  "text": "Screening provides a quick and easy way to check possible eligibility for Health Coverage, Help Paying for Food, and Emergency Cash Assistance. First, we need to gather some information about your household size."
+                }
+              },
+              "questions": [
+                {
+                  "id": "874",
+                  "question": "How many people are in your household, including yourself? ",
+                  "descriptiveText": [
+                    {
+                      "word": "household",
+                      "description": "Your household is made up of the people in your immediate family, anyone living in your home and everyone you claim as a tax dependent."
+                    }
+                  ],
+                  "answer": {
+                    "subQuestionsStructure": {
+                      "rows": 0,
+                      "cols": 0
+                    },
+                    "questionType": "formField",
+                    "fieldType": "select",
+                    "dataType": "number",
+                    "hint": "",
+                    "minLength": "",
+                    "maxLength": "",
+                    "minValue": "",
+                    "maxValue": "",
+                    "defaultValue": "",
+                    "name": "sizeOfHousehold",
+                    "isRequired": 1,
+                    "validations": [
+                      {
+                        "type": "empty",
+                        "validationRule": "",
+                        "errorMessage": "Please select a value"
+                      },
+                      {
+                        "type": "countMismatch",
+                        "validationRule": "",
+                        "errorMessage": "The number of household members must be the same as the number reported above."
+                      }
+                    ],
+                    "prefix": "",
+                    "suffix": "",
+                    "options": [
+                      {
+                        "value": "",
+                        "title": "Select"
+                      },
+                      {
+                        "value": "1",
+                        "title": "1"
+                      },
+                      {
+                        "value": "2",
+                        "title": "2"
+                      },
+                      {
+                        "value": "3",
+                        "title": "3"
+                      },
+                      {
+                        "value": "4",
+                        "title": "4"
+                      },
+                      {
+                        "value": "5",
+                        "title": "5"
+                      },
+                      {
+                        "value": "6",
+                        "title": "6"
+                      },
+                      {
+                        "value": "7",
+                        "title": "7"
+                      },
+                      {
+                        "value": "8",
+                        "title": "8"
+                      },
+                      {
+                        "value": "9",
+                        "title": "9"
+                      },
+                      {
+                        "value": "10",
+                        "title": "10"
+                      },
+                      {
+                        "value": "11",
+                        "title": "11"
+                      },
+                      {
+                        "value": "12",
+                        "title": "12"
+                      },
+                      {
+                        "value": "13",
+                        "title": "13"
+                      },
+                      {
+                        "value": "14",
+                        "title": "14"
+                      },
+                      {
+                        "value": "15",
+                        "title": "15"
+                      },
+                      {
+                        "value": "16",
+                        "title": "16"
+                      },
+                      {
+                        "value": "17",
+                        "title": "17"
+                      },
+                      {
+                        "value": "18",
+                        "title": "18"
+                      },
+                      {
+                        "value": "19",
+                        "title": "19"
+                      },
+                      {
+                        "value": "20",
+                        "title": "20"
+                      }
+                    ],
+                    "subQuestions": []
+                  },
+                  "refId": ""
+                },
+                {
+                  "id": "818",
+                  "question": "What are the ages of household members?",
+                  "descriptiveText": [],
+                  "answer": {
+                    "subQuestionsStructure": {
+                      "rows": 4,
+                      "cols": 1
+                    },
+                    "questionType": "multipleOptions",
+                    "fieldType": "",
+                    "dataType": "",
+                    "hint": "",
+                    "minLength": "",
+                    "maxLength": "",
+                    "minValue": "",
+                    "maxValue": "",
+                    "defaultValue": "",
+                    "name": "",
+                    "isRequired": 1,
+                    "validations": [
+                      {
+                        "type": "",
+                        "validationRule": "",
+                        "errorMessage": ""
+                      }
+                    ],
+                    "prefix": "",
+                    "suffix": "",
+                    "options": [],
+                    "subQuestions": [
+                      {
+                        "dependency": [],
+                        "id": "815",
+                        "question": "a) Numbers of people 18 years of age and under:",
+                        "descriptiveText": [],
+                        "answer": {
+                          "fieldType": "input",
+                          "dataType": "number",
+                          "hint": "",
+                          "minLength": "",
+                          "maxLength": "",
+                          "minValue": "",
+                          "maxValue": "",
+                          "defaultValue": "",
+                          "name": "numberOfPeopleAgeBelow18",
+                          "isRequired": 0,
+                          "validations": [
+                            {
+                              "type": "integer",
+                              "validationRule": "^[0-9]+$",
+                              "errorMessage": "Please enter only numbers."
+                            }
+                          ],
+                          "prefix": "",
+                          "suffix": "",
+                          "options": []
+                        },
+                        "refId": ""
+                      },
+                      {
+                        "dependency": [],
+                        "id": "816",
+                        "question": "b) Numbers of people between age 19 and 59:",
+                        "descriptiveText": [],
+                        "answer": {
+                          "fieldType": "input",
+                          "dataType": "number",
+                          "hint": "",
+                          "minLength": "",
+                          "maxLength": "",
+                          "minValue": "",
+                          "maxValue": "",
+                          "defaultValue": "",
+                          "name": "numberOfPeopleAgeBetween19and59",
+                          "isRequired": 0,
+                          "validations": [
+                            {
+                              "type": "integer",
+                              "validationRule": "^[0-9]+$",
+                              "errorMessage": "Please enter only numbers."
+                            }
+                          ],
+                          "prefix": "",
+                          "suffix": "",
+                          "options": []
+                        },
+                        "refId": ""
+                      },
+                      {
+                        "dependency": [],
+                        "id": "817",
+                        "question": "c) Numbers of people age 60 through 64:",
+                        "descriptiveText": [],
+                        "answer": {
+                          "fieldType": "input",
+                          "dataType": "number",
+                          "hint": "",
+                          "minLength": "",
+                          "maxLength": "",
+                          "minValue": "",
+                          "maxValue": "",
+                          "defaultValue": "",
+                          "name": "numberOfPeopleAgeBetween60and64",
+                          "isRequired": 0,
+                          "validations": [
+                            {
+                              "type": "integer",
+                              "validationRule": "^[0-9]+$",
+                              "errorMessage": "Please enter only numbers."
+                            }
+                          ],
+                          "prefix": "",
+                          "suffix": "",
+                          "options": []
+                        },
+                        "refId": ""
+                      },
+                      {
+                        "dependency": [],
+                        "id": "818",
+                        "question": "d) Numbers of people age 65 or older:",
+                        "descriptiveText": [],
+                        "answer": {
+                          "fieldType": "input",
+                          "dataType": "number",
+                          "hint": "",
+                          "minLength": "",
+                          "maxLength": "",
+                          "minValue": "",
+                          "maxValue": "",
+                          "defaultValue": "",
+                          "name": "numberOfPeopleAgeAbove64",
+                          "isRequired": 0,
+                          "validations": [
+                            {
+                              "type": "integer",
+                              "validationRule": "^[0-9]+$",
+                              "errorMessage": "Please enter only numbers."
+                            }
+                          ],
+                          "prefix": "",
+                          "suffix": "",
+                          "options": []
+                        },
+                        "refId": ""
+                      }
+                    ]
+                  },
+                  "refId": "2"
+                }
+              ]
+            },
+            {
+              "id": "page2",
+              "banner": {
+                "paragraph": {
+                  "text": "One additional question about your household size."
+                }
+              },
+              "questions": [
+                {
+                  "id": "823",
+                  "question": "Is anyone in your household pregnent?",
+                  "descriptiveText": [],
+                  "answer": {
+                    "subQuestionsStructure": {
+                      "rows": 1,
+                      "cols": 1
+                    },
+                    "questionType": "formField",
+                    "fieldType": "radio",
+                    "dataType": "",
+                    "hint": "",
+                    "minLength": "",
+                    "maxLength": "",
+                    "minValue": "",
+                    "maxValue": "",
+                    "defaultValue": "",
+                    "name": "anyonePregnantInHousehold",
+                    "isRequired": 1,
+                    "validations": [
+                      {
+                        "type": "empty",
+                        "validationRule": "",
+                        "errorMessage": "Please select Yes or No."
+                      }
+                    ],
+                    "prefix": "",
+                    "suffix": "",
+                    "options": [
+                      {
+                        "value": "yes",
+                        "title": "Yes"
+                      },
+                      {
+                        "value": "no",
+                        "title": "No"
+                      }
+                    ],
+                    "subQuestions": [
+                      {
+                        "dependency": [
+                          {
+                            "state": "visible",
+                            "trigger_values": "yes"
+                          }
+                        ],
+                        "id": "823",
+                        "question": "How many babies are expected? ",
+                        "descriptiveText": [],
+                        "answer": {
+                          "fieldType": "input",
+                          "dataType": "number",
+                          "hint": "",
+                          "minLength": "",
+                          "maxLength": "",
+                          "minValue": "1",
+                          "maxValue": "",
+                          "defaultValue": "",
+                          "name": "numberOfBabiesExcepted",
+                          "isRequired": 0,
+                          "validations": [
+                            {
+                              "type": "empty",
+                              "validationRule": "",
+                              "errorMessage": "Please enter only numbers."
+                            },
+                            {
+                              "type": "integer",
+                              "validationRule": "^[0-9]+$",
+                              "errorMessage": "Please enter only numbers."
+                            }
+                          ],
+                          "prefix": "",
+                          "suffix": "",
+                          "options": []
+                        },
+                        "refId": ""
+                      }
+                    ]
+                  },
+                  "refId": "2"
+                }
+              ]
+            },
+            {
+              "id": "page3",
+              "banner": {
+                "paragraph": {
+                  "text": "Meal preparation information is needed to see if you can get help paying for food."
+                }
+              },
+              "questions": [
+                {
+                  "id": "847",
+                  "question": "Do all household members purchase and prepare meals together?",
+                  "descriptiveText": [],
+                  "answer": {
+                    "subQuestionsStructure": {
+                      "rows": 1,
+                      "cols": 1
+                    },
+                    "questionType": "formField",
+                    "fieldType": "radio",
+                    "dataType": "",
+                    "hint": "",
+                    "minLength": "",
+                    "maxLength": "",
+                    "minValue": "",
+                    "maxValue": "",
+                    "defaultValue": "",
+                    "name": "doMembersPurchaseAndPrepareMeals",
+                    "isRequired": 1,
+                    "validations": [
+                      {
+                        "type": "empty",
+                        "validationRule": "",
+                        "errorMessage": "Please select Yes or No."
+                      }
+                    ],
+                    "prefix": "",
+                    "suffix": "",
+                    "options": [
+                      {
+                        "value": "yes",
+                        "title": "Yes"
+                      },
+                      {
+                        "value": "no",
+                        "title": "No"
+                      }
+                    ],
+                    "subQuestions": []
+                  },
+                  "refId": "2"
+                }
+              ]
+            },
+            {
+              "id": "page4",
+              "banner": {
+                "paragraph": {
+                  "text": "Answer these three questions and you are almost finished."
+                }
+              },
+              "questions": [
+                {
+                  "id": "830",
+                  "question": "Is anyone in your household disabled?",
+                  "descriptiveText": [
+                    {
+                      "word": "disabled",
+                      "description": "The inability to engage in any substantial gainful activity because of a physical or mental impairment as determined by a physician."
+                    }
+                  ],
+                  "answer": {
+                    "subQuestionsStructure": {
+                      "rows": 1,
+                      "cols": 1
+                    },
+                    "questionType": "formField",
+                    "fieldType": "radio",
+                    "dataType": "",
+                    "hint": "",
+                    "minLength": "",
+                    "maxLength": "",
+                    "minValue": "",
+                    "maxValue": "",
+                    "defaultValue": "",
+                    "name": "anyoneDisabledInHousehold",
+                    "isRequired": 1,
+                    "validations": [
+                      {
+                        "type": "empty",
+                        "validationRule": "",
+                        "errorMessage": "Please select Yes or No."
+                      }
+                    ],
+                    "prefix": "",
+                    "suffix": "",
+                    "options": [
+                      {
+                        "value": "yes",
+                        "title": "Yes"
+                      },
+                      {
+                        "value": "no",
+                        "title": "No"
+                      }
+                    ],
+                    "subQuestions": []
+                  },
+                  "refId": "2"
+                },
+                {
+                  "id": "832",
+                  "question": "Is everyone in your household a US Citizen and\/or a Naturalized Citizen?",
+                  "descriptiveText": [
+                    {
+                      "word": "US Citizen",
+                      "description": "Includes individuals born in the U.S., Puerto Rico, Guam, Northern Mariana Islands, Virgin Islands, American Samoa or Swan's Island and foreign-born children (under age 18) residing in the U.S. with their birth or adoptive parents (at least one of whom is a U.S. citizen by birth or naturalization."
+                    },
+                    {
+                      "word": "Naturalized Citizen",
+                      "description": "A person who was born in a foreign country or is a foreign national but has lawfully become a citizen of the U.S."
+                    }
+                  ],
+                  "answer": {
+                    "subQuestionsStructure": {
+                      "rows": 1,
+                      "cols": 1
+                    },
+                    "questionType": "formField",
+                    "fieldType": "radio",
+                    "dataType": "",
+                    "hint": "",
+                    "minLength": "",
+                    "maxLength": "",
+                    "minValue": "",
+                    "maxValue": "",
+                    "defaultValue": "",
+                    "name": "anyoneUSCitizenInHousehold",
+                    "isRequired": 1,
+                    "validations": [
+                      {
+                        "type": "empty",
+                        "validationRule": "",
+                        "errorMessage": "Please select Yes or No."
+                      }
+                    ],
+                    "prefix": "",
+                    "suffix": "",
+                    "options": [
+                      {
+                        "value": "yes",
+                        "title": "Yes"
+                      },
+                      {
+                        "value": "no",
+                        "title": "No"
+                      }
+                    ],
+                    "subQuestions": []
+                  },
+                  "refId": "2"
+                },
+                {
+                  "id": "848",
+                  "question": "Is anyone in your household enrolled in college?",
+                  "descriptiveText": [],
+                  "answer": {
+                    "subQuestionsStructure": {
+                      "rows": 1,
+                      "cols": 1
+                    },
+                    "questionType": "formField",
+                    "fieldType": "radio",
+                    "dataType": "",
+                    "hint": "",
+                    "minLength": "",
+                    "maxLength": "",
+                    "minValue": "",
+                    "maxValue": "",
+                    "defaultValue": "",
+                    "name": "anyoneEnrolledInCollege",
+                    "isRequired": 1,
+                    "validations": [
+                      {
+                        "type": "empty",
+                        "validationRule": "",
+                        "errorMessage": "Please select Yes or No."
+                      }
+                    ],
+                    "prefix": "",
+                    "suffix": "",
+                    "options": [
+                      {
+                        "value": "yes",
+                        "title": "Yes"
+                      },
+                      {
+                        "value": "no",
+                        "title": "No"
+                      }
+                    ],
+                    "subQuestions": []
+                  },
+                  "refId": "2"
+                }
+              ]
+            },
+            {
+              "id": "page5",
+              "banner": {
+                "paragraph": {
+                  "text": "Tell us about the income you report on your federal taxes."
+                }
+              },
+              "questions": [
+                {
+                  "id": "849",
+                  "question": "How much money (before taxes and other deductions) does your household make monthly from jobs including self-employment?",
+                  "descriptiveText": [
+                    {
+                      "word": "self-employment",
+                      "description": "Income is derived from carrying on a \\\"trade or business\\\" as a sole proprietor, an independent contractor or some forms of partnerships."
+                    },
+                    {
+                      "word": "money",
+                      "description": "Any income earned through employment of any adults in the home that is declared on your taxes."
+                    }
+                  ],
+                  "answer": {
+                    "subQuestionsStructure": {
+                      "rows": 1,
+                      "cols": 1
+                    },
+                    "questionType": "formField",
+                    "fieldType": "input",
+                    "dataType": "number",
+                    "hint": "You must enter a number, even if it's 0.00.",
+                    "minLength": "",
+                    "maxLength": "",
+                    "minValue": "",
+                    "maxValue": "",
+                    "defaultValue": "",
+                    "name": "monthlyIncomeOfHousehold",
+                    "isRequired": 1,
+                    "validations": [
+                      {
+                        "type": "decimal",
+                        "validationRule": "^[0-9.]+$",
+                        "errorMessage": "Please enter a dollar amount."
+                      },
+                      {
+                        "type": "empty",
+                        "validationRule": "",
+                        "errorMessage": "Please enter a dollar amount."
+                      }
+                    ],
+                    "prefix": "$",
+                    "suffix": "\/month",
+                    "options": [],
+                    "subQuestions": []
+                  },
+                  "refId": "2"
+                },
+                {
+                  "id": "850",
+                  "question": "How much money does your household make monthly from other sources of income? (for example; Social Security, Supplemental Security Income, Unemployment Income, Cash, Gifts, Contributions, Rental and Other Income)?",
+                  "descriptiveText": [],
+                  "answer": {
+                    "subQuestionsStructure": {
+                      "rows": 1,
+                      "cols": 1
+                    },
+                    "questionType": "formField",
+                    "fieldType": "input",
+                    "dataType": "number",
+                    "hint": "You must enter a number, even if it's 0.00.",
+                    "minLength": "",
+                    "maxLength": "",
+                    "minValue": "",
+                    "maxValue": "",
+                    "defaultValue": "",
+                    "name": "monthlyIncomeFromOtherSources",
+                    "isRequired": 1,
+                    "validations": [
+                      {
+                        "type": "decimal",
+                        "validationRule": "^[0-9.]+$",
+                        "errorMessage": "Please enter a dollar amount."
+                      },
+                      {
+                        "type": "empty",
+                        "validationRule": "",
+                        "errorMessage": "Please enter a dollar amount."
+                      }
+                    ],
+                    "prefix": "$",
+                    "suffix": "\/month",
+                    "options": [],
+                    "subQuestions": []
+                  },
+                  "refId": "2"
+                }
+              ]
+            },
+            {
+              "id": "page6",
+              "banner": {
+                "paragraph": {
+                  "text": "Tell us about the expenses you have."
+                }
+              },
+              "questions": [
+                {
+                  "id": "851",
+                  "question": "How much money does your household pay monthly for rent or mortgage?",
+                  "descriptiveText": [],
+                  "answer": {
+                    "subQuestionsStructure": {
+                      "rows": 1,
+                      "cols": 1
+                    },
+                    "questionType": "formField",
+                    "fieldType": "input",
+                    "dataType": "number",
+                    "hint": "You must enter a number, even if it's 0.00.",
+                    "minLength": "",
+                    "maxLength": "",
+                    "minValue": "",
+                    "maxValue": "",
+                    "defaultValue": "",
+                    "name": "monthlySpentOnRentOrMortage",
+                    "isRequired": 1,
+                    "validations": [
+                      {
+                        "type": "decimal",
+                        "validationRule": "^[0-9.]+$",
+                        "errorMessage": "Please enter a dollar amount."
+                      },
+                      {
+                        "type": "empty",
+                        "validationRule": "",
+                        "errorMessage": "Please enter a dollar amount."
+                      }
+                    ],
+                    "prefix": "$",
+                    "suffix": "\/month",
+                    "options": [],
+                    "subQuestions": []
+                  },
+                  "refId": "2"
+                },
+                {
+                  "id": "852",
+                  "question": "How much money does your household pay monthly for heating and cooling?",
+                  "descriptiveText": [],
+                  "answer": {
+                    "subQuestionsStructure": {
+                      "rows": 1,
+                      "cols": 1
+                    },
+                    "questionType": "formField",
+                    "fieldType": "input",
+                    "dataType": "number",
+                    "hint": "You must enter a number, even if it's 0.00.",
+                    "minLength": "",
+                    "maxLength": "",
+                    "minValue": "",
+                    "maxValue": "",
+                    "defaultValue": "",
+                    "name": "monthlySpentOnHeatingAndCooling",
+                    "isRequired": 1,
+                    "validations": [
+                      {
+                        "type": "decimal",
+                        "validationRule": "^[0-9.]+$",
+                        "errorMessage": "Please enter a dollar amount."
+                      },
+                      {
+                        "type": "empty",
+                        "validationRule": "",
+                        "errorMessage": "Please enter a dollar amount."
+                      }
+                    ],
+                    "prefix": "$",
+                    "suffix": "\/month",
+                    "options": [],
+                    "subQuestions": []
+                  },
+                  "refId": "2"
+                }
+              ]
+            }
+          ],
+          "primaryButton": {
+            "id": "857",
+            "href": "#",
+            "text": "Next",
+            "target": "",
+            "name": "next_button"
+          },
+          "secondaryButton": {
+            "id": "858",
+            "href": "#",
+            "text": "Back",
+            "target": "",
+            "name": "back_button"
+          }
+        }
+      }
+    }
+  }
+}

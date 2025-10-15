@@ -1,0 +1,273 @@
+{
+  "selectProvider": {
+    "config": {
+      "id": "1000",
+      "align": "center",
+      "theme": "theme-background-light",
+      "height": "tall"
+    },
+    "content": {
+      "id": "2000",
+      "headline": {
+        "text": "Select Providers",
+        "textAlign": "center"
+      },
+      "navigationButton": [
+        {
+          "id": "2001",
+          "className": "btn-outline-dark small",
+          "href": "#",
+          "isDisabled": false,
+          "name": "printThisPage",
+          "target": "",
+          "text": "Print this page"
+        }
+      ],
+      "sectionText": {
+        "sectionOne": {
+          "fieldType": "div",
+          "dataType": "text",
+          "textAlign": "left",
+          "isRequired": 0,
+          "defaultValue": "Select Provider For",
+          "href": ""
+        },
+        "sectionTwo": {
+          "fieldType": "div",
+          "dataType": "text",
+          "textAlign": "left",
+          "defaultValue": "What you want to do?",
+          "sortBy": {
+            "primaryText": "Sort By",
+            "distance": "Distance",
+            "lastName": "Last Name"
+          },
+          "href": "",
+          "isRequired": 0
+        },
+        "sectionThree": {
+          "fieldType": "div",
+          "dataType": "text",
+          "textAlign": "center",
+          "defaultValue": "Select provider",
+          "seconderyText": "Selected Plan",
+          "href": "",
+          "isRequired": 0
+        },
+        "sectionFour": {
+          "fieldType": "div",
+          "dataType": "text",
+          "textAlign": "center",
+          "defaultValue": "Placeholder for state specific messages to the Household.",
+          "href": "",
+          "isRequired": 0
+        }
+      },
+      "primaryFields": [
+        {
+          "fieldType": "input",
+          "dataType": "text",
+          "fieldLabel": "Provider Name",
+          "placeHolder": "Provider Name",
+          "maxLength": "40",
+          "name": "providername",
+          "isRequired": 0,
+          "textAlign": "left",
+          "className": "extra-padding-right"
+        },
+        {
+          "fieldType": "select",
+          "dataType": "",
+          "fieldLabel": "Distance within",
+          "placeHolder": "Distance within",
+          "name": "distancwithin",
+          "isRequired": 0,
+          "options": [
+            {
+              "value": "5 miles",
+              "title": "5 miles"
+            },
+            {
+              "value": "10 miles",
+              "title": "10 miles"
+            },
+            {
+              "value": "15 miles",
+              "title": "15 miles"
+            },
+            {
+              "value": "25 miles",
+              "title": "25 miles"
+            }
+          ],
+          "textAlign": "left",
+          "className": "extra-padding-right"
+        },
+        {
+          "fieldType": "input",
+          "dataType": "text",
+          "fieldLabel": "Provide address or Zip Code",
+          "placeHolder": "Provide address or Zip Code",
+          "maxLength": "40",
+          "name": "addreorzip",
+          "isRequired": 0,
+          "textAlign": "left",
+          "className": "extra-padding-left"
+        },
+        {
+          "fieldType": "select",
+          "dataType": "",
+          "fieldLabel": "Select Provider Type",
+          "placeHolder": "Select Provider Type",
+          "name": "selectprotype",
+          "isRequired": 0,
+          "options": [
+            {
+              "value": "Doctor",
+              "title": "Doctor"
+            },
+            {
+              "value": "Clinic",
+              "title": "Clinic"
+            },
+            {
+              "value": "Hospital",
+              "title": "Hospital"
+            }
+          ],
+          "textAlign": "left",
+          "className": "extra-padding-right"
+        },
+        {
+          "fieldType": "select",
+          "dataType": "",
+          "fieldLabel": "Select Speciality",
+          "placeHolder": "Select Speciality",
+          "name": "speciality",
+          "isRequired": 0,
+          "options": [
+            {
+              "value": "Family Medicine",
+              "title": "Family Medicine"
+            },
+            {
+              "value": "Internal Medicine",
+              "title": "Internal Medicine"
+            },
+            {
+              "value": "OB/GYN",
+              "title": "OB/GYN"
+            }
+          ],
+          "textAlign": "left",
+          "className": "extra-padding-right"
+        },
+        {
+          "fieldType": "Button",
+          "dataType": "text",
+          "fieldLabel": "Search",
+          "validations": [],
+          "placeHolder": "Search",
+          "maxLength": "",
+          "api_key": "",
+          "minLength": "",
+          "minValue": "",
+          "maxValue": "",
+          "prefix": "",
+          "suffix": "",
+          "isEditable": 0,
+          "isDisplayable": 0,
+          "isValid": 0,
+          "isRequiredDefaultError": "",
+          "isDisplayableDefaultError": "",
+          "isEditableDefaultError": "",
+          "isValidDefaultError": "",
+          "tooltip": {
+            "text": ""
+          },
+          "name": "search",
+          "isRequired": 0,
+          "options": [],
+          "hint": "",
+          "textAlign": "center",
+          "defaultValue": "",
+          "href": "",
+          "mandatory_condition": {},
+          "display_condition": {},
+          "editable_condition": {},
+          "validation_condition": {}
+        },
+		{
+          "fieldType": "Button",
+          "dataType": "text",
+          "fieldLabel": "Clear",
+          "validations": [],
+          "placeHolder": "Clear",
+          
+          "tooltip": {
+            "text": ""
+          },
+          "name": "clear"
+	    },
+        {
+          "fieldType": "hr"
+        },
+        {
+          "fieldType": "select",
+          "dataType": "",
+          "fieldLabel": "Filter By",
+          "placeHolder": "Filter By",
+          "name": "filterby",
+          "isRequired": 0,
+          "options": [
+            {
+              "value": "English",
+              "title": "English"
+            },
+            {
+              "value": "Spanish",
+              "title": "Spanish"
+            },
+            {
+              "value": "Any Language",
+              "title": "Any Language"
+            }
+          ],
+          "textAlign": "left",
+          "className": "extra-padding-right"
+        },
+        {
+          "fieldType": "checkbox",
+          "dataType": "",
+          "fieldLabel": "Accepting new Patients",
+          "validations": [],
+          "placeHolder": "Accepting new Patients",
+          "maxLength": "",
+          "minLength": "",
+          "minValue": "",
+          "maxValue": "",
+          "prefix": "",
+          "suffix": "",
+          "name": "newPatientAccept",
+          "isRequired": 0,
+          "options": [],
+          "hint": "",
+          "textAlign": "right",
+          "defaultValue": "",
+          "href": ""
+        }
+      ]
+    }
+  },
+  "messages": {
+    "MSG003": "No provider has been found that meets your search criteria. Please revise your search criteria.",
+    "MSG006": "Please provide at least one Selection Criteria to Search the Provider"
+  },
+  "label": {
+    "select": "Select",
+    "next": "Next",
+    "back": "Go Back",
+    "otherLanguages": "Other languages",
+    "yearsOfExp": "Years of Experience"
+  }
+}

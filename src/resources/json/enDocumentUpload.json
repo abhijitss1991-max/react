@@ -1,0 +1,1159 @@
+{
+    "stateId": "GA",
+    "languageId": "en",
+    "screenName": "DocumentsToUpload",
+    "pageId": "60",
+    "pageName": "DocumentsToUpload",
+    "config": {
+        "backgroundImage": {
+            "size": "",
+            "alt": "test-fr",
+            "position": "test123",
+            "url": "\/src\/resources\/images\/white_tick.png"
+        },
+        "id": "42",
+        "align": "center"
+    },
+    "content": {
+        "footer": {
+            "config": {
+                "theme": "theme-background-dark-grey",
+                "id": "52",
+                "align": "center"
+            },
+            "content": {
+                "copyright": {
+                    "textAlign": "center",
+                    "text": "&copy; 2012-2019. All Rights Reserved."
+                },
+                "policyLinks": {
+                    "textAlign": "center",
+                    "items": [
+                        {
+                            "id": "22",
+                            "text": "Privacy Policy",
+                            "href": "http:\/\/www.nebraska.gov\/policies\/",
+                            "target": "_blank"
+                        },
+                        {
+                            "id": "23",
+                            "text": "Accessibility Policy",
+                            "href": "http:\/\/www.nebraska.gov\/policies\/",
+                            "target": "_blank"
+                        },
+                        {
+                            "id": "24",
+                            "text": "Non-discrimination Policy",
+                            "href": "http:\/\/dhhs.ne.gov\/Pages\/Non-Discrimination-Notice.aspx",
+                            "target": "_blank"
+                        }
+                    ]
+                },
+                "mainContent": {
+                    "textAlign": "left",
+                    "text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities.",
+                    "headline": {
+                        "text": "State Information"
+                    }
+                },
+                "contactDetails": {
+                    "textAlign": "right",
+                    "items": [
+                        {
+                            "id": "9100",
+                            "text": "Chat with Us",
+                            "iconDetails": {
+                                "url": "\/src\/resources\/images\/chat_icon.png"
+                            },
+                            "altText": "Chat with Us",
+                            "title": "",
+                            "href": "#"
+                        },
+                        {
+                            "altText": "Call Us",
+                            "iconDetails": {
+                                "url": "\/src\/resources\/images\/phone_icon.png"
+                            },
+                            "id": "18",
+                            "text": "Call Us",
+                            "href": "https:\/\/kog.chfs.ky.gov\/public\/contact\/",
+                            "title": "Call Us"
+                        },
+                        {
+                            "altText": "Email Us",
+                            "iconDetails": {
+                                "url": "\/src\/resources\/images\/email_icon.png"
+                            },
+                            "id": "20",
+                            "text": "Email Us",
+                            "href": "https:\/\/kog.chfs.ky.gov\/public\/contact\/",
+                            "title": "Email Us"
+                        }
+                    ]
+                }
+            }
+        },
+        "header": {
+            "config": {
+                "theme": "theme-background-light",
+                "id": "43",
+                "align": "center"
+            },
+            "content": {
+                "languageDetails": {
+                    "textAlign": "right",
+                    "options": [
+                        {
+                            "title": "English",
+                            "value": "en"
+                        },
+                        {
+                            "title": "Ti\u1ebfng Vi\u1ec7t",
+                            "value": "vi"
+                        },
+                        {
+                            "title": "\u0410\u041d\u0413\u041b\u0406\u0419\u0421\u042c\u041a\u0410",
+                            "value": "uk"
+                        },
+                        {
+                            "title": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439",
+                            "value": "ru"
+                        },
+                        {
+                            "title": "ESPA\u00d1OLA",
+                            "value": "es"
+                        },
+                        {
+                            "title": "Portugu\u00eas",
+                            "value": "pt"
+                        },
+                        {
+                            "title": "\u82f1\u8bed",
+                            "value": "zh"
+                        }
+                    ],
+                    "defaultLang": {
+                        "title": "English",
+                        "value": "en"
+                    }
+                },
+                "logoDetails": {
+                    "items": [
+                        {
+                            "altText": "Test",
+                            "textAlign": "center",
+                            "id": "4",
+                            "href": "http:\/\/dhhs.ne.gov\/Pages\/default.aspx",
+                            "title": "test",
+                            "url": "\/src\/resources\/images\/state_logo.png",
+                            "target": "_blank"
+                        }
+                    ]
+                },
+                "welcomeMessage": {
+                    "text": "Welcome"
+                },
+                "navigationDetails": {
+                    "textAlign": "right",
+                    "theme": "theme-background-light",
+                    "items": [
+                        {
+                            "highlight": true,
+                            "id": "880",
+                            "text": "HOME",
+                            "href": "\/home",
+                            "target": "_self"
+                        },
+                        {
+                            "highlight": false,
+                            "id": "883",
+                            "text": "HELP",
+                            "href": "/help",
+                            "target": "_blank"
+                        },
+                        {
+                            "highlight": false,
+                            "id": "884",
+                            "text": "ABOUT US",
+                            "href": "http:\/\/dhhs.ne.gov\/Pages\/About-DHHS.aspx",
+                            "target": "_blank"
+                        },
+                        {
+                            "highlight": false,
+                            "id": "885",
+                            "text": "MY ACCOUNT",
+                            "href": "#",
+                            "target": "_blank",
+                            "subMenu": [
+                                {
+                                    "highlight": false,
+                                    "id": "886",
+                                    "text": "My Profile",
+                                    "href": "\/user\/my-account",
+                                    "target": "_self"
+                                },
+                                {
+                                    "highlight": false,
+                                    "id": "887",
+                                    "text": "Logout",
+                                    "href": "\/logout",
+                                    "target": "_self"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        },
+        "banner": {
+            "className": "",
+            "config": {
+                "bannerImage": {
+                    "alt": "banner image",
+                    "title": "banner image",
+                    "url": "\/src\/resources\/images\/small_banner.jpg"
+                },
+                "theme": "theme-background-dark",
+                "id": "155",
+                "align": "right",
+                "height": "short"
+            },
+            "content": {
+                "paragraph": {
+                    "text": ""
+                },
+                "primaryButton": {
+                    "id": "958",
+                    "href": "#",
+                    "text": "",
+                    "target": ""
+                },
+                "headline": {
+                    "text": "Upload and Submit Documents"
+                },
+                "modal": {
+                    "paragraph": "",
+                    "closeLink": {
+                        "altText": "",
+                        "image_url": "",
+                        "title": "",
+                        "url": ""
+                    },
+                    "primaryButton": {
+                        "id": "958",
+                        "href": "#",
+                        "text": "",
+                        "target": ""
+                    },
+                    "id": "958",
+                    "title": ""
+                },
+                "hatchText": {
+                    "text": ""
+                }
+            }
+        },
+        "DocumentsToUpload": {
+            "config": {
+                "theme": "theme-background-light",
+                "id": "",
+                "align": "centre",
+                "": ""
+            },
+            "content": {
+                "menu": [
+                    {
+                        "id": "6123",
+                        "text": "Home",
+                        "disabled": false,
+                        "tabId": "home",
+                        "bannerText": "Consumer Portal Dashboard",
+                        "showHeaderLinks": true,
+                        "subMenu": []
+                    },
+                    {
+                        "id": "6124",
+                        "text": "My Benefits",
+                        "disabled": false,
+                        "tabId": "myBenefits",
+                        "bannerText": "",
+                        "showHeaderLinks": true,
+                        "subMenu": []
+                    },
+                    {
+                        "id": "6125",
+                        "text": "Plan/Provider Selection",
+                        "disabled": false,
+                        "tabId": "planSelection",
+                        "bannerText": "",
+                        "showHeaderLinks": true,
+                        "subMenu": []
+                    },
+                    {
+                        "id": "6129",
+                        "text": "Report Changes",
+                        "disabled": false,
+                        "tabId": "reportChanges",
+                        "bannerText": "",
+                        "showHeaderLinks": true,
+                        "subMenu": []
+                    },
+                    {
+                        "id": "6130",
+                        "text": "Inbox",
+                        "disabled": false,
+                        "tabId": "inbox",
+                        "bannerText": "",
+                        "showHeaderLinks": true,
+                        "subMenu": [
+                            {
+                                "id": "6130",
+                                "text": "Notifications",
+                                "disabled": false,
+                                "tabId": "notifications",
+                                "bannerText": "",
+                                "showHeaderLinks": true
+                            },
+                            {
+                                "id": "6130",
+                                "text": "My Documents",
+                                "disabled": false,
+                                "tabId": "myDocuments",
+                                "bannerText": "My Documents",
+                                "showHeaderLinks": true
+                            }
+                        ]
+                    }
+                ],
+                "pHSection": {
+                    "headline": {
+                        "text": "Make sure you are reviewing the notice you have received requesting documents. If you are not sure what documents you need to submit to the state, you can always refer to HELP for assistance.",
+                        "links": [
+                            {
+                                "id": "6789",
+                                "text": "HELP",
+                                "target": "_blank",
+                                "href": "http:\/\/www.google.com"
+                            }
+                        ]
+                    }
+                },
+                "docUploadHeadingOne": {
+                    "headline": {
+                        "text": "Upload Documents"
+                    }
+                },
+                "DocumentsToUploadTable": {
+                    "table": {
+                        "headers": [
+                            {
+                                "text": "File"
+                            },
+                            {
+                                "text": "Person Name"
+                            },
+                            {
+                                "text": "Document Type"
+                            },
+                            {
+                                "text": "Upload Date"
+                            },                            
+                            {
+                                "text": ""
+                            }
+                        ],
+                        "fields": [
+                            {
+                                "fieldType": "input",
+                                "dataType": "text",
+                                "fieldLabel": "",
+                                "validations": [
+                                    {
+                                        "type": "filesize",
+                                        "validationRule": "",
+                                        "errorMessage": "File size cannot exceed 5 mb."
+                                    }
+                                ],
+                                "placeHolder": "Browse Documents",
+                                "textAlign": "left",
+                                "defaultValue": "",
+                                "hint": "",
+                                "name": "",
+                                "isRequired": 1,
+                                "prefix": "",
+                                "suffix": "",
+                                "options": [],
+                                "minLength": "",
+                                "maxLength": "",
+                                "minValue": "",
+                                "maxValue": ""
+                            },
+                            {
+                                "fieldType": "select",
+                                "dataType": "",
+                                "fieldLabel": "Person Name",
+                                "validations": [
+                                    {
+                                        "type": "empty",
+                                        "validationRule": "",
+                                        "errorMessage": ""
+                                    }
+                                ],
+                                "placeHolder": "",
+                                "textAlign": "left",
+                                "defaultValue": "",
+                                "hint": "",
+                                "name": "",
+                                "isRequired": 1,
+                                "prefix": "",
+                                "suffix": "",
+                                "options": [
+                                    {
+                                        "value": "",
+                                        "title": "Choose a Person Name"
+                                    }
+                                ],
+                                "minLength": "",
+                                "maxLength": "",
+                                "minValue": "",
+                                "maxValue": ""
+                            },
+                            {
+                                "fieldType": "select",
+                                "dataType": "",
+                                "fieldLabel": "Document Type",
+                                "validations": [
+                                    {
+                                        "type": "empty",
+                                        "validationRule": "",
+                                        "errorMessage": ""
+                                    }
+                                ],
+                                "placeHolder": "",
+                                "textAlign": "left",
+                                "defaultValue": "",
+                                "hint": "",
+                                "name": "",
+                                "isRequired": 1,
+                                "prefix": "",
+                                "suffix": "",
+                                "options": [
+                                    {
+                                        "value": "",
+                                        "title": "List of documents that can be submitted for Income verification."
+                                    },
+                                    {
+                                        "value": "Tax return, W-2 or 1099s filed with the IRS after your application date",
+                                        "title": "Tax return, W-2 or 1099s filed with the IRS after your application date"
+                                    },
+                                    {
+                                        "value": "A month's worth of current paystubs (2 if biweekly, 4 if weekly, 1 if monthly)",
+                                        "title": "A month's worth of current paystubs (2 if biweekly, 4 if weekly, 1 if monthly)"
+                                    },
+                                    {
+                                        "value": "Business records showing income after allowable expenses",
+                                        "title": "Business records showing income after allowable expenses"
+                                    },
+                                    {
+                                        "value": "Unemployment Award Notice",
+                                        "title": "Unemployment Award Notice"
+                                    },
+                                    {
+                                        "value": "Dept. of Labor Statement",
+                                        "title": "Dept. of Labor Statement"
+                                    },
+                                    {
+                                        "value": "Employer Letter",
+                                        "title": "Employer Letter"
+                                    },
+                                    {
+                                        "value": "Income Source Statement",
+                                        "title": "Income Source Statement"
+                                    },
+                                    {
+                                        "value": "Pension Award Notice",
+                                        "title": "Pension Award Notice"
+                                    },
+                                    {
+                                        "value": "Statement of Projected Earnings and allowable deductions submitted with documentation",
+                                        "title": "Statement of Projected Earnings and allowable deductions submitted with documentation"
+                                    },
+                                    {
+                                        "value": "SSA Award Notice",
+                                        "title": "SSA Award Notice"
+                                    },
+                                    {
+                                        "value": "SSA Statement Letter",
+                                        "title": "SSA Statement Letter"
+                                    },
+                                    {
+                                        "value": "SSA Benefit verication letter",
+                                        "title": "SSA Benefit verication letter"
+                                    },
+                                    {
+                                        "value": "SSA Budget Letter",
+                                        "title": "SSA Budget Letter"
+                                    },
+                                    {
+                                        "value": "SSA Benefits Letter",
+                                        "title": "SSA Benefits Letter"
+                                    },
+                                    {
+                                        "value": "Social Security Income Letter",
+                                        "title": "Social Security Income Letter"
+                                    },
+                                    {
+                                        "value": "SSA Payment History",
+                                        "title": "SSA Payment History"
+                                    },
+                                    {
+                                        "value": "SSA Earning Record",
+                                        "title": "SSA Earning Record"
+                                    },
+                                    {
+                                        "value": "",
+                                        "title": "List of documents that can be submitted for U.S. Citizenship verification."
+                                    },
+                                    {
+                                        "value": "U.S. passport",
+                                        "title": "U.S. passport"
+                                    },
+                                    {
+                                        "value": "Certificate of Naturalization (N-550\/N-570)",
+                                        "title": "Certificate of Naturalization (N-550\/N-570)"
+                                    },
+                                    {
+                                        "value": "Certificate of Citizenship (N-560\/N-561)",
+                                        "title": "Certificate of Citizenship (N-560\/N-561)"
+                                    },
+                                    {
+                                        "value": "State-issued enhanced driver's license (available in Michigan, New York, Vermont, and Washington)",
+                                        "title": "State-issued enhanced driver's license (available in Michigan, New York, Vermont, and Washington)"
+                                    },
+                                    {
+                                        "value": "A tribal enrollment card",
+                                        "title": "A tribal enrollment card"
+                                    },
+                                    {
+                                        "value": "A Certificate of Degree of Indian Blood",
+                                        "title": "A Certificate of Degree of Indian Blood"
+                                    },
+                                    {
+                                        "value": "A tribal census document",
+                                        "title": "A tribal census document"
+                                    },
+                                    {
+                                        "value": "Documents on tribal letterhead signed by a tribal official",
+                                        "title": "Documents on tribal letterhead signed by a tribal official"
+                                    },
+                                    {
+                                        "value": "U.S. public birth certificate",
+                                        "title": "U.S. public birth certificate"
+                                    },
+                                    {
+                                        "value": "Consular Report of Birth Abroad (FS-240, CRBA)",
+                                        "title": "Consular Report of Birth Abroad (FS-240, CRBA)"
+                                    },
+                                    {
+                                        "value": "Certification of Report of Birth (DS-1350)",
+                                        "title": "Certification of Report of Birth (DS-1350)"
+                                    },
+                                    {
+                                        "value": "Certification of Birth Abroad (FS-545)",
+                                        "title": "Certification of Birth Abroad (FS-545)"
+                                    },
+                                    {
+                                        "value": "U.S> Citizen Identification Card (I-97 or the prior version I-179)",
+                                        "title": "U.S> Citizen Identification Card (I-97 or the prior version I-179)"
+                                    },
+                                    {
+                                        "value": "Northern Mariana Card (I-873)",
+                                        "title": "Northern Mariana Card (I-873)"
+                                    },
+                                    {
+                                        "value": "Final adoption decree showing the person's name and U.S. place of birth",
+                                        "title": "Final adoption decree showing the person's name and U.S. place of birth"
+                                    },
+                                    {
+                                        "value": "U.S. Civil Service Employment Record showing employment before June 1, 1976",
+                                        "title": "U.S. Civil Service Employment Record showing employment before June 1, 1976"
+                                    },
+                                    {
+                                        "value": "Military record showing a U.S. place of birth",
+                                        "title": "Military record showing a U.S. place of birth"
+                                    },
+                                    {
+                                        "value": "U.S. medical record from a clinic, hospital, physician, midwife, or institution showing a U.S. place of birth",
+                                        "title": "U.S. medical record from a clinic, hospital, physician, midwife, or institution showing a U.S. place of birth"
+                                    },
+                                    {
+                                        "value": "U.S. life, health, or other insurance record showing U.S. place of birth",
+                                        "title": "U.S. life, health, or other insurance record showing U.S. place of birth"
+                                    },
+                                    {
+                                        "value": "Religious record showing U.S. place of birth recorded in the U.S.",
+                                        "title": "Religious record showing U.S. place of birth recorded in the U.S."
+                                    },
+                                    {
+                                        "value": "School record showing the child's name and U.S. place of birth",
+                                        "title": "School record showing the child's name and U.S. place of birth"
+                                    },
+                                    {
+                                        "value": "Federal or state census record showing U.S. citizenship or U.S. place of birth",
+                                        "title": "Federal or state census record showing U.S. citizenship or U.S. place of birth"
+                                    },
+                                    {
+                                        "value": "Documentation of a foreign-born adopted child who received automatic U.S. citizenship (IR3 or IH3)",
+                                        "title": "Documentation of a foreign-born adopted child who received automatic U.S. citizenship (IR3 or IH3)"
+                                    },
+                                    {
+                                        "value": "Driver's license issued by a state or territory or ID card issued by the federal, state, or local government",
+                                        "title": "Driver's license issued by a state or territory or ID card issued by the federal, state, or local government"
+                                    },
+                                    {
+                                        "value": "School identification card",
+                                        "title": "School identification card"
+                                    },
+                                    {
+                                        "value": "U.S. military card or draft record or military dependent's identification card",
+                                        "title": "U.S. military card or draft record or military dependent's identification card"
+                                    },
+                                    {
+                                        "value": "U.S. Coast Guard Merchant Mariner card",
+                                        "title": "U.S. Coast Guard Merchant Mariner card"
+                                    },
+                                    {
+                                        "value": "Voter Registration card",
+                                        "title": "Voter Registration card"
+                                    },
+                                    {
+                                        "value": "A clinic, doctor, hospital, or school record, including preschool or day care records (for children under 19 years old)",
+                                        "title": "A clinic, doctor, hospital, or school record, including preschool or day care records (for children under 19 years old)"
+                                    },
+                                    {
+                                        "value": "",
+                                        "title": "List of documents that can be submitted for identity verification."
+                                    },
+                                    {
+                                        "value": "Driver's license issued by a State or Territory",
+                                        "title": "Driver's license issued by a State or Territory"
+                                    },
+                                    {
+                                        "value": "Driver's license issued by a Canadian government authority",
+                                        "title": "Driver's license issued by a Canadian government authority"
+                                    },
+                                    {
+                                        "value": "Identification card issued by federal, state, or local government",
+                                        "title": "Identification card issued by federal, state, or local government"
+                                    },
+                                    {
+                                        "value": "Finding of identity from a Federal or State government agency",
+                                        "title": "Finding of identity from a Federal or State government agency"
+                                    },
+                                    {
+                                        "value": "U.S. military card or draft record",
+                                        "title": "U.S. military card or draft record"
+                                    },
+                                    {
+                                        "value": "Military dependent's identification card",
+                                        "title": "Military dependent's identification card"
+                                    },
+                                    {
+                                        "value": "U.S. Coast Guard Merchant Mariner card",
+                                        "title": "U.S. Coast Guard Merchant Mariner card"
+                                    },
+                                    {
+                                        "value": "Voter's Registration card",
+                                        "title": "Voter's Registration card"
+                                    },
+                                    {
+                                        "value": "Clinic, doctor, hospital, or school record",
+                                        "title": "Clinic, doctor, hospital, or school record"
+                                    },
+                                    {
+                                        "value": "Native American tribal documents",
+                                        "title": "Native American tribal documents"
+                                    },
+                                    {
+                                        "value": "School identification card",
+                                        "title": "School identification card"
+                                    },
+                                    {
+                                        "value": "Signed affidavit",
+                                        "title": "Signed affidavit"
+                                    },
+                                    {
+                                        "value": "",
+                                        "title": "List of documents that can be submitted for immigration status verification."
+                                    },
+                                    {
+                                        "value": "Permanent Resident Card(Green Card ,I-551)",
+                                        "title": "Permanent Resident Card(Green Card ,I-551)"
+                                    },
+                                    {
+                                        "value": "Employment Authorization Card (EAD or I-766)",
+                                        "title": "Employment Authorization Card (EAD or I-766)"
+                                    },
+                                    {
+                                        "value": "Immigrant Visa (with Temporary I-551 language)",
+                                        "title": "Immigrant Visa (with Temporary I-551 language)"
+                                    },
+                                    {
+                                        "value": "Temporary I-551 Stamp (on passport or I-94, I-94A)",
+                                        "title": "Temporary I-551 Stamp (on passport or I-94, I-94A)"
+                                    },
+                                    {
+                                        "value": "Arrival\/Departure Record (I-94, I-94A)",
+                                        "title": "Arrival\/Departure Record (I-94, I-94A)"
+                                    },
+                                    {
+                                        "value": "Arrival\/Departure in Foreign Passport (I-94).",
+                                        "title": "Arrival\/Departure in Foreign Passport (I-94)."
+                                    },
+                                    {
+                                        "value": "Unexpired foreign passport",
+                                        "title": "Unexpired foreign passport"
+                                    },
+                                    {
+                                        "value": "Certificate of Eligibility for Nonimmigrant (F-1) Student Status (I-20)",
+                                        "title": "Certificate of Eligibility for Nonimmigrant (F-1) Student Status (I-20)"
+                                    },
+                                    {
+                                        "value": "Certificate of Eligibility for Exchange Visitor (J-1) Status (DS2019)",
+                                        "title": "Certificate of Eligibility for Exchange Visitor (J-1) Status (DS2019)"
+                                    },
+                                    {
+                                        "value": "Country of issuance Reentry Permit (I-327)",
+                                        "title": "Country of issuance Reentry Permit (I-327)"
+                                    },
+                                    {
+                                        "value": "Refugee travel document (I-571)",
+                                        "title": "Refugee travel document (I-571)"
+                                    },
+                                    {
+                                        "value": "Notice of Action (I-797)",
+                                        "title": "Notice of Action (I-797)"
+                                    },
+                                    {
+                                        "value": "Document indicating a member of a federally recognized Indian tribe or American Indian born in Canada.",
+                                        "title": "Document indicating a member of a federally recognized Indian tribe or American Indian born in Canada."
+                                    },
+                                    {
+                                        "value": "Certification from U.S. Department of Health and Human Services (HHS) Office of Refugee Resettlement (ORR)",
+                                        "title": "Certification from U.S. Department of Health and Human Services (HHS) Office of Refugee Resettlement (ORR)"
+                                    },
+                                    {
+                                        "value": "Office of Refugee Resettlement (ORR) eligibility letter (if under 18)",
+                                        "title": "Office of Refugee Resettlement (ORR) eligibility letter (if under 18)"
+                                    },
+                                    {
+                                        "value": "Document indicating withholding of removal Administrative order staying removal issued by the Department of Homeland Security (DHS)",
+                                        "title": "Document indicating withholding of removal Administrative order staying removal issued by the Department of Homeland Security (DHS)"
+                                    },
+                                    {
+                                        "value": "Cuban\/Haitian entrant",
+                                        "title": "Cuban\/Haitian entrant"
+                                    },
+                                    {
+                                        "value": "Resident of American Samoa",
+                                        "title": "Resident of American Samoa"
+                                    },
+                                    {
+                                        "value": "Alien registration number (USCIS) or an I-94 number",
+                                        "title": "Alien registration number (USCIS) or an I-94 number"
+                                    },
+                                    {
+                                        "value": "",
+                                        "title": "Residency"
+                                    },
+                                    {
+                                        "value": "Rent or lease receipt from landlord",
+                                        "title": "Rent or lease receipt from landlord"
+                                    },
+                                    {
+                                        "value": "Utility bills (gas, electric, water etc.)",
+                                        "title": "Utility bills (gas, electric, water etc.)"
+                                    },
+                                    {
+                                        "value": "Telephone bill",
+                                        "title": "Telephone bill"
+                                    },
+                                    {
+                                        "value": "Property tax statement",
+                                        "title": "Property tax statement"
+                                    },
+                                    {
+                                        "value": "Home owner\u2019s insurance policy",
+                                        "title": "Home owner\u2019s insurance policy"
+                                    },
+                                    {
+                                        "value": "Mortgage payment books",
+                                        "title": "Mortgage payment books"
+                                    },
+                                    {
+                                        "value": "",
+                                        "title": "Proof of Relationship"
+                                    },
+                                    {
+                                        "value": "Birth certificates",
+                                        "title": "Birth certificates"
+                                    },
+                                    {
+                                        "value": "Marriage licenses",
+                                        "title": "Marriage licenses"
+                                    },
+                                    {
+                                        "value": "Insurance policies",
+                                        "title": "Insurance policies"
+                                    },
+                                    {
+                                        "value": "Wills",
+                                        "title": "Wills"
+                                    },
+                                    {
+                                        "value": "",
+                                        "title": "Pregnancy"
+                                    },
+                                    {
+                                        "value": "Statement from licensed physician or medical personnel in a public health or outpatient clinic ",
+                                        "title": "Statement from licensed physician or medical personnel in a public health or outpatient clinic "
+                                    },
+                                    {
+                                        "value": "",
+                                        "title": "Medical Expenses"
+                                    },
+                                    {
+                                        "value": "Medical bills from hospitals or clinics",
+                                        "title": "Medical bills from hospitals or clinics"
+                                    },
+                                    {
+                                        "value": "Printouts from pharmacist",
+                                        "title": "Printouts from pharmacist"
+                                    },
+                                    {
+                                        "value": "Health insurance premium receipt or stub",
+                                        "title": "Health insurance premium receipt or stub"
+                                    },
+                                    {
+                                        "value": "Payment agreement with doctor, and\/or hospital",
+                                        "title": "Payment agreement with doctor, and\/or hospital"
+                                    },
+                                    {
+                                        "value": "",
+                                        "title": "Dependent Care"
+                                    },
+                                    {
+                                        "value": "Child care or day care receipts or statement from provider",
+                                        "title": "Child care or day care receipts or statement from provider"
+                                    },
+                                    {
+                                        "value": "",
+                                        "title": "Resources"
+                                    },
+                                    {
+                                        "value": "Cash on Hand",
+                                        "title": "Cash on Hand"
+                                    },
+                                    {
+                                        "value": "Savings Account(s)",
+                                        "title": "Savings Account(s)"
+                                    },
+                                    {
+                                        "value": "Checking Account(s)",
+                                        "title": "Checking Account(s)"
+                                    },
+                                    {
+                                        "value": "Christmas And\/Or Vacation Club",
+                                        "title": "Christmas And\/Or Vacation Club"
+                                    },
+                                    {
+                                        "value": "Stocks And\/Or Bonds, Etc.",
+                                        "title": "Stocks And\/Or Bonds, Etc."
+                                    },
+                                    {
+                                        "value": "Trust Fund",
+                                        "title": "Trust Fund"
+                                    },
+                                    {
+                                        "value": "Irrevocable Burial Reserve",
+                                        "title": "Irrevocable Burial Reserve"
+                                    },
+                                    {
+                                        "value": "Revocable Burial Reserve",
+                                        "title": "Revocable Burial Reserve"
+                                    },
+                                    {
+                                        "value": "Reserved",
+                                        "title": "Reserved"
+                                    },
+                                    {
+                                        "value": "Life Insurance",
+                                        "title": "Life Insurance"
+                                    },
+                                    {
+                                        "value": "Non-Resident Real Property",
+                                        "title": "Non-Resident Real Property"
+                                    },
+                                    {
+                                        "value": "Motor Vehicle(s)",
+                                        "title": "Motor Vehicle(s)"
+                                    },
+                                    {
+                                        "value": "Boats, Snowmobiles, Trailers And Other Vehicles",
+                                        "title": "Boats, Snowmobiles, Trailers And Other Vehicles"
+                                    },
+                                    {
+                                        "value": "Certificates Of Deposit",
+                                        "title": "Certificates Of Deposit"
+                                    },
+                                    {
+                                        "value": "Annuities",
+                                        "title": "Annuities"
+                                    },
+                                    {
+                                        "value": "Savings Bonds",
+                                        "title": "Savings Bonds"
+                                    },
+                                    {
+                                        "value": "Mutual Funds",
+                                        "title": "Mutual Funds"
+                                    },
+                                    {
+                                        "value": "Incorporated Or Unincorporated Business (partnership\/sole proprietorship)",
+                                        "title": "Incorporated Or Unincorporated Business (partnership\/sole proprietorship)"
+                                    },
+                                    {
+                                        "value": "Ira Or Keogh",
+                                        "title": "Ira Or Keogh"
+                                    },
+                                    {
+                                        "value": "Other",
+                                        "title": "Other"
+                                    },
+                                    {
+                                        "value": "",
+                                        "title": "Property Owned"
+                                    },
+                                    {
+                                        "value": "Sold or Transferred",
+                                        "title": "Sold or Transferred"
+                                    },
+                                    {
+                                        "value": "Deeds",
+                                        "title": "Deeds"
+                                    },
+                                    {
+                                        "value": "Sale or transfer papers",
+                                        "title": "Sale or transfer papers"
+                                    },
+                                    {
+                                        "value": "",
+                                        "title": "Trust Funds"
+                                    },
+                                    {
+                                        "value": "Wills",
+                                        "title": "Wills"
+                                    },
+                                    {
+                                        "value": "Court orders",
+                                        "title": "Court orders"
+                                    },
+                                    {
+                                        "value": "Deeds or other documents by which the trust was established",
+                                        "title": "Deeds or other documents by which the trust was established"
+                                    }
+                                ],
+                                "minLength": "",
+                                "maxLength": "",
+                                "minValue": "",
+                                "maxValue": ""
+                            },
+                            {
+                                "secondaryButton": {
+                                    "text": "ADD TO LIST",
+                                    "href": " ",
+                                    "target": " ",
+                                    "iconDetails": []
+                                }
+                            }
+                        ],
+                        "deleteButton": {
+                            "text": "DELETE",
+                            "href": " ",
+                            "target": " ",
+                            "iconDetails": {
+                                "url": "\/src\/resources\/images\/iconfinder_delete_3232.png",
+                                "altText": "Delete"
+                            }
+                        }
+                    }
+                },
+                "UploadedDocumentsTable": {
+                    "table": {
+                        "headers": [
+                            {
+                                "text": ""
+                            },
+                            {
+                                "text": "Program Name"
+                            },
+                            {
+                                "text": "Person Name"
+                            },
+                            {
+                                "text": "Document Type"
+                            },
+                            {
+                                "text": "Upload Date"
+                            },
+                            {
+                                "text": ""
+                            }
+                        ],
+                        "fields": [
+                            {
+                                "fieldType": "select",
+                                "dataType": "",
+                                "fieldLabel": "Program Name",
+                                "validations": [
+                                    {
+                                        "type": "empty",
+                                        "validationRule": "",
+                                        "errorMessage": "Please select a value."
+                                    }
+                                ],
+                                "placeHolder": "",
+                                "textAlign": "left",
+                                "defaultValue": "",
+                                "hint": "",
+                                "name": "",
+                                "isRequired": 1,
+                                "prefix": "",
+                                "suffix": "",
+                                "options": [
+                                    {
+                                        "value": "HEALTHCARE",
+                                        "title": "Health Care"
+                                    },
+                                    {
+                                        "value": "TANF",
+                                        "title": "TANF"
+                                    },
+                                    {
+                                        "value": "SNAP",
+                                        "title": "SNAP"
+                                    },
+                                    {
+                                        "value": "Energy Assistance",
+                                        "title": "Energy Assistance"
+                                    }
+                                ],
+                                "minLength": "",
+                                "maxLength": "",
+                                "minValue": "",
+                                "maxValue": ""
+                            }
+                        ],
+                        "viewButton": {
+                            "text": "View",
+                            "href": " ",
+                            "target": " ",
+                            "iconDetails": []
+                        },
+                        "deleteButton": {
+                            "text": "DELETE",
+                            "href": " ",
+                            "target": " ",
+                            "iconDetails": {
+                                "url": "\/src\/resources\/images\/iconfinder_delete_3232.png",
+                                "altText": "Delete"
+                            }
+                        }
+                    }
+                },
+                "primaryButton": [
+                    {
+                        "id": "223",
+                        "href": "#",
+                        "text": "SAVE AND UPLOAD",
+                        "target": "",
+                        "name": "uploadToSubmit"
+                    }
+                ],
+                "docUploadHeadingTwo": {
+                    "headline": {
+                        "text": "Uploaded Documents"
+                    }
+                },
+                "docFooterSection": [
+                    {
+                        "backButton": {
+                            "id": "224",
+                            "href": "#",
+                            "text": "BACK TO MY DOCUMENTS",
+                            "target": "",
+                            "name": "backToMyDoc"
+                        }
+                    },
+                    {
+                        "primaryButton": {
+                            "id": "225",
+                            "href": "#",
+                            "text": "SUBMIT DOCUMENTS",
+                            "target": "",
+                            "name": "submitDocuments"
+                        }
+                    }
+                ],
+                "uploadDocumentPopup": {
+                    "successMessage": "Documents uploaded successfully",
+                    "okButtonText": "OK"
+                },
+                "submitDocumentPopup": {
+                    "successMessage": "Documents submitted successfully",
+                    "okButtonText": "OK"
+                },
+                "fileSizeErrorPopup": {
+                    "errorMessage": "The file that you are trying to upload exceeds the 5 MB attachment limit.",
+                    "okButtonText": "OK"
+                },
+                "fileFailureErrorPopup": {
+                    "errorMessage": "failed to upload.",
+                    "okButtonText": "OK"
+                },
+                "fileAllowedErrorPopup": {
+                    "errorMessage": "Failed to upload the file, the format is not supported. Only files with the following extensions are allowed: afp, .bmp, .doc, .docx, .gif, .jpg, .jpeg, .pdf, .png, .tif, .tiff, .txt, .xls, .xlsx",
+                    "okButtonText": "OK"
+                },
+                "deleteDocumentPopup": {
+                    "errorMessage": "Are you sure you want to remove the selected document? Click OK.",
+                    "okButtonText": "OK"
+                },
+                "showSubmitWarningPopup": {
+                    "errorMessage": "Please choose at least one record.",
+                    "okButtonText": "OK"
+                },
+                "showUploadedDocumentsWarningPopup": {
+                    "errorMessage": "Please upload a document.",
+                    "okButtonText": "OK"
+                },
+                "showSaveUploadErrorPopup": {
+                    "errorMessage": "failed to upload.",
+                    "okButtonText": "OK"
+                },
+                "showScanningPopup": {
+                    "errorMessage": "Virus scan is in progress.",
+                    "okButtonText": "OK"
+                },
+                "showVirusEffectedFilePopup": {
+                    "errorMessage": "There was a problem uploading your document. Please try again later.",
+                    "okButtonText": "OK"
+                },
+                "showSaveAndErrorPopup": {
+                    "errorMessage": "Some of the documents uploaded successfully but a few documents did not. Please click <a target='_blank' href='https:\/\/www.google.com'>Help<\/a > to view additional instructions.",
+                    "okButtonText": "OK"
+                }
+            }
+        }
+    }
+}

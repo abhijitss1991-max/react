@@ -1,0 +1,1601 @@
+{
+    "data": {
+        "statusCode": 200,
+        "timestamp": 1564664557,
+        "message": "SUCCESSFULLY DATA FETCHED",
+        "data": {
+            "stateId": "GA",
+            "languageId": "en",
+            "screenName": "PaymentDetails",
+            "pageId": "100",
+            "pageName": "PaymentDetails page",
+            "config": {
+                "id": "42",
+                "align": "center",
+                "backgroundImage": {
+                    "url": "\/src\/resources\/images\/white_tick.png",
+                    "size": "",
+                    "alt": "",
+                    "position": ""
+                }
+            },
+            "content": {
+                "header": {
+                    "config": {
+                        "id": "43",
+                        "align": "center",
+                        "theme": "theme-background-light"
+                    },
+                    "content": {
+                        "logoDetails": {
+                            "items": [
+                                {
+                                    "id": "4",
+                                    "url": "/src/resources/images/state_logo.png",
+                                    "altText": "State logo",
+                                    "title": "",
+                                    "textAlign": "center",
+                                    "href": "http://dhhs.ne.gov/Pages/default.aspx",
+                                    "target": "_blank"
+                                }
+                            ]
+                        },
+                        "welcomeMessage": {
+                            "text": "Welcome"
+                        },
+                        "navigationDetails": {
+                            "theme": "theme-background-light",
+                            "textAlign": "right",
+                            "items": [
+                                {
+                                    "id": "2664",
+                                    "text": "HOME",
+                                    "href": "/home",
+                                    "highlight": false,
+                                    "target": "_self"
+                                },
+                                {
+                                    "id": "2665",
+                                    "text": "HELP",
+                                    "href": "/help",
+                                    "highlight": false,
+                                    "target": "_blank"
+                                },
+                                {
+                                    "id": "2666",
+                                    "text": "ABOUT US",
+                                    "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+                                    "highlight": false,
+                                    "target": "_blank"
+                                },
+                                {
+                                    "id": "2667",
+                                    "text": "MY ACCOUNT",
+                                    "href": "#",
+                                    "highlight": false,
+                                    "target": "_self",
+                                    "subMenu": [
+                                        {
+                                            "id": "2669",
+                                            "text": "My Profile",
+                                            "href": "/user/my-account",
+                                            "target": "_self",
+                                            "highlight": false
+                                        },
+                                        {
+                                            "id": "2668",
+                                            "text": "Logout",
+                                            "href": "/logout",
+                                            "target": "_self",
+                                            "highlight": false
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        "languageDetails": {
+                            "textAlign": "right",
+                            "defaultLang": {
+                                "value": "en",
+                                "title": "English"
+                            },
+                            "options": [
+                                {
+                                    "value": "en",
+                                    "title": "English"
+                                },
+                                {
+                                    "value": "vi",
+                                    "title": "Tiếng Việt"
+                                },
+                                {
+                                    "value": "uk",
+                                    "title": "АНГЛІЙСЬКА"
+                                },
+                                {
+                                    "value": "ru",
+                                    "title": "русский"
+                                },
+                                {
+                                    "value": "es",
+                                    "title": "ESPAÑOLA"
+                                },
+                                {
+                                    "value": "pt",
+                                    "title": "Português"
+                                },
+                                {
+                                    "value": "zh",
+                                    "title": "英语"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "footer": {
+                    "config": {
+                        "id": "52",
+                        "align": "center",
+                        "theme": "theme-background-dark-grey"
+                    },
+                    "content": {
+                        "mainContent": {
+                            "textAlign": "left",
+                            "headline": {
+                                "text": "State Information"
+                            },
+                            "text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+                        },
+                        "contactDetails": {
+                            "textAlign": "right",
+                            "items": [
+                                {
+                                    "id": "9099",
+                                    "text": "Voter's Registration",
+                                    "iconDetails": {
+                                        "url": "/src/resources/images/notes.png"
+                                    },
+                                    "altText": "Voter's Registration",
+                                    "title": "",
+                                    "href": "https://www.google.com/"
+                                },
+                                {
+                                    "id": "9100",
+                                    "text": "Chat with Us",
+                                    "iconDetails": {
+                                        "url": "/src/resources/images/chat_icon.png"
+                                    },
+                                    "altText": "Chat with Us",
+                                    "title": "",
+                                    "href": "https://kog.chfs.ky.gov/public/contact/"
+                                },
+                                {
+                                    "id": "18",
+                                    "text": "Call Us",
+                                    "iconDetails": {
+                                        "url": "/src/resources/images/phone_icon.png"
+                                    },
+                                    "altText": "Call Us",
+                                    "title": "",
+                                    "href": "https://kog.chfs.ky.gov/public/contact/"
+                                },
+                                {
+                                    "id": "20",
+                                    "text": "Email Us",
+                                    "iconDetails": {
+                                        "url": "/src/resources/images/email_icon.png"
+                                    },
+                                    "altText": "Email Us",
+                                    "title": "",
+                                    "href": "https://kog.chfs.ky.gov/public/contact/"
+                                }
+                            ]
+                        },
+                        "policyLinks": {
+                            "textAlign": "center",
+                            "items": [
+                                {
+                                    "id": "22",
+                                    "text": "Privacy Policy",
+                                    "href": "http://www.nebraska.gov/policies/",
+                                    "target": "_blank"
+                                },
+                                {
+                                    "id": "23",
+                                    "text": "Accessibility Policy",
+                                    "href": "http://www.nebraska.gov/policies/",
+                                    "target": "_blank"
+                                },
+                                {
+                                    "id": "24",
+                                    "text": "Non-discrimination Policy",
+                                    "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+                                    "target": "_blank"
+                                }
+                            ]
+                        },
+                        "copyright": {
+                            "textAlign": "center",
+                            "text": "&copy; 2012-2019. All Rights Reserved."
+                        }
+                    }
+                },
+                "banner": {
+                    "config": {
+                        "id": "434",
+                        "align": "right",
+                        "theme": "theme-background-dark",
+                        "bannerImage": {
+                            "alt": "Benefit",
+                            "title": "",
+                            "url": "\/src\/resources\/images\/other_program_photo_placeholder_2.jpg"
+                        },
+                        "height": "short"
+                    },
+                    "content": {
+                        "headline": {
+                            "text": "Make A Premium Payment"
+                        }
+                    },
+                    "className": ""
+                },
+                "benefitHeaderLinks": [
+                    {
+                        "id": "6121",
+                        "text": "Dashboard Walkthrough",
+                        "href": "/src/resources/videos/instruction_video.mp4",
+                        "target": "_blank",
+                        "iconDetails": {
+                            "url": "/src/resources/images/application_workthrough.png",
+                            "altText": "Dashboard Walkthrough"
+                        },
+                        "show": true
+                    },
+                    {
+                        "id": "6122",
+                        "text": "Help - Dashboard",
+                        "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+                        "target": "_blank",
+                        "iconDetails": {
+                            "url": "/src/resources/images/help_dashboard.png",
+                            "altText": "Help - Dashboard"
+                        },
+                        "show": true
+                    },
+                    {
+                        "id": "6126",
+                        "text": "Am I Eligible?",
+                        "href": "",
+                        "target": "",
+                        "iconDetails": {
+                            "url": "/src/resources/images/dashboard_eligibility.png",
+                            "altText": "Am I Eligible?"
+                        }
+                    }
+                ],
+                "PaymentDetails": {
+                    "config": {
+                        "id": "101",
+                        "align": "center",
+                        "theme": "theme-background-light-grey",
+                        "height": "tall",
+                        "className": "theme-background-dark",
+                        "headerText": "Enter Payment Details",
+                        "reviewHeaderText": "Review Payment",
+                        "confirmationHeaderText": "Payment Confirmation"
+                    },
+                    "content": {
+                        "id": "211",
+                        "headline": {
+                            "text": "Payment Details",
+                            "textAlign": "center"
+                        },
+                        "formHeaderText": [
+                            {
+                                "fieldType": "Paragraph",
+                                "dataType": "text",
+                                "textAlign": "right",
+                                "isRequired": 0,
+                                "defaultValue": "All fields with <span class=\"MuiFormLabel-asterisk\">*</span> are mandatory",
+                                "href": "",
+                                "isMandatoryLabel": true
+                            },
+                            {
+                                "fieldType": "Paragraph",
+                                "dataType": "text",
+                                "textAlign": "center",
+                                "defaultValue": "You may be Required to Pay a Portion or a Monthly Premium for your Medicaid Coverage. You can submit payments in this section. ",
+                                "href": "",
+                                "isRequired": 0,
+                                "className": "dotted-border"
+                            }
+                        ],
+                        "primaryFields": {
+                            "formSelectionAmountFields": [
+                                {
+                                    "fieldType": "radio",
+                                    "dataType": "",
+                                    "fieldLabel": "",
+                                    "placeHolder": "",
+                                    "name": "premiumInd",
+                                    "options": [
+                                        {
+                                            "value": "NO",
+                                            "title": "Premium Amount"
+                                        },
+                                        {
+                                            "value": "YES",
+                                            "title": "Other Amount"
+                                        }
+                                    ],
+                                    "textAlign": "left",
+                                    "defaultValue": "NO",
+                                    "className": "extra-padding-right"
+                                },
+                                {
+                                    "fieldType": "input",
+                                    "dataType": "text",
+                                    "fieldLabel": ".",
+                                    "isRequired": 1,
+                                    "dollarSymbolRequired": true,
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "Premium Amount is required"
+                                        },
+                                        {
+                                            "type": "minValue",
+                                            "validationRule": "",
+                                            "minValue": "0",
+                                            "errorMessage": "Enter a valid dollar amount."
+                                        },
+                                        {
+                                            "type": "maxValue",
+                                            "validationRule": "",
+                                            "maxValue": "300",
+                                            "errorMessage": "Premium amount selected for payment cannot be more"
+                                        }
+                                    ],
+                                    "placeHolder": "",
+                                    "maxLength": "100",
+                                    "name": "premiumAmt",
+                                    "textAlign": "left",
+                                    "className": "extra-padding-right"
+                                }
+                            ],
+                            "formSelectionCardFields": [
+                                {
+                                    "fieldType": "radio",
+                                    "dataType": "",
+                                    "fieldLabel": "Payment Options",
+                                    "placeHolder": "",
+                                    "name": "paymentType",
+                                    "options": [
+                                        {
+                                            "value": "Card",
+                                            "title": "Credit/Debit card"
+                                        },
+                                        {
+                                            "value": "Bank Transfer",
+                                            "title": "Bank Transfer"
+                                        }
+                                    ],
+                                    "textAlign": "left",
+                                    "className": "extra-padding-right",
+                                    "defaultValue": "Card"
+                                }
+                            ],
+                            "formSelectionMailFields": [
+                                {
+                                    "fieldType": "Paragraph",
+                                    "dataType": "text",
+                                    "textAlign": "center",
+                                    "defaultValue": "<p class=\"Mail-fonts-O\"> Or </p>",
+                                    "colMd": true
+                                },
+                                {
+                                    "fieldType": "Paragraph",
+                                    "dataType": "text",
+                                    "textAlign": "center",
+                                    "fieldHeader":"<p class=\"Mail-fonts-h\">Mail Check To:</p>",
+                                    "defaultValue": "<p class=\"Mail-fonts-d\">NJ Family Care,<br/>P.O.Box 8485<br/>Tentron,NJ 08650-9912</p>",
+                                    "href": "",
+                                    "className": ""
+                                }
+                            ],
+                            "creditcardInfo": [
+                                {
+                                    "fieldType": "section_header",
+                                    "defaultValue": "Card Information",
+                                    "className": "section-header"
+                                },
+                                {
+                                    "fieldType": "input",
+                                    "dataType": "text",
+                                    "fieldLabel": "Card Holder Name",
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "Card Holder Name is required"
+                                        }
+                                    ],
+                                    "placeHolder": "Card Holder Name",
+                                    "maxLength": "100",
+                                    "name": "cardHolderName",
+                                    "isRequired": 1,
+                                    "textAlign": "left",
+                                    "className": "extra-padding-right"
+                                },
+                                {
+                                    "fieldType": "select",
+                                    "dataType": "",
+                                    "fieldLabel": "Card Type",
+                                    "placeHolder": "Card Type",
+                                    "name": "cardType",
+                                    "isRequired": 1,
+                                    "options": [
+                                        {
+                                            "value": "VISA",
+                                            "title": "VISA"
+                                        },
+                                        {
+                                            "value": "Mastercard",
+                                            "title": "Mastercard"
+                                        },
+                                        {
+                                            "value": "American Express",
+                                            "title": "American Express"
+                                        },
+                                        {
+                                            "value": "Discover",
+                                            "title": "Discover"
+                                        }
+                                    ],
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "Card Type is required"
+                                        }
+                                    ],
+                                    "textAlign": "left",
+                                    "className": "extra-padding-right",
+                                    "skipCol": "offset-md-1"
+                                },
+                                {
+                                    "fieldType": "input",
+                                    "dataType": "text",
+                                    "fieldLabel": "Card Number",
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "Card Number is required"
+                                        },
+                                        {
+                                            "type": "integer",
+                                            "validationRule": "^\\d{16}$",
+                                            "errorMessage": "Please enter a valid Card Number"
+                                        }
+                                    ],
+                                    "placeHolder": "Card Number",
+                                    "maxLength": "16",
+                                    "name": "cardNumber",
+                                    "isRequired": 1,
+                                    "textAlign": "left",
+                                    "className": "extra-padding-left pdng-rt"
+                                },
+                                {
+                                    "fieldType": "input",
+                                    "dataType": "date",
+                                    "fieldLabel": "Expiration Date",
+                                    "placeHolder": "Expiration Date",
+                                    "maxLength": "12",
+                                    "format": "MM/yyyy",
+                                    "name": "expDate",
+                                    "pickerShowType": [
+                                        "year",
+                                        "month"
+                                    ],
+                                    "isRequired": 1,
+                                    "textAlign": "left",
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "Expiration Date is required"
+                                        },
+                                        {
+                                            "type": "validDate",
+                                            "validationRule": "disablePast",
+                                            "errorMessage": "Past dates are not allowed"
+                                        }
+                                    ],
+                                    "className": "extra-padding-left"
+                                },
+                                {
+                                    "fieldType": "input",
+                                    "dataType": "password",
+                                    "fieldLabel": "Security Code",
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "Security Code is required"
+                                        },
+                                        {
+                                            "type": "integer",
+                                            "validationRule": "^\\d{4}$",
+                                            "errorMessage": "Please enter a valid Security Code"
+                                        }
+                                    ],
+                                    "placeHolder": "Security Code",
+                                    "maxLength": "4",
+                                    "name": "securityCode",
+                                    "isRequired": 1,
+                                    "textAlign": "left",
+                                    "className": "extra-padding-right"
+                                }
+                            ],
+                            "bankTransfer": [
+                                {
+                                    "fieldType": "section_header",
+                                    "defaultValue": "Bank Transfer Information",
+                                    "className": "section-header"
+                                },
+                                {
+                                    "fieldType": "input",
+                                    "dataType": "text",
+                                    "fieldLabel": "Account Holder Name",
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "Account Holder Name is required"
+                                        }
+                                    ],
+                                    "placeHolder": "Account Holder Name",
+                                    "maxLength": "100",
+                                    "name": "accountHolderName",
+                                    "isRequired": 1,
+                                    "textAlign": "left",
+                                    "className": "extra-padding-right i-1"
+                                },
+                                {
+                                    "fieldType": "input",
+                                    "dataType": "text",
+                                    "fieldLabel": "Routing Number",
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "Routing Number is required"
+                                        },
+                                        {
+                                            "type": "integer",
+                                            "validationRule": "^\\d{9}$",
+                                            "errorMessage": "Please enter a valid Routing Number"
+                                        }
+                                    ],
+                                    "placeHolder": "Routing Number",
+                                    "maxLength": "9",
+                                    "name": "routingNumber",
+                                    "isRequired": 1,
+                                    "textAlign": "left",
+                                    "className": "extra-padding-left",
+                                    "skipCol": "offset-md-1"
+                                },
+                                {
+                                    "fieldType": "input",
+                                    "dataType": "text",
+                                    "fieldLabel": "Account Number",
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "Account Number is required"
+                                        },
+                                        {
+                                            "type": "integer",
+                                            "validationRule": "^\\d{12}$",
+                                            "errorMessage": "Please enter a valid Account Number"
+                                        }
+                                    ],
+                                    "placeHolder": "Account Number",
+                                    "maxLength": "12",
+                                    "name": "accountNumber",
+                                    "isRequired": 1,
+                                    "textAlign": "left",
+                                    "className": "extra-padding-left"
+                                },
+                                {
+                                    "fieldType": "input",
+                                    "dataType": "text",
+                                    "fieldLabel": "Re-enter Account Number",
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "Re-enter Account Number is required"
+                                        },
+                                        {
+                                            "type": "integer",
+                                            "validationRule": "^\\d{12}$",
+                                            "errorMessage": "Please enter a valid Account Number"
+                                        },
+                                        {
+                                            "type": "characterMismatch",
+                                            "validationRule": "",
+                                            "errorMessage": "The account number does not match. Please re-enter."
+                                        }
+                                    ],
+                                    "placeHolder": "Re-enter Account Number",
+                                    "maxLength": "12",
+                                    "name": "reEnterCardNumber",
+                                    "isRequired": 1,
+                                    "textAlign": "left",
+                                    "className": "extra-padding-left i-1"
+                                },
+                                {
+                                    "fieldType": "select",
+                                    "dataType": "",
+                                    "fieldLabel": "Account Type",
+                                    "placeHolder": "Account Type",
+                                    "name": "accountType",
+                                    "isRequired": 1,
+                                    "options": [
+                                        {
+                                            "value": "Checking",
+                                            "title": "Checking"
+                                        },
+                                        {
+                                            "value": "Savings",
+                                            "title": "Savings"
+                                        }
+                                    ],
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "Account Type is required"
+                                        }
+                                    ],
+                                    "textAlign": "left",
+                                    "className": "extra-padding-right"
+                                }
+                            ],
+                            "billingInfo": [
+                                {
+                                    "fieldType": "section_header",
+                                    "defaultValue": "Billing Information",
+                                    "className": "section-header"
+                                },
+                                {
+                                    "fieldType": "input",
+                                    "dataType": "text",
+                                    "fieldLabel": "Address Line 1",
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "Address Line 1 is required."
+                                        }
+                                    ],
+                                    "placeHolder": "Address Line 1",
+                                    "maxLength": "100",
+                                    "name": "addressLine1",
+                                    "isRequired": 1,
+                                    "textAlign": "left",
+                                    "className": "extra-padding-right",
+                                    "tooltipRequired": {
+                                        "required": true,
+                                        "tooltipDisplayOnInputEnd": true,
+                                        "message": "In order to complete your household information you must provide a valid street address but not a PO Box."
+                                      }
+                                },
+                                {
+                                    "fieldType": "input",
+                                    "dataType": "text",
+                                    "fieldLabel": "Address Line 2",
+                                    "placeHolder": "Address Line 2",
+                                    "maxLength": "100",
+                                    "name": "addressLine2",
+                                    "isRequired": 0,
+                                    "textAlign": "left",
+                                    "className": "extra-padding-right",
+                                    "skipCol": "offset-md-1",
+                                    "tooltipRequired": {
+                                        "required": true,
+                                        "tooltipDisplayOnInputEnd": true,
+                                        "message": "Apartment/Suite/Building number"
+                                      }
+                                },
+                                {
+                                    "fieldType": "input",
+                                    "dataType": "text",
+                                    "fieldLabel": "City",
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "City is required."
+                                        }
+                                    ],
+                                    "placeHolder": "City",
+                                    "maxLength": "50",
+                                    "name": "city",
+                                    "isRequired": 1,
+                                    "textAlign": "left",
+                                    "className": "extra-padding-left"
+                                },
+                                {
+                                    "fieldType": "select",
+                                    "dataType": "",
+                                    "fieldLabel": "State",
+                                    "placeHolder": "State",
+                                    "name": "state",
+                                    "isRequired": 1,
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "Please select a value."
+                                        }
+                                    ],
+                                    "options": [
+                                        {
+                                            "title": "Illinois",
+                                            "value": "IL"
+                                        },
+                                        {
+                                            "title": "Alabama",
+                                            "value": "AL"
+                                        },
+                                        {
+                                            "title": "Alaska",
+                                            "value": "AK"
+                                        },
+                                        {
+                                            "title": "American Samoa",
+                                            "value": "AS"
+                                        },
+                                        {
+                                            "title": "Arizona",
+                                            "value": "AZ"
+                                        },
+                                        {
+                                            "title": "Arkansas",
+                                            "value": "AR"
+                                        },
+                                        {
+                                            "title": "California",
+                                            "value": "CA"
+                                        },
+                                        {
+                                            "title": "Colorado",
+                                            "value": "CO"
+                                        },
+                                        {
+                                            "title": "Connecticut",
+                                            "value": "CT"
+                                        },
+                                        {
+                                            "title": "Delaware",
+                                            "value": "DE"
+                                        },
+                                        {
+                                            "title": "District of Columbia",
+                                            "value": "DC"
+                                        },
+                                        {
+                                            "title": "Federated States of Micronesia",
+                                            "value": "FM"
+                                        },
+                                        {
+                                            "title": "Florida",
+                                            "value": "FL"
+                                        },
+                                        {
+                                            "title": "Georgia",
+                                            "value": "GA"
+                                        },
+                                        {
+                                            "title": "Guam",
+                                            "value": "GM"
+                                        },
+                                        {
+                                            "title": "Hawaii",
+                                            "value": "HI"
+                                        },
+                                        {
+                                            "title": "Idaho",
+                                            "value": "ID"
+                                        },
+                                        {
+                                            "title": "Indiana",
+                                            "value": "IN"
+                                        },
+                                        {
+                                            "title": "Iowa",
+                                            "value": "IA"
+                                        },
+                                        {
+                                            "title": "Kansas",
+                                            "value": "KS"
+                                        },
+                                        {
+                                            "title": "Kentucky",
+                                            "value": "KY"
+                                        },
+                                        {
+                                            "title": "Louisiana",
+                                            "value": "LA"
+                                        },
+                                        {
+                                            "title": "Maine",
+                                            "value": "ME"
+                                        },
+                                        {
+                                            "title": "Marshall Islands",
+                                            "value": "MH"
+                                        },
+                                        {
+                                            "title": "Maryland",
+                                            "value": "MD"
+                                        },
+                                        {
+                                            "title": "Massachusetts",
+                                            "value": "MA"
+                                        },
+                                        {
+                                            "title": "Michigan",
+                                            "value": "MI"
+                                        },
+                                        {
+                                            "title": "Minnesota",
+                                            "value": "MN"
+                                        },
+                                        {
+                                            "title": "Mississippi",
+                                            "value": "MS"
+                                        },
+                                        {
+                                            "title": "Missouri",
+                                            "value": "MO"
+                                        },
+                                        {
+                                            "title": "Montana",
+                                            "value": "MT"
+                                        },
+                                        {
+                                            "title": "Nebraska",
+                                            "value": "NE"
+                                        },
+                                        {
+                                            "title": "Nevada",
+                                            "value": "NV"
+                                        },
+                                        {
+                                            "title": "New Hampshire",
+                                            "value": "NH"
+                                        },
+                                        {
+                                            "title": "New Jersey",
+                                            "value": "NJ"
+                                        },
+                                        {
+                                            "title": "New Mexico",
+                                            "value": "NM"
+                                        },
+                                        {
+                                            "title": "New York",
+                                            "value": "NY"
+                                        },
+                                        {
+                                            "title": "North Carolina",
+                                            "value": "NC"
+                                        },
+                                        {
+                                            "title": "North Dakota",
+                                            "value": "ND"
+                                        },
+                                        {
+                                            "title": "Northern Mariana Islands",
+                                            "value": "MP"
+                                        },
+                                        {
+                                            "title": "Ohio",
+                                            "value": "OH"
+                                        },
+                                        {
+                                            "title": "Oklahoma",
+                                            "value": "OK"
+                                        },
+                                        {
+                                            "title": "Oregon",
+                                            "value": "OR"
+                                        },
+                                        {
+                                            "title": "Palau",
+                                            "value": "PW"
+                                        },
+                                        {
+                                            "title": "Pennsylvania",
+                                            "value": "PA"
+                                        },
+                                        {
+                                            "title": "Puerto Rico",
+                                            "value": "PR"
+                                        },
+                                        {
+                                            "title": "Rhode Island",
+                                            "value": "RI"
+                                        },
+                                        {
+                                            "title": "South Carolina",
+                                            "value": "SC"
+                                        },
+                                        {
+                                            "title": "South Dakota",
+                                            "value": "SD"
+                                        },
+                                        {
+                                            "title": "Tennessee",
+                                            "value": "TN"
+                                        },
+                                        {
+                                            "title": "Texas",
+                                            "value": "TX"
+                                        },
+                                        {
+                                            "title": "Utah",
+                                            "value": "UT"
+                                        },
+                                        {
+                                            "title": "Vermont",
+                                            "value": "VT"
+                                        },
+                                        {
+                                            "title": "Virgin Islands",
+                                            "value": "VI"
+                                        },
+                                        {
+                                            "title": "Virginia",
+                                            "value": "VA"
+                                        },
+                                        {
+                                            "title": "Washington",
+                                            "value": "WA"
+                                        },
+                                        {
+                                            "title": "West Virginia",
+                                            "value": "WV"
+                                        },
+                                        {
+                                            "title": "Wisconsin",
+                                            "value": "WI"
+                                        },
+                                        {
+                                            "title": "Wyoming",
+                                            "value": "WY"
+                                        }
+                                    ],
+                                    "defaultValue": "IL",
+                                    "textAlign": "left",
+                                    "className": "extra-padding-right"
+                                },
+                                {
+                                    "fieldType": "input",
+                                    "dataType": "text",
+                                    "fieldLabel": "Zip Code",
+                                    "validations": [
+                                        {
+                                            "type": "empty",
+                                            "validationRule": "",
+                                            "errorMessage": "Zip Code is required."
+                                        },
+                                        {
+                                            "type": "integer",
+                                            "validationRule": "^\\d{5}(?:[-]\\d{4})?$",
+                                            "errorMessage": "Please Enter a Valid Zip Code"
+                                        }
+                                    ],
+                                    "placeHolder": "Zip Code",
+                                    "maxLength": "10",
+                                    "name": "zipcode",
+                                    "isRequired": 1,
+                                    "textAlign": "left",
+                                    "className": "extra-padding-both",
+                                    "isAddValidationReq": true
+                                }
+                            ],
+                            "reviewSelectionFields": [
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "Premium Amount :",
+                                    "name": "premiumAmt",
+                                    "className": "reviewPremium"
+                                }
+                            ],
+                            "reviewSelectionPaymentFields": [
+                                {
+                                    "fieldType": "radio",
+                                    "fieldLabel": "Payment Options :",
+                                    "name": "paymentType",
+                                    "className": "reviewPayment",
+                                    "options": [
+                                        {
+                                        "value": "Card",
+                                        "title": "Credit/Debit card"
+                                        },
+                                        {
+                                            "value": "Bank Transfer",
+                                            "title": "Bank Transfer"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "reviewSelectionMailFields": [    
+                                {
+                                    "fieldType": "Paragraph",
+                                    "fieldLabel": "<p class=\"Mail-font-O\"> Or </p>",
+                                    "name": "",
+                                    "className": "review-mail",
+                                    "textAlign": "center",
+                                    "colMd": true
+                                },
+                                {
+                                    "fieldType": "Paragraph",
+                                    "fieldHeader":"<p class=\"Mail-font-h\">Mail Check To:</p>",
+                                    "fieldLabel": "<p class=\"Mail-font-d\">NJ Family Care,<br/>P.O.Box 8485<br/>Tentron,NJ 08650-9912</p>",
+                                    "className": "review-mail"
+                                }
+                            ],
+                            "reviewCardFields": [
+                                {
+                                    "fieldType": "section_header",
+                                    "fieldLabel": "Card Information",
+                                    "className": "section-header"
+                                },
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "Card Holder Name :",
+                                    "name": "cardHolderName",
+                                    "className": ""
+                                },
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "Card Type :",
+                                    "name": "cardType",
+                                    "className": "",
+                                    "skipCol": "offset-md-1"
+                                },
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "Card Number :",
+                                    "name": "cardNumber",
+                                    "className": ""
+                                },
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "Expiration Date :",
+                                    "name": "expDate",
+                                    "className": ""
+                                },
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "Security Code :",
+                                    "name": "securityCode",
+                                    "className": ""
+                                }
+                            ],
+                            "reviewBankAccFields": [
+                                {
+                                    "fieldType": "section_header",
+                                    "fieldLabel": "Bank Transfer Information",
+                                    "name": "",
+                                    "className": "section-header"
+                                },
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "Account Holder Name :",
+                                    "name": "accountHolderName",
+                                    "className": ""
+                                },
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "Routing Number :",
+                                    "name": "routingNumber",
+                                    "className": "",
+                                    "skipCol": "offset-md-1"
+                                },
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "Account Number :",
+                                    "name": "accountNumber",
+                                    "className": ""
+                                },
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "Account Type :",
+                                    "name": "accountType",
+                                    "className": ""
+                                }
+                            ],
+                            "reviewBillingInfo": [
+                                {
+                                    "fieldType": "section_header",
+                                    "fieldLabel": "Billing Information",
+                                    "name": "",
+                                    "className": "section-header"
+                                },
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "Address Line 1 :",
+                                    "name": "addressLine1",
+                                    "className": ""
+                                },
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "Address Line 2 :",
+                                    "name": "addressLine2",
+                                    "className": "",
+                                    "skipCol": "offset-md-1"
+                                },
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "City :",
+                                    "name": "city",
+                                    "className": ""
+                                },
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "State :",
+                                    "name": "state",
+                                    "className": "",
+                                    "options": [
+                                        {
+                                            "title": "Illinois",
+                                            "value": "IL"
+                                        },
+                                        {
+                                            "title": "Alabama",
+                                            "value": "AL"
+                                        },
+                                        {
+                                            "title": "Alaska",
+                                            "value": "AK"
+                                        },
+                                        {
+                                            "title": "American Samoa",
+                                            "value": "AS"
+                                        },
+                                        {
+                                            "title": "Arizona",
+                                            "value": "AZ"
+                                        },
+                                        {
+                                            "title": "Arkansas",
+                                            "value": "AR"
+                                        },
+                                        {
+                                            "title": "California",
+                                            "value": "CA"
+                                        },
+                                        {
+                                            "title": "Colorado",
+                                            "value": "CO"
+                                        },
+                                        {
+                                            "title": "Connecticut",
+                                            "value": "CT"
+                                        },
+                                        {
+                                            "title": "Delaware",
+                                            "value": "DE"
+                                        },
+                                        {
+                                            "title": "District of Columbia",
+                                            "value": "DC"
+                                        },
+                                        {
+                                            "title": "Federated States of Micronesia",
+                                            "value": "FM"
+                                        },
+                                        {
+                                            "title": "Florida",
+                                            "value": "FL"
+                                        },
+                                        {
+                                            "title": "Georgia",
+                                            "value": "GA"
+                                        },
+                                        {
+                                            "title": "Guam",
+                                            "value": "GM"
+                                        },
+                                        {
+                                            "title": "Hawaii",
+                                            "value": "HI"
+                                        },
+                                        {
+                                            "title": "Idaho",
+                                            "value": "ID"
+                                        },
+                                        {
+                                            "title": "Indiana",
+                                            "value": "IN"
+                                        },
+                                        {
+                                            "title": "Iowa",
+                                            "value": "IA"
+                                        },
+                                        {
+                                            "title": "Kansas",
+                                            "value": "KS"
+                                        },
+                                        {
+                                            "title": "Kentucky",
+                                            "value": "KY"
+                                        },
+                                        {
+                                            "title": "Louisiana",
+                                            "value": "LA"
+                                        },
+                                        {
+                                            "title": "Maine",
+                                            "value": "ME"
+                                        },
+                                        {
+                                            "title": "Marshall Islands",
+                                            "value": "MH"
+                                        },
+                                        {
+                                            "title": "Maryland",
+                                            "value": "MD"
+                                        },
+                                        {
+                                            "title": "Massachusetts",
+                                            "value": "MA"
+                                        },
+                                        {
+                                            "title": "Michigan",
+                                            "value": "MI"
+                                        },
+                                        {
+                                            "title": "Minnesota",
+                                            "value": "MN"
+                                        },
+                                        {
+                                            "title": "Mississippi",
+                                            "value": "MS"
+                                        },
+                                        {
+                                            "title": "Missouri",
+                                            "value": "MO"
+                                        },
+                                        {
+                                            "title": "Montana",
+                                            "value": "MT"
+                                        },
+                                        {
+                                            "title": "Nebraska",
+                                            "value": "NE"
+                                        },
+                                        {
+                                            "title": "Nevada",
+                                            "value": "NV"
+                                        },
+                                        {
+                                            "title": "New Hampshire",
+                                            "value": "NH"
+                                        },
+                                        {
+                                            "title": "New Jersey",
+                                            "value": "NJ"
+                                        },
+                                        {
+                                            "title": "New Mexico",
+                                            "value": "NM"
+                                        },
+                                        {
+                                            "title": "New York",
+                                            "value": "NY"
+                                        },
+                                        {
+                                            "title": "North Carolina",
+                                            "value": "NC"
+                                        },
+                                        {
+                                            "title": "North Dakota",
+                                            "value": "ND"
+                                        },
+                                        {
+                                            "title": "Northern Mariana Islands",
+                                            "value": "MP"
+                                        },
+                                        {
+                                            "title": "Ohio",
+                                            "value": "OH"
+                                        },
+                                        {
+                                            "title": "Oklahoma",
+                                            "value": "OK"
+                                        },
+                                        {
+                                            "title": "Oregon",
+                                            "value": "OR"
+                                        },
+                                        {
+                                            "title": "Palau",
+                                            "value": "PW"
+                                        },
+                                        {
+                                            "title": "Pennsylvania",
+                                            "value": "PA"
+                                        },
+                                        {
+                                            "title": "Puerto Rico",
+                                            "value": "PR"
+                                        },
+                                        {
+                                            "title": "Rhode Island",
+                                            "value": "RI"
+                                        },
+                                        {
+                                            "title": "South Carolina",
+                                            "value": "SC"
+                                        },
+                                        {
+                                            "title": "South Dakota",
+                                            "value": "SD"
+                                        },
+                                        {
+                                            "title": "Tennessee",
+                                            "value": "TN"
+                                        },
+                                        {
+                                            "title": "Texas",
+                                            "value": "TX"
+                                        },
+                                        {
+                                            "title": "Utah",
+                                            "value": "UT"
+                                        },
+                                        {
+                                            "title": "Vermont",
+                                            "value": "VT"
+                                        },
+                                        {
+                                            "title": "Virgin Islands",
+                                            "value": "VI"
+                                        },
+                                        {
+                                            "title": "Virginia",
+                                            "value": "VA"
+                                        },
+                                        {
+                                            "title": "Washington",
+                                            "value": "WA"
+                                        },
+                                        {
+                                            "title": "West Virginia",
+                                            "value": "WV"
+                                        },
+                                        {
+                                            "title": "Wisconsin",
+                                            "value": "WI"
+                                        },
+                                        {
+                                            "title": "Wyoming",
+                                            "value": "WY"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "fieldType": "text",
+                                    "fieldLabel": "Zip Code :",
+                                    "name": "zipcode",
+                                    "className": ""
+                                }
+                            ]
+                        },
+                        "paymentDetailsButtons": {
+                            "secondaryButton": [
+                                {
+                                    "id": "2",
+                                    "href": "",
+                                    "name": "paymentDetails",
+                                    "text": "Back",
+                                    "target": "",
+                                    "className": "paymentBack"
+                                }
+                            ],
+                            "primaryButton": [
+                                {
+                                    "id": "2",
+                                    "href": "",
+                                    "name": "paymentNext",
+                                    "text": "Next",
+                                    "target": "",
+                                    "className": "paymentNext"
+                                }
+                            ]
+                        },
+                        "reviewButtons": {
+                            "secondaryButton": [
+                                {
+                                    "id": "3",
+                                    "href": "",
+                                    "name": "reviewBack",
+                                    "text": "Back",
+                                    "target": "",
+                                    "className": "float-left previewBack"
+                                },
+                                {
+                                    "id": "4",
+                                    "href": "",
+                                    "name": "paymentCancel",
+                                    "text": "Cancel payment",
+                                    "target": "",
+                                    "className": "previewCancel"
+                                }
+                            ],
+                            "primaryButton": [
+                                {
+                                    "id": "6",
+                                    "href": "\/user\/payment-confirmation",
+                                    "name": "paymentSubmit",
+                                    "text": "Submit Payment",
+                                    "target": "",
+                                    "className": "previewSubmit"
+                                }
+                            ]
+                        },
+                        "showMelisaaModal": {
+                            "theme": "theme-background-grey",
+                            "modal": [
+                                {
+                                    "id": "8",
+                                    "title": "Verify",
+                                    "paragraph": "",
+                                    "primaryButton": {
+                                        "href": "javascript:void(0)",
+                                        "text": "OK",
+                                        "target": "_self"
+                                    },
+                                    "closeLink": {
+                                        "image_url": "\/src\/resources\/images\/modal_close.png",
+                                        "url": "#closelink",
+                                        "altText": "close",
+                                        "title": ""
+                                    }
+                                }
+                            ]
+                        },
+                        "showModalBackFromPayment": {
+                            "theme": "theme-background-grey",
+                            "modal": [
+                                {
+                                    "id": "7",
+                                    "title": "Are you sure you want to leave this page?",
+                                    "paragraph": "If you do, any information you entered will be lost. Click \"OK\" to continue or click \"CANCEL\" to stay on the current page.",
+                                    "primaryButton": {
+                                        "href": "javascript:void(0)",
+                                        "text": "OK",
+                                        "target": "_self"
+                                    },
+                                    "secondaryButton": {
+                                        "href": "javascript:void(0)",
+                                        "text": "CANCEL",
+                                        "target": "_self"
+                                    },
+                                    "closeLink": {
+                                        "image_url": "\/src\/resources\/images\/modal_close.png",
+                                        "url": "#closelink",
+                                        "altText": "close",
+                                        "title": ""
+                                    }
+                                }
+                            ]
+                        },
+                        "showModalCancelPayment": {
+                            "theme": "theme-background-grey",
+                            "modal": [
+                                {
+                                    "id": "7",
+                                    "title": "Are you sure you want to Cancel the payment?",
+                                    "paragraph": "If you do, any information you entered will be lost. Click \"OK\" to continue or click \"CANCEL\" to stay on the current page.",
+                                    "primaryButton": {
+                                        "href": "javascript:void(0)",
+                                        "text": "OK",
+                                        "target": "_self"
+                                    },
+                                    "secondaryButton": {
+                                        "href": "javascript:void(0)",
+                                        "text": "CANCEL",
+                                        "target": "_self"
+                                    },
+                                    "closeLink": {
+                                        "image_url": "\/src\/resources\/images\/modal_close.png",
+                                        "url": "#closelink",
+                                        "altText": "close",
+                                        "title": ""
+                                    }
+                                }
+                            ]
+                        },
+                        "showModalSubmitErrorFromPayment": {
+                            "theme": "theme-background-grey",
+                            "modal": [
+                                {
+                                    "id": "7",
+                                    "title": "",
+                                    "paragraph": "Premium amount selected for payment cannot be more ",
+                                    "primaryButton": {
+                                        "href": "javascript:void(0)",
+                                        "text": "OK",
+                                        "target": "_self"
+                                    },
+                                    "secondaryButton": {
+                                        "href": "javascript:void(0)",
+                                        "text": "CANCEL",
+                                        "target": "_self"
+                                    },
+                                    "closeLink": {
+                                        "image_url": "\/src\/resources\/images\/modal_close.png",
+                                        "url": "#closelink",
+                                        "altText": "close",
+                                        "title": ""
+                                    }
+                                }
+                            ]
+                        },
+                        "confirmationFormHeaderText": 
+                        {
+                            "fieldType": "Paragraph",
+                            "dataType": "text",
+                            "textAlign": "center",
+                            "defaultValue": "Your payment has been submitted and will be applied to your account within the next 24 hours",
+                            "href": "",
+                            "isRequired": 0,
+                            "className": "dotted-border"
+                        },
+                        "confirmationTabFields": [
+                            {
+                              "type":"currentPayment",
+                              "text": "Amount Paid",
+                              "currency_prefix": "$",
+                              "content-align":"middle"
+                            },
+                            {
+                              "type":"dueDate",
+                              "text": "Payment Date",
+                              "currency_prefix": "$",
+                              "content-align":"middle"
+                            },
+                            {
+                                "type":"referenceId",
+                                "text": "Reference Id",
+                                "currency_prefix": "$",
+                                "content-align":"middle"
+                            }
+                          ],
+                        "confirmationPrimaryButton":[
+                            {
+                               "id":"3992",
+                               "href":"\/user\/dashboard",
+                               "name":"okConfirmation",
+                               "text":"OK",
+                               "target":""
+                            }
+                        ]
+                    },
+                    "className": ""
+                }
+            }
+        }
+    }
+}

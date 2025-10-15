@@ -1,0 +1,120 @@
+{
+    "members": [
+        {
+            "id": "615712",
+            "text": "Memeber 1"
+        },
+        {
+            "id": "615813",
+            "text": "Memeber 2"
+        },
+        {
+            "id": "615914",
+            "text": "Memeber 3"
+        },
+        {
+            "id": "615915",
+            "text": "Memeber 4"
+        },
+        {
+            "id": "615916",
+            "text": "Memeber 5"
+        }
+    ],
+
+    "Benefits": [
+        {
+            "id": "615712",
+            "text": "Copay"
+        },
+        {
+            "id": "615813",
+            "text": "Diabetic Care"
+        },
+        {
+            "id": "615914",
+            "text": "Health Living and Wellness Center"
+        },
+        {
+            "id": "615915",
+            "text": "Help and Transportation",
+            "programId": "P014"
+        },
+        {
+            "id": "615916",
+            "text": "Kids Health"
+        },
+        {
+            "id": "615917",
+            "text": "Pain Management"
+        },
+        {
+            "id": "615918",
+            "text": "How much I have to pay for services"
+        },
+        {
+            "id": "615919",
+            "text": "Pregnancy Care"
+        },
+        {
+            "id": "615920",
+            "text": "Vision Services"
+        },
+        {
+            "id": "615921",
+            "text": "Renal Dialysis"
+        },
+        {
+            "id": "615922",
+            "text": " Mental Health Services"
+        },       
+        {
+            "id": "615923",
+            "text": "If you are taking any medicines or are concerned if a specific brand of medicine is included in the plan’s formulary (preferred drug list)"
+        }
+    ],
+    "content": {
+        "paragraph": {
+            "text": "Please select your household member(s) and then click on the selection box that best fits your needs."
+        },
+        "benefit": {
+            "title": "What Kind of Benefits are important to you?"
+        },
+        "members":  {
+            "title": "Select Plan For"
+        },
+        "carousel":  {
+            "mainTitle": "Four plans are available in your area. Select the plan, which best matches your need"
+            
+
+        },
+        "carouselCard":{
+            "accordionTitle": " Select all Benefits & Details"
+        },
+        "viewDetailsButton": 
+            {
+                "id": "568",
+                "href": "#",
+                "text": "View Details",
+                "target": "",
+                "name": "viewdetails",
+                "className": "btn-dark small ripple btn btn-primary",
+                "isDisabled":true,
+                "buttonType" : "button"
+        },
+        "compareButton": 
+        {
+            "id": "568",
+            "href": "#",
+            "text": "Compare",
+            "target": "",
+            "name": "compare",
+            "className": "btn-dark small ripple btn btn-primary compare-btn",
+            "isDisabled":true,
+            "buttonType" : "button",
+            "compareTitle": "Click up to 3 plans to compare"
+        }
+
+        
+    }
+}

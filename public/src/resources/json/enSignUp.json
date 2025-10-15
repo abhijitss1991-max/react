@@ -1,0 +1,1221 @@
+{
+	"statusCode": 200,
+	"timestamp": 1566799524,
+	"message": "SUCCESSFULLY DATA FETCHED",
+	"data": {
+		"stateId": "GA",
+		"languageId": "en",
+		"screenName": "Create account",
+		"pageId": "page99",
+		"pageName": "Create account page",
+		"content": {
+			"header": {
+				"config": {
+					"id": "43",
+					"align": "center",
+					"theme": "theme-background-light"
+				},
+				"content": {
+					"logoDetails": {
+						"items": [
+							{
+								"id": "4",
+								"url": "/src/resources/images/state_logo.png",
+								"altText": "Test",
+								"title": "test",
+								"textAlign": "center",
+								"href": "http://dhhs.ne.gov/Pages/default.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"navigationDetails": {
+						"theme": "theme-background-light",
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "880",
+								"text": "HOME",
+								"href": "/home",
+								"highlight": true,
+								"target": "_self"
+							},
+							{
+								"id": "881",
+								"text": "LOGIN",
+								"href": "#",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "882",
+								"text": "CREATE ACCOUNT",
+								"href": "#",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "883",
+								"text": "HELP",
+								"href": "/help",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "884",
+								"text": "ABOUT US",
+								"href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+								"highlight": false,
+								"target": "_blank"
+							}
+						]
+					},
+					"languageDetails": {
+						"textAlign": "right",
+						"defaultLang": {
+							"value": "en",
+							"title": "English"
+						},
+						"options": [
+							{
+								"value": "en",
+								"title": "English"
+							},
+							{
+								"value": "vi",
+								"title": "Tiếng Việt"
+							},
+							{
+								"value": "uk",
+								"title": "АНГЛІЙСЬКА"
+							},
+							{
+								"value": "ru",
+								"title": "русский"
+							},
+							{
+								"value": "es",
+								"title": "ESPAÑOLA"
+							},
+							{
+								"value": "pt",
+								"title": "Português"
+							},
+							{
+								"value": "zh",
+								"title": "英语"
+							}
+						]
+					}
+				}
+			},
+			"footer": {
+				"config": {
+					"id": "52",
+					"align": "center",
+					"theme": "theme-background-dark-grey"
+				},
+				"content": {
+					"mainContent": {
+						"textAlign": "left",
+						"headline": {
+							"text": "State Information"
+						},
+						"text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+					},
+					"contactDetails": {
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "18",
+								"text": "Call Us",
+								"iconDetails": {
+									"url": "/src/resources/images/phone_icon.png"
+								},
+								"altText": "Call Us",
+								"title": "Call Us",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							},
+							{
+								"id": "20",
+								"text": "Email Us",
+								"iconDetails": {
+									"url": "/src/resources/images/email_icon.png"
+								},
+								"altText": "Email Us",
+								"title": "Email Us",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							}
+						]
+					},
+					"policyLinks": {
+						"textAlign": "center",
+						"items": [
+							{
+								"id": "22",
+								"text": "Privacy Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "23",
+								"text": "Accessibility Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "24",
+								"text": "Non-discrimination Policy",
+								"href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"copyright": {
+						"textAlign": "center",
+						"text": "&copy; 2012-2019. All Rights Reserved."
+					}
+				}
+			},
+			"banner": {
+				"config": {
+					"id": "152",
+					"align": "right",
+					"theme": "theme-background-dark",
+					"bannerImage": {
+						"alt": "banner image",
+						"title": "banner image",
+						"url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+					},
+					"height": "short"
+				},
+				"content": {
+					"headline": {
+						"text": "Review your answers and make any corrections before submitting."
+					},
+					"paragraph": {
+						"text": ""
+					},
+					"primaryButton": {
+						"id": "876",
+						"href": "#",
+						"text": "",
+						"target": "_self"
+					},
+					"hatchText": {
+						"text": ""
+					},
+					"modal": {
+						"id": "876",
+						"title": "",
+						"paragraph": "",
+						"primaryButton": {
+							"id": "876",
+							"href": "#",
+							"text": "",
+							"target": ""
+						},
+						"closeLink": {
+							"image_url": "",
+							"url": "",
+							"altText": "",
+							"title": ""
+						}
+					}
+				},
+				"className": ""
+			},
+			"createAccount": {
+				"config": {
+					"id": "146",
+					"align": "center",
+					"theme": "theme-background-light",
+					"height": "tall"
+				},
+				"content": {
+					"id": "211",
+					"headline": {
+						"text": "Create an Account",
+						"iconDetails": {
+							"url": "/src/resources/images/create_account_icon.png",
+							"altText": "Account"
+						}
+					},
+					"primaryFields": [
+						{
+							"fieldType": "paragraph",
+							"dataType": "text",
+							"fieldLabel": "",
+							"validations": [],
+							"placeHolder": "",
+							"textAlign": "right",
+							"defaultValue": "All fields with <span class=\"MuiFormLabel-asterisk\">*</span> are mandatory",
+							"hint": "",
+							"name": "",
+							"isRequired": 0,
+							"prefix": "",
+							"suffix": "",
+							"options": [],
+							"minLength": "",
+							"maxLength": "",
+							"minValue": "",
+							"maxValue": ""
+						},
+						{
+							"fieldType": "input",
+							"dataType": "text",
+							"fieldLabel": "First Name",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Provide a First Name"
+								}
+							],
+							"placeHolder": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"hint": "",
+							"name": "firstName",
+							"isRequired": 1,
+							"prefix": "",
+							"suffix": "",
+							"options": [],
+							"minLength": "",
+							"maxLength": "",
+							"minValue": "",
+							"maxValue": ""
+						},
+						{
+							"fieldType": "input",
+							"dataType": "text",
+							"fieldLabel": "Last Name",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Provide a Last Name"
+								}
+							],
+							"placeHolder": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"hint": "",
+							"name": "lastName",
+							"isRequired": 1,
+							"prefix": "",
+							"suffix": "",
+							"options": [],
+							"minLength": "",
+							"maxLength": "",
+							"minValue": "",
+							"maxValue": ""
+						},
+						{
+							"fieldType": "input",
+							"dataType": "text",
+							"fieldLabel": "Email",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Provide an email address"
+								},
+								{
+									"type": "email",
+									"validationRule": "^(\\w+((-\\w+)|(\\.\\w+))*\\@[A-Za-z0-9]+((\\.)[A-Za-z0-9]+)*\\.[A-Za-z0-9]{2,4})$",
+									"errorMessage": "Provide a valid email address"
+								},
+								{
+									"type": "uniqueNameEmail",
+									"validationRule": "",
+									"errorMessage": "The combination of First name, Last name and Email Address you entered is already present in our System. You may choose to enter a different Email Address for creating an account or you can click on the \"Back to Login\" link and choose the \"Forgot Password\" link to reset your password. Please understand if you create a new account the program information you have connected to your current account will not be available in your new account."
+								}
+							],
+							"placeHolder": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"hint": "",
+							"name": "emailId",
+							"isRequired": 1,
+							"prefix": "",
+							"suffix": "",
+							"options": [],
+							"minLength": "",
+							"maxLength": "",
+							"minValue": "",
+							"maxValue": ""
+						},
+						{
+							"fieldType": "input",
+							"dataType": "text",
+							"fieldLabel": "Mobile",
+							"validations": [
+								{
+									"type": "integer",
+									"validationRule": "^[0-9]{10}$",
+									"errorMessage": "Provide a 10 digit mobile number"
+								},
+								{
+									"type": "contactViaMobile",
+									"validationRule": "",
+									"errorMessage": "Provide a Mobile number"
+								}
+							],
+							"placeHolder": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"hint": "",
+							"name": "mobileNumber",
+							"isRequired": 0,
+							"prefix": "",
+							"suffix": "",
+							"options": [],
+							"minLength": "",
+							"maxLength": "",
+							"minValue": "",
+							"maxValue": ""
+						},
+						{
+							"fieldType": "input",
+							"dataType": "text",
+							"fieldLabel": "Zip Code",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Provide 5 digit Zip Code"
+								},
+								{
+									"type": "integer",
+									"validationRule": "^[0-9]{5}$",
+									"errorMessage": "Provide 5 digit Zip Code"
+								}
+							],
+							"placeHolder": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"hint": "",
+							"name": "zipCode",
+							"isRequired": 1,
+							"prefix": "",
+							"suffix": "",
+							"options": [],
+							"minLength": "",
+							"maxLength": "5",
+							"minValue": "",
+							"maxValue": ""
+						}
+					],
+					"contactMethod": {
+						"headline": {
+							"text": "How can we contact you?"
+						},
+						"fields": [
+							{
+								"fieldType": "checkbox",
+								"dataType": "",
+								"fieldLabel": "Email",
+								"validations": [
+									{
+										"type": "empty",
+										"validationRule": "",
+										"errorMessage": "Field can not be left blank"
+									}
+								],
+								"placeHolder": "",
+								"textAlign": "left",
+								"defaultValue": "",
+								"hint": "",
+								"name": "contactViaEmail",
+								"isRequired": 0,
+								"prefix": "",
+								"suffix": "",
+								"options": [],
+								"minLength": "",
+								"maxLength": "",
+								"minValue": "",
+								"maxValue": ""
+							},
+							{
+								"fieldType": "checkbox",
+								"dataType": "",
+								"fieldLabel": "Mobile",
+								"validations": [
+									{
+										"type": "empty",
+										"validationRule": "",
+										"errorMessage": "Field can not be left blank"
+									}
+								],
+								"placeHolder": "",
+								"textAlign": "left",
+								"defaultValue": "",
+								"hint": "",
+								"name": "contactViaMobile",
+								"isRequired": 0,
+								"prefix": "",
+								"suffix": "",
+								"options": [],
+								"minLength": "",
+								"maxLength": "",
+								"minValue": "",
+								"maxValue": ""
+							}
+						]
+					},
+					"userLoginDetails": [
+						{
+							"fieldType": "input",
+							"dataType": "text",
+							"fieldLabel": "User Id",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Select an User ID"
+								},
+								{
+									"type": "characterMismatch",
+									"validationRule": "^[a-zA-Z0-9_\\.]{8,}$",
+									"errorMessage": "User ID must be alteast eight(8) characters"
+								},
+								{
+									"type": "duplicate",
+									"validationRule": "",
+									"errorMessage": "User ID already exists, select another User ID"
+								}
+							],
+							"placeHolder": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"hint": "",
+							"name": "userId",
+							"isRequired": 1,
+							"prefix": "",
+							"suffix": "",
+							"options": [],
+							"minLength": "",
+							"maxLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"guidelineInfo": {
+								"config": {
+									"theme": "guidelineInfo",
+									"id": "",
+									"align": "left"
+								},
+								"content": {
+									"title": "User Id Guidelines:",
+									"iconDetails": {
+										"url": "/src/resources/images/info_icon.png",
+										"altText": "info"
+									},
+									"guidelines": [
+										"User Id must be alteast eight(8) characters",
+										"User Id is not case sensitive"
+									]
+								}
+							}
+						},
+						{
+							"fieldType": "input",
+							"dataType": "password",
+							"fieldLabel": "Password",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Select a Password"
+								},
+								{
+									"type": "characterMismatch",
+									"validationRule": "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[#$^+=!*()@%&]).{10,32}$",
+									"errorMessage": "Follow Password guidelines when selecting your password"
+								},
+								{
+									"type": "strengthStrong",
+									"validationRule": "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[#$^+=!*()@%&]).{10,32}$",
+									"errorMessage": ""
+								},
+								{
+									"type": "strengthMedium",
+									"validationRule": "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[#$^+=!*()@%&]).{10,}$",
+									"errorMessage": ""
+								},
+								{
+									"type": "strengthWeakChar",
+									"validationRule": "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[#$^+=!*()@%&]).{4,}$",
+									"errorMessage": ""
+								},
+								{
+									"type": "strengthWeakCharSize",
+									"validationRule": "10&&32",
+									"errorMessage": ""
+								}
+							],
+							"placeHolder": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"hint": "",
+							"name": "password",
+							"isRequired": 1,
+							"prefix": "",
+							"suffix": "",
+							"options": [],
+							"minLength": "",
+							"maxLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"guidelineInfo": null
+						},
+						{
+							"fieldType": "checkbox",
+							"dataType": "",
+							"fieldLabel": "Show Password",
+							"validations": [],
+							"placeHolder": "",
+							"textAlign": "right",
+							"defaultValue": "",
+							"hint": "",
+							"name": "showPassword",
+							"isRequired": 0,
+							"prefix": "",
+							"suffix": "",
+							"options": [],
+							"minLength": "",
+							"maxLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"guidelineInfo": null
+						},
+						{
+							"fieldType": "progressbar",
+							"dataType": "",
+							"fieldLabel": "Password Strength",
+							"validations": [],
+							"placeHolder": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"hint": "",
+							"name": "passwordStrength",
+							"isRequired": 0,
+							"prefix": "",
+							"suffix": "",
+							"options": [],
+							"minLength": "",
+							"maxLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"guidelineInfo": {
+								"config": {
+									"theme": "guidelineInfo",
+									"id": "",
+									"align": "left"
+								},
+								"content": {
+									"title": "Password Guidelines",
+									"iconDetails": {
+										"url": "/src/resources/images/info_icon.png",
+										"altText": "info"
+									},
+									"guidelines": [
+										"Must be 10 to 32 characters",
+										"Password is case-sensitive",
+										"Must include at least one upper case, one lower case, one number, and one special character.",
+										"Allowable Special characters are: question mark (?), pound sign (#), at sign (@), underscore (_), equal sign (=), dollar sign ($), colon (:), hyphen (-), or period (.)"
+									]
+								}
+							}
+						},
+						{
+							"fieldType": "input",
+							"dataType": "password",
+							"fieldLabel": "Confirm  Password",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Your passwords must match"
+								},
+								{
+									"type": "passwordMatch",
+									"validationRule": "",
+									"errorMessage": "Your passwords must match"
+								}
+							],
+							"placeHolder": "",
+							"textAlign": "left",
+							"defaultValue": "",
+							"hint": "",
+							"name": "confirmPassword",
+							"isRequired": 1,
+							"prefix": "",
+							"suffix": "",
+							"options": [],
+							"minLength": "",
+							"maxLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"guidelineInfo": null
+						},
+						{
+							"fieldType": "checkbox",
+							"dataType": "",
+							"fieldLabel": "Show Password",
+							"validations": [],
+							"placeHolder": "",
+							"textAlign": "right",
+							"defaultValue": "",
+							"hint": "",
+							"name": "showConfirmPassword",
+							"isRequired": 0,
+							"prefix": "",
+							"suffix": "",
+							"options": [],
+							"minLength": "",
+							"maxLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"guidelineInfo": null
+						}
+					],
+					"securityQuestions": {
+						"headline": {
+							"text": "Answer the security questions below:"
+						},
+						"fields": [
+							{
+								"questionId": "1",
+								"subFields": [
+									{
+										"fieldType": "select",
+										"dataType": "",
+										"fieldLabel": "Choose a Security Question",
+										"validations": [
+											{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Select your Security question"
+											}
+										],
+										"placeHolder": "",
+										"textAlign": "left",
+										"defaultValue": "q0",
+										"hint": "",
+										"name": "questionId",
+										"isRequired": 1,
+										"prefix": "",
+										"suffix": "",
+										"options": [
+											{
+												"value": "q0",
+												"title": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>"
+											},
+											{
+												"value": "q1",
+												"title": "Who is your favorite actor?"
+											},
+											{
+												"value": "q2",
+												"title": "What is the name of your high school?"
+											},
+											{
+												"value": "q3",
+												"title": "What is your favorite movie?"
+											},
+											{
+												"value": "q4",
+												"title": "What street did you grow up on?"
+											},
+											{
+												"value": "q5",
+												"title": "What is your favorite social media website?"
+											},
+											{
+												"value": "q6",
+												"title": "What is your mother's maiden name?"
+											},
+											{
+												"value": "q7",
+												"title": "What was your favorite place to visit as a child?"
+											},
+											{
+												"value": "q8",
+												"title": "In what city were you born?"
+											},
+											{
+												"value": "q9",
+												"title": "What is the name of your favorite pet?"
+											}
+										],
+										"minLength": "",
+										"maxLength": "",
+										"minValue": "",
+										"maxValue": ""
+									},
+									{
+										"fieldType": "input",
+										"dataType": "text",
+										"fieldLabel": "Type your answer",
+										"validations": [
+											{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Provide an answer to your selected security question"
+											}
+										],
+										"placeHolder": "",
+										"textAlign": "left",
+										"defaultValue": "",
+										"hint": "",
+										"name": "answer",
+										"isRequired": 1,
+										"prefix": "",
+										"suffix": "",
+										"options": [],
+										"minLength": "",
+										"maxLength": "",
+										"minValue": "",
+										"maxValue": ""
+									}
+								]
+							},
+							{
+								"questionId": "2",
+								"subFields": [
+									{
+										"fieldType": "select",
+										"dataType": "",
+										"fieldLabel": "Choose a security a question",
+										"validations": [
+											{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Select your Security question"
+											}
+										],
+										"placeHolder": "",
+										"textAlign": "left",
+										"defaultValue": "q0",
+										"hint": "",
+										"name": "questionId",
+										"isRequired": 1,
+										"prefix": "",
+										"suffix": "",
+										"options": [
+											{
+												"value": "q0",
+												"title": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>"
+											},
+											{
+												"value": "q1",
+												"title": "Who is your favorite actor?"
+											},
+											{
+												"value": "q2",
+												"title": "What is the name of your high school?"
+											},
+											{
+												"value": "q3",
+												"title": "What is your favorite movie?"
+											},
+											{
+												"value": "q4",
+												"title": "What street did you grow up on?"
+											},
+											{
+												"value": "q5",
+												"title": "What is your favorite social media website?"
+											},
+											{
+												"value": "q6",
+												"title": "What is your mother's maiden name?"
+											},
+											{
+												"value": "q7",
+												"title": "What was your favorite place to visit as a child?"
+											},
+											{
+												"value": "q8",
+												"title": "In what city were you born?"
+											},
+											{
+												"value": "q9",
+												"title": "What is the name of your favorite pet?"
+											}
+										],
+										"minLength": "",
+										"maxLength": "",
+										"minValue": "",
+										"maxValue": ""
+									},
+									{
+										"fieldType": "input",
+										"dataType": "text",
+										"fieldLabel": "Type your answer",
+										"validations": [
+											{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Provide an answer to your selected security question"
+											}
+										],
+										"placeHolder": "",
+										"textAlign": "left",
+										"defaultValue": "",
+										"hint": "",
+										"name": "answer",
+										"isRequired": 1,
+										"prefix": "",
+										"suffix": "",
+										"options": [],
+										"minLength": "",
+										"maxLength": "",
+										"minValue": "",
+										"maxValue": ""
+									}
+								]
+							},
+							{
+								"questionId": "3",
+								"subFields": [
+									{
+										"fieldType": "select",
+										"dataType": "",
+										"fieldLabel": "Choose a security a question",
+										"validations": [
+											{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Select your Security question"
+											}
+										],
+										"placeHolder": "",
+										"textAlign": "left",
+										"defaultValue": "q0",
+										"hint": "",
+										"name": "questionId",
+										"isRequired": 1,
+										"prefix": "",
+										"suffix": "",
+										"options": [
+											{
+												"value": "q0",
+												"title": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>"
+											},
+											{
+												"value": "q1",
+												"title": "Who is your favorite actor?"
+											},
+											{
+												"value": "q2",
+												"title": "What is the name of your high school?"
+											},
+											{
+												"value": "q3",
+												"title": "What is your favorite movie?"
+											},
+											{
+												"value": "q4",
+												"title": "What street did you grow up on?"
+											},
+											{
+												"value": "q5",
+												"title": "What is your favorite social media website?"
+											},
+											{
+												"value": "q6",
+												"title": "What is your mother's maiden name?"
+											},
+											{
+												"value": "q7",
+												"title": "What was your favorite place to visit as a child?"
+											},
+											{
+												"value": "q8",
+												"title": "In what city were you born?"
+											},
+											{
+												"value": "q9",
+												"title": "What is the name of your favorite pet?"
+											}
+										],
+										"minLength": "",
+										"maxLength": "",
+										"minValue": "",
+										"maxValue": ""
+									},
+									{
+										"fieldType": "input",
+										"dataType": "text",
+										"fieldLabel": "Type your answer",
+										"validations": [
+											{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Provide an answer to your selected security question"
+											}
+										],
+										"placeHolder": "",
+										"textAlign": "left",
+										"defaultValue": "",
+										"hint": "",
+										"name": "answer",
+										"isRequired": 1,
+										"prefix": "",
+										"suffix": "",
+										"options": [],
+										"minLength": "",
+										"maxLength": "",
+										"minValue": "",
+										"maxValue": ""
+									}
+								]
+							}
+						]
+					},
+					"termAndConditions": {
+						"headline": {
+							"text": "Terms and Conditions"
+						},
+						"fields": [
+							{
+								"fieldType": "paragraph",
+								"dataType": "text",
+								"fieldLabel": "",
+								"validations": [],
+								"placeHolder": "",
+								"textAlign": "right",
+								"defaultValue": "All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory All fields with are mandatory",
+								"hint": "",
+								"name": "",
+								"isRequired": 0,
+								"prefix": "",
+								"suffix": "",
+								"options": [],
+								"minLength": "",
+								"maxLength": "",
+								"minValue": "",
+								"maxValue": ""
+							},
+							{
+								"fieldType": "checkbox",
+								"dataType": "",
+								"fieldLabel": "I agree to the Terms and Conditions <span class=\"MuiFormLabel-asterisk\">*</span>",
+								"validations": [
+									{
+										"type": "empty",
+										"validationRule": "",
+										"errorMessage": "You must accept the Terms and Conditions to create your account."
+									}
+								],
+								"placeHolder": "",
+								"textAlign": "left",
+								"defaultValue": "",
+								"hint": "",
+								"name": "isAgreeTermsAndConditions",
+								"isRequired": 1,
+								"prefix": "",
+								"suffix": "",
+								"options": [],
+								"minLength": "",
+								"maxLength": "",
+								"minValue": "",
+								"maxValue": ""
+							}
+						]
+					},
+					"primaryButton": [{
+						"id": "857",
+						"href": "#",
+						"text": "CREATE ACCOUNT",
+						"target": "",
+						"name": "createAccountButton"
+					}],
+					"backToLoginLink": [{
+						"id": "858",
+						"href": "/login",
+						"text": "Back to login",
+						"target": "",
+						"name": "backToLogin"
+					}],
+					"benefits": {
+						"headline": {
+							"text": "With an account you can:"
+						},
+						"textAlign": "left",
+						"items": [
+							{
+								"id": "59",
+								"text": "Apply for benefits",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "Apply for benefits"
+								},
+								"title": "Apply for benefits"
+							},
+							{
+								"id": "62",
+								"text": "Check application status",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "Check application status"
+								},
+								"title": "Check application status"
+							},
+							{
+								"id": "65",
+								"text": "Renew your benefits",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "Renew your benefits"
+								},
+								"title": "Renew your benefits"
+							},
+							{
+								"id": "60",
+								"text": "Report changes to your case",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "Report changes to your case"
+								},
+								"title": "Report changes to your case"
+							},
+							{
+								"id": "63",
+								"text": "View notices",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "View notices"
+								},
+								"title": "View notices"
+							},
+							{
+								"id": "66",
+								"text": "Upload documents",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "Upload documents"
+								},
+								"title": "Upload documents"
+							},
+							{
+								"id": "61",
+								"text": "Link to benefits you already have",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "Link to benefits you already have"
+								},
+								"title": "Link to benefits you already have"
+							},
+							{
+								"id": "64",
+								"text": "Check premium information",
+								"iconDetails": {
+									"url": "/src/resources/images/white_tick.png",
+									"altText": "Check premium information"
+								},
+								"title": "Check premium information"
+							}
+						]
+					},
+					"modal": [
+						{
+							"submitModal": {
+								"id": "1702",
+								"title": "",
+								"iconDetails": {
+									"url": "/src/resources/images/success_icon.png",
+									"altText": "success"
+								},
+								"primaryButton": {
+									"id": "1704",
+									"href": "#",
+									"text": "OK",
+									"target": "_self",
+									"name": "okButton"
+								},
+								"closeLink": {
+									"id": "1705",
+									"altText": "close",
+									"title": "close",
+									"image_url": "/src/resources/images/modal_close.png",
+									"url": "#closelink"
+								},
+								"paragraph": "Account created successfully",
+								"guidelineInfo": {
+									"config": {
+										"theme": "success-info",
+										"id": "",
+										"align": "left"
+									},
+									"content": {
+										"title": "",
+										"iconDetails": {
+											"url": "",
+											"altText": ""
+										},
+										"guidelines": [
+											"You must keep your User ID and password confidential.",
+											"Do not share your login credentials with other people.",
+											"You must change your password every 90 (#?) days"
+										]
+									}
+								}
+							},
+							"usedNameEmail": {
+								"id": "1702",
+								"title": "",
+								"iconDetails": {
+									"url": "/src/resources/images/error_icon_lg.png",
+									"altText": "error"
+								},
+								"primaryButton": {
+									"id": "1704",
+									"href": "#",
+									"text": "OK",
+									"target": "_self",
+									"name": "okButton"
+								},
+								"closeLink": {
+									"id": "1705",
+									"altText": "close",
+									"title": "close",
+									"image_url": "/src/resources/images/modal_close.png",
+									"url": "#closelink"
+								},
+								"paragraph": "The combination of First name, Last name and Email Address you entered is already present in our System. You may choose to enter a different Email Address for creating an account or you can click on the “Back to Login” link and choose the \"Forgot Password\" link to reset your password. Please understand if you create a new account the program information you have connected to your current account will not be available in your new account.",
+								"guidelineInfo": null
+							},
+							"usedUserId": {
+								"id": "1703",
+								"title": "",
+								"iconDetails": {
+									"url": "/src/resources/images/error_icon_lg.png",
+									"altText": "error"
+								},
+								"primaryButton": {
+									"id": "1704",
+									"href": "#",
+									"text": "OK",
+									"target": "_self",
+									"name": "okButton"
+								},
+								"closeLink": {
+									"id": "1705",
+									"altText": "close",
+									"title": "close",
+									"image_url": "/src/resources/images/modal_close.png",
+									"url": "#closelink"
+								},
+								"paragraph": "User ID already exists, select  another User ID",
+								"guidelineInfo": null
+							}
+						}
+					]
+				}
+			}
+		}
+	}
+}

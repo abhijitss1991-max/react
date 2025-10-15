@@ -1,0 +1,126 @@
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+
+@black: #000;
+@dark-blue: #274463;
+@light-green: #00b4a0;
+@green: #00837b;
+@dark-green: #007372;
+@darker-green: #005A64;
+@light-grey: #f4f4f4;
+@grey: #dadddc;
+@dark-grey: #555b5a;
+@light-blue: #0047ba;
+@mid-grey: #7B7B7B;
+@mid-light-grey: #96A0AC;
+@darker-grey: #333333;
+@white: #fff;
+@light-white: #F0F0F0;
+@yellow: #ffcc00;
+@orange: #ff8700;
+@overlay-dark: rgba(0, 0, 0, 0.5);
+@box-shadow: #c0c3c2;
+@banner-overlay: #fffcf2;
+@error-red: #C92500;
+@grey-border: #AAAFB9;
+@yellow-dark: #ffbf00;
+@sky-blue: #468CFF;
+@grey-disabled: #9F9FBF;
+@invalid-white: #F0F0F000;
+
+@font-family: "Open Sans", Arial, sans-serif;
+
+@font-size-10: 10px;
+@font-size-11: 11px;
+@font-size-12: 12px;
+@font-size-13: 13px;
+@font-size-14: 14px;
+@font-size-15: 15px;
+@font-size-16: 16px;
+@font-size-17: 17px;
+@font-size-18: 18px;
+@font-size-20: 20px;
+@font-size-21: 21px;
+@font-size-24: 24px;
+@font-size-30: 30px;
+@font-size-36: 36px;
+
+/****************** btn variables*****************************/
+@btn-font-weight: 500;
+@btn-font-size: 18px;
+@btn-border: 1px solid @dark-blue;
+@btn-active-border: 2px solid @dark-blue;
+@btn-focus-border: 2px solid @sky-blue;
+
+@btn-outline-dark-border: 2px solid @dark-blue;
+
+@btn-light-font-weight: 600;
+@btn-light-border: none;
+
+@btn-transperant-outline-light-font-color: @white;
+@btn-transperant-outline-light-border: 2px solid @white;
+@btn-transperant-outline-light-font-size: 14px;
+
+@btn-transperant-outline-dark-font-color: @dark-blue;
+@btn-transperant-outline-dark-border: 2px solid @dark-blue;
+@btn-transperant-outline-dark-font-size: 14px;
+
+/************ Checkbox & Radio button variables ************/
+@checkbox-focus-border: 2px solid @dark-blue;
+@radio-focus-border: 2px solid @dark-blue;
+
+/************ Responsive variables ************/
+@mobile: ~"(max-width: 767px)";
+@large-screen: ~"(min-width: 1281px)";
+@ipad-portrait: ~"(min-device-width: 768px) and (max-device-width: 1024px) and (orientation: portrait) and (-webkit-min-device-pixel-ratio: 1)";
+@ipad-landscape: ~"(min-device-width: 768px) and (max-device-width: 1024px) and (orientation: landscape) and (-webkit-min-device-pixel-ratio: 1)";
+/************  Responsive variables ************/
+
+
+/************ Fonts for questions and form ************/
+@normal-font-size: 24px;
+@normal-font-weight: 400;
+@small-font-size: 18px;
+@small-font-weight: 400;
+
+.button(
+    @font-color: @white,
+    @background-color: @dark-blue,
+    @border: @btn-border,
+    @focus-background-color: @dark-blue,
+    @focus-font-color: @white,
+    @focus-border: @btn-focus-border,
+    @active-border: @btn-active-border,
+    @font-weight: @btn-font-weight,
+    @font-size: @btn-font-size
+) {
+  padding: 18px 62px;
+  text-transform: uppercase;
+  font-family: @font-family;
+  font-weight: @font-weight;
+  font-size: @font-size;
+  color: @font-color;
+  background-color: @background-color;
+  border: @border;
+
+  &:focus, &:active, &:hover, &:active:focus,
+  &:not(:disabled):not(.disabled).active,
+  &:not(:disabled):not(.disabled):active{
+    box-shadow: none !important;
+    background-color: @focus-background-color;
+    border: @active-border;
+    color: @focus-font-color;
+  }
+
+  &:focus, &:active:focus, &:focus:hover {
+	border: @focus-border;
+  }
+  @media (max-width: 767px) {
+    padding: 14px 30px;
+    display: block;
+    width: 100%;
+  }
+}

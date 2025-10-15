@@ -1,0 +1,367 @@
+@import '../../resources/constants.less';
+
+.modal {
+	.modal-content {
+		.modal-header {
+			.modal-title {
+				font-size: 22px;
+			}
+		}
+		.modal-body {
+			.addressRadio {
+				.MuiFormControlLabel-root {
+					border: 1px dashed @grey;
+					background: @light-grey
+				}
+			}
+		}
+	}
+}
+.meMyHousehold {
+	padding: 0px 10px;
+	border: 1px solid @grey;
+	font-size: @font-size-18;
+	color: @black;
+	font-family: @font-family;
+	.section-group{
+		position: relative;
+		border: 1px dashed @grey;
+		padding: 10px;
+		margin: 20px 15px;
+		.btn-section {
+			position: absolute;
+			bottom: -15px;
+			right: 40px;
+			background-color: @dark-blue;
+			color: @white;
+			font-size: 12px;
+			padding: 5px 10px;
+			text-transform: capitalize;
+			border: none;
+		}
+		.btn-section:focus {
+			border: 2px solid @sky-blue;
+		}
+		@media (max-width: 767.98px) and (min-width: 576px) {
+			.btn-section {
+				width: auto;
+			}
+		}
+		@media (max-width: 575.98px) {
+			.btn-section {
+				width: 100%;
+    			right: 0%;
+			}
+		}
+	}
+	.meMyHousehold-instructions {
+		margin: 15px 0px;
+	}
+	.meMyHousehold-section {
+		.meMyHousehold-sectionHeader {
+			padding: 0px 30px;
+			@media all and (-ms-high-contrast: none), (-ms-high-contrast: active) {
+				margin-top: 45px;
+			}
+		}
+		.meMyHousehold-table-section {
+			margin: 20px 0px;
+		}
+		.meMyHousehold-sectionContent {
+			@media all and (-ms-high-contrast: none), (-ms-high-contrast: active) {
+				.addMore .addMore-content .addMore-button span {
+					left:0px!important;
+				}
+
+				.disclaimer {
+					margin: 40px 0px!important;
+				}
+			}
+			#select-authorizedRepresentativeState {
+				color: @black;
+			}
+			#select-applicationCouncilorState {
+				color: @black;
+			}
+			.btn-outline-dark {
+				.button(
+				  @font-color: @dark-blue,
+				  @background-color: @white,
+				  @border: @btn-outline-dark-border,
+				  @focus-background-color: @white,
+				  @focus-font-color: @dark-blue,
+				  @active-border: @btn-outline-dark-border,
+				  @font-weight: @btn-font-weight,
+				  @font-size: @btn-font-size
+				);
+		  	}
+			input {
+				// pointer-events: none;
+			}
+			.select {
+				.MuiInputLabel-formControl {
+					// commented by Nirupam for design fixing
+					// top: 12px;
+					white-space: nowrap;
+					text-overflow: ellipsis;
+					overflow: hidden;
+					width: inherit;
+					padding: 0 10px 0 0;
+				}
+				.MuiInputBase-input{
+					color: @black;
+				}
+				@media all and (-ms-high-contrast: none), (-ms-high-contrast: active) {
+					// IE10+ CSS here
+					.MuiInput-underline{
+						margin-top: 50px!important;
+					}
+					.MuiSelect-select{
+						margin-bottom: 33px!important;
+					}
+					.MuiSelect-icon{
+						transform: translateY(-16px);
+					}
+				}
+			}
+			.select, .multiSelect, .addMore .addMore-content .addMore-input {
+				label + .MuiInput-formControl {
+					margin-top: 16px;
+				}
+			}
+			.select, .multiSelect {
+				.MuiFormControl-root{
+					.MuiFormLabel-root.select-headline, .MuiFormLabel-root.multiSelect-headline {
+						margin: 6px 0px;
+						font-weight: 600;
+						font-size: @font-size-18;
+						color: @black;
+						.bracket-text {
+							font-size: 14px;
+							font-weight: 400;
+						}
+					}
+					label {
+						color : @dark-grey;
+						padding-bottom: 3px;
+					}
+				}
+				label + .MuiInput-formControl {
+					padding: 0;
+				}
+			}
+			.date {
+				.MuiInputBase-adornedEnd {
+					width: 100%;
+				}
+			}
+			.date_label{
+				label {
+					font-weight: 600;
+					font-size: @font-size-16;
+					color: @black;
+					.date {
+						font-weight: 100;
+					}
+				}
+			}
+
+			@media all and (-ms-high-contrast: none), (-ms-high-contrast: active) {
+					// IE10+ CSS here
+			.radio {
+				.MuiFormControl-root {
+					.align-items-center {
+						margin-top: 15px;
+					}
+				}
+			}
+
+			.date {
+				.Mui-error{
+					span:first-child {
+						margin-top: 25px;
+					}
+					span {
+						img {
+							margin: 25px 35px 0px 0px;
+						}
+					}
+				}
+			}
+		}
+
+			.input, .date, .radio, .checkbox, .eSignature, .dateLabel {
+				.input-headline, .date-headline, .radio-headline, .checkbox-headline, .eSignature-headline, .dateLabel-headline {
+					margin: 10px 0px;
+					font-weight: 600;
+					font-size: @font-size-18;
+					color: @black;
+					.bracket-text {
+						font-size: 14px;
+						font-weight: 400;
+					}
+				}
+				.MuiFormControl-root {
+					.tooltip-link {
+						img {
+							padding-left: 10px;
+						}
+					}
+					.Mui-disabled {
+						cursor: not-allowed;
+						color: @grey-disabled;
+					}
+				}
+			}
+			.input.showField, .select.showField, .radio.showField, .date.showField, .multiSelect.showField, .date_label.showField {
+				display: block;
+			}
+			.input.hideField, .select.hideField, .radio.hideField, .date.hideField, .multiSelect.hideField, .date_label.hideField  {
+				display: none;
+			}
+			.dateLabel {
+				label {
+					color: @black;
+					font-weight: bold;
+					.date {
+						font-weight: 100;
+					}
+				}
+			}
+			.eSignature {
+				input {
+					font-family: 'Dancing Script', cursive;
+					font-size: 21px;
+					font-weight: 700;
+				}
+				label + .MuiInput-formControl {
+					margin-top: 10px;
+				}
+			}
+			.Mui-error {
+				color: @dark-grey;
+			}
+		}
+	}
+	.meMyHousehold-section.showField, .section-group.showField {
+			display: block;
+		}
+	.meMyHousehold-section.hideField, .section-group.hideField {
+			display: none;
+		}
+	.meMyHousehold-controls {
+		margin: 15px 0px;
+		.btn-saveAsDraftButton, .btn-saveAsDraftButton:hover {
+			.saveAsDraftButton {
+				background-color: @light-grey;
+				border: 2px solid @light-grey;
+				padding: 18px 10px;
+			}
+			.saveAsDraftButton:focus {
+				border: 2px solid @sky-blue;
+			}
+
+
+		}
+		.btn-backButton, .btn-backButton:hover {
+			.backButton {
+				background-color: @invalid-white;
+			}
+			.btn-outline-dark {
+				text-align:center;
+				padding: 18px 10px;
+			}
+		}
+		
+		.btn-nextButton {
+			.btn-dark {
+				text-align:center;
+				padding: 18px 10px;
+			}
+		}
+		.meMyHousehold-controls-hatchText {
+			font-size: 18px;
+		}
+
+
+	}
+
+	.btn-wrap-text {
+		overflow: hidden;
+	  white-space: nowrap;
+	  display: inline-block;
+	  text-overflow: ellipsis;
+	}
+
+	.MuiFormControl-marginNormal {
+		margin-top: 0px;
+	}
+
+	.radio{
+		.MuiSvgIcon-root{
+			height: 20px;
+			width: 20px;
+		}
+		.MuiFormControlLabel-root .MuiTypography-body1{
+			color: @dark-grey;
+		}
+	}
+
+	.react-collapsible {
+		font-family: @font-family;
+		thead {
+			background-color: @light-grey;
+			color: @black !important;
+			font-size: 18px !important;
+			letter-spacing: 0px  !important;
+			text-transform: capitalize  !important;
+			tr {
+				th {
+					padding: 6px 10px !important;
+					border-left: 0.5px solid @light-grey  !important;
+					border-right: 0.5px solid @light-grey  !important;
+					font-weight: bold !important;
+				}
+				border-bottom: 0.5px solid @light-grey  !important;
+			}
+		}
+		tbody {
+			tr {
+				border-left: 0.5px solid @white !important;
+				border-right: 0.5px solid @white !important;
+				border-bottom: 0.5px solid @light-grey !important;
+				td {
+					padding: 0px 10px !important;
+					font-size: 18px !important;
+					font-weight: 500 !important;
+					color: @black !important;
+					.form-group {
+						margin-bottom: 0px;
+					}
+					p {
+						&.child-cell {
+							margin-bottom: 0px;
+							padding: 5px;
+							.child-label {
+								font-size: 18px;
+								font-weight: bold;
+								color: @black;
+								letter-spacing: 0px;
+								margin-left: 0px;
+								flex-basis: 50%;
+								padding: 5px;
+								text-transform: capitalize;
+							}
+							.child-content {
+								padding: 5px;
+							}
+						}
+					}
+				}
+			}
+			tr:first-child {
+				border-top: 0.5px solid @dark-grey !important;
+			}
+		}
+	}
+}

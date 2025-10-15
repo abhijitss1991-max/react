@@ -1,0 +1,23 @@
+{
+    "statusCode": 200,
+    "timestamp": 5678956466949,
+    "message": "Success",
+    "eligible": true,
+    "programs": [
+        {
+            "programId": "P01",
+            "programName": " Health Coverage ",
+            "checked": true
+        },
+        {
+            "programId": "P02",
+            "programName": "TANF",
+            "checked": false
+        },
+        {
+            "programId": "P03",
+            "programName": "SNAP",
+            "checked": true
+        }
+    ]
+}

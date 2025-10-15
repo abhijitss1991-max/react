@@ -1,0 +1,97 @@
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+/****************** btn variables*****************************/
+/************ Checkbox & Radio button variables ************/
+/************ Fonts for questions and form ************/
+.voter-registration-container {
+  border: 1px solid #dadddc;
+  padding: 0;
+  background: #fff;
+}
+.voter-registration-container .page-head {
+  background: #f4f4f4;
+  box-shadow: 4px 0px 0 #00b4a0 inset;
+  font-weight: 700;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  color: #000;
+  font-size: 18px;
+}
+.voter-registration-container .section-header:not(:first-child) {
+  margin-top: 20px;
+}
+.voter-registration-container .section-list .fieldLabel {
+  font-size: 18px;
+  color: #555b5a;
+}
+.voter-registration-container .section-list .fieldValue {
+  font-size: 18px;
+  color: #000;
+}
+.voter-registration-container .details-card .card-body {
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+}
+.voter-registration-container ul.benefits-list li.benefits-list-item {
+  margin-bottom: 16px;
+}
+.voter-registration-container ul.benefits-list li.benefits-list-item span {
+  padding-left: 10px;
+}
+.voter-registration-container .p-root .details-label {
+  font-weight: 700;
+  font-size: 16px;
+  color: #000;
+}
+.voter-registration-container .p-root .form-label {
+  font-size: 16px;
+  font-weight: 400;
+  color: #000;
+}
+.voter-registration-container .radio-root .MuiFormLabel-root {
+  font-weight: 600;
+  font-size: 18px;
+  color: #000;
+}
+.voter-registration-container .radio-root .MuiFormGroup-root .MuiFormControlLabel-root .MuiTypography-body1 {
+  font-weight: 400;
+  font-size: 18px;
+  color: #555b5a;
+}
+.voter-registration-container .radio-root .MuiFormGroup-root .MuiFormControlLabel-root .MuiRadio-colorPrimary.Mui-checked {
+  color: #274463;
+}
+.voter-registration-container .radio-root .MuiFormGroup-root .MuiFormControlLabel-root:not(:first-child) {
+  margin-left: 35px;
+}
+.voter-registration-container .btn-dark {
+  padding: 18px 40px;
+}
+.voter-registration-container .infoparagraph {
+  background: #f4f4f4;
+  padding: 15px 25px;
+}
+.voter-registration-container .infoparagraph .form-label {
+  font-size: 18px;
+  font-weight: 400;
+  color: #000;
+}
+.voter-registration-container .infoparagraph .form-label-phone {
+  font-weight: 700;
+}
+.voter-registration-container .infoparagraph .custom-link {
+  text-decoration: underline;
+  padding: 0;
+  font-size: 18px;
+  color: #00b4a0;
+  line-height: 1.4;
+}

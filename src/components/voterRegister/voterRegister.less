@@ -1,0 +1,148 @@
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+@import '../../resources/constants.less';
+
+.voter-registration-container {
+	border: 1px solid @grey;
+	padding: 0;
+	background: @white;
+	.page-head {
+		background: @light-grey;
+		box-shadow: 4px 0px 0 @light-green inset;
+		font-weight: 700;
+		padding: @font-size-10 @font-size-15;
+		margin-bottom: @font-size-10;
+		color: @black;
+		font-size: @font-size-18;
+	}
+	.section-header:not(:first-child) {
+		margin-top: @font-size-20;
+	}
+	.section-list {
+		.fieldLabel {
+			font-size: @font-size-18;
+			color: @dark-grey;
+		}
+		.fieldValue {
+			font-size: @font-size-18;
+			color: @black;
+		}
+	}
+
+	.details-card {
+		.card-title {
+			color: @black;
+		}
+		.card-body {
+			min-height: 200px;
+			display: flex;
+			align-items: center;
+		}
+	}
+	ul.benefits-list {
+		li.benefits-list-item {
+			color: @black;
+			margin-bottom: 16px;
+			span {
+				padding-left: 10px;
+			}
+		}
+	}
+	.p-root {
+		.details-label {
+			font-weight: 700;
+			font-size: @font-size-16;
+			color: @black;
+		}
+		.form-label {
+			font-size: @font-size-16;
+			font-weight: 400;
+			color: @black;
+		}
+	}
+	.radio-root {
+		.MuiFormLabel-root {
+			font-weight: 600;
+			font-size: @font-size-18;
+			color: @black;
+		}
+		.MuiFormGroup-root {
+			.MuiFormControlLabel-root {
+				.MuiTypography-body1 {
+					font-weight: 400;
+					font-size: @font-size-18;
+					color: @dark-grey;
+				}
+				.MuiRadio-colorPrimary.Mui-checked {
+					color: @dark-blue;
+				}
+			}
+			.MuiFormControlLabel-root:not(:first-child) {
+				margin-left: 35px;
+			}
+			.MuiSvgIcon-root{
+				height: 20px;
+				width: 20px;
+			}
+		}
+	}
+	.btn-dark {
+		padding: 18px 40px;
+	}
+	.infoparagraph {
+		background: @light-grey;
+		padding: 15px 25px;
+		.form-label {
+			font-size: @font-size-18;
+			font-weight: 400;
+			color: @black;
+		}
+        .form-label-phone{
+            font-weight: 700;
+        }
+		.custom-link {
+			text-decoration: underline;
+			padding: 0;
+			font-size: @font-size-18;
+			color: @dark-blue;
+			line-height: 1.4;
+		}
+	}
+
+	.Mui-error {
+		color: @error-red
+	}
+
+	.MuiFormGroup-root {
+		margin-bottom: 0px !important;
+	}
+}
+
+.modal-body
+{
+	p
+	{
+		font-weight: 700;
+	}
+
+	.custom-link
+	{
+		text-decoration: underline;
+		padding: 0;
+		font-size: 18px;
+		color: @dark-blue;
+		line-height: 1.4;
+	}
+
+	.MuiSvgIcon-root{
+		height: 20px;
+		width: 20px;
+	}
+
+	.MuiTypography-root {
+		color: @dark-grey !important;
+	}	
+}

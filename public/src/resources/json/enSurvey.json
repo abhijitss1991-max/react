@@ -1,0 +1,58 @@
+{
+    "stateId": "GA",
+    "languageId": "en",
+    "screenName": "Survey",
+    "pageId": "102",
+    "pageName": "Survey Form",
+    "config": {
+        "id": "42",
+        "align": "center",
+        "backgroundImage": {
+            "url": "\/src\/resources\/images\/white_tick.png",
+            "size": "",
+            "alt": "",
+            "position": ""
+        }
+    },
+    "content": {
+        "modal": {
+            "LinkMyBenefits": {
+                "id": "16931",
+                "title": "",
+                "paragraph": "You have already submitted a request to link to your benefits. Your request was successfully submitted to the state agency. Please allow the full 7 days for your information to appear in you Dashboard My Benefits program tab.",
+                "primaryButton": {
+                    "href": "javascript:void(0)",
+                    "text": "OK",
+                    "target": "_self"
+                },
+                "closeLink": {
+                    "image_url": "\/src\/resources\/images\/modal_close.png",
+                    "url": "#closelink",
+                    "altText": "close",
+                    "title": ""
+                }
+            },
+            "Application":{
+                "id": "16932",
+                "title": "Are you sure you want to leave this page?",
+                "paragraph": "If you do, any information you entered will be lost. Click \"OK\" to continue or click \"CANCEL\" to stay on the current page.",
+                "primaryButton": {
+                    "href": "javascript:void(0)",
+                    "text": "OK",
+                    "target": "_self"
+                },
+                "secondaryButton": {
+                    "href": "javascript:void(0)",
+                    "text": "CANCEL",
+                    "target": "_self"
+                },
+                "closeLink": {
+                    "image_url": "\/src\/resources\/images\/modal_close.png",
+                    "url": "#closelink",
+                    "altText": "close",
+                    "title": ""
+                }
+            }
+        }
+    }
+}

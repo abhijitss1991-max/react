@@ -1,0 +1,198 @@
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+
+@import '../../resources/constants.less';
+
+.banner {
+	max-width: 100% !important;
+	&.banner-border-bottom {
+		border-bottom: @yellow solid 5px;
+	}
+    &.short {
+		&.right {
+			.row {
+
+				div:last-child {
+					display: flex;
+					flex-direction: column;
+					justify-content: center;
+					padding-left: 35px;
+					padding-right: 35px;
+					.banner-content {
+						padding-bottom: 0px;
+						margin-bottom: 0px;
+						.banner-headline {
+							color: @white;
+							font-size: 24px;
+							font-weight: 100;
+							padding: 15px 0px;
+						}
+						.banner-paragraph {
+							color: @white;
+							font-size: 18px;
+							font-weight: 100;
+							margin-bottom: 0px;
+						}
+						@media (max-width: 991.98px) {
+							.banner-headline {
+								margin-top: 20px;
+								margin-bottom: 20px;
+							}
+							.banner-paragraph {
+								margin-top: 20px;
+								margin-bottom: 20px;
+							}
+						}
+						@media (min-width: 1200px) {
+							.banner-paragraph {
+								max-width: 80%;
+							}
+						}
+					}
+				}
+				div:first-child {
+					padding-left: 0px;
+					padding-right: 0px;
+					&.img-border-right {
+						border-right: 3px solid @white;
+					}
+					.banner-image {
+						margin-left: 0px;
+					}
+					@media (max-width: 991.98px) {
+						&.img-border-right {
+							border-right: 0px;
+						}
+					}
+				}
+			}
+		}
+		&.left {
+			.row {
+
+				div:last-child {
+					padding-left: 0px;
+					padding-right: 0px;
+					&.img-border-right {
+						border-left: 5px solid @white;
+					}
+					.banner-image {
+						margin-left: 0px;
+					}
+					@media (max-width: 991.98px) {
+						&.img-border-right {
+							border-left: 0px;
+						}
+					}
+				}
+				div:first-child {
+					display: flex;
+					flex-direction: column;
+					justify-content: center;
+					padding-left: 35px;
+					padding-right: 35px;
+					.banner-content {
+						padding-bottom: 0px;
+						margin-bottom: 0px;
+						.banner-headline {
+							color: @white;
+							font-size: 24px;
+							font-weight: 100;
+							padding-top: 0px;
+						}
+						.banner-paragraph {
+							color: @white;
+							font-size: 18px;
+							font-weight: 100;
+							margin-bottom: 0px;
+						}
+						@media (max-width: 991.98px) {
+							.banner-headline {
+								margin-top: 20px;
+								margin-bottom: 0px;
+							}
+							.banner-paragraph {
+								margin-top: 20px;
+								margin-bottom: 20px;
+							}
+						}
+						@media (min-width: 1200px) {
+							.banner-paragraph {
+								max-width: 80%;
+							}
+						}
+					}
+				}
+			}
+		}
+    }
+    &.tall {
+        .row {
+			background-color: @banner-overlay;
+            .banner-paragraph {
+                font-family: @font-family;
+                font-size: 18px;
+                color: @black;
+                .inPageAnchor{
+                    color: @light-blue;
+                    text-decoration: underline;
+                    letter-spacing: 1px;
+                    font-weight: bold;
+                }
+            }
+            @media (min-width: 1200px) {
+                .banner-paragraph {
+                    max-width: 70%;
+                }
+            }
+        }
+    }
+    @media (max-device-width: 768px) and (orientation: portrait) {
+		&.right {
+			.row {
+				div:first-child {
+					padding-left: 0px;
+					padding-right: 0px;
+					.banner-image {
+						margin-left: 0px;
+					}
+				}
+			}
+		}
+		&.left {
+			.row {
+				div:last-child {
+					padding-left: 0px;
+					padding-right: 0px;
+					.banner-image {
+						margin-left: 0px;
+					}
+				}
+			}
+		}
+    }
+    .banner-image {
+        width: 100%;
+        height: 100%;
+        margin-left: -15px;
+    }
+    .banner-content {
+        padding-bottom: 30px;
+        .banner-headline {
+			color: @black;
+            font-size: 48px;
+            font-weight: lighter;
+            padding-top: 33px;
+        }
+        @media (max-device-width: 414px) and (orientation: portrait) {
+            .banner-headline {
+                font-size: 36px;
+                font-weight: 400;
+                padding-top: 33px;
+            }
+        }
+    }
+}

@@ -1,0 +1,18 @@
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+/****************** btn variables*****************************/
+/************ Checkbox & Radio button variables ************/
+/************ Fonts for questions and form ************/
+.radio-root .MuiFormGroup-root {
+  display: flex;
+  justify-content: start;
+  flex-direction: row;
+}

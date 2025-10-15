@@ -1,0 +1,1006 @@
+.custom-plan-card-main-section.card {
+    min-height: 40px;
+    width: auto;
+}
+.custom-compare-section {
+    background: #00837b;
+    padding: 11px 10px;
+    color: #fff;
+    text-align: right;
+}
+.custom-compare-section label {
+    color: #fff !important;
+    font-size: 12px !important;
+}
+.checked {
+    color: orange;
+}
+.activeCard {
+    border: 2px solid #ffcc00;
+}
+
+.custom-description-section {
+    padding: 20px 16px 1px;
+    border-bottom: 1px solid #e5e5e5e5;
+}
+.custom-first-description-section {
+    text-align: center;
+}
+.custom-first-description-section h2 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 2px;
+}
+.custom-first-description-section .custom-rating-section {
+    text-align: right;
+}
+
+.custom-first-description-content p {
+    font-size: 14px;
+    color: #000;
+    text-align: left;
+    margin-bottom: 7px;
+}
+.custom-second-description-section {
+    text-align: center;
+}
+.NursesHelpLine .custom-four-description-content, .Đườngdâytrợgiúpytá .custom-four-description-content, .Лініядопомогимедсестрам .custom-four-description-content , .Линияпомощимедсестрам .custom-four-description-content , .Líneadeayudadeenfermeras .custom-four-description-content , .Cuidadodenecesidadesespeciales .custom-four-description-content, .Linhadeajudaparaenfermeiras .custom-four-description-content , .護士幫助熱線 .custom-four-description-content {
+    min-height: 171px;
+}
+.健康生活與健康激勵 .custom-four-description-content, 健康生活與健康激勵 .custom-benefits-description-content {
+    min-height: 338px;
+}
+.Atencióndenecesidadesespeciales .custom-four-description-content {
+    min-height: 404px;
+}
+.SpecialNeedsCare .custom-four-description-content, .Chămsócnhucầuđặcbiệt .custom-four-description-content, .Доглядзаособливимипотребами .custom-four-description-content, .Особыйуход .custom-four-description-content, .Cuidadoscomnecessidadesespeciais .custom-four-description-content, .特殊需要護理 .custom-four-description-content {
+    min-height: 338px;
+}
+.Vidasaudáveleincentivosdebem-estar .custom-four-description-content {
+    min-height: 500px;
+}
+.Vidasaudáveleincentivosdebem-estar .custom-benefits-description-content {
+    min-height: 500px;
+}
+.健康生活與健康激勵 .custom-benefits-description-content {
+    min-height: 350px;
+}
+.Поощрениязаздоровыйобразжизниихорошеесамочувствие .custom-benefits-description-content, .Поощрениязаздоровыйобразжизниихорошеесамочувствие .custom-four-description-content {
+    min-height: 550px;
+}
+.腎透析 .custom-benefits-description-content {
+    min-height: 50px;
+}
+
+.Other .custom-four-description-content {
+    min-height: 385px;
+}
+.Other .benefitsTitle {
+    display:none;
+}
+.custom-Available-content {
+    width: 100%;
+    float: left;
+    margin-bottom: 25px;
+}
+.custom-second-description-content p {
+    color: #000;
+    font-size: 12px;
+}
+.custom-second-description-button button {
+    padding: 5px 50px;
+    font-size: 12px;
+    color: #000;
+}
+.custom-third-description-section p {
+    color: #000;
+    font-weight: 700;
+    font-size: 14px;
+}
+.custom-third-description-section .custom-rating-section {
+    text-align: left;
+}
+.custom-third-description-section .custom-rating-section p {
+    font-weight: normal;
+}
+.custom-third-description-content p {
+    font-weight: normal;
+    font-size: 11px;
+}
+.custom-third-description-section {
+    min-height: 604px;
+}
+.custom-four-description-section p {
+    font-size: 14px;
+    color: #000;
+    font-weight: bold;
+}
+.custom-four-description-section .custom-rating-section {
+    text-align: left;
+}
+.custom-four-description-section .custom-rating-section p {
+    font-weight: normal;
+}
+.custom-four-description-content p {
+    font-size: 12px;
+    font-weight: normal;
+}
+.custom-plan-card-main-section {
+    margin: 12px;
+}
+p.custom-rating-start {
+    font-size: 12px;
+    margin-top: -5px;
+    display: inline-flex;
+}
+.custom-rating-start .MuiRating-decimal {
+    margin-top: -3px;
+}
+.custom-rating-start .MuiSvgIcon-root {
+    width: 16px;
+    height: 16px;
+}
+
+.custom-second-description-section {
+    margin-bottom: 25px;
+}
+.custom-second-description-content {
+    margin-bottom: 16px;
+    width: 100%;
+    float: left;
+}
+.custom-rating-start p {
+    margin-right: 7px;
+    color: #c5c5c5;
+    line-height: 1;
+}
+.custom-rating-start span.fa.fa-star {
+    color: #bdb9b9;
+}
+
+.custom-rating-start span.fa.fa-star.checked {
+    color: orange;
+}
+
+.custom-compare-section .custom-control-label::after {
+    width: 22.4px;
+    height: 22.4px;
+    background-image: url(/src/resources/images/white_tick.png) !important;
+    background-size: 12px 10px;
+    background-position: top 3px left 2px;
+}
+.custom-accordian-section .card-header {
+    background: #00837b;
+}
+.custom-accordian-section .card-header button {
+    color: #fff;
+    text-decoration: none;
+}
+.custom-planList .custom-benefits-button button {
+    padding: 6px 20px 5px;
+}
+.card-header button {
+    font-size: 15px;
+}
+.custom-first-title-section p.headline {
+    color: #000;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+.custom-compare-button-section p.headline {
+    color: #000;
+    font-size: 16px;
+    font-weight: 700;
+}
+.custom-second-description-button button.btn-outline-dark.small.ripple.btn.btn-primary:focus {
+    background: #274463;
+    border: 2px solid #274463;
+    color: #fff;
+}
+.custom-accordian-section .card {
+    min-height: 0 !important;
+}
+.custom-accordian-section .card-body {
+    padding: 0;
+}
+.custom-accordian-section p {
+    margin-bottom: 0;
+}
+.custom-rating-start .rating-content {
+    line-height: 11px;
+    font-size: 12px;
+    color: rgb(56 52 52 / 47%);
+}
+.custom-benefits-button button {
+    text-transform: uppercase;
+}
+
+.custom-accordion-third-description-section p {
+    margin-bottom: 12px;
+}
+.accordion p.custom-rating-start {
+    font-weight: normal;
+}
+.custom-accordian-section .btn.focus, .btn:focus {
+    box-shadow: 0 0 0 0 rgb(0 123 255 / 0%);
+}
+.custom-accordion-first-description-section p {
+    font-size: 15px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 15px;
+}
+.custom-accordion-third-description-section {
+    font-size: 15px;
+    color: #000;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+.custom-accordian-section .custom-four-description-content p {
+    font-size: 14px;
+    font-weight: normal;
+}
+.custom-accordion-second-description-section p {
+    font-size: 15px;
+    color: #000;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+.custom-plan-card-main-section.card:hover {
+    border: 2px solid #ffcc00;
+    /*box-shadow: 0px 3px 5px 2px #333232;*/
+}
+.customCheckbox {
+    flex-direction: row-reverse !important;
+    margin-bottom: -5px !important;
+}
+.customCheckbox label span {
+    color: #fff !important;
+}
+
+.custom-accordion-third-description-section .custom-four-description-content {
+    border-top: 1px solid transparent;
+}
+.custom-selected-plan-description-section h3 {
+    font-size: 14px;
+    color: #000;
+    font-weight: 700;
+}
+.VisionServices .custom-selected-plan-description-section {
+    min-height: 200px;
+}
+.Sứckhỏetrẻem .custom-four-description-content {
+    min-height: 245px;
+}
+.Chămsócthainghén .custom-four-description-content {
+    min-height: 150px;
+}
+.Dịchvụthịgiác .custom-four-description-content {
+    min-height: 154px;
+}
+/**/
+.Дітиздоров\'я {
+    min-height: 380px;
+}
+.Доглядзавагітністю .custom-four-description-content {
+    min-height: 180px;
+}
+/**/
+.Cuidadodelembarazo .custom-four-description-content {
+    min-height: 165px;
+}
+.Serviciosoftalmológicos .custom-four-description-content {
+    min-height: 123px;
+}
+.Saluddelosniños .custom-four-description-content {
+    min-height: 250px;
+}
+.SaúdeInfantil .custom-four-description-content {
+    min-height: 264px;
+}
+.Serviçosdevisão .custom-four-description-content {
+    min-height: 145px;
+}
+.Беременность .custom-four-description-content {
+    min-height: 180px;
+}
+.Cuidadosdegravidez .custom-benefits-description-content {
+    min-height: 150px;
+}
+.Помощьитранспорт .custom-benefits-description-content {
+    min-height: 414px;
+}
+.Беременность .custom-benefits-description-content {
+    min-height: 175px;
+}
+.Услугипозрению .custom-benefits-description-content {
+    min-height: 150px;
+}
+.ЗдоровьеДетей .custom-benefits-description-content {
+    min-height: 300px;
+}
+.custom-selected-plan-description-section {
+    padding: 13px 0px;
+}
+.custom-benefits-description-section .custom-description-section {
+    padding: 0;
+}
+.custom-benefits-description-section .custom-description-section:last-of-type {
+    border-bottom: none;
+}
+.PregnancyCare .custom-benefits-description-content {
+    min-height: 120px;
+}
+.VisionServices .custom-benefits-description-content {
+    min-height: 145px;
+}
+.KidsHealth .custom-benefits-description-content {
+    min-height: 215px;
+}
+.HelpandTransportation .custom-benefits-description-content {
+    min-height: 390px;
+}
+.custom-prescriptionContent-description-content {
+    min-height: 135px;
+}
+.TrợgiúpvàVậnchuyển .custom-benefits-description-content {
+    min-height: 389px;
+}
+.Sứckhỏetrẻem .custom-benefits-description-content {
+    min-height: 240px;
+}
+.Chămsócthainghén .custom-benefits-description-content {
+    min-height: 140px;
+}
+.Довідкататранспорт .custom-selected-plan-description-section {
+    min-height: 495px;
+}
+.Доглядзавагітністю .custom-benefits-description-content {
+    min-height: 166px;
+}
+.Dịchvụthịgiác .custom-benefits-description-content {
+    min-height: 140px;
+}
+.minusIcon:after {
+    content: "";
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: 17px;
+    right: 8px;
+    background-image: url(/src/resources/images/minusCollapsePlan.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 20px 20px;
+}
+.SaúdeInfantil .custom-benefits-description-content {
+    min-height: 280px;
+}
+.Центрздоровогообразажизнииздоровья .custom-four-description-content {
+    min-height: 430px;
+}
+.Prescription .custom-four-description-content, .Рецепт .custom-four-description-content, .Prescripción .custom-four-description-content, .Prescrição .custom-four-description-content, .處方 .custom-four-description-content, .Đơnthuốc .custom-four-description-content{
+    min-height: 128px;
+}
+
+.Prescription .custom-benefits-description-content, .Рецепт .custom-benefits-description-content, .Prescripción .custom-benefits-description-content, .Prescrição .custom-benefits-description-content, .處方 .custom-benefits-description-content, .Đơnthuốc .custom-benefits-description-content{
+    min-height: 128px;
+}
+.custom-Available-content a {
+    color: #000;
+    text-align: left;
+    float: left;
+}
+.HealthyLiving\&WellnessIncentives .custom-four-description-content {
+    min-height: 400px;
+}
+.孕期護理 .custom-benefits-description-content {
+    min-height: 85px;
+}
+.视觉服务 .custom-benefits-description-content {
+    min-height: 63px;
+}
+.plusIcon:after {
+    content: "";
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: 17px;
+    right: 8px;
+    background-image: url(/src/resources/images/plusExpandPlan.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 20px 20px;
+}
+.custom-four-description-content {
+    height: 100%;
+}
+#customId .card-header {
+    padding: 0;
+}
+.custom-selectPlan-button {
+    color: #fff !important;
+}
+#customId .btn.btn-link {
+    width: 98%;
+    text-align: left;
+    padding: .75rem 1.25rem;
+}
+.custom-card-html-content ul {
+    list-style-type: disc !important;
+    margin: 28px 0 28px 40px;
+    word-wrap: break-word;
+}
+.custom-card-html-content {
+    font-size: 14px;
+    color: #000;
+    font-weight: normal;
+}
+
+.PainManagement .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+
+
+.Co-pay .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.DiabeticCare .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.HowmuchIhavetopayforservices .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.RenalDialysis .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.MentalHealthServices .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.VisionServices .custom-accordion-third-description-section .custom-four-description-content {
+    min-height: 100px !important;
+    height: 130px;
+}
+.PregnancyCare .custom-accordion-third-description-section .custom-four-description-content {
+    min-height: 120px;
+}
+.KidsHealth .custom-accordion-third-description-section .custom-four-description-content {
+    height: 230px !important;
+    min-height: 0 !important;
+}
+.HelpandTransportation .custom-accordion-third-description-section .custom-four-description-content {
+    height: 400px !important;
+}
+.custom-plan-label {
+    font-weight: bold;
+    color: #000;
+    font-size: 16px;
+}
+.custom-plan-card-main-section.card.activeCard {
+    border: 2px solid #ffcc00;
+}
+.Copay .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+img.Aetna {
+    width: 200px;
+    margin-bottom: 39px;
+}
+img.WellCare {
+    width: 200px;
+    margin-top: -33px;
+}
+img.Horizon {
+    width: 200px;
+    margin-top: -33px;
+}
+img.Amerigroup {
+    width: 200px;
+    margin-top: -33px;
+}
+.兒童健康 .custom-benefits-description-content {
+    min-height: 150px;
+}
+.KhuyếnkhíchSốnglànhmạnh\&Sứckhỏe .custom-benefits-description-content {
+    min-height: 460px;
+}
+.KhuyếnkhíchSốnglànhmạnh\&Sứckhỏe .custom-four-description-content {
+    min-height: 460px;
+}
+.Центрздоров\'ятаоздоровлення .custom-four-description-content, .Центрздоров\'ятаоздоровлення .custom-benefits-description-content {
+    min-height: 350px;
+}
+.Центрздоровогообразажизнииздоровья .custom-benefits-description-content, .Центрздоровогообразажизнииздоровья .custom-four-description-content  {
+    min-height: 510px;
+}
+.糖尿病護理 .custom-benefits-description-content, .糖尿病護理 .custom-four-description-content {
+    min-height: 350px;
+}
+.Incentivosparalavidasanayelbienestar .custom-benefits-description-content, .Incentivosparalavidasanayelbienestar .custom-four-description-content  {
+    min-height: 515px;
+}
+.CentrodeBem-EstareVidaSaudável .custom-benefits-description-content, .CentrodeBem-EstareVidaSaudável .custom-four-description-content {
+    min-height: 500px;
+}
+.Incentivosparalavidasanayelbienestar .custom-four-description-content, .Центрздоровогообразажизнииздоровья .custom-benefits-description-content  {
+    min-height: 567px;
+}
+.HealthyLiving\&WellnessIncentives .custom-benefits-description-content {
+    min-height: 400px;
+}
+.视觉服务 .custom-four-description-content {
+    min-height: 76px;
+}
+.糖尿病護理 .custom-four-description-content, .糖尿病護理 .custom-benefits-description-content {
+    min-height: 312px !important;
+}
+.Serviçosdevisão .custom-benefits-description-content {
+    min-height: 145px;
+}
+.Cuidadosdegravidez .custom-four-description-content {
+    min-height: 172px;
+}
+.Ayudaytransporte .custom-benefits-description-content {
+    min-height: 400px;
+}
+.Saluddelosniños .custom-benefits-description-content {
+    min-height: 230px;
+}
+.custom-prescriptionContent-title {
+    font-weight: 700;
+}
+.Cuidadodelembarazo .custom-benefits-description-content {
+    min-height: 160px;
+}
+.Serviciosoftalmológicos .custom-benefits-description-content {
+    min-height: 110px;
+}
+
+.孕期護理 .custom-four-description-content {
+    min-height: 85px;
+}
+.Chămsócbệnhnhântiểuđường .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.TrợgiúpvàVậnchuyển .custom-accordion-third-description-section .custom-four-description-content {
+    height: 400px;
+}
+.QuảnlýĐau .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Tôiphảitrảbaonhiêuchocácdịchvụ .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Lọcmáu .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Dịchvụsứckhỏetâmthần .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Доплата .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Доглядзадіабетом .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Управлінняболем .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Скількияповинензаплатитизапослуги .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Службизору .custom-accordion-third-description-section .custom-four-description-content {
+   
+    min-height: 142px !important;
+}
+.Нирковийдіаліз .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.custom-description-section.custom-selected-benefits {
+    padding: 0;
+    border: none;
+}
+.Службипсихічногоздоров’я .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0;
+    min-height: 0px !important;
+}
+.Довідкататранспорт .custom-accordion-third-description-section .custom-four-description-content {
+    height: 423px;
+}
+.Elmanejodeldolor .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Cuidadodiabético .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Copago .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Diálisisrenal .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Serviciosdesaludmental .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Cuantotengoquepagarporlosservicios .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Ayudaytransporte .custom-accordion-third-description-section .custom-four-description-content {
+    height: 400px;
+}
+
+.Cuidadosparadiabéticos .custom-accordion-third-description-section .custom-four-description-content, .TratamentodaDor .custom-accordion-third-description-section .custom-four-description-content, .Quantotenhoquepagarpelosserviços .custom-accordion-third-description-section .custom-four-description-content, .Hemodiálise .custom-accordion-third-description-section .custom-four-description-content, .Serviçosdesaúdemental .custom-accordion-third-description-section .custom-four-description-content {
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Ajudaetransporte .custom-accordion-third-description-section .custom-four-description-content {
+    height: 400px;
+}
+.幫助和交通 .custom-accordion-third-description-section .custom-four-description-content {
+    height: 285px;
+}
+.custom-accordian-section button {
+    text-align: left;
+    padding: 0;
+    margin-right: 17px;
+}
+.兒童健康 .custom-four-description-content {
+    min-height: 140px;
+}
+.Ajudaetransporte .custom-benefits-description-content {
+    min-height: 380px;
+}
+.幫助和交通 .custom-benefits-description-content {
+    min-height: 280px;
+}
+.Услугипозрению .custom-four-description-content {
+    min-height: 150px;
+}
+.疼痛管理 .custom-accordion-third-description-section .custom-four-description-content, .共付額 .custom-accordion-third-description-section .custom-four-description-content, .糖尿病護理 .custom-accordion-third-description-section .custom-four-description-content,  .我需要為服務支付多少費用 .custom-accordion-third-description-section .custom-four-description-content, .腎透析 .custom-accordion-third-description-section .custom-four-description-content, .心理健康服務 .custom-accordion-third-description-section .custom-four-description-content{
+    height: 0 ;
+    min-height: 0 ;
+}
+.Управлениеболью .custom-accordion-third-description-section .custom-four-description-content, .Диабетическаяпомощь .custom-accordion-third-description-section .custom-four-description-content, .Диабетическаяпомощь .custom-accordion-third-description-section .custom-four-description-content,
+.Сколькоядолженплатитьзауслуги .custom-accordion-third-description-section .custom-four-description-content,.Почечныйдиализ .custom-accordion-third-description-section .custom-four-description-content, .Психиатрическиеуслуги .custom-accordion-third-description-section .custom-four-description-content{
+    height: 0 !important;
+    min-height: 0 !important;
+}
+.Помощьитранспорт .custom-accordion-third-description-section .custom-four-description-content {
+    height: 450px;
+}
+.ЗдоровьеДетей .custom-accordion-third-description-section .custom-four-description-content {
+    height: 300px;
+}
+.Службизору .custom-benefits-description-content {
+    min-height: 200px;
+}
+
+@media only screen and (min-width: 768px) and (max-width:1023.7px){
+    /*.custom-third-description-content {
+        min-height: 515px;
+    }*/
+  }
+
+  @media only screen and (min-width: 768px) and (max-width:1050px){
+  
+    .HelpandTransportation .custom-accordion-third-description-section .custom-four-description-content {
+        height: 879px !important;
+    }
+    .PregnancyCare .custom-accordion-third-description-section .custom-four-description-content {
+        height: 279px !important;
+        min-height: 177px !important;
+    }
+    .custom-four-description-content {
+        height: 167px;
+    }
+    .KidsHealth .custom-accordion-third-description-section .custom-four-description-content {
+        height: 472px !important;
+        min-height: 11px !important;
+    }
+    .HealthyLiving\&WellnessIncentives .custom-four-description-content {
+        min-height: 558px;
+    }
+    .HealthyLiving\&WellnessIncentives .custom-benefits-description-content {
+        min-height: 536px;
+    }
+    .custom-four-description-content {
+        height: 218px !important;
+    }
+    .custom-first-description-content {
+        min-height: 136px !important;
+    }
+    .custom-Available-content a {
+        font-size: 16px !important;
+    }
+    .custom-first-description-content p {
+        font-size: 16px!important;
+    }
+    .KhuyếnkhíchSốnglànhmạnh\&Sứckhỏe .custom-benefits-description-content {
+        min-height: 636px;
+    }
+    .Sứckhỏetrẻem .custom-benefits-description-content {
+        min-height: 348px;
+    }
+    .Chămsócthainghén .custom-benefits-description-content {
+        min-height: 190px;
+    }
+    .TrợgiúpvàVậnchuyển .custom-benefits-description-content {
+        min-height: 513px;
+    }
+    .Dịchvụthịgiác .custom-benefits-description-content {
+        min-height: 194px;
+    }
+    .custom-accordian-section .card-header button {
+        width: 90%;
+    }
+    .custom-second-description-content p {
+        color: #000;
+        font-size: 14px;
+    }
+    .custom-selected-plan-description-section h3 {
+        font-size: 15px;
+    }
+    .custom-card-html-content {
+        font-size: 15px;
+    }
+    .KidsHealth .custom-benefits-description-content {
+        min-height: 300px;
+    }
+  }
+
+
+@media screen and (max-width:768px) {
+    
+    .custom-third-description-content {
+        min-height: auto;
+    }
+    .col-lg-4.col-md-6.custom-single-card {
+        padding-right: 0px !important;
+        padding-left: 0px !important;
+    }
+    .plan-select-btn button {
+        margin-bottom: 23px;
+    }
+    .plan-select-btn {
+        margin-top: 34px;
+    }
+    .custom-accordian-section .card-header {
+        padding: 12px 0px;
+    }
+    .plusIcon:after {
+        top: 22px;
+    }
+    .custom-planList .custom-benefits-button button {
+        padding: 6px 20px 5px;
+        margin-right: 0;
+        height: 46px;
+    }
+}
+@media only screen and (min-width: 768px) and (max-width:1024px){
+    .col-lg-4.col-md-6.custom-single-card {
+        max-width: 50%;
+        flex: 30%;
+    }
+    .Центрздоров\'ятаоздоровлення .custom-four-description-content, .Центрздоров\'ятаоздоровлення .custom-benefits-description-content {
+        min-height: 529px;
+    }
+    .Дітиздоров\'я .custom-benefits-description-content {
+        min-height: 413px;
+    }
+    .Довідкататранспорт .custom-benefits-description-content {
+        min-height: 500px;
+    }
+    .Доглядзавагітністю .custom-benefits-description-content {
+        min-height: 236px;
+    }
+    .custom-planList .custom-benefits-button button {
+        padding: 6px 20px 5px;
+        margin-right: 0;
+        height: 46px;
+    }
+    .custom-plan-slider .arrow-right {
+        right: -17px !important;
+    }
+    .custom-plan-slider .arrow-left {
+        left: -18px !important;
+    }
+    .custom-accordian-section button {
+        padding-left: 4px;
+    }
+    .HelpandTransportation .custom-benefits-description-content {
+        min-height: 453px;
+    }
+    .PregnancyCare .custom-benefits-description-content {
+        min-height: 186px;
+    }
+    .Prescription .custom-benefits-description-content, .Рецепт .custom-benefits-description-content, .Prescripción .custom-benefits-description-content, .Prescrição .custom-benefits-description-content, .處方 .custom-benefits-description-content, .Đơnthuốc .custom-benefits-description-content {
+        min-height: 189px;
+    }
+    .plusIcon:after {
+        top: 15px;
+    }
+    .SpecialNeedsCare .custom-four-description-content, .Chămsócnhucầuđặcbiệt .custom-four-description-content, .Доглядзаособливимипотребами .custom-four-description-content, .Особыйуход .custom-four-description-content, .Cuidadoscomnecessidadesespeciais .custom-four-description-content, .特殊需要護理 .custom-four-description-content {
+        min-height: 489px;
+    }
+    .Довідкататранспорт .custom-accordion-third-description-section .custom-four-description-content {
+        height: 510px !important;
+    }
+    .Поощрениязаздоровыйобразжизниихорошеесамочувствие .custom-benefits-description-content, .Поощрениязаздоровыйобразжизниихорошеесамочувствие .custom-four-description-content {
+        min-height: 738px;
+    }
+    .ЗдоровьеДетей .custom-benefits-description-content {
+        min-height: 459px;
+    }
+    .Беременность .custom-benefits-description-content {
+        min-height: 225px;
+    }
+    .Дітиздоров\'я .custom-four-description-content {
+        min-height: 428px;
+    }
+    .VisionServices .custom-benefits-description-content {
+        min-height: 215px;
+    }
+    .TrợgiúpvàVậnchuyển .custom-accordion-third-description-section .custom-four-description-content {
+        height: 513px !important;
+    }
+    .KhuyếnkhíchSốnglànhmạnh\&Sứckhỏe .custom-four-description-content {
+        min-height: 605px;
+    }
+    .Sứckhỏetrẻem .custom-four-description-content {
+        min-height: 339px;
+    }
+    .ЗдоровьеДетей .custom-accordion-third-description-section .custom-four-description-content {
+        height: 467px !important;
+    }
+    .Other .custom-four-description-content {
+        min-height: 504px;
+    }
+    .Услугипозрению .custom-benefits-description-content {
+        min-height: 240px !important;
+    }
+    .Incentivosparalavidasanayelbienestar .custom-benefits-description-content, .Incentivosparalavidasanayelbienestar .custom-four-description-content {
+        min-height: 719px !important;
+    }
+    .Saluddelosniños .custom-benefits-description-content {
+        min-height: 316px !important;
+    }
+    .Cuidadodelembarazo .custom-benefits-description-content {
+        min-height: 206px !important;
+    }
+    .Ayudaytransporte .custom-benefits-description-content {
+        min-height: 468px !important;
+    }
+    .Serviciosoftalmológicos .custom-benefits-description-content {
+        min-height: 183px !important;
+    }
+    .Atencióndenecesidadesespeciales .custom-four-description-content {
+        min-height: 493px !important; 
+    }
+    .Ayudaytransporte .custom-accordion-third-description-section .custom-four-description-content {
+        height: 489px !important;
+    }
+    .Vidasaudáveleincentivosdebem-estar .custom-four-description-content {
+        min-height: 650px !important;
+    }
+    .Ajudaetransporte .custom-accordion-third-description-section .custom-four-description-content {
+        height: 500px !important;
+    }
+    .Ajudaetransporte .custom-benefits-description-content {
+        min-height: 500px !important;
+    }
+    .Cuidadosdegravidez .custom-benefits-description-content {
+        min-height: 232px !important;
+    }
+    .Serviçosdevisão .custom-benefits-description-content {
+        min-height: 202px !important;
+    }
+    .SaúdeInfantil .custom-four-description-content {
+        min-height: 404px !important;
+    }
+    .幫助和交通 .custom-benefits-description-content {
+        min-height: 340px !important;
+    }
+    .兒童健康 .custom-benefits-description-content {
+        min-height: 209px;
+    }
+    .孕期護理 .custom-benefits-description-content {
+        min-height: 106px !important;
+    }
+    .幫助和交通 .custom-accordion-third-description-section .custom-four-description-content {
+        height: 350px !important;
+    }
+}
+@media only screen and (min-width: 775px) and (max-width:1292px){
+    .custom-first-description-content {
+        min-height: 80px;
+    }
+    #customId .btn.btn-link {
+        font-size: 14px;
+    }
+    .custom-second-description-content p {
+        min-height: 35px;
+    }
+    body .custom-third-description-section .custom-third-description-content {
+        min-height: 1077px !important;
+    }
+    .custom-second-description-button button {
+        padding: 5px 40px !important;
+    }
+   
+    .HelpandTransportation .custom-accordion-third-description-section .custom-four-description-content {
+        height: 498px !important;
+    }
+    .PregnancyCare .custom-accordion-third-description-section .custom-four-description-content {
+        height: 177px !important;
+        min-height: 177px !important;
+    }
+    .custom-four-description-content {
+        height: 167px;
+    }
+    .KidsHealth .custom-accordion-third-description-section .custom-four-description-content {
+        height: 349px !important;
+        min-height: 11px !important;
+    }
+    #customId .btn.btn-link {
+        font-size: 13px;
+        padding: .75rem 0.23rem;
+        width: 90%;
+    }
+}
+
+
+@media only screen and (min-width: 768px) and (max-width:992px){
+    
+    .custom-four-description-section {
+        min-height: 255px;
+    }
+}
+@media only screen and (min-width: 768px) and (max-width:806px){
+   
+    .custom-four-description-section {
+        min-height: 255px;
+    }
+    body .custom-third-description-section .custom-third-description-content {
+        min-height: 1197px !important;
+    }
+}
+@media only screen and (min-width: 992px) and (max-width:1004px){
+   
+    .custom-four-description-section {
+        min-height: 255px;
+    }
+    
+    body .custom-third-description-section .custom-third-description-content {
+        min-height: 782px !important;
+    }
+}
+@media only screen and (min-width: 1004px) and (max-width:1200px){
+    body .custom-third-description-section .custom-third-description-content {
+        min-height: 590px !important;
+    }
+}

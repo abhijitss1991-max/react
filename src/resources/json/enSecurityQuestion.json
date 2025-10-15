@@ -1,0 +1,719 @@
+{
+	"statusCode": 200,
+	"timestamp": 1574070743,
+	"message": "SUCCESSFULLY DATA FETCHED",
+	"data": {
+		"stateId": "GA",
+		"languageId": "en",
+		"screenName": "SecurityQuestion",
+		"pageId": "99",
+		"pageName": "Profile",
+		"config": {
+			"id": "42",
+			"align": "center",
+			"backgroundImage": {
+				"url": "/src/resources/images/white_tick.png",
+				"size": "",
+				"alt": "",
+				"position": ""
+			}
+		},
+		"content": {
+			"header": {
+				"config": {
+					"id": "43",
+					"align": "center",
+					"theme": "theme-background-light"
+				},
+				"content": {
+					"logoDetails": {
+						"items": [{
+							"id": "4",
+							"url": "/src/resources/images/state_logo.png",
+							"altText": "State logo",
+							"title": "",
+							"textAlign": "center",
+							"href": "http://dhhs.ne.gov/Pages/default.aspx",
+							"target": "_blank"
+						}]
+					},
+					"welcomeMessage": {
+						"text": "Welcome"
+					},
+					"navigationDetails": {
+						"theme": "theme-background-light",
+						"textAlign": "right",
+						"items": [{
+								"id": "2664",
+								"text": "HOME",
+								"href": "/home",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "2665",
+								"text": "HELP",
+								"href": "/help",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "2666",
+								"text": "ABOUT US",
+								"href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "2667",
+								"text": "MY ACCOUNT",
+								"href": "#",
+								"highlight": false,
+								"target": "_self",
+								"subMenu": [{
+										"id": "2669",
+										"text": "My Profile",
+										"href": "update-password",
+										"target": "_self",
+										"highlight": false
+									},
+									{
+										"id": "2668",
+										"text": "Logout",
+										"href": "/logout",
+										"target": "_self",
+										"highlight": false
+									}
+								]
+							}
+						]
+					},
+					"languageDetails": {
+						"textAlign": "right",
+						"defaultLang": {
+							"value": "en",
+							"title": "English"
+						},
+						"options": [{
+								"value": "en",
+								"title": "English"
+							},
+							{
+								"value": "vi",
+								"title": "Tiếng Việt"
+							},
+							{
+								"value": "uk",
+								"title": "АНГЛІЙСЬКА"
+							},
+							{
+								"value": "ru",
+								"title": "русский"
+							},
+							{
+								"value": "es",
+								"title": "ESPAÑOLA"
+							},
+							{
+								"value": "pt",
+								"title": "Português"
+							},
+							{
+								"value": "zh",
+								"title": "英语"
+							}
+						]
+					}
+				}
+			},
+			"footer": {
+				"config": {
+					"id": "52",
+					"align": "center",
+					"theme": "theme-background-dark-grey"
+				},
+				"content": {
+					"mainContent": {
+						"textAlign": "left",
+						"headline": {
+							"text": "State Information"
+						},
+						"text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+					},
+					"contactDetails": {
+						"textAlign": "right",
+						"items": [{
+								"id": "9100",
+								"text": "Chat with Us",
+								"iconDetails": {
+									"url": "/src/resources/images/chat_icon.png"
+								},
+								"altText": "Chat with Us",
+								"title": "",
+								"href": "#"
+							},
+							{
+								"id": "18",
+								"text": "Call Us",
+								"iconDetails": {
+									"url": "/src/resources/images/phone_icon.png"
+								},
+								"altText": "Call Us",
+								"title": "",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							},
+							{
+								"id": "20",
+								"text": "Email Us",
+								"iconDetails": {
+									"url": "/src/resources/images/email_icon.png"
+								},
+								"altText": "Email Us",
+								"title": "",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							}
+						]
+					},
+					"policyLinks": {
+						"textAlign": "center",
+						"items": [{
+								"id": "22",
+								"text": "Privacy Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "23",
+								"text": "Accessibility Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "24",
+								"text": "Non-discrimination Policy",
+								"href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"copyright": {
+						"textAlign": "center",
+						"text": "&copy; 2012-2019. All Rights Reserved."
+					}
+				}
+			},
+			"securityQuestion": {
+				"config": {
+					"id": "3977",
+					"align": "center",
+					"theme": "theme-background-light",
+					"height": "tall"
+				},
+				"content": {
+					"id": "211",
+					"headline": {
+						"text": "Security Questions Update",
+						"iconDetails": {
+							"url": "/src/resources/images/icon_update_security_questions.png",
+							"altText": "Icon Update Security Questions"
+						}
+					},
+					"primaryFields": [{
+						"fieldType": "disclaimer",
+						"dataType": "text",
+						"fieldLabel": "",
+						"validations": [],
+						"placeHolder": "",
+						"maxLength": "",
+						"minLength": "",
+						"minValue": "",
+						"maxValue": "",
+						"prefix": "",
+						"suffix": "",
+						"name": "",
+						"isRequired": 0,
+						"options": [],
+						"hint": "",
+						"textAlign": "right",
+						"defaultValue": "All fields with <span class=\"MuiFormLabel-asterisk\">*</span> are mandatory",
+						"href": ""
+					}],
+					"securityQuestions": {
+						"headline": {
+							"text": "You can select and update all your security questions and answers in 'Security Questions Update' pop up window."
+						},
+						"fields": [{
+								"questionId": "112",
+								"questionName": "Choose a Security Question *",
+								"subFields": [{
+										"fieldType": "Select",
+										"dataType": "",
+										"fieldLabel": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>",
+										"validations": [{
+											"type": "empty",
+											"validationRule": "",
+											"errorMessage": "Select your Security question"
+										}],
+										"placeHolder": "",
+										"maxLength": "",
+										"minLength": "",
+										"minValue": "",
+										"maxValue": "",
+										"prefix": "",
+										"suffix": "",
+										"name": "questionId",
+										"isRequired": 1,
+										"options": [{
+												"title": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>",
+												"value": "q0"
+											},
+											{
+												"title": "Who is your favorite actor?",
+												"value": "q1"
+											},
+											{
+												"title": "What is the name of your high school?",
+												"value": "q2"
+											},
+											{
+												"title": "What is your favorite movie?",
+												"value": "q3"
+											},
+											{
+												"title": "What street did you grow up on?",
+												"value": "q4"
+											},
+											{
+												"title": "What is your favorite social media website?",
+												"value": "q5"
+											},
+											{
+												"title": "What is your mother's maiden name?",
+												"value": "q6"
+											},
+											{
+												"title": "What was your favorite place to visit as a child?",
+												"value": "q7"
+											},
+											{
+												"title": "In what city were you born?",
+												"value": "q8"
+											},
+											{
+												"title": "What is the name of your favorite pet?",
+												"value": "q9"
+											}
+										],
+										"hint": "",
+										"textAlign": "left",
+										"defaultValue": "q0",
+										"href": ""
+									},
+									{
+										"fieldType": "input",
+										"dataType": "text",
+										"fieldLabel": "Type your answer",
+										"validations": [{
+											"type": "empty",
+											"validationRule": "",
+											"errorMessage": "Provide an answer to your selected  security question"
+										}],
+										"placeHolder": "",
+										"maxLength": "",
+										"minLength": "",
+										"minValue": "",
+										"maxValue": "",
+										"prefix": "",
+										"suffix": "",
+										"name": "answer",
+										"isRequired": 1,
+										"options": [],
+										"hint": "",
+										"textAlign": "left",
+										"defaultValue": "",
+										"href": ""
+									}
+								]
+							},
+							{
+								"questionId": "84",
+								"questionName": "Who is your favorite actor?",
+								"subFields": [{
+										"fieldType": "Select",
+										"dataType": "",
+										"fieldLabel": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>",
+										"validations": [{
+											"type": "empty",
+											"validationRule": "",
+											"errorMessage": "Select your Security question"
+										}],
+										"placeHolder": "",
+										"maxLength": "",
+										"minLength": "",
+										"minValue": "",
+										"maxValue": "",
+										"prefix": "",
+										"suffix": "",
+										"name": "questionId",
+										"isRequired": 1,
+										"options": [{
+												"title": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>",
+												"value": "q0"
+											},
+											{
+												"title": "Who is your favorite actor?",
+												"value": "q1"
+											},
+											{
+												"title": "What is the name of your high school?",
+												"value": "q2"
+											},
+											{
+												"title": "What is your favorite movie?",
+												"value": "q3"
+											},
+											{
+												"title": "What street did you grow up on?",
+												"value": "q4"
+											},
+											{
+												"title": "What is your favorite social media website?",
+												"value": "q5"
+											},
+											{
+												"title": "What is your mother's maiden name?",
+												"value": "q6"
+											},
+											{
+												"title": "What was your favorite place to visit as a child?",
+												"value": "q7"
+											},
+											{
+												"title": "In what city were you born?",
+												"value": "q8"
+											},
+											{
+												"title": "What is the name of your favorite pet?",
+												"value": "q9"
+											}
+										],
+										"hint": "",
+										"textAlign": "left",
+										"defaultValue": "q0",
+										"href": ""
+									},
+									{
+										"fieldType": "input",
+										"dataType": "text",
+										"fieldLabel": "Type your answer",
+										"validations": [{
+											"type": "empty",
+											"validationRule": "",
+											"errorMessage": "Provide an answer to your selected security question"
+										}],
+										"placeHolder": "",
+										"maxLength": "",
+										"minLength": "",
+										"minValue": "",
+										"maxValue": "",
+										"prefix": "",
+										"suffix": "",
+										"name": "answer",
+										"isRequired": 1,
+										"options": [],
+										"hint": "",
+										"textAlign": "left",
+										"defaultValue": "",
+										"href": ""
+									}
+								]
+							},
+							{
+								"questionId": "100",
+								"questionName": "What is the name of your high school?",
+								"subFields": [{
+										"fieldType": "Select",
+										"dataType": "",
+										"fieldLabel": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>",
+										"validations": [{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Select your Security question"
+											},
+											{
+												"type": "empty",
+												"validationRule": "",
+												"errorMessage": "Provide an answer to your selected security question"
+											}
+										],
+										"placeHolder": "",
+										"maxLength": "",
+										"minLength": "",
+										"minValue": "",
+										"maxValue": "",
+										"prefix": "",
+										"suffix": "",
+										"name": "questionId",
+										"isRequired": 1,
+										"options": [{
+												"title": "Choose a Security Question <span class=\"MuiFormLabel-asterisk\">*</span>",
+												"value": "q0"
+											},
+											{
+												"title": "Who is your favorite actor",
+												"value": "q1"
+											},
+											{
+												"title": "What is the name of your high school?",
+												"value": "q2"
+											},
+											{
+												"title": "What is your favorite movie?",
+												"value": "q3"
+											},
+											{
+												"title": "what street did you grow up on?",
+												"value": "q4"
+											},
+											{
+												"title": "What is your favorite social media website?",
+												"value": "q5"
+											},
+											{
+												"title": "What is your mother's maiden name?",
+												"value": "q6"
+											},
+											{
+												"title": "What is your favorite place to visit as a child?",
+												"value": "q7"
+											},
+											{
+												"title": "In what city were you born?",
+												"value": "q8"
+											},
+											{
+												"title": "What is the name of your favorite pet?",
+												"value": "q9"
+											}
+										],
+										"hint": "",
+										"textAlign": "left",
+										"defaultValue": "q0",
+										"href": ""
+									},
+									{
+										"fieldType": "input",
+										"dataType": "text",
+										"fieldLabel": "Type your answer",
+										"validations": [{
+											"type": "empty",
+											"validationRule": "",
+											"errorMessage": "Provide an answer to your selected security question"
+										}],
+										"placeHolder": "",
+										"maxLength": "",
+										"minLength": "",
+										"minValue": "",
+										"maxValue": "",
+										"prefix": "",
+										"suffix": "",
+										"name": "answer",
+										"isRequired": 1,
+										"options": [],
+										"hint": "",
+										"textAlign": "left",
+										"defaultValue": "",
+										"href": ""
+									}
+								]
+							}
+						]
+					},
+					"primaryButton": [{
+							"id": "3992",
+							"href": "#",
+							"name": "saveButton",
+							"text": "Save",
+							"target": ""
+						},
+						{
+							"id": "3992",
+							"href": "#",
+							"name": "cancelButton",
+							"text": "Cancel",
+							"target": ""
+						}
+					],
+					"currentPassword": [{
+						"fieldType": "input",
+						"dataType": "password",
+						"fieldLabel": "Password",
+						"validations": [{
+							"type": "empty",
+							"validationRule": "",
+							"errorMessage": "Select a Password"
+						}],
+						"guidelineInfo": null,
+						"placeHolder": "",
+						"maxLength": "",
+						"minLength": "",
+						"minValue": "",
+						"maxValue": "",
+						"prefix": "",
+						"suffix": "",
+						"name": "password",
+						"isRequired": 1,
+						"options": [],
+						"hint": "",
+						"textAlign": "left",
+						"defaultValue": "",
+						"href": ""
+					}],
+					"modal": [{
+							"submitModal": {
+								"id": "4073",
+								"title": "Profile Edit Success",
+								"iconDetails": {
+									"url": "/src/resources/images/success_icon.png",
+									"altText": "success"
+								},
+								"guidelineInfo": {
+									"config": {
+										"id": "4089",
+										"align": "",
+										"theme": ""
+									},
+									"content": {
+										"title": "",
+										"iconDetails": {
+											"url": "",
+											"altText": ""
+										},
+										"guidelines": []
+									}
+								},
+								"primaryButton": {
+									"id": "4074",
+									"href": "#",
+									"name": "okButton",
+									"text": "OK",
+									"target": "_self"
+								},
+								"closeLink": {
+									"id": "6117",
+									"url": "#closelink",
+									"title": "",
+									"altText": "close",
+									"image_url": "/src/resources/images/modal_close.png"
+								},
+								"paragraph": "Your profile has been updated successfully."
+							}
+						},
+						{
+							"invalidCredential": {
+								"id": "3967",
+								"title": "",
+								"iconDetails": {
+									"url": "/src/resources/images/error_icon_lg.png",
+									"altText": "error"
+								},
+								"guidelineInfo": null,
+								"primaryControlFirst": true,
+								"primaryButton": {
+									"id": "3968",
+									"href": "#",
+									"name": "okButton",
+									"text": "OK",
+									"target": "_self"
+								},
+								"closeLink": {
+									"id": "3969",
+									"url": "#closelink",
+									"title": "",
+									"altText": "close",
+									"image_url": "/src/resources/images/modal_close.png"
+								},
+								"paragraph": "The User ID or Password you entered does not match our records. You have *# more attempts to access your account."
+							}
+						},
+						{
+							"accountLockedModal": {
+								"id": "5615",
+								"title": "",
+								"iconDetails": {
+									"url": "/src/resources/images/error_icon_lg.png",
+									"altText": "success"
+								},
+								"guidelineInfo": null,
+								"primaryButton": {
+									"id": "5616",
+									"href": "#",
+									"name": "okButton",
+									"text": "OK",
+									"target": "_self"
+								},
+								"closeLink": {
+									"id": "5617",
+									"url": "#closelink",
+									"title": "",
+									"altText": "close",
+									"image_url": "/src/resources/images/modal_close.png"
+								},
+								"paragraph": "Your account has been locked due to invalid login attempts. Please call 1-800-XXX-XXXX for help with unlocking your account.",
+								"successlabel": ""
+							}
+						}
+					]
+				}
+			},
+			"banner": {
+				"config": {
+					"id": "434",
+					"align": "right",
+					"theme": "theme-background-dark",
+					"bannerImage": {
+						"alt": "other-photo",
+						"title": "",
+						"url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+					},
+					"height": "short"
+				},
+				"content": {
+					"headline": {
+						"text": "Profile"
+					},
+					"paragraph": {
+						"text": ""
+					},
+					"primaryButton": {
+						"id": "14396",
+						"href": "#",
+						"text": "",
+						"target": ""
+					},
+					"hatchText": {
+						"text": ""
+					},
+					"modal": {
+						"id": "14396",
+						"title": "",
+						"paragraph": "",
+						"primaryButton": {
+							"id": "14396",
+							"href": "#",
+							"text": "",
+							"target": ""
+						},
+						"closeLink": {
+							"image_url": "",
+							"url": "",
+							"altText": "",
+							"title": ""
+						}
+					}
+				},
+				"className": ""
+			}
+		}
+	}
+}

@@ -1,0 +1,69 @@
+
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+@import "../../resources/constants.less";
+
+.questions-card-wrap .card-body .cst-w-100{
+    width: 75px;
+    padding-left: 0;
+    padding-right: 0;
+}
+.questions-card-wrap .card-body .cst-w-100.custom-select{
+    width: auto;
+    padding-right: 40px;
+}
+.questions-card-wrap .card-body .form-control{
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    border-radius: 0;
+    &:focus{
+        box-shadow: none;
+    }
+}
+@media (max-width: 767px) {
+    .questions-card-wrap .card-body .cst-w-100{
+        width: 100%;
+        padding-left: 0;
+        padding-right: 0;
+    }
+    .questions-card-wrap .card-body .cst-w-100.custom-select{
+        width: 100%;
+    }
+}
+
+.question-form{
+	.form-group .form-label{
+	  font-size: @normal-font-size;
+      font-weight: @normal-font-weight;
+      color: @black;
+	}
+	input,select{
+	  font-size: @small-font-size;
+      font-weight: @small-font-weight;
+      color: @black;
+    }
+    .text-hint{
+        color: @dark-grey;
+        font-size: 15px;
+    }
+    .invalid-feedback{
+        color: @error-red;
+        font-size: 14px;
+        figure {
+			margin: 0 0 0 10px;
+			img {
+				max-width: 30px;
+			}
+		}
+    }
+  }
+  .question-sub-form{
+	  .form-group .form-label{
+		  font-size: @small-font-size;
+		  font-weight: @small-font-weight;
+	  }
+  }

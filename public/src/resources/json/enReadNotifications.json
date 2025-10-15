@@ -1,0 +1,50 @@
+{
+    "statusCode": 200,
+    "timestamp": 1574934983,
+    "message": "SUCCESSFULLY DATA FETCHED",
+    "data": 
+{
+  "stateId": "GA",
+  "languageId": "en",
+  "screenName": "readNotification",
+  "pageId": "610",
+  "pageName": "Read Notification",
+  "config": {
+    "theme": "theme-background-light",
+    "id": "601",
+    "align": "center",
+    "height": "tall",
+    "columns": "12"
+  },
+  "content": {
+      "sections": [
+          {
+              "config": {
+                  "theme": "theme-background-light",
+                  "id": "6167",
+                  "align": "center",
+                  "columns": "12"
+              },
+              "content": {
+                  "fromText":"From",
+                  "reText":"RE",
+                  "buttonText":"BACK TO NOTIFICATIONS",
+                  "attachmentIcon":"/src/resources/images/pdf-file.png",
+                  "showScanningPopup": [
+                      {
+                          "scanErrorMsg": "There was a problem uploading your document. Please try again later.",
+                          "okButtonText": "OK",
+                          "updateIcon": "/src/resources/images/icon_update_profile_info.png",
+                          "errorIcon": "/src/resources/images/error_icon_lg.png",
+                          "successIcon": "/src/resources/images/success_icon.png",
+                          "closeIcon": "/src/resources/images/modal_close.png",
+                          "scanPopupMsg": "Virus scan is in progress."
+                      }
+                  ]
+              }
+          }
+      ]
+      
+  }
+}
+}

@@ -1,0 +1,20 @@
+.member-outside-Button {
+    display: flex;
+    justify-content: flex-end;
+    padding: 5px;
+    flex-direction: row;
+    z-index: 11;
+    margin-top: -30px;
+    margin-right: 138px;
+  }
+
+  .guardianOuterContainer {
+    background: white;
+    width: auto;
+    height: auto;
+    border: 1px dashed silver;
+    font-size: 20px;
+    padding: 10px 48px 50px 25px;
+    color: #000000;
+    margin-bottom: 35px;
+  }

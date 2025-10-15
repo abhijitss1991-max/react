@@ -1,0 +1,10 @@
+{
+    "name": "Name",
+    "homeAddress": "Home Address",
+    "mailingAddress": "Mailing Address",
+    "address": "Address",
+    "memberName": "Member Name",
+    "ownerName": "Owner Name",
+    "percentageofOwner": "Percentage of Ownership",
+    "fundValue": "Fund Value"
+  }

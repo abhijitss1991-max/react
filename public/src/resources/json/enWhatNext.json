@@ -1,0 +1,430 @@
+{
+	"statusCode": 200,
+	"timestamp": 1566799524,
+	"message": "SUCCESSFULLY DATA FETCHED",
+	"data": {
+		"stateId": "GA",
+		"languageId": "en",
+		"screenName": "What Next",
+		"pageId": "page99",
+		"pageName": "What Next page",
+		"content": {
+			"header": {
+				"config": {
+					"id": "43",
+					"align": "center",
+					"theme": "theme-background-light"
+				},
+				"content": {
+					"logoDetails": {
+						"items": [
+							{
+								"id": "4",
+								"url": "/src/resources/images/state_logo.png",
+								"altText": "Test",
+								"title": "test",
+								"textAlign": "center",
+								"href": "http://dhhs.ne.gov/Pages/default.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"navigationDetails": {
+						"theme": "theme-background-light",
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "880",
+								"text": "HOME",
+								"href": "/home",
+								"highlight": true,
+								"target": "_self"
+							},
+							{
+								"id": "881",
+								"text": "LOGIN",
+								"href": "#",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "882",
+								"text": "CREATE ACCOUNT",
+								"href": "#",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "883",
+								"text": "HELP",
+								"href": "/help",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "884",
+								"text": "ABOUT US",
+								"href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+								"highlight": false,
+								"target": "_blank"
+							}
+						]
+					},
+					"languageDetails": {
+						"textAlign": "right",
+						"defaultLang": {
+							"value": "en",
+							"title": "English"
+						},
+						"options": [
+							{
+								"value": "en",
+								"title": "English"
+							},
+							{
+								"value": "vi",
+								"title": "Tiếng Việt"
+							},
+							{
+								"value": "uk",
+								"title": "АНГЛІЙСЬКА"
+							},
+							{
+								"value": "ru",
+								"title": "русский"
+							},
+							{
+								"value": "es",
+								"title": "ESPAÑOLA"
+							},
+							{
+								"value": "pt",
+								"title": "Português"
+							},
+							{
+								"value": "zh",
+								"title": "英语"
+							}
+						]
+					}
+				}
+			},
+			"footer": {
+				"config": {
+					"id": "52",
+					"align": "center",
+					"theme": "theme-background-dark-grey"
+				},
+				"content": {
+					"mainContent": {
+						"textAlign": "left",
+						"headline": {
+							"text": "State Information"
+						},
+						"text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+					},
+					"contactDetails": {
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "18",
+								"text": "Call Us",
+								"iconDetails": {
+									"url": "/src/resources/images/phone_icon.png"
+								},
+								"altText": "Call Us",
+								"title": "Call Us",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							},
+							{
+								"id": "20",
+								"text": "Email Us",
+								"iconDetails": {
+									"url": "/src/resources/images/email_icon.png"
+								},
+								"altText": "Email Us",
+								"title": "Email Us",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							}
+						]
+					},
+					"policyLinks": {
+						"textAlign": "center",
+						"items": [
+							{
+								"id": "22",
+								"text": "Privacy Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "23",
+								"text": "Accessibility Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "24",
+								"text": "Non-discrimination Policy",
+								"href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"copyright": {
+						"textAlign": "center",
+						"text": "&copy; 2012-2019. All Rights Reserved."
+					}
+				}
+			},
+			"banner": {
+				"config": {
+					"id": "152",
+					"align": "right",
+					"theme": "theme-background-dark",
+					"bannerImage": {
+						"alt": "banner image",
+						"title": "banner image",
+						"url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+					},
+					"height": "short"
+				},
+				"content": {
+					"headline": {
+						"text": "Review your answers and make any corrections before submitting."
+					},
+					"paragraph": {
+						"text": ""
+					},
+					"primaryButton": {
+						"id": "876",
+						"href": "#",
+						"text": "",
+						"target": "_self"
+					},
+					"hatchText": {
+						"text": ""
+					},
+					"modal": {
+						"id": "876",
+						"title": "",
+						"paragraph": "",
+						"primaryButton": {
+							"id": "876",
+							"href": "#",
+							"text": "",
+							"target": ""
+						},
+						"closeLink": {
+							"image_url": "",
+							"url": "",
+							"altText": "",
+							"title": ""
+						}
+					}
+				},
+				"className": ""
+			},
+			"whatNext": {
+				"config": {
+					"id": "146",
+					"align": "center",
+					"theme": "theme-background-light",
+					"height": "tall"
+				},
+				"content": {
+					"id": "211",
+					"headline": {
+						"text": "",
+						"iconDetails": {
+							"url": "",
+							"altText": ""
+						}
+					},
+					"pages": [
+						{
+							"id": "202",
+							"sections": [
+								{
+									"id": "101",
+									"name": "whatNextSuccess",
+									"headline": {
+										"text": "",
+										"iconDetails": {
+											"url": "",
+											"altText": ""
+										}
+									},
+									"subSections": [
+                                        {
+											"id": "101",
+											"name": "successSubSection",
+											"headline": {
+												"text": ""
+                                            },
+                                            "sectionType": "successInfo",
+											"fields": [
+                                                {
+													"fieldType": "header",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "What's Next",
+                                                    "iconDetails": {
+														"url": "",
+														"altText": ""
+                                                    }
+                                                },
+                                                {
+													"fieldType": "image",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "",
+                                                    "iconDetails": {
+                                                        "url": "/src/resources/images/success_icon.png",
+                                                        "altText": "success"
+                                                    }
+												},
+                                                {
+													"fieldType": "paragraph",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "Congratulations !",
+                                                    "iconDetails": {
+														"url": "",
+														"altText": ""
+                                                    }
+												},
+                                                {
+													"fieldType": "description",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "you have submitted your application",
+                                                    "iconDetails": {
+														"url": "",
+														"altText": ""
+                                                    }
+												}
+											]
+                                        },
+										{
+											"id": "101",
+											"name": "healthcareSubSection",
+											"headline": {
+												"text": "Healthcare"
+											},
+                                            "sectionType": "content",
+											"fields": [
+												{
+													"fieldType": "image",
+													"fieldName": "",
+													"fieldLabel": "",
+                                                    "fieldValue": "",
+                                                    "iconDetails": {
+														"url": "/src/resources/images/small_right_banner.png",
+														"altText": "small banner"
+                                                    }
+                                                },
+                                                {
+													"fieldType": "paragraph",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc consectetur lacinia ipsum, ut rhoncus turpis sagittis id. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Sed eget felis id tortor finibus fermentum. Quisque sit amet blandit magna, non commodo tortor. Suspendisse sem nulla, finibus ac semper et, rutrum ut nisl. Vivamus quis venenatis sapien. Vestibulum at molestie leo. Sed tristique ipsum leo, nec bibendum lectus facilisis sit amet. Pellentesque sed viverra leo. Nunc metus purus, maximus sit amet scelerisque ut, tempor at enim. Mauris iaculis consectetur lorem, in feugiat ligula malesuada et. Morbi magna purus, finibus sit amet lobortis sit amet, cursus et arcu. Sed tristique ipsum leo, nec bibendum lectus facilisis sit amet. Pellentesque sed viverra leo. Nunc metus purus, maximus sit amet scelerisque ut, tempor at enim.",
+                                                    "iconDetails": {
+														"url": "",
+														"altText": ""
+													}
+												}
+											]
+                                        },
+                                        {
+											"id": "101",
+											"name": "chipSubSection",
+											"headline": {
+												"text": "CHIP"
+											},
+                                            "sectionType": "content",
+											"fields": [
+                                                {
+													"fieldType": "paragraph",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc consectetur lacinia ipsum, ut rhoncus turpis sagittis id. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Sed eget felis id tortor finibus fermentum. Quisque sit amet blandit magna, non commodo tortor. Suspendisse sem nulla, finibus ac semper et, rutrum ut nisl. Vivamus quis venenatis sapien. Vestibulum at molestie leo. Sed tristique ipsum leo, nec bibendum lectus facilisis sit amet. Pellentesque sed viverra leo. Nunc metus purus, maximus sit amet scelerisque ut, tempor at enim. Mauris iaculis consectetur lorem, in feugiat ligula malesuada et. Morbi magna purus, finibus sit amet lobortis sit amet, cursus et arcu. Sed tristique ipsum leo, nec bibendum lectus facilisis sit amet. Pellentesque sed viverra leo. Nunc metus purus, maximus sit amet scelerisque ut, tempor at enim.",
+                                                    "iconDetails": {
+														"url": "",
+														"altText": ""
+													}
+                                                },
+                                                {
+													"fieldType": "video",
+													"fieldName": "",
+													"fieldLabel": "",
+                                                    "fieldValue": "",
+                                                    "iconDetails": {
+														"url": "/src/resources/videos/instruction_video.mp4",
+														"altText": "instruction video"
+													}
+                                                }
+											]
+										},
+                                        {
+											"id": "101",
+											"name": "snapSubSection",
+											"headline": {
+												"text": "SNAP"
+											},
+                                            "sectionType": "content",
+											"fields": [
+                                                {
+													"fieldType": "paragraph",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc consectetur lacinia ipsum, ut rhoncus turpis sagittis id. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Sed eget felis id tortor finibus fermentum. Quisque sit amet blandit magna, non commodo tortor. Suspendisse sem nulla, finibus ac semper et, rutrum ut nisl. Vivamus quis venenatis sapien. Vestibulum at molestie leo. Sed tristique ipsum leo, nec bibendum lectus facilisis sit amet. Pellentesque sed viverra leo. Nunc metus purus, maximus sit amet scelerisque ut, tempor at enim. Mauris iaculis consectetur lorem, in feugiat ligula malesuada et. Morbi magna purus, finibus sit amet lobortis sit amet, cursus et arcu. Sed tristique ipsum leo, nec bibendum lectus facilisis sit amet. Pellentesque sed viverra leo. Nunc metus purus, maximus sit amet scelerisque ut, tempor at enim.",
+                                                    "iconDetails": {
+														"url": "",
+														"altText": ""
+													}
+                                                }
+											]
+										},
+                                        {
+											"id": "101",
+											"name": "tanfSubSection",
+											"headline": {
+												"text": "TANF"
+											},
+                                            "sectionType": "content",
+											"fields": [
+                                                {
+													"fieldType": "paragraph",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc consectetur lacinia ipsum, ut rhoncus turpis sagittis id. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Sed eget felis id tortor finibus fermentum. Quisque sit amet blandit magna, non commodo tortor. Suspendisse sem nulla, finibus ac semper et, rutrum ut nisl. Vivamus quis venenatis sapien. Vestibulum at molestie leo. Sed tristique ipsum leo, nec bibendum lectus facilisis sit amet. Pellentesque sed viverra leo. Nunc metus purus, maximus sit amet scelerisque ut, tempor at enim. Mauris iaculis consectetur lorem, in feugiat ligula malesuada et. Morbi magna purus, finibus sit amet lobortis sit amet, cursus et arcu. Sed tristique ipsum leo, nec bibendum lectus facilisis sit amet. Pellentesque sed viverra leo. Nunc metus purus, maximus sit amet scelerisque ut, tempor at enim.",
+                                                    "iconDetails": {
+														"url": "",
+														"altText": ""
+													}
+                                                }
+											]
+										}
+									]
+								}
+							]
+						}
+					],
+					"controls": [
+						{
+							"config": {
+								"theme": "dark"
+							},
+							"content": {
+								"text": "Next",
+								"hatchText": ""
+							},
+							"className": "nextButton"
+						}
+					]
+				}
+			}
+		}
+	}
+}

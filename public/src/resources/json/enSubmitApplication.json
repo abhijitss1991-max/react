@@ -1,0 +1,650 @@
+{
+	"statusCode": 200,
+	"timestamp": 1566799524,
+	"message": "SUCCESSFULLY DATA FETCHED",
+	"data": {
+		"stateId": "GA",
+		"languageId": "en",
+		"screenName": "Submit Application",
+		"pageId": "page99",
+		"pageName": "Submit Application page",
+		"content": {
+			"header": {
+				"config": {
+					"id": "43",
+					"align": "center",
+					"theme": "theme-background-light"
+				},
+				"content": {
+					"logoDetails": {
+						"items": [
+							{
+								"id": "4",
+								"url": "/src/resources/images/state_logo.png",
+								"altText": "Test",
+								"title": "test",
+								"textAlign": "center",
+								"href": "http://dhhs.ne.gov/Pages/default.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"navigationDetails": {
+						"theme": "theme-background-light",
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "880",
+								"text": "HOME",
+								"href": "/home",
+								"highlight": true,
+								"target": "_self"
+							},
+							{
+								"id": "881",
+								"text": "LOGIN",
+								"href": "#",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "882",
+								"text": "CREATE ACCOUNT",
+								"href": "#",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "883",
+								"text": "HELP",
+								"href": "/help",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "884",
+								"text": "ABOUT US",
+								"href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+								"highlight": false,
+								"target": "_blank"
+							}
+						]
+					},
+					"languageDetails": {
+						"textAlign": "right",
+						"defaultLang": {
+							"value": "en",
+							"title": "English"
+						},
+						"options": [
+							{
+								"value": "en",
+								"title": "English"
+							},
+							{
+								"value": "vi",
+								"title": "Tiếng Việt"
+							},
+							{
+								"value": "uk",
+								"title": "АНГЛІЙСЬКА"
+							},
+							{
+								"value": "ru",
+								"title": "русский"
+							},
+							{
+								"value": "es",
+								"title": "ESPAÑOLA"
+							},
+							{
+								"value": "pt",
+								"title": "Português"
+							},
+							{
+								"value": "zh",
+								"title": "英语"
+							}
+						]
+					}
+				}
+			},
+			"footer": {
+				"config": {
+					"id": "52",
+					"align": "center",
+					"theme": "theme-background-dark-grey"
+				},
+				"content": {
+					"mainContent": {
+						"textAlign": "left",
+						"headline": {
+							"text": "State Information"
+						},
+						"text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+					},
+					"contactDetails": {
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "18",
+								"text": "Call Us",
+								"iconDetails": {
+									"url": "/src/resources/images/phone_icon.png"
+								},
+								"altText": "Call Us",
+								"title": "Call Us",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							},
+							{
+								"id": "20",
+								"text": "Email Us",
+								"iconDetails": {
+									"url": "/src/resources/images/email_icon.png"
+								},
+								"altText": "Email Us",
+								"title": "Email Us",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							}
+						]
+					},
+					"policyLinks": {
+						"textAlign": "center",
+						"items": [
+							{
+								"id": "22",
+								"text": "Privacy Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "23",
+								"text": "Accessibility Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "24",
+								"text": "Non-discrimination Policy",
+								"href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"copyright": {
+						"textAlign": "center",
+						"text": "&copy; 2012-2019. All Rights Reserved."
+					}
+				}
+			},
+			"banner": {
+				"config": {
+					"id": "152",
+					"align": "right",
+					"theme": "theme-background-dark",
+					"bannerImage": {
+						"alt": "banner image",
+						"title": "banner image",
+						"url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+					},
+					"height": "short"
+				},
+				"content": {
+					"headline": {
+						"text": "Review your answers and make any corrections before submitting."
+					},
+					"paragraph": {
+						"text": ""
+					},
+					"primaryButton": {
+						"id": "876",
+						"href": "#",
+						"text": "",
+						"target": "_self"
+					},
+					"hatchText": {
+						"text": ""
+					},
+					"modal": {
+						"id": "876",
+						"title": "",
+						"paragraph": "",
+						"primaryButton": {
+							"id": "876",
+							"href": "#",
+							"text": "",
+							"target": ""
+						},
+						"closeLink": {
+							"image_url": "",
+							"url": "",
+							"altText": "",
+							"title": ""
+						}
+					}
+				},
+				"className": ""
+			},
+			"submitApplication": {
+				"config": {
+					"id": "146",
+					"align": "center",
+					"theme": "theme-background-light",
+					"height": "tall"
+				},
+				"content": {
+					"id": "211",
+					"headline": {
+						"text": "",
+						"iconDetails": {
+							"url": "",
+							"altText": ""
+						}
+					},
+					"pages": [
+						{
+							"id": "202",
+							"sections": [
+								{
+									"id": "101",
+									"name": "submitApplication",
+									"headline": {
+										"text": "",
+										"iconDetails": {
+											"url": "",
+											"altText": ""
+										}
+									},
+									"subSections": [
+										{
+											"id": "101",
+											"name": "disclaimerSubSection",
+											"headline": {
+												"text": "",
+												"link": {
+													"id": "102",
+													"href": "#",
+													"text": "",
+													"target": "",
+													"name": "",
+													"iconDetails": {
+														"url": "",
+														"altText": ""
+													}
+												}
+											},
+											"fields": [
+												{
+													"fieldType": "disclaimer",
+													"fieldName": "disclaimer",
+													"fieldLabel": "Disclaimer",
+													"fieldValue": "",
+													"table": null,
+													"disclaimerFields": [
+														{
+															"id": "101",
+															"name": "detailsSubField1",
+															"fields": [
+																{
+																	"fieldType": "label",
+																	"fieldName": "disclaimerText",
+																	"fieldLabel": "PH - Disclaimer Text",
+																	"fieldValue": "",
+																	"textAlign": "center"
+																}
+															]
+														}
+													],
+													"subFields": []
+												},
+												{
+													"fieldType": "scrollbox",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "Test Text",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": [
+														{
+															"fieldType": "checkbox",
+															"dataType": "",
+															"fieldLabel": "I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions",
+															"validations": [
+																{
+																	"type": "empty",
+																	"validationRule": "",
+																	"errorMessage": "You must check the checkbox."
+																}
+															],
+															"placeHolder": "",
+															"textAlign": "left",
+															"defaultValue": "",
+															"hint": "",
+															"name": "checkbox1",
+															"isRequired": 0,
+															"prefix": "",
+															"suffix": "",
+															"options": [],
+															"minLength": "",
+															"maxLength": "",
+															"minValue": "",
+															"maxValue": ""
+														},
+														{
+															"fieldType": "checkbox",
+															"dataType": "",
+															"fieldLabel": "I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions",
+															"validations": [
+																{
+																	"type": "empty",
+																	"validationRule": "",
+																	"errorMessage": "You must check the checkbox."
+																}
+															],
+															"placeHolder": "",
+															"textAlign": "left",
+															"defaultValue": "",
+															"hint": "",
+															"name": "checkbox2",
+															"isRequired": 0,
+															"prefix": "",
+															"suffix": "",
+															"options": [],
+															"minLength": "",
+															"maxLength": "",
+															"minValue": "",
+															"maxValue": ""
+														},
+														{
+															"fieldType": "checkbox",
+															"dataType": "",
+															"fieldLabel": "I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions",
+															"validations": [
+																{
+																	"type": "empty",
+																	"validationRule": "",
+																	"errorMessage": "You must check the checkbox."
+																}
+															],
+															"placeHolder": "",
+															"textAlign": "left",
+															"defaultValue": "",
+															"hint": "",
+															"name": "checkbox3",
+															"isRequired": 0,
+															"prefix": "",
+															"suffix": "",
+															"options": [],
+															"minLength": "",
+															"maxLength": "",
+															"minValue": "",
+															"maxValue": ""
+														},
+														{
+															"fieldType": "checkbox",
+															"dataType": "",
+															"fieldLabel": "I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions",
+															"validations": [
+																{
+																	"type": "empty",
+																	"validationRule": "",
+																	"errorMessage": "You must check the checkbox."
+																}
+															],
+															"placeHolder": "",
+															"textAlign": "left",
+															"defaultValue": "",
+															"hint": "",
+															"name": "checkbox4",
+															"isRequired": 0,
+															"prefix": "",
+															"suffix": "",
+															"options": [],
+															"minLength": "",
+															"maxLength": "",
+															"minValue": "",
+															"maxValue": ""
+														},
+														{
+															"fieldType": "checkbox",
+															"dataType": "",
+															"fieldLabel": "I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions",
+															"validations": [
+																{
+																	"type": "empty",
+																	"validationRule": "",
+																	"errorMessage": "You must check the checkbox."
+																}
+															],
+															"placeHolder": "",
+															"textAlign": "left",
+															"defaultValue": "",
+															"hint": "",
+															"name": "checkbox5",
+															"isRequired": 0,
+															"prefix": "",
+															"suffix": "",
+															"options": [],
+															"minLength": "",
+															"maxLength": "",
+															"minValue": "",
+															"maxValue": ""
+														},
+														{
+															"fieldType": "checkbox",
+															"dataType": "",
+															"fieldLabel": "I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions",
+															"validations": [
+																{
+																	"type": "empty",
+																	"validationRule": "",
+																	"errorMessage": "You must check the checkbox."
+																}
+															],
+															"placeHolder": "",
+															"textAlign": "left",
+															"defaultValue": "",
+															"hint": "",
+															"name": "checkbox6",
+															"isRequired": 0,
+															"prefix": "",
+															"suffix": "",
+															"options": [],
+															"minLength": "",
+															"maxLength": "",
+															"minValue": "",
+															"maxValue": ""
+														},
+														{
+															"fieldType": "checkbox",
+															"dataType": "",
+															"fieldLabel": "I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions I agree to the Terms and Conditions",
+															"validations": [
+																{
+																	"type": "empty",
+																	"validationRule": "",
+																	"errorMessage": "You must check the checkbox."
+																}
+															],
+															"placeHolder": "",
+															"textAlign": "left",
+															"defaultValue": "",
+															"hint": "",
+															"name": "checkbox7",
+															"isRequired": 0,
+															"prefix": "",
+															"suffix": "",
+															"options": [],
+															"minLength": "",
+															"maxLength": "",
+															"minValue": "",
+															"maxValue": ""
+														}
+													]
+												}
+											]
+										}
+									]
+								},
+								{
+									"id": "101",
+									"name": "eSignature",
+									"headline": {
+										"text": "E-Signature",
+										"iconDetails": {
+											"url": "",
+											"altText": ""
+										}
+									},
+									"subSections": [
+										{
+											"id": "101",
+											"name": "eSignatureDetails",
+											"headline": {
+												"text": "",
+												"link": {
+													"id": "",
+													"href": "",
+													"text": "",
+													"target": "",
+													"name": "",
+													"iconDetails": {
+														"url": "",
+														"altText": ""
+													}
+												}
+											},
+											"fields": [
+												{
+													"fieldType": "formFields",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": [
+														{
+															"fieldType": "input",
+															"dataType": "text",
+															"fieldLabel": "E-Signature",
+															"validations": [
+																{
+																	"type": "empty",
+																	"validationRule": "",
+																	"errorMessage": "Provide a First Name"
+																}
+															],
+															"placeHolder": "",
+															"textAlign": "left",
+															"defaultValue": "",
+															"hint": "",
+															"name": "eSignature",
+															"isRequired": 0,
+															"prefix": "",
+															"suffix": "",
+															"options": [],
+															"minLength": "",
+															"maxLength": "",
+															"minValue": "",
+															"maxValue": ""
+														},
+														{
+															"fieldType": "input",
+															"dataType": "text",
+															"fieldLabel": "Enter Location",
+															"validations": [
+																{
+																	"type": "empty",
+																	"validationRule": "",
+																	"errorMessage": "Provide a First Name"
+																}
+															],
+															"placeHolder": "",
+															"textAlign": "left",
+															"defaultValue": "",
+															"hint": "",
+															"name": "locationName",
+															"isRequired": 0,
+															"prefix": "",
+															"suffix": "",
+															"options": [],
+															"minLength": "",
+															"maxLength": "",
+															"minValue": "",
+															"maxValue": ""
+														}
+													]
+												},
+												{
+													"fieldType": "paragraph",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "",
+													"table": null,
+													"disclaimerFields": [],
+													"subFields": [
+														{
+															"fieldType": "paragraph",
+															"dataType": "text",
+															"fieldLabel": "Date : ",
+															"validations": [],
+															"placeHolder": "",
+															"textAlign": "left",
+															"defaultValue": "07/29/2019, 10:40AM",
+															"hint": "",
+															"name": "",
+															"isRequired": 0,
+															"prefix": "",
+															"suffix": "",
+															"options": [],
+															"minLength": "",
+															"maxLength": "",
+															"minValue": "",
+															"maxValue": ""
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					],
+					"controls": [
+						{
+							"config": {
+								"theme": "light-grey"
+							},
+							"content": {
+								"text": "Save as draft",
+								"hatchText": "Last saved: "
+							},
+							"className": "saveAsDraftButton"
+						},
+						{
+							"config": {
+								"theme": "outline-dark"
+							},
+							"content": {
+								"text": "Back",
+								"hatchText": ""
+							},
+							"className": "backButton"
+						},
+						{
+							"config": {
+								"theme": "dark"
+							},
+							"content": {
+								"text": "Submit Application",
+								"hatchText": ""
+							},
+							"className": "nextButton"
+						}
+					]
+				}
+			}
+		}
+	}
+}

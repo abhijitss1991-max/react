@@ -1,0 +1,388 @@
+{
+    "data":{
+    "statusCode": 200,
+    "success": true,
+    "timestamp": 1636111801842,
+    "message": "DATA FETCHED SUCCESSFULLY",
+    "data": {
+        "stateId": "GA",
+        "languageId": "en",
+        "screenName": "EligibilityResult",
+        "pageId": "60",
+        "pageName": "EligibilityResult page",
+        "config": {
+            "backgroundImage": {
+                "size": "",
+                "alt": "",
+                "position": "",
+                "url": "/src/resources/images/white_tick.png"
+            },
+            "id": "42",
+            "align": "center"
+        },
+        "content": {
+            "footer": {
+                "config": {
+                    "theme": "theme-background-dark-grey",
+                    "id": "52",
+                    "align": "center"
+                },
+                "content": {
+                    "copyright": {
+                        "textAlign": "center",
+                        "text": "&copy; 2012-2019. All Rights Reserved."
+                    },
+                    "policyLinks": {
+                        "textAlign": "center",
+                        "items": [
+                            {
+                                "id": "22",
+                                "text": "Privacy Policy",
+                                "href": "http://www.nebraska.gov/policies/",
+                                "target": "_blank"
+                            },
+                            {
+                                "id": "23",
+                                "text": "Accessibility Policy",
+                                "href": "http://www.nebraska.gov/policies/",
+                                "target": "_blank"
+                            },
+                            {
+                                "id": "24",
+                                "text": "Non-discrimination Policy",
+                                "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+                                "target": "_blank"
+                            }
+                        ]
+                    },
+                    "mainContent": {
+                        "textAlign": "left",
+                        "text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities.",
+                        "headline": {
+                            "text": "State Information"
+                        }
+                    },
+                    "contactDetails": {
+                        "textAlign": "right",
+                        "items": [
+                            {
+                                "altText": "Chat with Us",
+                                "iconDetails": {
+                                    "url": "/src/resources/images/chat_icon.png"
+                                },
+                                "id": "9100",
+                                "text": "Chat with Us",
+                                "href": "https://kog.chfs.ky.gov/public/contact/",
+                                "title": ""
+                            },
+                            {
+                                "altText": "Call Us",
+                                "iconDetails": {
+                                    "url": "/src/resources/images/phone_icon.png"
+                                },
+                                "id": "18",
+                                "text": "Call Us",
+                                "href": "https://kog.chfs.ky.gov/public/contact/",
+                                "title": ""
+                            },
+                            {
+                                "altText": "Email Us",
+                                "iconDetails": {
+                                    "url": "/src/resources/images/email_icon.png"
+                                },
+                                "id": "20",
+                                "text": "Email Us",
+                                "href": "https://kog.chfs.ky.gov/public/contact/",
+                                "title": ""
+                            }
+                        ]
+                    }
+                }
+            },
+            "programPanel": {
+                "config": {
+                    "theme": "theme-background-light-grey",
+                    "id": "154",
+                    "align": "center"
+                },
+                "content": {
+                    "applyButton": {
+                        "buttonText": "APPLY NOW",
+                        "textAlign": "center"
+                    },
+                    "programs": {
+                        "textAlign": "center",
+                        "items": [
+                            {
+                                "iconDetails": {
+                                    "altText": "Health Coverage",
+                                    "title": "",
+                                    "url": "/src/resources/images/icon-Health-Coverage.png"
+                                },
+                                "theme": "theme-background-light",
+                                "id": "952",
+                                "text": "HEALTH COVERAGE",
+                                "programContent": "Federal and State programs that help pay for health care costs",
+                                "tooltipContent": "",
+                                "programId": "P01",
+                                "tooltipLink": {
+                                    "text": "Learn More",
+                                    "href": "http://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx",
+                                    "title": "",
+                                    "target": "_blank"
+                                }
+                            },
+                            {
+                                "iconDetails": {
+                                    "altText": "Help Paying for Food",
+                                    "title": "",
+                                    "url": "/src/resources/images/icon-Help-Paying-for-Food.png"
+                                },
+                                "theme": "theme-background-light",
+                                "id": "953",
+                                "text": "HELP PAYING FOR FOOD",
+                                "programContent": "Supplemental Nutrition Assistance Program",
+                                "tooltipContent": "",
+                                "programId": "P03",
+                                "tooltipLink": {
+                                    "text": "Learn More",
+                                    "href": "http://dhhs.ne.gov/Pages/SNAP.aspx",
+                                    "title": "",
+                                    "target": "_blank"
+                                }
+                            },
+                            {
+                                "iconDetails": {
+                                    "altText": "Emergency Cash Assistance",
+                                    "title": "",
+                                    "url": "/src/resources/images/icon-Emergency-Cash-Assistance.png"
+                                },
+                                "theme": "theme-background-light",
+                                "id": "954",
+                                "text": "EMERGENCY CASH ASSISTANCE",
+                                "programContent": "Temporary Assistance for Needy Families",
+                                "tooltipContent": "",
+                                "programId": "P02",
+                                "tooltipLink": {
+                                    "text": "Learn More",
+                                    "href": "http://dhhs.ne.gov/Pages/TANF.aspx",
+                                    "title": "",
+                                    "target": "_blank"
+                                }
+                            }
+                        ]
+                    },
+                    "headline": {
+                        "textAlign": "center",
+                        "text": "Household members may be eligible for programs marked with a checkbox. Even if a program is not marked, someone in your household may still be eligible for those benefits.  You may apply for any combination of programs by selecting the program checkbox an",
+                        "noEligibilityText": "You may apply for any combination of programs by selecting the program checkbox and clicking apply now.  Submitting an application is the only way to know which benefits household members may be eligible for. ",
+                        "eligibilityText": "Household members may be eligible for programs marked with a checkbox. Even if a program is not marked, someone in your household may still be eligible for those benefits.</p><p>You may apply for any combination of programs by selecting the program checkbox and clicking apply now.  Submitting an application is the only way to know which benefits household members may be eligible for."
+                    }
+                }
+            },
+            "header": {
+                "config": {
+                    "theme": "theme-background-light",
+                    "id": "43",
+                    "align": "center"
+                },
+                "content": {
+                    "languageDetails": {
+                        "textAlign": "right",
+                        "options": [
+                            {
+                                "title": "English",
+                                "value": "en"
+                            },
+                            {
+                                "title": "Tiếng Việt",
+                                "value": "vi"
+                            },
+                            {
+                                "title": "АНГЛІЙСЬКА",
+                                "value": "uk"
+                            },
+                            {
+                                "title": "русский",
+                                "value": "ru"
+                            },
+                            {
+                                "title": "ESPAÑOLA",
+                                "value": "es"
+                            },
+                            {
+                                "title": "Português",
+                                "value": "pt"
+                            },
+                            {
+                                "title": "英语",
+                                "value": "zh"
+                            }
+                        ],
+                        "defaultLang": {
+                            "title": "English",
+                            "value": "en"
+                        }
+                    },
+                    "logoDetails": {
+                        "items": [
+                            {
+                                "altText": "State logo",
+                                "textAlign": "center",
+                                "id": "4",
+                                "href": "http://dhhs.ne.gov/Pages/default.aspx",
+                                "title": "",
+                                "url": "/src/resources/images/state_logo.png",
+                                "target": "_blank"
+                            }
+                        ]
+                    },
+                    "welcomeMessage": {
+                        "text": "Welcome"
+                    },
+                    "navigationDetails": {
+                        "textAlign": "right",
+                        "theme": "theme-background-light",
+                        "items": [
+                            {
+                                "highlight": true,
+                                "id": "880",
+                                "text": "HOME",
+                                "href": "/home",
+                                "target": "_self"
+                            },
+                            {
+                                "highlight": false,
+                                "id": "881",
+                                "text": "LOGIN",
+                                "href": "/login",
+                                "target": "_self"
+                            },
+                            {
+                                "highlight": false,
+                                "id": "882",
+                                "text": "CREATE AN ACCOUNT",
+                                "href": "/create-account",
+                                "target": "_self"
+                            },
+                            {
+                                "highlight": false,
+                                "id": "883",
+                                "text": "HELP",
+                                "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+                                "target": "_blank"
+                            },
+                            {
+                                "highlight": false,
+                                "id": "884",
+                                "text": "ABOUT US",
+                                "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+                                "target": "_blank"
+                            },
+                            {
+                                "highlight": false,
+                                "subMenu": [
+                                    {
+                                        "highlight": false,
+                                        "id": "16988",
+                                        "text": "My Profile",
+                                        "href": "/user/my-account",
+                                        "target": "_self"
+                                    },
+                                    {
+                                        "highlight": false,
+                                        "id": "16989",
+                                        "text": "Logout",
+                                        "href": "/logout",
+                                        "target": "_self"
+                                    }
+                                ],
+                                "id": "16987",
+                                "text": "MY ACCOUNT",
+                                "href": "#",
+                                "target": "_self"
+                            }
+                        ]
+                    }
+                }
+            },
+            "banner": {
+                "className": "",
+                "config": {
+                    "bannerImage": {
+                        "alt": "banner image",
+                        "title": "",
+                        "url": "/src/resources/images/small_banner.jpg"
+                    },
+                    "theme": "theme-background-dark",
+                    "id": "155",
+                    "align": "right",
+                    "height": "short"
+                },
+                "content": {
+                    "paragraph": {
+                        "text": "We encourage you to apply for any combination of programs. Submitting an application is the only way to know if your household members are eligible to receive benefits"
+                    },
+                    "primaryButton": {
+                        "id": "958",
+                        "href": "#",
+                        "text": "",
+                        "target": ""
+                    },
+                    "headline": {
+                        "text": "Review the results of your screening below."
+                    },
+                    "modal": {
+                        "paragraph": "",
+                        "closeLink": {
+                            "altText": "",
+                            "image_url": "",
+                            "title": "",
+                            "url": ""
+                        },
+                        "primaryButton": {
+                            "id": "958",
+                            "href": "#",
+                            "text": "",
+                            "target": ""
+                        },
+                        "id": "958",
+                        "title": ""
+                    },
+                    "hatchText": {
+                        "text": ""
+                    }
+                }
+            },
+            "modal": [
+                {
+                    "warningModal": {
+                        "paragraph": "If you do, any information you entered will be lost. Click \"<strong>OK</strong>\" to continue or click \"<strong>CANCEL</strong>\" to stay on the current page.",
+                        "secondaryButton": {
+                            "id": "6113",
+                            "href": "#",
+                            "text": "CANCEL",
+                            "target": "_self"
+                        },
+                        "closeLink": {
+                            "altText": "close",
+                            "image_url": "/src/resources/images/modal_close.png",
+                            "id": "6114",
+                            "title": "",
+                            "url": "#closelink"
+                        },
+                        "primaryButton": {
+                            "id": "1456",
+                            "href": "#",
+                            "text": "OK",
+                            "target": "_self"
+                        },
+                        "id": "1454",
+                        "title": "Are you sure you want to leave this page?"
+                    }
+                }
+            ]
+        }
+    }
+}
+}

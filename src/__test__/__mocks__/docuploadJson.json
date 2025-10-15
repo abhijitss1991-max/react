@@ -1,0 +1,78 @@
+{
+    "data":{
+    "statusCode": 200,
+    "success": true,
+    "message": "DATA FETCHED SUCCESSFULLY",
+    "data": {
+        "stateId": "GA",
+        "languageId": "en",
+        "inboxDocuments": {
+            "config": {
+                "columns": "2",
+                "theme": "theme-background-light",
+                "id": null,
+                "align": "center",
+                "height": "tall"
+            },
+            "content": {
+                "sections": [
+                    {
+                        "config": {
+                            "columns": "2",
+                            "theme": "theme-background-light-grey",
+                            "id": "6166",
+                            "align": "center",
+                            "height": "tall"
+                        },
+                        "content": {
+                            "paragraph": {
+                                "text": "<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Use your inbox to send the state documents they need to determine your eligibility for benefits.</p></div><div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Documents can be pictures, copies or word files.</p></div><div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Documents can be uploaded and submitted to the state using your computer or phone.</p></div><div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">You can upload the document once you link a program or have an application submitted or in progress.</p></div>"
+                            },
+                            "iconDetails": {
+                                "altText": "upload and submit documents icon",
+                                "title": "",
+                                "url": "/src/resources/images/icon-Upload-Submit-Documents.png"
+                            },
+                            "primaryButton": {
+                                "text": "SELECT DOCUMENTS TO UPLOAD",
+                                "href": "document-upload",
+                                "target": "_self"
+                            },
+                            "headline": {
+                                "text": "Upload and Submit Documents"
+                            }
+                        }
+                    },
+                    {
+                        "config": {
+                            "columns": "2",
+                            "theme": "theme-background-light-grey",
+                            "id": "6237",
+                            "align": "center",
+                            "height": "tall"
+                        },
+                        "content": {
+                            "paragraph": {
+                                "text": "<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">All the documents you have uploaded are saved to your library.\r\n</p></div>\r\n<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Search your documents to view and submit them to the state.\r\n</p></div>\r\n<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">Documents will be stored here for up to six months before they are deleted.\r\n</p></div>\r\n<div class=\"d-flex\"><div><img src=\"/src/resources/images/green_bullet.png\" alt=\"instructions\" class=\"mr-2\"/></div><p class=\"uploadDocsIntro-paragraph-text\">You can view the document through My Saved Documents after uploading at least one document in the portal.</p></div>"
+                            },
+                            "iconDetails": {
+                                "altText": "my saved documents icon",
+                                "title": "",
+                                "url": "/src/resources/images/icon-My-Saved-Documents.png"
+                            },
+                            "primaryButton": {
+                                "text": "SEND DOCUMENTS TO STATE",
+                                "href": "#",
+                                "target": "_self"
+                            },
+                            "headline": {
+                                "text": "My Saved Documents"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}
+}

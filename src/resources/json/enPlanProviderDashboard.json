@@ -1,0 +1,138 @@
+{
+  "stateId": "GA",
+  "languageId": "en",
+  "screenName": "planproviderdashboard",
+  "pageId": "620",
+  "pageName": "Plan ",
+  "config": {
+    "id": "1",
+    "align": "center",
+    "backgroundImage": {
+      "url": "/src/resources/images/white_tick.png",
+      "size": "",
+      "alt": "",
+      "position": "",
+      "theme": "theme-background-light"
+    },
+    "className": "plan-provider-content",
+    "theme": "theme-background-light"
+  },
+  "content": {
+    "navigationButton": [
+      {
+        "className": "btn-dark small",
+        "href": "#",
+        "id": "300",
+        "isDisabled": false,
+        "name": "planchanges",
+        "ref": "planchanges",
+        "target": "",
+        "text": "PLAN/PROVIDER CHANGES"
+      },
+      {
+        "id": "301",
+        "className": "btn-outline-dark small",
+        "href": "#",
+        "isDisabled": false,
+        "name": "printThisPage",
+        "target": "",
+        "text": "Print this page"
+      }
+    ],
+    "paragraph": {
+      "text": "Please select your household member(s) and then click on the selection box that best fits your needs."
+    },
+    "benefitDetail": {
+      "config": {
+        "id": "400",
+        "align": "center",
+        "theme": "theme-background-light-grey",
+        "height": "tall",
+        "className": "theme-background-dark",
+        "headerText": "Plan & Provider Details"
+      },
+      "table": {
+        "headers": [
+          {
+            "id": "5001",
+            "text": "Member Name",
+            "field": "memberName",
+            "nested": false,
+            "btn": false
+          },
+          {
+            "id": "5002",
+            "text": "(DOB) Date of Birth",
+            "field": "dateOfBirth",
+            "nested": false,
+            "btn": false
+          },
+          {
+            "id": "5003",
+            "text": "Status",
+            "field": "planAndProviderSelection",
+            "nested": false,
+            "btn": false
+          },
+          {
+            "id": "5004",
+            "text": "Plan",
+            "field": "plan",
+            "btn": false,
+            "nested": true,
+            "nestedData": {
+              "id": "6001",
+              "text": "Plan",
+              "field": "planName"
+            }
+          },
+          {
+            "id": "5005",
+            "text": "Provider",
+            "field": "provider",
+            "btn": false,
+            "nested": true,
+            "nestedData": {
+              "id": "6002",
+              "text": "Provider",
+              "field": "providerName"
+            }
+          }
+        ],
+        "isSelectableColumnRow": true,
+        "isExpandable": false
+      }
+    },
+    "planProviderDetails": {
+      "knowPlan": {
+        "id": 600,
+        "title": "I know the PLAN, help me with the PROVIDER.",
+        "content": "Click here if you know your HMO, but still have to find a Primary Care Physician for yourself and/or your household members.",
+        "targetId": 1
+      },
+      "knowProvider": {
+        "id": 601,
+        "title": "I know the PROVIDER, help me with the PLAN.",
+        "content": "Click here if you know your Primary Care Physician, but still have to decide on a HMO for your household members.",
+        "targetId": 2
+      },
+      "selectBoth": {
+        "id": 602,
+        "title": "Help me with the PLAN and PROVIDER.",
+        "content": "Click here if you need to decide on a HMO and find your Primary Care Physician for yourself and/or your household members.",
+        "targetId": 1
+      }
+    },
+    "errorMessage": {
+      "MSG001": "Please select your household member(s) and then click on the selection box that best fits your needs.",
+      "MSG002": "There is no Plan/Provider Selection available"
+    }
+  },
+  "planStatus": {
+    "notEnrolled": "Not Enrolled",
+    "enrolled": "Enrolled",
+    "plan": "No Plan Selected",
+    "provider": "No provider Selected",
+    "pendingStatus": "Submission Pending"
+  }
+}

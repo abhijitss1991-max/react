@@ -1,0 +1,1632 @@
+{
+  "module": {
+    "id": "10",
+    "value": "education-training",
+    "title": "Education and Training",
+    "name": "Education",
+    "progressBar": true
+  },
+  "steps": [
+    {
+      "name": "EducationAndTrainingIntroductionPage",
+      "id": "54",
+      "sections": [
+        {
+          "name": "educationandTrainingStartPage",
+          "id": "54.1",
+          "fields": [
+            {
+              "name": "educationandTraining",
+              "component": "welcomeAndIntroduction",
+              "id": "54.1.1",
+              "style": {
+                "class": "",
+                "colWidth": "12"
+              },
+              "introductionPage": true,
+              "category": "educationandTraining"
+            }
+          ],
+          "styleName": "incomePage"
+        }
+      ],
+      "ShouldBeRendered": true
+    },
+    {
+      "name": "EducationandTrainingQuestions",
+      "id": "55",
+      "sections": [
+        {
+          "name": "Step1Header",
+          "id": "55.1",
+          "summaryHeader": "Education and Training",
+          "text": "Education and Training - Questions",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "someoneElseApplication",
+          "id": "55.2",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Does any member of your household attend a school, college, university or any other educational institution? ",
+              "id": "55.2.1",
+              "api_key": "educationTrainingQuestionarreInfo.educationInd",
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "confirmBeforeClear": true,
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "55.3",
+          "fields": [
+            {
+              "name": "otherNames34",
+              "component": "checkBoxGroup",
+              "initialValue": [],
+              "id": "55.3.1",
+              "placeholder": "Household Member's Full Name",
+              "caption": "Select all household members attending a school, college, university or any other educational institution.",
+              "api_key": "educationTrainingQuestionarreInfo.educationMemberDetails",
+              "confirmBeforeClear": true,
+              "style": {
+                "snapClass": "label-design",
+                "class": "",
+                "colWidth": 12
+              },
+              "required": true,
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select household members before continuing"
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "55.2.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "Step1Header",
+          "id": "55.4",
+          "text": "",
+          "style": "horizontalLine",
+          "fields": []
+        },
+        {
+          "name": "someoneElseApplication",
+          "id": "55.5",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "caption": "Does any member of your household participate in a training program? ",
+              "id": "55.5.1",
+              "api_key": "educationTrainingQuestionarreInfo.trainingInd",
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "confirmBeforeClear": true,
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "55.6",
+          "fields": [
+            {
+              "name": "otherNames34",
+              "component": "checkBoxGroup",
+              "initialValue": [],
+              "id": "55.6.1",
+              "placeholder": "Household Member's Full Name",
+              "caption": "Select all household members who participate in training programs.",
+              "api_key": "educationTrainingQuestionarreInfo.trainingMembersDetails",
+              "confirmBeforeClear": true,
+              "style": {
+                "snapClass": "label-design",
+                "class": "",
+                "colWidth": 12
+              },
+              "required": true,
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select household members before continuing"
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "55.5.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        }
+      ],
+      "ShouldBeRendered": true
+    },
+    {
+      "name": "educationandTrainingInformationDetails",
+      "id": "56",
+      "sections": [
+        {
+          "name": "Step1Header",
+          "id": "56.1",
+          "summaryHeader": "Education and Training Information –",
+          "text": "Education and Training Information – ",
+          "DisplayHHMemberName": true,
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "EducationInformation",
+          "id": "56.2",
+          "summaryHeader": "Education Information",
+          "fields": [
+            {
+              "name": "educationDetails",
+              "isCustom": true,
+              "isAccordion": true,
+              "isNotCollapsed": false,
+              "restrictAddMore": "6",
+              "accordionName": "Education Information",
+              "id": "56.2.1",
+              "api_key": "educationTrainingDetails.educationDetails",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "institutionName",
+                  "id": "56.2.1.1",
+                  "api_key": "educationDetails.institutionName",
+                  "component": "input",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "maxLength": "50",
+                  "placeholder": "Institution Name",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Institution Name is required."
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "(?!^ +$)^.+$",
+                      "message": "Institution Name is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "institutionType",
+                  "id": "56.2.1.2",
+                  "component": "select",
+                  "placeholder": "Institution Type",
+                  "required": true,
+                  "api_key": "educationDetails.institutionType",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "options": [
+                    {
+                      "title": "Kindergarten Elementary",
+                      "value": "Kindergarten Elementary"
+                    },
+                    {
+                      "title": "Elementary",
+                      "value": "Elementary"
+                    },
+                    {
+                      "title": "Middle/Jr. High",
+                      "value": "Middle/Jr. High"
+                    },
+                    {
+                      "title": "High School",
+                      "value": "High School"
+                    },
+                    {
+                      "title": "Vocational/Technical School",
+                      "value": "Vocational/Technical School"
+                    },
+                    {
+                      "title": "College",
+                      "value": "College"
+                    },
+                    {
+                      "title": "Post Graduate",
+                      "value": "Post Graduate"
+                    },
+                    {
+                      "title": "Other",
+                      "value": "Other"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "enrollmentType",
+                  "id": "56.2.1.3",
+                  "component": "select",
+                  "placeholder": "Enrollment Type",
+                  "required": true,
+                  "api_key": "educationDetails.enrollmentType",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "options": [
+                    {
+                      "title": "Part-Time",
+                      "value": "Part-Time"
+                    },
+                    {
+                      "title": "Full-Time",
+                      "value": "Full-Time"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "programType",
+                  "id": "56.2.1.4",
+                  "component": "select",
+                  "placeholder": "Program Type",
+                  "required": true,
+                  "api_key": "educationDetails.programType",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "options": [
+                    {
+                      "title": "Associate",
+                      "value": "Associate"
+                    },
+                    {
+                      "title": "Undergraduate",
+                      "value": "Undergraduate"
+                    },
+                    {
+                      "title": "Graduate",
+                      "value": "Graduate"
+                    },
+                    {
+                      "title": "Post-Graduate",
+                      "value": "Post-Graduate"
+                    },
+                    {
+                      "title": "Certificate",
+                      "value": "Certificate"
+                    },
+                    {
+                      "title": "Diploma",
+                      "value": "Diploma"
+                    },
+                    {
+                      "title": "Exchange Program",
+                      "value": "Exchange Program"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "addressLine1",
+                  "id": "56.2.1.5",
+                  "component": "input",
+                  "placeholder": "Address Line 1",
+                  "required": true,
+                  "api_key": "educationDetails.addressInfo.addressLine1",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "In order to complete your education information you must provide a valid street address or P.O. Box for the educational institution."
+                  },
+                  "initialValue": "",
+                  "maxLength": "100",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Address Line 1 is required."
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "(?!^ +$)^.+$",
+                      "message": "Address Line 1 is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "addressLine2",
+                  "id": "56.2.1.6",
+                  "component": "input",
+                  "placeholder": "Address Line 2",
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "Apartment/Suite/Building number"
+                  },
+                  "required": false,
+                  "api_key": "educationDetails.addressInfo.addressLine2",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "maxLength": "100"
+                },
+                {
+                  "name": "city",
+                  "id": "56.2.1.7",
+                  "component": "input",
+                  "placeholder": "City",
+                  "required": true,
+                  "api_key": "educationDetails.addressInfo.city",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "maxLength": "25",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "City is required."
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "(?!^ +$)^.+$",
+                      "message": "City is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "state",
+                  "id": "56.2.1.8",
+                  "component": "select",
+                  "placeholder": "State",
+                  "required": true,
+                  "api_key": "educationDetails.addressInfo.state",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "IL",
+                  "options": [
+                    {
+                      "title": "Illinois",
+                      "value": "IL"
+                    },
+                    {
+                      "title": "Alabama",
+                      "value": "AL"
+                    },
+                    {
+                      "title": "Alaska",
+                      "value": "AK"
+                    },
+                    {
+                      "title": "American Samoa",
+                      "value": "AS"
+                    },
+                    {
+                      "title": "Arizona",
+                      "value": "AZ"
+                    },
+                    {
+                      "title": "Arkansas",
+                      "value": "AR"
+                    },
+                    {
+                      "title": "California",
+                      "value": "CA"
+                    },
+                    {
+                      "title": "Colorado",
+                      "value": "CO"
+                    },
+                    {
+                      "title": "Connecticut",
+                      "value": "CT"
+                    },
+                    {
+                      "title": "Delaware",
+                      "value": "DE"
+                    },
+                    {
+                      "title": "District of Columbia",
+                      "value": "DC"
+                    },
+                    {
+                      "title": "Federated States of Micronesia",
+                      "value": "FM"
+                    },
+                    {
+                      "title": "Florida",
+                      "value": "FL"
+                    },
+                    {
+                      "title": "Georgia",
+                      "value": "GA"
+                    },
+                    {
+                      "title": "Guam",
+                      "value": "GM"
+                    },
+                    {
+                      "title": "Hawaii",
+                      "value": "HI"
+                    },
+                    {
+                      "title": "Idaho",
+                      "value": "ID"
+                    },
+                    {
+                      "title": "Indiana",
+                      "value": "IN"
+                    },
+                    {
+                      "title": "Iowa",
+                      "value": "IA"
+                    },
+                    {
+                      "title": "Kansas",
+                      "value": "KS"
+                    },
+                    {
+                      "title": "Kentucky",
+                      "value": "KY"
+                    },
+                    {
+                      "title": "Louisiana",
+                      "value": "LA"
+                    },
+                    {
+                      "title": "Maine",
+                      "value": "ME"
+                    },
+                    {
+                      "title": "Marshall Islands",
+                      "value": "MH"
+                    },
+                    {
+                      "title": "Maryland",
+                      "value": "MD"
+                    },
+                    {
+                      "title": "Massachusetts",
+                      "value": "MA"
+                    },
+                    {
+                      "title": "Michigan",
+                      "value": "MI"
+                    },
+                    {
+                      "title": "Minnesota",
+                      "value": "MN"
+                    },
+                    {
+                      "title": "Mississippi",
+                      "value": "MS"
+                    },
+                    {
+                      "title": "Missouri",
+                      "value": "MO"
+                    },
+                    {
+                      "title": "Montana",
+                      "value": "MT"
+                    },
+                    {
+                      "title": "Nebraska",
+                      "value": "NE"
+                    },
+                    {
+                      "title": "Nevada",
+                      "value": "NV"
+                    },
+                    {
+                      "title": "New Hampshire",
+                      "value": "NH"
+                    },
+                    {
+                      "title": "New Jersey",
+                      "value": "NJ"
+                    },
+                    {
+                      "title": "New Mexico",
+                      "value": "NM"
+                    },
+                    {
+                      "title": "New York",
+                      "value": "NY"
+                    },
+                    {
+                      "title": "North Carolina",
+                      "value": "NC"
+                    },
+                    {
+                      "title": "North Dakota",
+                      "value": "ND"
+                    },
+                    {
+                      "title": "Northern Mariana Islands",
+                      "value": "MP"
+                    },
+                    {
+                      "title": "Ohio",
+                      "value": "OH"
+                    },
+                    {
+                      "title": "Oklahoma",
+                      "value": "OK"
+                    },
+                    {
+                      "title": "Oregon",
+                      "value": "OR"
+                    },
+                    {
+                      "title": "Palau",
+                      "value": "PW"
+                    },
+                    {
+                      "title": "Pennsylvania",
+                      "value": "PA"
+                    },
+                    {
+                      "title": "Puerto Rico",
+                      "value": "PR"
+                    },
+                    {
+                      "title": "Rhode Island",
+                      "value": "RI"
+                    },
+                    {
+                      "title": "South Carolina",
+                      "value": "SC"
+                    },
+                    {
+                      "title": "South Dakota",
+                      "value": "SD"
+                    },
+                    {
+                      "title": "Tennessee",
+                      "value": "TN"
+                    },
+                    {
+                      "title": "Texas",
+                      "value": "TX"
+                    },
+                    {
+                      "title": "Utah",
+                      "value": "UT"
+                    },
+                    {
+                      "title": "Vermont",
+                      "value": "VT"
+                    },
+                    {
+                      "title": "Virgin Islands",
+                      "value": "VI"
+                    },
+                    {
+                      "title": "Virginia",
+                      "value": "VA"
+                    },
+                    {
+                      "title": "Washington",
+                      "value": "WA"
+                    },
+                    {
+                      "title": "West Virginia",
+                      "value": "WV"
+                    },
+                    {
+                      "title": "Wisconsin",
+                      "value": "WI"
+                    },
+                    {
+                      "title": "Wyoming",
+                      "value": "WY"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "zipCode",
+                  "id": "56.2.1.9",
+                  "component": "input",
+                  "placeholder": "Zip Code",
+                  "required": true,
+                  "api_key": "educationDetails.addressInfo.zipCode",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "maxLength": "10",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Zip Code is required."
+                    },
+                    {
+                      "validation": "IsAddressValid",
+                      "message": ""
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "^\\d{5}(?:[-]\\d{4})?$",
+                      "message": "Please Enter a Valid Zip Code"
+                    }
+                  ]
+                },
+                {
+                  "name": "county",
+                  "id": "56.2.1.10",
+                  "component": "input",
+                  "placeholder": "County",
+                  "required": false,
+                  "api_key": "educationDetails.addressInfo.county",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "maxLength": "25"
+                },
+                {
+                  "name": "educationDetailsPhonenumber",
+                  "id": "56.2.1.11",
+                  "component": "input",
+                  "placeholder": "Phone Number",
+                  "required": false,
+                  "api_key": "educationDetails.phoneNumber",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "type": "number",
+                  "validations": [
+                    {
+                      "validation": "StripChar",
+                      "striplength": "10"
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "^\\d{10}$",
+                      "message": "Please enter a valid Phone number."
+                    }
+                  ]
+                },
+                {
+                  "name": "educationDetailsEmailAddress",
+                  "id": "56.2.1.12",
+                  "component": "input",
+                  "placeholder": "Institution Email Address (optional)",
+                  "required": false,
+                  "api_key": "educationDetails.institutioanalEmail",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "maxLength": "50",
+                  "validations": [
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "^([A-Za-z0-9_\\-\\.])+\\@([A-Za-z0-9_\\-\\.])+\\.([A-Za-z]{2,4})$",
+                      "message": "Please enter a valid Email address."
+                    }
+                  ]
+                },
+                {
+                  "name": "moreInfo",
+                  "id": "56.2.1.13",
+                  "api_key": "educationDetails.moreInfo",
+                  "component": "input",
+                  "required": false,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "12"
+                  },
+                  "maxLength": "200",
+                  "placeholder": "More Information about the Course or the Institution."
+                },
+                {
+                  "name": "enrollStartDate",
+                  "id": "56.2.1.14",
+                  "api_key": "educationDetails.enrollStartDate",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "date",
+                  "placeholder": "Enrollment Start Date",
+                  "validations": [
+                    {
+                      "validation": "CheckDateRange",
+                      "message": "Enrollment Start Date must be before the Expected Graduation Date"
+                    },
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Enrollment Start Date is required."
+                    },
+                    {
+                      "validation": "maxDate",
+                      "maxDate": "newDate",
+                      "minDate": "1900-01-01"
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "56.2.1.15",
+                      "DependencyType": "Compare",
+                      "DependencyValue": "isGreater"
+                    }
+                  ]
+                },
+                {
+                  "name": "expGraduationDate",
+                  "id": "56.2.1.15",
+                  "api_key": "educationDetails.expGraduationDate",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "date",
+                  "placeholder": "Expected Graduation Date",
+                  "validations": [
+                    {
+                      "validation": "CheckDateRange",
+                      "message": "Enrollment Start Date must be before the Expected Graduation Date"
+                    },
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Expected Graduation Date is required."
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "56.2.1.14",
+                      "DependencyType": "Compare",
+                      "DependencyValue": "isLesser"
+                    }
+                  ]
+                },
+                {
+                  "name": "addMember",
+                  "id": "56.2.1.16",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD MORE",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "56.2.1.17",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "55.3.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "",
+              "DependsOn": "HouseholdMember"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "TrainingInformationDetails",
+          "id": "56.3",
+          "summaryHeader": "Training Information",
+          "fields": [
+            {
+              "name": "trainingInformationDetailsInfo",
+              "isCustom": true,
+              "isAccordion": true,
+              "isNotCollapsed": false,
+              "restrictAddMore": "6",
+              "accordionName": "Training Information",
+              "id": "56.3.1",
+              "api_key": "educationTrainingDetails.trainingDetails",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "trainingProgramName",
+                  "id": "56.3.1.1",
+                  "component": "input",
+                  "api_key": "trainingDetails.trainingProgramName",
+                  "type": "text",
+                  "required": true,
+                  "maxLength": "25",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "placeholder": "Training Program Name",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Training Program Name is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "sponsoringOrganizationName",
+                  "id": "56.3.1.2",
+                  "component": "input",
+                  "api_key": "trainingDetails.sponsorOrgName",
+                  "type": "text",
+                  "required": true,
+                  "maxLength": "25",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "placeholder": "Sponsoring Organization Name",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Organization Name is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "selectTrainingType",
+                  "id": "56.3.1.3",
+                  "api_key": "trainingDetails.trainingType",
+                  "component": "select",
+                  "required": true,
+                  "caption": "",
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Training Type",
+                  "options": [
+                    {
+                      "title": "Vocational",
+                      "value": "Vocational"
+                    },
+                    {
+                      "title": "Apprenticeship",
+                      "value": "Apprenticeship"
+                    },
+                    {
+                      "title": "Residency",
+                      "value": "Residency"
+                    },
+                    {
+                      "title": "Polytechnical",
+                      "value": "Polytechnical"
+                    },
+                    {
+                      "title": "GED",
+                      "value": "GED"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "selectOrganizationType",
+                  "id": "56.3.1.4",
+                  "api_key": "trainingDetails.organizationType",
+                  "component": "select",
+                  "required": true,
+                  "caption": "",
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Organization Type",
+                  "options": [
+                    {
+                      "title": "Government (Public)",
+                      "value": "Government (Public)"
+                    },
+                    {
+                      "title": "Private",
+                      "value": "Private"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "addressLine1",
+                  "id": "56.3.1.5",
+                  "api_key": "trainingDetails.addressInfo.addressLine1",
+                  "required": true,
+                  "component": "input",
+                  "placeholder": "Address Line 1",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "In order to complete your education and training information you must provide a valid street address or P.O. Box for the educational or training institution."
+                  },
+                  "initialValue": "",
+                  "maxLength": "100",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Address Line 1 is required."
+                    },
+                    
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "(?!^ +$)^.+$",
+                      "message": "Address Line 1 is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "addressLine2",
+                  "id": "56.3.1.6",
+                  "component": "input",
+                  "api_key": "trainingDetails.addressInfo.addressLine2",
+                  "required": false,
+                  "placeholder": "Address Line 2",
+                  "tooltipRequired": {
+                    "required": true,
+                    "tooltipDisplayOnInputEnd": true,
+                    "message": "Apartment/Suite/Building number"
+                  },
+                  "maxLength": "100",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": ""
+                },
+                {
+                  "name": "city",
+                  "id": "56.3.1.7",
+                  "api_key": "trainingDetails.addressInfo.city",
+                  "required": true,
+                  "component": "input",
+                  "placeholder": "City",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "maxLength": "25",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "City is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "state",
+                  "id": "56.3.1.8",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "component": "select",
+                  "api_key": "trainingDetails.addressInfo.state",
+                  "placeholder": "State",
+                  "caption": "",
+                  "initialValue": "IL",
+                  "options": [
+                    {
+                      "title": "Illinois",
+                      "value": "IL"
+                    },
+                    {
+                      "title": "Alabama",
+                      "value": "AL"
+                    },
+                    {
+                      "title": "Alaska",
+                      "value": "AK"
+                    },
+                    {
+                      "title": "American Samoa",
+                      "value": "AS"
+                    },
+                    {
+                      "title": "Arizona",
+                      "value": "AZ"
+                    },
+                    {
+                      "title": "Arkansas",
+                      "value": "AR"
+                    },
+                    {
+                      "title": "California",
+                      "value": "CA"
+                    },
+                    {
+                      "title": "Colorado",
+                      "value": "CO"
+                    },
+                    {
+                      "title": "Connecticut",
+                      "value": "CT"
+                    },
+                    {
+                      "title": "Delaware",
+                      "value": "DE"
+                    },
+                    {
+                      "title": "District of Columbia",
+                      "value": "DC"
+                    },
+                    {
+                      "title": "Federated States of Micronesia",
+                      "value": "FM"
+                    },
+                    {
+                      "title": "Florida",
+                      "value": "FL"
+                    },
+                    {
+                      "title": "Georgia",
+                      "value": "GA"
+                    },
+                    {
+                      "title": "Guam",
+                      "value": "GM"
+                    },
+                    {
+                      "title": "Hawaii",
+                      "value": "HI"
+                    },
+                    {
+                      "title": "Idaho",
+                      "value": "ID"
+                    },
+                    {
+                      "title": "Indiana",
+                      "value": "IN"
+                    },
+                    {
+                      "title": "Iowa",
+                      "value": "IA"
+                    },
+                    {
+                      "title": "Kansas",
+                      "value": "KS"
+                    },
+                    {
+                      "title": "Kentucky",
+                      "value": "KY"
+                    },
+                    {
+                      "title": "Louisiana",
+                      "value": "LA"
+                    },
+                    {
+                      "title": "Maine",
+                      "value": "ME"
+                    },
+                    {
+                      "title": "Marshall Islands",
+                      "value": "MH"
+                    },
+                    {
+                      "title": "Maryland",
+                      "value": "MD"
+                    },
+                    {
+                      "title": "Massachusetts",
+                      "value": "MA"
+                    },
+                    {
+                      "title": "Michigan",
+                      "value": "MI"
+                    },
+                    {
+                      "title": "Minnesota",
+                      "value": "MN"
+                    },
+                    {
+                      "title": "Mississippi",
+                      "value": "MS"
+                    },
+                    {
+                      "title": "Missouri",
+                      "value": "MO"
+                    },
+                    {
+                      "title": "Montana",
+                      "value": "MT"
+                    },
+                    {
+                      "title": "Nebraska",
+                      "value": "NE"
+                    },
+                    {
+                      "title": "Nevada",
+                      "value": "NV"
+                    },
+                    {
+                      "title": "New Hampshire",
+                      "value": "NH"
+                    },
+                    {
+                      "title": "New Jersey",
+                      "value": "NJ"
+                    },
+                    {
+                      "title": "New Mexico",
+                      "value": "NM"
+                    },
+                    {
+                      "title": "New York",
+                      "value": "NY"
+                    },
+                    {
+                      "title": "North Carolina",
+                      "value": "NC"
+                    },
+                    {
+                      "title": "North Dakota",
+                      "value": "ND"
+                    },
+                    {
+                      "title": "Northern Mariana Islands",
+                      "value": "MP"
+                    },
+                    {
+                      "title": "Ohio",
+                      "value": "OH"
+                    },
+                    {
+                      "title": "Oklahoma",
+                      "value": "OK"
+                    },
+                    {
+                      "title": "Oregon",
+                      "value": "OR"
+                    },
+                    {
+                      "title": "Palau",
+                      "value": "PW"
+                    },
+                    {
+                      "title": "Pennsylvania",
+                      "value": "PA"
+                    },
+                    {
+                      "title": "Puerto Rico",
+                      "value": "PR"
+                    },
+                    {
+                      "title": "Rhode Island",
+                      "value": "RI"
+                    },
+                    {
+                      "title": "South Carolina",
+                      "value": "SC"
+                    },
+                    {
+                      "title": "South Dakota",
+                      "value": "SD"
+                    },
+                    {
+                      "title": "Tennessee",
+                      "value": "TN"
+                    },
+                    {
+                      "title": "Texas",
+                      "value": "TX"
+                    },
+                    {
+                      "title": "Utah",
+                      "value": "UT"
+                    },
+                    {
+                      "title": "Vermont",
+                      "value": "VT"
+                    },
+                    {
+                      "title": "Virgin Islands",
+                      "value": "VI"
+                    },
+                    {
+                      "title": "Virginia",
+                      "value": "VA"
+                    },
+                    {
+                      "title": "Washington",
+                      "value": "WA"
+                    },
+                    {
+                      "title": "West Virginia",
+                      "value": "WV"
+                    },
+                    {
+                      "title": "Wisconsin",
+                      "value": "WI"
+                    },
+                    {
+                      "title": "Wyoming",
+                      "value": "WY"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "zipcode",
+                  "id": "56.3.1.9",
+                  "component": "input",
+                  "api_key": "trainingDetails.addressInfo.zipCode",
+                  "required": true,
+                  "placeholder": "Zip Code",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Zip Code is required."
+                    },
+                    {
+                      "validation": "IsAddressValid",
+                      "message": ""
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "^\\d{5}(?:[-]\\d{4})?$",
+                      "message": "Please Enter a Valid Zip Code"
+                    }
+                  ],
+                  "maxLength": "10"
+                },
+                {
+                  "name": "county",
+                  "api_key": "trainingDetails.addressInfo.county",
+                  "id": "56.3.1.10",
+                  "component": "input",
+                  "required": false,
+                  "placeholder": "County",
+                  "maxLength": "25",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": ""
+                },
+                {
+                  "name": "trainingPhoneNumber",
+                  "id": "56.3.1.11",
+                  "api_key": "trainingDetails.phoneNumber",
+                  "component": "input",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "type": "number",
+                  "placeholder": "Phone Number",
+                  "required": false,
+                  "validations": [
+                    {
+                      "validation": "StripChar",
+                      "striplength": "10"
+                    },
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "^\\d{10}$",
+                      "message": "Please enter a valid Phone number."
+                    }
+                  ]
+                },
+                {
+                  "name": "trainingEmailAddress",
+                  "id": "56.3.1.12",
+                  "api_key": "trainingDetails.sponsorOrgEmail",
+                  "component": "input",
+                  "type": "text",
+                  "placeholder": "Sponsoring Organization Email Address(optional)",
+                  "style": {
+                    "class": "dynamic-cust-mrgn placeholder-style-two-line",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "required": false,
+                  "maxLength": "50",
+                  "validations": [
+                    {
+                      "validation": "CheckRegex",
+                      "validateRule": "^([A-Za-z0-9_\\-\\.])+\\@([A-Za-z0-9_\\-\\.])+\\.([A-Za-z]{2,4})$",
+                      "message": "Please Enter a Valid Email Address"
+                    }
+                  ]
+                },
+                {
+                  "name": "selectTrainingMethod",
+                  "id": "56.3.1.13",
+                  "api_key": "trainingDetails.trainingMethod",
+                  "component": "select",
+                  "required": true,
+                  "caption": "",
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Training Method",
+                  "options": [
+                    {
+                      "title": "Classroom",
+                      "value": "Classroom"
+                    },
+                    {
+                      "title": "On-the-job",
+                      "value": "On-the-job"
+                    },
+                    {
+                      "title": "Online self-paced",
+                      "value": "Online self-paced"
+                    },
+                    {
+                      "title": "Online Instructor Led",
+                      "value": "Online Instructor Led"
+                    }
+                  ],
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ]
+                },
+                {
+                  "name": "moreInformationAboutTheCourseOrTraining",
+                  "id": "56.3.1.14",
+                  "component": "input",
+                  "api_key": "trainingDetails.moreInfo",
+                  "type": "text",
+                  "required": false,
+                  "maxLength": "200",
+                  "style": {
+                    "class": "dynamic-cust-mrgn placeholder-style-two-line",
+                    "colWidth": "6"
+                  },
+                  "initialValue": "",
+                  "placeholder": "More Information about the Course or Training which you are taking"
+                },
+                {
+                  "name": "trainingStartDate",
+                  "id": "56.3.1.15",
+                  "api_key": "trainingDetails.trainingStartDate",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "date",
+                  "placeholder": "Training Start Date",
+                  "validations": [
+                    {
+                      "validation": "CheckDateRange",
+                      "message": "Training Start Date must be before theTraining End Date"
+                    },
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Training Start Date is required."
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "56.3.1.16",
+                      "DependencyType": "Compare",
+                      "DependencyValue": "isGreater"
+                    }
+                  ]
+                },
+                {
+                  "name": "trainingEndDate",
+                  "id": "56.3.1.16",
+                  "api_key": "trainingDetails.trainingEndDate",
+                  "component": "input",
+                  "required": false,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "date",
+                  "placeholder": "Training End Date",
+                  "validations": [
+                    {
+                      "validation": "CheckDateRange",
+                      "message": "Training Start Date must be before theTraining End Date"
+                    }
+                  ],
+                  "Dependency": [
+                    {
+                      "DependencyID": "56.3.1.15",
+                      "DependencyType": "Compare",
+                      "DependencyValue": "isLesser"
+                    }
+                  ]
+                },
+                {
+                  "name": "addMember",
+                  "id": "56.3.1.17",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD MORE",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "56.3.1.18",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "55.6.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "",
+              "DependsOn": "HouseholdMember"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        }
+      ],
+      "Dependency": [
+        {
+          "DependencyID": "4.6.1",
+          "DependencyType": "Count",
+          "DependencyValue": ""
+        }
+      ],
+      "ShouldBeRendered": true,
+      "linkRequired": true
+    }
+  ]
+}

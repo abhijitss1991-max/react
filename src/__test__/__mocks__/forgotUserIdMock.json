@@ -1,0 +1,657 @@
+{
+	"statusCode": 200,
+	"timestamp": 1568703454,
+	"message": "SUCCESSFULLY DATA FETCHED",
+	"data": {
+	  "stateId": "GA",
+	  "languageId": "en",
+	  "screenName": "forgotUserId",
+	  "pageId": "113",
+	  "pageName": "forgotUserId page",
+	  "config": {
+		"id": "42",
+		"align": "center",
+		"backgroundImage": {
+		  "url": "/src/resources/images/white_tick.png",
+		  "size": "",
+		  "alt": "test-fr",
+		  "position": "test123"
+		}
+	  },
+	  "content": {
+		"header": {
+		  "config": {
+			"id": "43",
+			"align": "center",
+			"theme": "theme-background-light"
+		  },
+		  "content": {
+			"logoDetails": {
+			  "items": [
+				{
+				  "id": "4",
+				  "url": "/src/resources/images/state_logo.png",
+				  "altText": "State logo",
+				  "title": "",
+				  "textAlign": "center",
+				  "href": "http://dhhs.ne.gov/Pages/default.aspx",
+				  "target": "_blank"
+				}
+			  ]
+			},
+			"navigationDetails": {
+			  "theme": "theme-background-light",
+			  "textAlign": "right",
+			  "items": [
+				{
+				  "id": "880",
+				  "text": "HOME",
+				  "href": "/home",
+				  "highlight": true,
+				  "target": "_self"
+				},
+				{
+				  "id": "881",
+				  "text": "LOGIN",
+				  "href": "#",
+				  "highlight": false,
+				  "target": "_self"
+				},
+				{
+				  "id": "882",
+				  "text": "CREATE ACCOUNT",
+				  "href": "#",
+				  "highlight": false,
+				  "target": "_self"
+				},
+				{
+				  "id": "883",
+				  "text": "HELP",
+				  "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+				  "highlight": false,
+				  "target": "_blank"
+				},
+				{
+				  "id": "884",
+				  "text": "ABOUT US",
+				  "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+				  "highlight": false,
+				  "target": "_blank"
+				}
+			  ]
+			},
+			"languageDetails": {
+			  "textAlign": "right",
+			  "defaultLang": {
+				"value": "en",
+				"title": "English"
+			  },
+			  "options": [
+				{
+				  "value": "en",
+				  "title": "English"
+				},
+				{
+				  "value": "vi",
+				  "title": "Tiếng Việt"
+				},
+				{
+				  "value": "uk",
+				  "title": "АНГЛІЙСЬКА"
+				},
+				{
+				  "value": "ru",
+				  "title": "русский"
+				},
+				{
+				  "value": "es",
+				  "title": "ESPAÑOLA"
+				},
+				{
+				  "value": "pt",
+				  "title": "Português"
+				},
+				{
+				  "value": "zh",
+				  "title": "英语"
+				}
+			  ]
+			}
+		  }
+		},
+		"footer": {
+		  "config": {
+			"id": "52",
+			"align": "center",
+			"theme": "theme-background-dark-grey"
+		  },
+		  "content": {
+			"mainContent": {
+			  "textAlign": "left",
+			  "headline": {
+				"text": "State Information"
+			  },
+			  "text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+			},
+			"contactDetails": {
+			  "textAlign": "right",
+			  "items": [
+				{
+				  "id": "18",
+				  "text": "Call Us",
+				  "iconDetails": {
+					"url": "/src/resources/images/phone_icon.png"
+				  },
+				  "altText": "Call Us",
+				  "title": "",
+				  "href": "https://kog.chfs.ky.gov/public/contact/"
+				},
+				{
+				  "id": "20",
+				  "text": "Email Us",
+				  "iconDetails": {
+					"url": "/src/resources/images/email_icon.png"
+				  },
+				  "altText": "Email Us",
+				  "title": "",
+				  "href": "https://kog.chfs.ky.gov/public/contact/"
+				}
+			  ]
+			},
+			"policyLinks": {
+			  "textAlign": "center",
+			  "items": [
+				{
+				  "id": "22",
+				  "text": "Privacy Policy",
+				  "href": "http://www.nebraska.gov/policies/",
+				  "target": "_blank"
+				},
+				{
+				  "id": "23",
+				  "text": "Accessibility Policy",
+				  "href": "http://www.nebraska.gov/policies/",
+				  "target": "_blank"
+				},
+				{
+				  "id": "24",
+				  "text": "Non-discrimination Policy",
+				  "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+				  "target": "_blank"
+				}
+			  ]
+			},
+			"copyright": {
+			  "textAlign": "center",
+			  "text": "&copy; 2012-2019. All Rights Reserved."
+			}
+		  }
+		},
+		"banner": {
+		  "config": {
+			"id": "223",
+			"align": "right",
+			"theme": "theme-background-dark",
+			"bannerImage": {
+			  "alt": "banner image",
+			  "title": "",
+			  "url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+			},
+			"height": "short"
+		  },
+		  "content": {
+			"headline": {
+			  "text": "welcome  to begin application"
+			},
+			"paragraph": {
+			  "text": ""
+			},
+			"primaryButton": {
+			  "id": "2055",
+			  "href": "#",
+			  "text": "",
+			  "target": "_blank"
+			},
+			"hatchText": {
+			  "text": ""
+			},
+			"modal": {
+			  "id": "2055",
+			  "title": "",
+			  "paragraph": "",
+			  "primaryButton": {
+				"id": "2055",
+				"href": "#",
+				"text": "",
+				"target": ""
+			  },
+			  "closeLink": {
+				"image_url": "",
+				"url": "",
+				"altText": "",
+				"title": ""
+			  }
+			}
+		  },
+		  "className": ""
+		},
+		"forgotUserId": {
+		  "config": {
+			"id": "5186",
+			"align": "center",
+			"theme": "theme-background-light-grey",
+			"height": "tall",
+			"columns": "2"
+		  },
+		  "className": "forgotUserIdForm",
+		  "content": {
+			"pages": [
+			  {
+				"content": {
+				  "headline": {
+					"text": "Forgot User ID",
+					"iconDetails": {
+					  "url": "/src/resources/images/forgot_usrid_pwd_icon.png",
+					  "altText": "",
+					  "value": "",
+					  "href": ""
+					}
+				  },
+				  "primaryField": [
+					{
+					  "fieldType": "Paragraph",
+					  "dataType": "",
+					  "fieldLabel": "All fields with <span class=\"MuiFormLabel-asterisk\">*</span> are mandatory",
+					  "validations": [],
+					  "guidelineInfo": null,
+					  "placeHolder": "",
+					  "maxLength": "",
+					  "minLength": "",
+					  "minValue": "",
+					  "maxValue": "",
+					  "prefix": "",
+					  "suffix": "",
+					  "tooltip": {
+						"text": ""
+					  },
+					  "name": "instructionLabel",
+					  "isRequired": 0,
+					  "options": [],
+					  "hint": "",
+					  "textAlign": "right",
+					  "defaultValue": "",
+					  "href": ""
+					},
+					{
+					  "fieldType": "input",
+					  "dataType": "text",
+					  "fieldLabel": "First Name",
+					  "validations": [
+						{
+						  "type": "empty",
+						  "validationRule": "",
+						  "errorMessage": "Field can not be left blank"
+						}
+					  ],
+					  "guidelineInfo": null,
+					  "placeHolder": "",
+					  "maxLength": "",
+					  "minLength": "",
+					  "minValue": "",
+					  "maxValue": "",
+					  "prefix": "",
+					  "suffix": "",
+					  "tooltip": {
+						"text": ""
+					  },
+					  "name": "firstName",
+					  "isRequired": 1,
+					  "options": [],
+					  "hint": "",
+					  "textAlign": "left",
+					  "defaultValue": "",
+					  "href": ""
+					},
+					{
+					  "fieldType": "input",
+					  "dataType": "text",
+					  "fieldLabel": "Last Name",
+					  "validations": [
+						{
+						  "type": "empty",
+						  "validationRule": "",
+						  "errorMessage": "Field can not be left blank"
+						}
+					  ],
+					  "guidelineInfo": null,
+					  "placeHolder": "",
+					  "maxLength": "",
+					  "minLength": "",
+					  "minValue": "",
+					  "maxValue": "",
+					  "prefix": "",
+					  "suffix": "",
+					  "tooltip": {
+						"text": ""
+					  },
+					  "name": "lastName",
+					  "isRequired": 1,
+					  "options": [],
+					  "hint": "",
+					  "textAlign": "left",
+					  "defaultValue": "",
+					  "href": ""
+					},
+					{
+					  "fieldType": "input",
+					  "dataType": "email",
+					  "fieldLabel": "Email",
+					  "validations": [
+						{
+						  "type": "empty",
+						  "validationRule": "",
+						  "errorMessage": "Field can not be left blank"
+						}
+					  ],
+					  "guidelineInfo": null,
+					  "placeHolder": "",
+					  "maxLength": "",
+					  "minLength": "",
+					  "minValue": "",
+					  "maxValue": "",
+					  "prefix": "",
+					  "suffix": "",
+					  "tooltip": {
+						"text": ""
+					  },
+					  "name": "emailId",
+					  "isRequired": 1,
+					  "options": [],
+					  "hint": "",
+					  "textAlign": "left",
+					  "defaultValue": "",
+					  "href": ""
+					}
+				  ]
+				}
+			  },
+			  {
+				"content": {
+				  "headline": {
+					"text": "Forgot User ID",
+					"iconDetails": {
+					  "url": "/src/resources/images/forgot_usrid_pwd_icon.png",
+					  "altText": "",
+					  "value": "",
+					  "href": ""
+					}
+				  },
+				  "primaryField": [
+					{
+					  "fieldType": "input",
+					  "dataType": "text",
+					  "fieldLabel": "Type any answer",
+					  "validations": [
+						{
+						  "type": "empty",
+						  "validationRule": "",
+						  "errorMessage": "Field can not be left blank"
+						}
+					  ],
+					  "guidelineInfo": null,
+					  "placeHolder": "Type any answer",
+					  "maxLength": "",
+					  "minLength": "",
+					  "minValue": "",
+					  "maxValue": "",
+					  "prefix": "",
+					  "suffix": "",
+					  "tooltip": {
+						"text": ""
+					  },
+					  "name": "answer0",
+					  "isRequired": 1,
+					  "options": [],
+					  "hint": "",
+					  "textAlign": "left",
+					  "defaultValue": "",
+					  "href": ""
+					}
+				  ]
+				}
+			  },
+			  {
+				"content": {
+				  "headline": {
+					"text": "Forgot User ID",
+					"iconDetails": {
+					  "url": "/src/resources/images/forgot_usrid_pwd_icon.png",
+					  "altText": "",
+					  "value": "",
+					  "href": ""
+					}
+				  },
+				  "primaryField": [
+					{
+					  "fieldType": "input",
+					  "dataType": "text",
+					  "fieldLabel": "Type any answer",
+					  "validations": [
+						{
+						  "type": "empty",
+						  "validationRule": "",
+						  "errorMessage": "Field can not be left blank"
+						}
+					  ],
+					  "guidelineInfo": null,
+					  "placeHolder": "Type any answer",
+					  "maxLength": "",
+					  "minLength": "",
+					  "minValue": "",
+					  "maxValue": "",
+					  "prefix": "",
+					  "suffix": "",
+					  "tooltip": {
+						"text": ""
+					  },
+					  "name": "answer1",
+					  "isRequired": 1,
+					  "options": [],
+					  "hint": "",
+					  "textAlign": "left",
+					  "defaultValue": "",
+					  "href": ""
+					}
+				  ]
+				}
+			  },
+			  {
+				"content": {
+				  "headline": {
+					"text": "Forgot User ID",
+					"iconDetails": {
+					  "url": "/src/resources/images/forgot_usrid_pwd_icon.png",
+					  "altText": "",
+					  "value": "",
+					  "href": ""
+					}
+				  },
+				  "primaryField": [
+					{
+					  "fieldType": "input",
+					  "dataType": "text",
+					  "fieldLabel": "Type any answer",
+					  "validations": [
+						{
+						  "type": "empty",
+						  "validationRule": "",
+						  "errorMessage": "Field can not be left blank"
+						}
+					  ],
+					  "guidelineInfo": null,
+					  "placeHolder": "Type any answer",
+					  "maxLength": "",
+					  "minLength": "",
+					  "minValue": "",
+					  "maxValue": "",
+					  "prefix": "",
+					  "suffix": "",
+					  "tooltip": {
+						"text": ""
+					  },
+					  "name": "answer2",
+					  "isRequired": 1,
+					  "options": [],
+					  "hint": "",
+					  "textAlign": "left",
+					  "defaultValue": "",
+					  "href": ""
+					}
+				  ]
+				}
+			  }
+			],
+			"modal": [
+			  {
+				"userRecoveredModal": {
+				  "id": "5204",
+				  "title": "",
+				  "iconDetails": {
+					"url": "/src/resources/images/success_icon.png",
+					"altText": "success"
+				  },
+				  "guidelineInfo": null,
+				  "primaryButton": {
+					"id": "5205",
+					"href": "#",
+					"name": "okButton",
+					"text": "OK",
+					"target": "_self"
+				  },
+				  "closeLink": {
+					"id": "5206",
+					"url": "#closelink",
+					"title": "close",
+					"altText": "",
+					"image_url": "/src/resources/images/modal_close.png"
+				  },
+				  "paragraph": "Your User ID was recovered successfully.",
+				  "successlabel": "Your User ID is"
+				}
+			  },
+			  {
+				"wrongUserInfoModal": {
+				  "id": "5204",
+				  "title": "",
+				  "iconDetails": {
+					"url": "/src/resources/images/error_icon_lg.png",
+					"altText": "success"
+				  },
+				  "guidelineInfo": null,
+				  "primaryButton": {
+					"id": "5205",
+					"href": "#",
+					"name": "okButton",
+					"text": "OK",
+					"target": "_self"
+				  },
+				  "closeLink": {
+					"id": "5206",
+					"url": "#closelink",
+					"title": "close",
+					"altText": "",
+					"image_url": "/src/resources/images/modal_close.png"
+				  },
+				  "paragraph": "We could not validate the information you entered",
+				  "successlabel": ""
+				}
+			  },
+			  {
+				"accountLockedModal": {
+				  "id": "5615",
+				  "title": "",
+				  "iconDetails": {
+					"url": "/src/resources/images/error_icon_lg.png",
+					"altText": "success"
+				  },
+				  "guidelineInfo": null,
+				  "primaryButton": {
+					"id": "5616",
+					"href": "#",
+					"name": "okButton",
+					"text": "OK",
+					"target": "_self"
+				  },
+				  "closeLink": {
+					"id": "5617",
+					"url": "#closelink",
+					"title": "close",
+					"altText": "close",
+					"image_url": "/src/resources/images/modal_close.png"
+				  },
+				  "paragraph": "Your account has been locked due to invalid login attempts. Please call 1-800-XXX-XXXX for help with unlocking your account.",
+				  "successlabel": ""
+				}
+			  }
+			],
+			"primaryButton": [
+			  {
+				"id": "5209",
+				"href": "#",
+				"name": "submitButton",
+				"text": "SUBMIT",
+				"target": ""
+			  }
+			],
+			"backToLoginLink": [
+			  {
+				"id": "5211",
+				"href": "/login",
+				"name": "backToLogin",
+				"text": "Back to login",
+				"target": ""
+			  }
+			],
+			"questions": [
+			  {
+				"id": "Q1",
+				"value": "Who is your favorite actor?"
+			  },
+			  {
+				"id": "Q2",
+				"value": "What is the name of your high school?"
+			  },
+			  {
+				"id": "Q3",
+				"value": "What is your favorite movie ?"
+			  },
+			  {
+				"id": "Q4",
+				"value": "What street did you grow up on?"
+			  },
+			  {
+				"id": "Q5",
+				"value": "What is your favorite social media website?"
+			  },
+			  {
+				"id": "Q6",
+				"value": "What is your mother's maiden name?"
+			  },
+			  {
+				"id": "Q7",
+				"value": "What was your favorite place to visit as a child?"
+			  },
+			  {
+				"id": "Q8",
+				"value": "In what city were you born?"
+			  },
+			  {
+				"id": "Q9",
+				"value": "What is the name of your favorite pet?"
+			  }
+			]
+		  }
+		}
+	  }
+	}
+  }

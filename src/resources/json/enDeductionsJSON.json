@@ -1,0 +1,581 @@
+{
+  "steps": [
+    {
+      "name": "DeductionQuestions",
+      "id": "24",
+      "sections": [
+        {
+          "name": "Step1Header",
+          "id": "24.2",
+          "text": "Deductions - Questions",
+          "summaryHeader": "Deductions - Questions",
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "24.11",
+          "style": "mainFrame2",
+          "text": "The deductions listed below are all in the approved category for the benefit program(s) you are apply for and used to help determine benefit amounts. Please answer each question to the best of your knowledge."
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "24.12",
+          "style": "mainFrame2",
+          "text": "The Educational expenses you claim as deductions on your federal taxes."
+        },
+        {
+          "name": "educationQues",
+          "id": "24.3",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "confirmBeforeClear": true,
+              "caption": "Does anyone in your household report Tax deductions related to Education expenses? ",
+              "id": "24.3.1",
+              "api_key": "deductionsQuestionarreInfo.educationRelatedTaxDeductionsInd",
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "24.4",
+          "fields": [
+            {
+              "name": "deductionQuestionnaire",
+              "component": "checkBoxGroup",
+              "initialValue": [],
+              "id": "24.4.1",
+              "confirmBeforeClear": true,
+              "placeholder": "Household Member's Full Name",
+              "caption": "Select all household members reporting these deductions",
+              "api_key": "deductionsQuestionarreInfo.educationExpensesMbrs",
+              "style": {
+                "snapClass": "label-design",
+                "class": "",
+                "colWidth": 12
+              },
+              "required": true,
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select a value."
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "24.3.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "Step1Header",
+          "id": "24.5",
+          "text": "",
+          "style": "horizontalLine",
+          "fields": []
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "24.13",
+          "style": "mainFrame2",
+          "text": "The Self-employment expenses you claim as deductions on your federal taxes."
+        },
+        {
+          "name": "employmentQues",
+          "id": "24.6",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "confirmBeforeClear": true,
+              "caption": "Does anyone in your household report employment-related expenses on their federal taxes? ",
+              "id": "24.6.1",
+              "api_key": "deductionsQuestionarreInfo.employmentRelatedTaxDeductionsInd",
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "24.7",
+          "fields": [
+            {
+              "name": "deductionQuestionnaire",
+              "component": "checkBoxGroup",
+              "initialValue": [],
+              "id": "24.7.1",
+              "confirmBeforeClear": true,
+              "placeholder": "Household Member's Full Name",
+              "caption": "Select all household members reporting these expenses on their federal taxes",
+              "api_key": "deductionsQuestionarreInfo.employmentExpensesMbrs",
+              "style": {
+                "snapClass": "label-design",
+                "class": "",
+                "colWidth": 12
+              },
+              "required": true,
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select a value."
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "24.6.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "Step1Header",
+          "id": "24.8",
+          "text": "",
+          "style": "horizontalLine",
+          "fields": []
+        },
+        {
+          "name": "simpleText",
+          "fields": [],
+          "id": "24.14",
+          "style": "mainFrame2",
+          "text": "The work-related moving expenses you claimed as a deduction on your federal taxes."
+        },
+        {
+          "name": "workExpenseQues",
+          "id": "24.9",
+          "fields": [
+            {
+              "name": "type",
+              "component": "radio",
+              "required": true,
+              "confirmBeforeClear": true,
+              "caption": "Is anyone in your household reporting moving expenses on their federal taxes after moving more than 50 miles for employment?",
+              "id": "24.9.1",
+              "api_key": "deductionsQuestionarreInfo.workRelatedMovingDeductionsInd",
+              "style": {
+                "class": "custom-radio",
+                "colWidth": ""
+              },
+              "options": [
+                {
+                  "value": "Yes",
+                  "title": "Yes"
+                },
+                {
+                  "value": "No",
+                  "title": "No"
+                }
+              ],
+              "initialValue": "",
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select Yes or No."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "CustomComponent",
+          "id": "24.10",
+          "fields": [
+            {
+              "name": "deductionQuestionnaire",
+              "component": "checkBoxGroup",
+              "initialValue": [],
+              "id": "24.10.1",
+              "confirmBeforeClear": true,
+              "placeholder": "Household Member's Full Name",
+              "caption": "Select all household members reporting these expenses on their taxes.",
+              "api_key": "deductionsQuestionarreInfo.workExpensesMbrs",
+              "style": {
+                "snapClass": "label-design",
+                "class": "",
+                "colWidth": 12
+              },
+              "required": true,
+              "validations": [
+                {
+                  "validation": "IsMandatory",
+                  "message": "Please select a value."
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "24.9.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "Yes"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        }
+      ],
+      "ShouldBeRendered": true
+    },
+    {
+      "name": "deductionInformation",
+      "id": "26",
+      "sections": [
+        {
+          "name": "Step1Header",
+          "id": "26.1",
+          "text": "Deductions Details - ",
+          "summaryHeader": "Deductions Details - ",
+          "DisplayHHMemberName": true,
+          "style": "header-bg",
+          "fields": []
+        },
+        {
+          "name": "EducationalDeductions",
+          "id": "26.2",
+          "summaryHeader": "Educational Deductions",
+          "isNotCollapsed": true,
+          "fields": [
+            {
+              "name": "educationalDeductionsInfo",
+              "component": "educationalDeductionsInfo",
+              "isCustom": true,
+              "isAccordion": true,
+              "restrictAddMore": "6",
+              "accordionName": "Educational Deductions",
+              "id": "26.2.1",
+              "api_key": "deductionsDetailsInfo.educationalDeductionsInfo",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "amountWithdrawl",
+                  "id": "26.2.1.1",
+                  "api_key": "educationalDeductionsInfo.educationalDeductionsAmtPaid",
+                  "component": "input",
+                  "caption": "Deduction Amount",
+                  "summaryCaption": "Amount",
+                  "required": true,
+                  "dollarSymbolRequired": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "currency",
+                  "placeholder": "Enter Amount",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar amount."
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "24.4.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "",
+              "DependsOn": "HouseholdMember"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "EmploymentDeductions",
+          "id": "26.3",
+          "summaryHeader": "Employment Deductions",
+          "isNotCollapsed": false,
+          "fields": [
+            {
+              "name": "employmentDeductions",
+              "component": "employmentDeductionsInfo",
+              "isCustom": true,
+              "isAccordion": true,
+              "restrictAddMore": "6",
+              "accordionName": "Employment Deductions",
+              "id": "26.3.1",
+              "api_key": "deductionsDetailsInfo.employmentDetailsInfo",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "employmentDeductionsType",
+                  "id": "26.3.1.1",
+                  "api_key": "employmentDetailsInfo.employmentDeductionsType",
+                  "component": "select",
+                  "required": true,
+                  "style": {
+                    "class": "dynamic-cust-mrgn-oneLine",
+                    "colWidth": "6"
+                  },
+                  "placeholder": "Employment Deduction Type",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please select a value."
+                    }
+                  ],
+                  "options": [
+                    {
+                      "title": "Other",
+                      "value": "Other"
+                    },
+                    {
+                      "title": "Safety Goggles",
+                      "value": "Safety Goggles"
+                    },
+                    {
+                      "title": "Steel-layered Boots",
+                      "value": "Steel-layered Boots"
+                    },
+                    {
+                      "title": "Uniforms",
+                      "value": "Uniforms"
+                    }
+                  ]
+                },
+                {
+                  "name": "employmentDeductionsAmtPaid",
+                  "id": "26.3.1.2",
+                  "api_key": "employmentDetailsInfo.employmentDeductionsAmtPaid",
+                  "component": "input",
+                  "caption": "Deduction Amount",
+                  "summaryCaption": "Amount",
+                  "required": true,
+                  "dollarSymbolRequired": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "currency",
+                  "placeholder": "Enter Amount",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar amount. "
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                },
+                {
+                  "name": "addMember",
+                  "id": "26.3.1.3",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD MORE",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "26.3.1.4",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "24.7.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "",
+              "DependsOn": "HouseholdMember"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        },
+        {
+          "name": "WorkingMovingDeductions",
+          "id": "26.4",
+          "summaryHeader": "Work related Moving Deduction Details",
+          "isNotCollapsed": false,
+          "fields": [
+            {
+              "name": "workingMovingDeductions",
+              "component": "workingMovingDetailsInfoList",
+              "isCustom": true,
+              "isAccordion": true,
+              "restrictAddMore": "6",
+              "accordionName": "Work related Moving Deduction Details",
+              "id": "26.4.1",
+              "api_key": "deductionsDetailsInfo.workingMovingDetailsInfoList",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "deductionAmount",
+                  "id": "26.4.1.1",
+                  "api_key": "workingMovingDetailsInfoList.deductionAmount",
+                  "component": "input",
+                  "caption": "Deduction Amount",
+                  "summaryCaption": "Amount",
+                  "required": true,
+                  "dollarSymbolRequired": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn",
+                    "colWidth": "6"
+                  },
+                  "type": "currency",
+                  "placeholder": "Enter Amount",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Please enter a dollar amount. "
+                    },
+                    {
+                      "validation": "CurrencyChar",
+                      "currencylength": "9"
+                    }
+                  ]
+                },
+                {
+                  "name": "movingDate",
+                  "id": "26.4.1.2",
+                  "api_key": "workingMovingDetailsInfoList.movingDate",
+                  "component": "input",
+                  "required": true,
+                  "initialValue": "",
+                  "style": {
+                    "class": "dynamic-cust-mrgn-oneLine",
+                    "colWidth": "6"
+                  },
+                  "type": "date",
+                  "placeholder": "Moving Date",
+                  "validations": [
+                    {
+                      "validation": "IsMandatory",
+                      "message": "Moving Date is required."
+                    }
+                  ]
+                },
+                {
+                  "name": "addMember",
+                  "id": "26.3.1.3",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "ADD MORE",
+                  "style": {
+                    "class": "accordion-add-button",
+                    "colWidth": "12"
+                  }
+                },
+                {
+                  "name": "removeMember",
+                  "id": "26.3.1.4",
+                  "component": "input",
+                  "type": "button",
+                  "caption": "DELETE",
+                  "style": {
+                    "class": "accordion-remove-visible-button",
+                    "colWidth": "12"
+                  }
+                }
+              ]
+            }
+          ],
+          "Dependency": [
+            {
+              "DependencyID": "24.10.1",
+              "DependencyType": "Visibility",
+              "DependencyValue": "",
+              "DependsOn": "HouseholdMember"
+            }
+          ],
+          "ShouldNotBeRendered": true
+        }
+      ],
+      "Dependency": [
+        {
+          "DependencyID": "4.6.1",
+          "DependencyType": "Count",
+          "DependencyValue": ""
+        }
+      ],
+      "ShouldBeRendered": true,
+      "linkRequired": true
+    }
+  ]
+}

@@ -1,0 +1,563 @@
+{
+	"statusCode": 200,
+	"timestamp": 1566799524,
+	"message": "SUCCESSFULLY DATA FETCHED",
+	"data": {
+		"stateId": "GA",
+		"languageId": "en",
+		"screenName": "Voter Registration",
+		"pageId": "page99",
+		"pageName": "Voter Registration page",
+		"content": {
+			"header": {
+				"config": {
+					"id": "43",
+					"align": "center",
+					"theme": "theme-background-light"
+				},
+				"content": {
+					"logoDetails": {
+						"items": [
+							{
+								"id": "4",
+								"url": "/src/resources/images/state_logo.png",
+								"altText": "Test",
+								"title": "test",
+								"textAlign": "center",
+								"href": "http://dhhs.ne.gov/Pages/default.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"navigationDetails": {
+						"theme": "theme-background-light",
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "880",
+								"text": "HOME",
+								"href": "/home",
+								"highlight": true,
+								"target": "_self"
+							},
+							{
+								"id": "881",
+								"text": "LOGIN",
+								"href": "#",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "882",
+								"text": "CREATE ACCOUNT",
+								"href": "#",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "883",
+								"text": "HELP",
+								"href": "/help",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "884",
+								"text": "ABOUT US",
+								"href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+								"highlight": false,
+								"target": "_blank"
+							}
+						]
+					},
+					"languageDetails": {
+						"textAlign": "right",
+						"defaultLang": {
+							"value": "en",
+							"title": "English"
+						},
+						"options": [
+							{
+								"value": "en",
+								"title": "English"
+							},
+							{
+								"value": "vi",
+								"title": "Tiếng Việt"
+							},
+							{
+								"value": "uk",
+								"title": "АНГЛІЙСЬКА"
+							},
+							{
+								"value": "ru",
+								"title": "русский"
+							},
+							{
+								"value": "es",
+								"title": "ESPAÑOLA"
+							},
+							{
+								"value": "pt",
+								"title": "Português"
+							},
+							{
+								"value": "zh",
+								"title": "英语"
+							}
+						]
+					}
+				}
+			},
+			"footer": {
+				"config": {
+					"id": "52",
+					"align": "center",
+					"theme": "theme-background-dark-grey"
+				},
+				"content": {
+					"mainContent": {
+						"textAlign": "left",
+						"headline": {
+							"text": "State Information"
+						},
+						"text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+					},
+					"contactDetails": {
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "18",
+								"text": "Call Us",
+								"iconDetails": {
+									"url": "/src/resources/images/phone_icon.png"
+								},
+								"altText": "Call Us",
+								"title": "Call Us",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							},
+							{
+								"id": "20",
+								"text": "Email Us",
+								"iconDetails": {
+									"url": "/src/resources/images/email_icon.png"
+								},
+								"altText": "Email Us",
+								"title": "Email Us",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							}
+						]
+					},
+					"policyLinks": {
+						"textAlign": "center",
+						"items": [
+							{
+								"id": "22",
+								"text": "Privacy Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "23",
+								"text": "Accessibility Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "24",
+								"text": "Non-discrimination Policy",
+								"href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"copyright": {
+						"textAlign": "center",
+						"text": "&copy; 2012-2019. All Rights Reserved."
+					}
+				}
+			},
+			"banner": {
+				"config": {
+					"id": "152",
+					"align": "right",
+					"theme": "theme-background-dark",
+					"bannerImage": {
+						"alt": "banner image",
+						"title": "banner image",
+						"url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+					},
+					"height": "short"
+				},
+				"content": {
+					"headline": {
+						"text": "Review your answers and make any corrections before submitting."
+					},
+					"paragraph": {
+						"text": ""
+					},
+					"primaryButton": {
+						"id": "876",
+						"href": "#",
+						"text": "",
+						"target": "_self"
+					},
+					"hatchText": {
+						"text": ""
+					},
+					"modal": {
+						"id": "876",
+						"title": "",
+						"paragraph": "",
+						"primaryButton": {
+							"id": "876",
+							"href": "#",
+							"text": "",
+							"target": ""
+						},
+						"closeLink": {
+							"image_url": "",
+							"url": "",
+							"altText": "",
+							"title": ""
+						}
+					}
+				},
+				"className": ""
+			},
+			"voterRegistration": {
+				"config": {
+					"id": "146",
+					"align": "center",
+					"theme": "theme-background-light",
+					"height": "tall"
+				},
+				"content": {
+					"id": "211",
+					"headline": {
+						"text": "",
+						"iconDetails": {
+							"url": "",
+							"altText": ""
+						}
+					},
+					"pages": [
+						{
+							"id": "202",
+							"sections": [
+								{
+									"id": "101",
+									"name": "voterRegistration",
+									"headline": {
+										"text": "",
+										"iconDetails": {
+											"url": "",
+											"altText": ""
+										}
+									},
+									"subSections": [
+										{
+											"id": "101",
+											"name": "disclaimerSubSection",
+											"headline": {
+												"text": "",
+												"link": {
+													"id": "102",
+													"href": "#",
+													"text": "",
+													"target": "",
+													"name": "",
+													"iconDetails": {
+														"url": "",
+														"altText": ""
+													}
+												}
+											},
+											"fields": [
+												{
+													"fieldType": "disclaimer",
+													"fieldName": "disclaimer",
+													"fieldLabel": "Disclaimer",
+													"fieldValue": "",
+													"table": null,
+													"disclaimerFields": [
+														{
+															"id": "101",
+															"name": "detailsSubField1",
+															"fields": [
+																{
+																	"fieldType": "label",
+																	"fieldName": "disclaimerText",
+																	"fieldLabel": "PH - Disclaimer Text",
+																	"fieldValue": "",
+																	"textAlign": "center"
+																}
+															]
+														}
+                                                    ],
+                                                    "benefits": null,
+													"subFields": []
+												}
+											]
+                                        },
+                                        {
+											"id": "101",
+											"name": "benefitsSubSection",
+											"headline": {
+												"text": "",
+												"link": {
+													"id": "102",
+													"href": "#",
+													"text": "",
+													"target": "",
+													"name": "",
+													"iconDetails": {
+														"url": "",
+														"altText": ""
+													}
+												}
+											},
+											"fields": [
+												{
+													"fieldType": "benefitsInfo",
+													"fieldName": "benefitsInfo",
+													"fieldLabel": "",
+													"fieldValue": "",
+													"table": null,
+													"disclaimerFields": [],
+                                                    "subFields": [],
+                                                    "benefits": {
+                                                        "headline": {
+                                                            "text": ""
+                                                        },
+                                                        "textAlign": "left",
+                                                        "items": [
+                                                            {
+                                                                "id": "59",
+                                                                "text": "Nunc dapibus lorem eros, a placerat purus cursus sit amet. Proin eros eros, hendrerit at dolor ac, semper blandit magna.",
+                                                                "iconDetails": {
+                                                                    "url": "/src/resources/images/green_bullet.png",
+                                                                    "altText": "bullet image"
+                                                                },
+                                                                "title": ""
+                                                            },
+                                                            {
+                                                                "id": "59",
+                                                                "text": "Etiam a mollis enim. Vestibulum rhoncus condimentum nisl, at commodo sapien quis quam aliquet pellentesque eget lacinia odio.",
+                                                                "iconDetails": {
+                                                                    "url": "/src/resources/images/green_bullet.png",
+                                                                    "altText": "bullet image"
+                                                                },
+                                                                "title": ""
+                                                            },
+                                                            {
+                                                                "id": "59",
+                                                                "text": "Donec auctor odio nec fringilla volutpat. Morbi gravida orci suscipit nunc ultricies posuere. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas varius sit amet nibh eu imperdiet.",
+                                                                "iconDetails": {
+                                                                    "url": "/src/resources/images/green_bullet.png",
+                                                                    "altText": "bullet image"
+                                                                },
+                                                                "title": ""
+                                                            },
+                                                            {
+                                                                "id": "59",
+                                                                "text": "Integer auctor interdum sem vel sollicitudin. Nullam lacinia felis nisl, ut rutrum tortor vestibulum vel. Donec auctor odio nec fringilla volutpat.",
+                                                                "iconDetails": {
+                                                                    "url": "/src/resources/images/green_bullet.png",
+                                                                    "altText": "bullet image"
+                                                                },
+                                                                "title": ""
+                                                            },
+                                                            {
+                                                                "id": "59",
+                                                                "text": "Morbi gravida orci suscipit nunc ultricies posuere. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas varius sit amet nibh eu imperdiet.",
+                                                                "iconDetails": {
+                                                                    "url": "/src/resources/images/green_bullet.png",
+                                                                    "altText": "bullet image"
+                                                                },
+                                                                "title": ""
+                                                            },
+                                                            {
+                                                                "id": "59",
+                                                                "text": "Morbi gravida orci suscipit nunc ultricies posuere. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas varius sit amet nibh eu imperdiet.",
+                                                                "iconDetails": {
+                                                                    "url": "/src/resources/images/green_bullet.png",
+                                                                    "altText": "bullet image"
+                                                                },
+                                                                "title": ""
+                                                            }
+                                                        ]
+                                                    }
+												}
+											]
+                                        },
+										{
+											"id": "101",
+											"name": "registrationDetails",
+											"headline": {
+												"text": "",
+												"link": {
+													"id": "",
+													"href": "",
+													"text": "",
+													"target": "",
+													"name": "",
+													"iconDetails": {
+														"url": "",
+														"altText": ""
+													}
+												}
+											},
+											"fields": [
+												{
+													"fieldType": "formFields",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "",
+													"table": null,
+													"disclaimerFields": [],
+                                                    "benefits": null,
+													"subFields": [
+														{
+															"fieldType": "radio",
+															"dataType": "text",
+															"fieldLabel": "Are you registered to Vote ?",
+															"validations": [
+																{
+																	"type": "empty",
+																	"validationRule": "",
+																	"errorMessage": "Please select one"
+																}
+															],
+															"placeHolder": "",
+															"textAlign": "left",
+															"defaultValue": "",
+															"hint": "",
+															"name": "isRegisteredVote",
+															"isRequired": 0,
+															"prefix": "",
+															"suffix": "",
+															"options": [
+                                                                {
+                                                                    "value": "yes",
+                                                                    "title": "Yes"
+                                                                },
+                                                                {
+                                                                    "value": "no",
+                                                                    "title": "No"
+                                                                }
+                                                            ],
+															"minLength": "",
+															"maxLength": "",
+															"minValue": "",
+															"maxValue": ""
+                                                        },
+                                                        {
+															"fieldType": "radio",
+															"dataType": "text",
+															"fieldLabel": "Would you like to register at this time?",
+															"validations": [
+																{
+																	"type": "empty",
+																	"validationRule": "",
+																	"errorMessage": "Please select one"
+																}
+															],
+															"placeHolder": "",
+															"textAlign": "left",
+															"defaultValue": "",
+															"hint": "",
+															"name": "goingToRegister",
+															"isRequired": 0,
+															"prefix": "",
+															"suffix": "",
+															"options": [
+                                                                {
+                                                                    "value": "yes",
+                                                                    "title": "Yes"
+                                                                },
+                                                                {
+                                                                    "value": "no",
+                                                                    "title": "No"
+                                                                }
+                                                            ],
+															"minLength": "",
+															"maxLength": "",
+															"minValue": "",
+															"maxValue": ""
+														}
+													]
+												},
+												{
+													"fieldType": "infoParagraph",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "",
+													"table": null,
+													"disclaimerFields": [],
+                                                    "benefits": null,
+													"subFields": [
+														{
+															"fieldType": "link",
+															"dataType": "text",
+															"fieldLabel": "",
+															"validations": [],
+															"placeHolder": "",
+															"textAlign": "left",
+															"defaultValue": "Please visit the following Link: *# Voter Registration Site.",
+															"hint": "",
+															"name": "",
+															"isRequired": 0,
+															"prefix": "",
+															"suffix": "",
+															"options": [],
+															"minLength": "",
+															"maxLength": "",
+															"minValue": "",
+															"maxValue": ""
+                                                        },
+                                                        {
+															"fieldType": "paragraph",
+															"dataType": "text",
+															"fieldLabel": "",
+															"validations": [],
+															"placeHolder": "",
+															"textAlign": "left",
+															"defaultValue": "Alternatively, you can contact the Phone #: *# 888-112-2345",
+															"hint": "",
+															"name": "",
+															"isRequired": 0,
+															"prefix": "",
+															"suffix": "",
+															"options": [],
+															"minLength": "",
+															"maxLength": "",
+															"minValue": "",
+															"maxValue": ""
+														}
+													]
+												}
+											]
+										}
+									]
+								}
+							]
+						}
+					],
+					"controls": [
+						{
+							"config": {
+								"theme": "dark"
+							},
+							"content": {
+								"text": "I AM DONE!",
+								"hatchText": ""
+							},
+							"className": "nextButton"
+						}
+					]
+				}
+			}
+		}
+	}
+}

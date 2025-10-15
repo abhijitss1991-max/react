@@ -1,0 +1,490 @@
+{
+    "data": {
+    "statusCode": 200,
+    "success": true,
+    "message": "DATA FETCHED SUCCESSFULLY",
+    "data": {
+        "stateId": "GA",
+        "languageId": "en",
+        "screenName": "WelcomeIntroduction",
+        "pageId": "108",
+        "pageName": "welcomeIntroduction page",
+        "config": {
+            "backgroundImage": {
+                "size": "",
+                "alt": "",
+                "position": "",
+                "url": "/src/resources/images/white_tick.png"
+            },
+            "id": "42",
+            "align": "center"
+        },
+        "content": {
+            "footer": {
+                "config": {
+                    "theme": "theme-background-dark-grey",
+                    "id": "52",
+                    "align": "center"
+                },
+                "content": {
+                    "copyright": {
+                        "textAlign": "center",
+                        "text": "&copy; 2012-2019. All Rights Reserved."
+                    },
+                    "policyLinks": {
+                        "textAlign": "center",
+                        "items": [
+                            {
+                                "id": "22",
+                                "text": "Privacy Policy",
+                                "href": "http://www.nebraska.gov/policies/",
+                                "target": "_blank"
+                            },
+                            {
+                                "id": "23",
+                                "text": "Accessibility Policy",
+                                "href": "http://www.nebraska.gov/policies/",
+                                "target": "_blank"
+                            },
+                            {
+                                "id": "24",
+                                "text": "Non-discrimination Policy",
+                                "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+                                "target": "_blank"
+                            }
+                        ]
+                    },
+                    "mainContent": {
+                        "textAlign": "left",
+                        "text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities.",
+                        "headline": {
+                            "text": "State Information"
+                        }
+                    },
+                    "contactDetails": {
+                        "textAlign": "right",
+                        "items": [
+                            {
+                                "altText": "Chat with Us",
+                                "iconDetails": {
+                                    "url": "/src/resources/images/chat_icon.png"
+                                },
+                                "id": "9100",
+                                "text": "Chat with Us",
+                                "href": "https://kog.chfs.ky.gov/public/contact/",
+                                "title": ""
+                            },
+                            {
+                                "altText": "Call Us",
+                                "iconDetails": {
+                                    "url": "/src/resources/images/phone_icon.png"
+                                },
+                                "id": "18",
+                                "text": "Call Us",
+                                "href": "https://kog.chfs.ky.gov/public/contact/",
+                                "title": ""
+                            },
+                            {
+                                "altText": "Email Us",
+                                "iconDetails": {
+                                    "url": "/src/resources/images/email_icon.png"
+                                },
+                                "id": "20",
+                                "text": "Email Us",
+                                "href": "https://kog.chfs.ky.gov/public/contact/",
+                                "title": ""
+                            }
+                        ]
+                    }
+                }
+            },
+            "header": {
+                "config": {
+                    "theme": "theme-background-light",
+                    "id": "43",
+                    "align": "center"
+                },
+                "content": {
+                    "languageDetails": {
+                        "textAlign": "right",
+                        "options": [
+                            {
+                                "title": "English",
+                                "value": "en"
+                            },
+                            {
+                                "title": "Tiếng Việt",
+                                "value": "vi"
+                            },
+                            {
+                                "title": "АНГЛІЙСЬКА",
+                                "value": "uk"
+                            },
+                            {
+                                "title": "русский",
+                                "value": "ru"
+                            },
+                            {
+                                "title": "ESPAÑOLA",
+                                "value": "es"
+                            },
+                            {
+                                "title": "Português",
+                                "value": "pt"
+                            },
+                            {
+                                "title": "英语",
+                                "value": "zh"
+                            }
+                        ],
+                        "defaultLang": {
+                            "title": "English",
+                            "value": "en"
+                        }
+                    },
+                    "logoDetails": {
+                        "items": [
+                            {
+                                "altText": "State logo",
+                                "textAlign": "center",
+                                "id": "4",
+                                "href": "http://dhhs.ne.gov/Pages/default.aspx",
+                                "title": "",
+                                "url": "/src/resources/images/state_logo.png",
+                                "target": "_blank"
+                            }
+                        ]
+                    },
+                    "welcomeMessage": {
+                        "text": "Welcome"
+                    },
+                    "navigationDetails": {
+                        "textAlign": "right",
+                        "theme": "theme-background-light",
+                        "items": [
+                            {
+                                "highlight": false,
+                                "id": "2664",
+                                "text": "HOME",
+                                "href": "/home",
+                                "target": "_self"
+                            },
+                            {
+                                "highlight": false,
+                                "id": "2665",
+                                "text": "HELP",
+                                "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+                                "target": "_blank"
+                            },
+                            {
+                                "highlight": false,
+                                "id": "2666",
+                                "text": "ABOUT US",
+                                "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+                                "target": "_blank"
+                            },
+                            {
+                                "highlight": false,
+                                "subMenu": [
+                                    {
+                                        "highlight": false,
+                                        "id": "2669",
+                                        "text": "My Profile",
+                                        "href": "/user/my-account",
+                                        "target": "_self"
+                                    },
+                                    {
+                                        "highlight": false,
+                                        "id": "2668",
+                                        "text": "Logout",
+                                        "href": "/logout",
+                                        "target": "_self"
+                                    }
+                                ],
+                                "id": "2667",
+                                "text": "MY ACCOUNT",
+                                "href": "#",
+                                "target": "_self"
+                            }
+                        ]
+                    }
+                }
+            },
+            "banner": {
+                "className": "",
+                "config": {
+                    "bannerImage": {
+                        "alt": "banner image",
+                        "title": "",
+                        "url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+                    },
+                    "theme": "theme-background-dark",
+                    "id": "461",
+                    "align": "right",
+                    "height": "short"
+                },
+                "content": {
+                    "paragraph": {
+                        "text": ""
+                    },
+                    "primaryButton": {
+                        "id": "14658",
+                        "href": "#",
+                        "text": "",
+                        "target": ""
+                    },
+                    "headline": {
+                        "text": "Begin Application"
+                    },
+                    "modal": {
+                        "paragraph": "",
+                        "closeLink": {
+                            "altText": "",
+                            "image_url": "",
+                            "title": "",
+                            "url": ""
+                        },
+                        "primaryButton": {
+                            "id": "14658",
+                            "href": "#",
+                            "text": "",
+                            "target": ""
+                        },
+                        "id": "14658",
+                        "title": ""
+                    },
+                    "hatchText": {
+                        "text": ""
+                    }
+                }
+            },
+            "welcomeIntroduction": {
+                "config": {
+                    "theme": "theme-background-light-grey",
+                    "id": "4054",
+                    "align": "center",
+                    "height": "tall"
+                },
+                "content": {
+                    "instructions": [
+                        {
+                            "progress": [
+                                {
+                                    "description": "",
+                                    "id": "6867",
+                                    "title": "",
+                                    "complete": false
+                                }
+                            ],
+                            "id": "4063",
+                            "video": [],
+                            "programs": [],
+                            "headline": {
+                                "links": [],
+                                "iconDetails": {
+                                    "altText": "",
+                                    "title": "",
+                                    "url": ""
+                                },
+                                "text": "On this application, you will be asked questions about you and your household members. You may want to first collect documents you have that will help you answer questions, such as Social Security numbers, most recent tax filings, employer information, income, expenses, and resource documents. There is an introduction page with helpful tips for every section and help features on every page of the application."
+                            }
+                        },
+                        {
+                            "progress": [
+                                {
+                                    "description": "",
+                                    "id": "6714",
+                                    "title": "",
+                                    "complete": false
+                                }
+                            ],
+                            "id": "6708",
+                            "video": [],
+                            "programs": [],
+                            "headline": {
+                                "links": {
+                                    "text": "Click here",
+                                    "href": "https://google.com",
+                                    "target": "_blank"
+                                },
+                                "iconDetails": {
+                                    "altText": "List of Documents",
+                                    "title": "",
+                                    "url": "/src/resources/images/document.png"
+                                },
+                                "text": "For Full list of documents, Click here."
+                            }
+                        },
+                        {
+                            "progress": [
+                                {
+                                    "description": "",
+                                    "id": "9199",
+                                    "title": "",
+                                    "complete": false
+                                }
+                            ],
+                            "id": "6716",
+                            "video": {
+                                "paragraph": "",
+                                "thumbnail": {
+                                    "altText": "Video Thumbnail",
+                                    "url": "/src/resources/images/welcome_introduction_video_thumbnail.png"
+                                },
+                                "secondaryButton": {
+                                    "text": "",
+                                    "href": "",
+                                    "target": ""
+                                },
+                                "closeLink": {
+                                    "altText": "Close Modal",
+                                    "image_url": "/src/resources/images/modal_close.png",
+                                    "title": ""
+                                },
+                                "primaryButton": {
+                                    "text": "",
+                                    "href": "",
+                                    "target": ""
+                                },
+                                "title": "",
+                                "autoPlay": false,
+                                "muted": true,
+                                "url": "/src/resources/videos/instruction_video.mp4"
+                            },
+                            "programs": [],
+                            "headline": {
+                                "links": [],
+                                "iconDetails": {
+                                    "altText": "",
+                                    "title": "",
+                                    "url": ""
+                                },
+                                "text": "View a short video to complete your application"
+                            }
+                        },
+                        {
+                            "progress": [
+                                {
+                                    "description": "",
+                                    "id": "6831",
+                                    "title": "",
+                                    "complete": false
+                                }
+                            ],
+                            "id": "6727",
+                            "video": [],
+                            "programs": [
+                                {
+                                    "id": "6730",
+                                    "text": "Health Coverage",
+                                    "programContent": "<p>The State will try to verify the information you provide on this application about yourself and your household. If they cannot verify some of your information, they will send you a request for documents which you can submit using your Dashboard.</p>\r\n\r\n<p>If the information you give us on this application appears to make anyone in your household eligible for a qualified health plan with subsidies, your application will be forwarded to your State or the Federal Health Insurance Marketplace.</p>\r\n\r\n",
+                                    "programId": "P01",
+                                    "tooltipLink": {
+                                        "text": "Learn More",
+                                        "href": "http://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx",
+                                        "title": "",
+                                        "target": "_blank"
+                                    }
+                                },
+                                {
+                                    "id": "6732",
+                                    "text": "Supplemental Nutritional Assistance Program",
+                                    "programContent": "You have the right to file an application for the Supplemental Nutrition Assistance Program (SNAP), the same day you ask for it:<br>\r\n<ul><li>You do not have to be interviewed before you file an application.</li><li>Applications for SNAP benefits must be approved (and benefits issued) or denied within thirty (30) days following the date the application was filed.</li><li>Applications eligible for expedited processing must be approved and benefits issued within five (5) days following the date the application was filed.</li></ul>\r\n\r\n",
+                                    "programId": "P02",
+                                    "tooltipLink": {
+                                        "text": "Learn More",
+                                        "href": "http://dhhs.ne.gov/Pages/SNAP.aspx",
+                                        "title": "",
+                                        "target": "_blank"
+                                    }
+                                },
+                                {
+                                    "id": "6734",
+                                    "text": "Temporary Assistance for Needy Families",
+                                    "programContent": "",
+                                    "programId": "P03",
+                                    "tooltipLink": {
+                                        "text": "Learn More",
+                                        "href": "http://dhhs.ne.gov/Pages/TANF.aspx",
+                                        "title": "",
+                                        "target": "_blank"
+                                    }
+                                }
+                            ],
+                            "headline": {
+                                "links": [],
+                                "iconDetails": {
+                                    "altText": "",
+                                    "title": "",
+                                    "url": ""
+                                },
+                                "text": "This application will allow you to apply for all the programs or any combination of the programs.<br> <strong> To get more information on these programs, click on the program’s title below: </strong>"
+                            }
+                        },
+                        {
+                            "progress": [
+                                {
+                                    "description": "In progress",
+                                    "id": "14859",
+                                    "title": "It will turn green when you complete that section.",
+                                    "complete": false
+                                },
+                                {
+                                    "description": "Section Completed",
+                                    "id": "14860",
+                                    "title": "If you have to go back and edit information in any section the bar will turn amber again until you have completed your changes, then it will again turn green.",
+                                    "complete": true
+                                }
+                            ],
+                            "id": "14854",
+                            "video": [],
+                            "programs": [],
+                            "headline": {
+                                "links": [],
+                                "iconDetails": {
+                                    "altText": "",
+                                    "title": "",
+                                    "url": ""
+                                },
+                                "text": "This application is made up of 7 sections,each with its's own progress bar. The progress bar turns amber when you open a section like below."
+                            }
+                        }
+                    ],
+                    "banner": {
+                        "config": {
+                            "bannerImage": {
+                                "alt": "Before You Begin",
+                                "title": "",
+                                "url": "/src/resources/images/small_right_banner.png"
+                            },
+                            "theme": "theme-background-dark-grey",
+                            "id": "4056",
+                            "align": "left",
+                            "height": "short"
+                        },
+                        "content": {
+                            "paragraph": {
+                                "text": ""
+                            },
+                            "headline": {
+                                "text": "<strong>Before You Begin</strong>"
+                            }
+                        }
+                    },
+                    "primaryButton": {
+                        "name": "",
+                        "id": "4055",
+                        "href": "#",
+                        "text": "BEGIN APPLICATION",
+                        "target": "_blank"
+                    },
+                    "headline": {
+                        "text": "<strong>Let’s get Started</strong>"
+                    }
+                }
+            }
+        }
+    },
+    "screenName": "WelcomeIntroduction"
+}
+}

@@ -1,0 +1,179 @@
+.workflow-engine {
+    .row {
+        &.sections {
+            .section{
+                &.section-id-25218{
+                    //didnt transfer have common properties in conduent.scss 
+                }
+                &.section-id-25244{
+
+                }
+                &.section-id-25271{
+                    //didnt transfer have common properties in conduent.scss 
+                }
+                &.section-id-25283{
+
+                }
+                &.section-id-25306{
+                    //didnt transfer have common properties in conduent.scss 
+                }
+                &.section-id-25321{
+
+                }
+                &.section-id-25352{
+                    //didnt transfer have common properties in conduent.scss 
+                }
+                &.section-id-25367{
+
+                }
+                &.section-id-25389{
+                    //didnt transfer have common properties in conduent.scss 
+                }
+                &.section-id-25425{
+                    //didnt transfer have common properties in conduent.scss 
+                }
+                &.section-id-25430 {
+					.section-fields {
+						.field {
+							&.field-type-table.field-name-memberhouseholdrelationship {
+								.table-responsive {
+									.table{
+										&.table-bordered {
+											.table-body {
+												.form-group {
+													.field-placeholder.field-focused {
+														display: inline;
+													}
+												}
+											}
+										}
+									}
+								}
+							}
+						} 
+					}
+                }
+                &.section-id-25438{
+                    //didnt transfer have common properties in conduent.scss 
+                }
+                &.section-id-25447 {
+                    .field-name-householdmemberprogram {
+                        .table {
+                            border-collapse: collapse;
+                            width: 100%;
+            
+                            thead {
+                                background-color: #f4f4f4;
+                                color: #000 !important;
+                                font-size: 18px !important;
+                                letter-spacing: 0px !important;
+                                text-transform: capitalize !important;
+            
+                                tr {
+                                    border-bottom: 0.5px solid #f4f4f4 !important;
+            
+                                    th {
+                                        text-align: center;
+                                        padding: 6px 10px !important;
+                                        border-left: 0.5px solid #f4f4f4 !important;
+                                        border-right: 0.5px solid #f4f4f4 !important;
+                                        font-weight: bold !important;
+                                        color: #000;
+                                    }
+            
+                                    th:first-child {
+                                        text-align: left;
+                                    }
+                                }
+            
+                                @media (max-width: 767px) {
+                                    display: none;
+                                }
+                            }
+            
+                            tbody {
+                                tr:first-child {
+                                    border-top: 0.5px solid #555b5a !important;
+                                }
+            
+                                tr {
+                                    td {
+                                        padding: 3px 10px;
+                                        font-size: 18px;
+                                        font-weight: 500;
+                                        color: #000;
+                                        text-align: center;
+            
+                                        :nth-child(0) {
+                                            padding: 0px 10px 8px 10px;
+                                        }
+            
+                                        :nth-child(1),
+                                        :nth-child(2),
+                                        :nth-child(3) {
+                                            padding: 0px 0px 3px 0px;
+                                        }
+            
+                                        @media (max-width: 767px) {
+                                            width: 100%;
+                                            max-width: 100%;
+                                            display: block;
+                                            padding: 10px 10px;
+                                            border: none;
+            
+                                            :nth-child(1),
+                                            :nth-child(2),
+                                            :nth-child(3) {
+                                                display: block;
+                                                padding: 0px 10px 8px 10px;
+                                            }
+                                        }
+                                    }
+            
+                                    td:first-child {
+                                        text-align: left;
+                                        padding-top: 10px;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                &.section-id-40926{
+                    //didnt transfer have common properties in conduent.scss 
+                }
+            }
+        }
+    }
+}
+
+/****group Questionaire**/
+.workflow-engine {
+    .row {
+        &.sections {
+            div[class*="section-id-25367"]{	
+                .section-fields{
+                    div[class*="field-name-memberhouseholdpregnantbabiesexpected"]{
+                        margin-top: 20px;
+                    }
+                }
+            }
+            div[class*="section-id-25404"]{
+                .section-fields{
+                    .field{
+                        &.field-name-memberhouseholdamericanindianalaskannativemember{
+                            height: 80px;
+                        }
+                        &.field-type-select:nth-child(2){
+                            width: 50% ;
+                        }
+                    }
+                }
+            }
+        
+            }
+        }
+    }
+    
+    
+    /************************/

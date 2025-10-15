@@ -1,0 +1,88 @@
+{
+    "config": {
+      "id": "1",
+      "align": "center",
+      "theme": "theme-background-dark-grey"
+    },
+    "content": {
+      "mainContent": {
+        "textAlign": "left",
+        "headline": {
+          "text": "State Information"
+        },
+        "text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+      },
+      "contactDetails": {
+        "textAlign": "right",
+        "items": [
+          {
+            "id": "2",
+            "text": "Voter's Registration",
+            "iconDetails": {
+                "url": "/src/resources/images/notes.png"
+            },
+            "altText": "Voter's Registration",
+            "title": "",
+            "href": "https://www.google.com/"
+          },
+          {
+            "id": "3",
+            "text": "Chat with Us",
+            "iconDetails": {
+              "url": "/src/resources/images/chat_icon.png"
+            },
+            "altText": "Chat with Us",
+            "title": "",
+            "href": "https://kog.chfs.ky.gov/public/contact/"
+          },
+          {
+            "id": "4",
+            "text": "Call Us",
+            "iconDetails": {
+              "url": "/src/resources/images/phone_icon.png"
+            },
+            "altText": "Call Us",
+            "title": "",
+            "href": "https://kog.chfs.ky.gov/public/contact/"
+          },
+          {
+            "id": "5",
+            "text": "Email Us",
+            "iconDetails": {
+              "url": "/src/resources/images/email_icon.png"
+            },
+            "altText": "Email Us",
+            "title": "",
+            "href": "https://kog.chfs.ky.gov/public/contact/"
+          }
+        ]
+      },
+      "policyLinks": {
+        "textAlign": "center",
+        "items": [
+          {
+            "id": "6",
+            "text": "Privacy Policy",
+            "href": "http://www.nebraska.gov/policies/",
+            "target": "_blank"
+          },
+          {
+            "id": "7",
+            "text": "Accessibility Policy",
+            "href": "http://www.nebraska.gov/policies/",
+            "target": "_blank"
+          },
+          {
+            "id": "8",
+            "text": "Non-discrimination Policy",
+            "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+            "target": "_blank"
+          }
+        ]
+      },
+      "copyright": {
+        "textAlign": "center",
+        "text": "&copy; 2012-2021. All Rights Reserved."
+      }
+    }
+  }

@@ -1,0 +1,60 @@
+{
+    "data": {
+    "statusCode": 200,
+    "success": true,
+    "timestamp": 1635509498525,
+    "message": "DATA FETCHED SUCCESSFULLY",
+    "data": {
+        "stateId": "GA",
+        "languageId": "en",
+        "screenName": "IdleTimeout",
+        "pageId": 60,
+        "pageName": "DashboardIdleTimeout",
+        "content": {
+            "modal": {
+                "config": {
+                    "theme": "light-grey",
+                    "id": "16799",
+                    "align": "center",
+                    "height": "22"
+                },
+                "content": {
+                    "timeoutModal": {
+                        "paragraph": "You have been inactive for more than 15 minutes. You will be logged out automatically if you do not perform any other action.",
+                        "primaryControlFirst": true,
+                        "secondaryButton": {
+                            "name": "",
+                            "id": "16802",
+                            "href": "/logout",
+                            "text": "LOGOUT",
+                            "target": "_self"
+                        },
+                        "guidelineInfo": null,
+                        "closeLink": {
+                            "altText": "close",
+                            "image_url": "/src/resources/images/modal_close.png",
+                            "id": "16803",
+                            "title": "",
+                            "url": "#closelink"
+                        },
+                        "iconDetails": {
+                            "altText": "timeout icon",
+                            "url": "/src/resources/images/timeout_icon.png"
+                        },
+                        "primaryButton": {
+                            "name": "",
+                            "id": "16801",
+                            "href": "#",
+                            "text": "KEEP ME LOGGED IN",
+                            "target": "_self"
+                        },
+                        "id": "16800",
+                        "title": null
+                    },
+                    "id": "16803"
+                }
+            }
+        }
+    }
+}
+}

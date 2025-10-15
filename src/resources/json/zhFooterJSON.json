@@ -1,0 +1,88 @@
+{
+  "config": {
+    "id": "52",
+    "align": "center",
+    "theme": "theme-background-dark-grey"
+  },
+  "content": {
+    "mainContent": {
+      "textAlign": "left",
+      "headline": {
+        "text": "国家信息"
+      },
+      "text": "社会和家庭服务部帮助儿童和家庭成年后成功，帮助老年人和残疾人过上有尊严和尊重的生活。我们的目标是促进更健康的家庭和更安全，更繁荣的社区"
+    },
+    "contactDetails": {
+      "textAlign": "right",
+      "items": [
+        {
+          "id": "9099",
+          "text": "選民登記",
+          "iconDetails": {
+            "url": "/src/resources/images/notes.png"
+          },
+          "altText": "選民登記",
+          "title": "",
+          "href": "https://www.google.com/"
+        },
+        {
+          "id": "9100",
+          "text": "與我們聊天",
+          "iconDetails": {
+            "url": "/src/resources/images/chat_icon.png"
+          },
+          "altText": "與我們聊天",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        },
+        {
+          "id": "18",
+          "text": "給我們打電話",
+          "iconDetails": {
+            "url": "/src/resources/images/phone_icon.png"
+          },
+          "altText": "給我們打電話",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        },
+        {
+          "id": "20",
+          "text": "給我們發電子郵件",
+          "iconDetails": {
+            "url": "/src/resources/images/email_icon.png"
+          },
+          "altText": "給我們發電子郵件",
+          "title": "",
+          "href": "https://kog.chfs.ky.gov/public/contact/"
+        }
+      ]
+    },
+    "policyLinks": {
+      "textAlign": "center",
+      "items": [
+        {
+          "id": "22",
+          "text": "隐私政策",
+          "href": "http://www.nebraska.gov/policies/",
+          "target": "_blank"
+        },
+        {
+          "id": "23",
+          "text": "无障碍政策",
+          "href": "http://www.nebraska.gov/policies/",
+          "target": "_blank"
+        },
+        {
+          "id": "24",
+          "text": "不歧视政策",
+          "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+          "target": "_blank"
+        }
+      ]
+    },
+    "copyright": {
+      "textAlign": "center",
+      "text": "&copy; 2012-2019. All Rights Reserved."
+    }
+  }
+}

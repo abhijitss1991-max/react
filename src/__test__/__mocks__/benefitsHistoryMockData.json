@@ -1,0 +1,510 @@
+{
+    "data": {
+        "statusCode": 200,
+        "timestamp": 1564664557,
+        "message": "SUCCESSFULLY DATA FETCHED",
+        "data": {
+            "stateId": "GA",
+            "languageId": "en",
+            "screenName": "UserDashboard",
+            "pageId": "515",
+            "pageName": "UserDashboard page",
+            "config": {
+              "id": "42",
+              "align": "center",
+              "backgroundImage": {
+                "url": "/src/resources/images/white_tick.png",
+                "size": "",
+                "alt": "",
+                "position": ""
+              }
+            },
+            "content": {
+              "header": {
+                "config": {
+                  "id": "43",
+                  "align": "center",
+                  "theme": "theme-background-light"
+                },
+                "content": {
+                  "logoDetails": {
+                    "items": [
+                      {
+                        "id": "4",
+                        "url": "/src/resources/images/state_logo.png",
+                        "altText": "State logo",
+                        "title": "",
+                        "textAlign": "center",
+                        "href": "http://dhhs.ne.gov/Pages/default.aspx",
+                        "target": "_blank"
+                      }
+                    ]
+                  },
+                  "welcomeMessage": {
+                    "text": "Welcome"
+                  },
+                  "navigationDetails": {
+                    "theme": "theme-background-light",
+                    "textAlign": "right",
+                    "items": [
+                      {
+                        "id": "2664",
+                        "text": "HOME",
+                        "href": "/home",
+                        "highlight": false,
+                        "target": "_self"
+                      },
+                      {
+                        "id": "2665",
+                        "text": "HELP",
+                        "href": "/help",
+                        "highlight": false,
+                        "target": "_blank"
+                      },
+                      {
+                        "id": "2666",
+                        "text": "ABOUT US",
+                        "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+                        "highlight": false,
+                        "target": "_blank"
+                      },
+                      {
+                        "id": "2667",
+                        "text": "MY ACCOUNT",
+                        "href": "#",
+                        "highlight": false,
+                        "target": "_self",
+                        "subMenu": [
+                          {
+                            "id": "2669",
+                            "text": "My Profile",
+                            "href": "/user/my-account",
+                            "target": "_self",
+                            "highlight": false
+                          },
+                          {
+                            "id": "2668",
+                            "text": "Logout",
+                            "href": "/logout",
+                            "target": "_self",
+                            "highlight": false
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "languageDetails": {
+                    "textAlign": "right",
+                    "defaultLang": {
+                      "value": "en",
+                      "title": "English"
+                    },
+                    "options": [
+                      {
+                        "value": "en",
+                        "title": "English"
+                      },
+                      {
+                        "value": "vi",
+                        "title": "Ti\u1ebfng Vi\u1ec7t"
+                      },
+                      {
+                        "value": "uk",
+                        "title": "\u0410\u041d\u0413\u041b\u0406\u0419\u0421\u042c\u041a\u0410"
+                      },
+                      {
+                        "value": "ru",
+                        "title": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+                      },
+                      {
+                        "value": "es",
+                        "title": "ESPA\u00d1OLA"
+                      },
+                      {
+                        "value": "pt",
+                        "title": "Portugu\u00eas"
+                      },
+                      {
+                        "value": "zh",
+                        "title": "\u82f1\u8bed"
+                      }
+                    ]
+                  }
+                }
+              },
+              "footer": {
+                "config": {
+                  "id": "52",
+                  "align": "center",
+                  "theme": "theme-background-dark-grey"
+                },
+                "content": {
+                  "mainContent": {
+                    "textAlign": "left",
+                    "headline": {
+                      "text": "State Information"
+                    },
+                    "text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+                  },
+                  "contactDetails": {
+                    "textAlign": "right",
+                    "items": [
+                      {
+                        "id": "9100",
+                        "text": "Chat with Us",
+                        "iconDetails": {
+                          "url": "/src/resources/images/chat_icon.png"
+                        },
+                        "altText": "Chat with Us",
+                        "title": "",
+                        "href": "https://kog.chfs.ky.gov/public/contact/"
+                      },
+                      {
+                        "id": "18",
+                        "text": "Call Us",
+                        "iconDetails": {
+                          "url": "/src/resources/images/phone_icon.png"
+                        },
+                        "altText": "Call Us",
+                        "title": "",
+                        "href": "https://kog.chfs.ky.gov/public/contact/"
+                      },
+                      {
+                        "id": "20",
+                        "text": "Email Us",
+                        "iconDetails": {
+                          "url": "/src/resources/images/email_icon.png"
+                        },
+                        "altText": "Email Us",
+                        "title": "",
+                        "href": "https://kog.chfs.ky.gov/public/contact/"
+                      }
+                    ]
+                  },
+                  "policyLinks": {
+                    "textAlign": "center",
+                    "items": [
+                      {
+                        "id": "22",
+                        "text": "Privacy Policy",
+                        "href": "http://www.nebraska.gov/policies/",
+                        "target": "_blank"
+                      },
+                      {
+                        "id": "23",
+                        "text": "Accessibility Policy",
+                        "href": "http://www.nebraska.gov/policies/",
+                        "target": "_blank"
+                      },
+                      {
+                        "id": "24",
+                        "text": "Non-discrimination Policy",
+                        "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+                        "target": "_blank"
+                      }
+                    ]
+                  },
+                  "copyright": {
+                    "textAlign": "center",
+                    "text": "&copy; 2012-2019. All Rights Reserved."
+                  }
+                }
+              },
+              "benefitshistory": {
+                "config": {
+                  "id": "6120",
+                  "align": "center",
+                  "theme": "theme-background-light-grey",
+                  "height": "tall"
+                },
+                "content": {
+                  "dashboardHeaderLinks": [
+                    {
+                      "id": "6121",
+                      "text": "Application Walkthrough",
+                      "href": "/src/resources/videos/instruction_video.mp4",
+                      "target": "_blank",
+                      "iconDetails": {
+                        "url": "/src/resources/images/application_workthrough.png",
+                        "altText": "Application Walkthrough"
+                      },
+                      "show": true
+                    },
+                    {
+                      "id": "6122",
+                      "text": "Help-Dashboard",
+                      "href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+                      "target": "_blank",
+                      "iconDetails": {
+                        "url": "/src/resources/images/help_dashboard.png",
+                        "altText": "Help-Dashboard"
+                      },
+                      "show": true
+                    }
+                  ],
+                  "navigationButton": [
+                    {
+                      "id": "223",
+                      "href": "#",
+                      "text": "Print this page",
+                      "target": "",
+                      "name": "printThisPage",
+                      "className": "btn-outline-dark small",
+                      "isDisabled": false
+                    }
+                  ],
+                  "healthcare": {
+                    "config": {
+                      "id": "6120",
+                      "align": "center",
+                      "theme": "theme-background-light-grey",
+                      "height": "tall",
+                      "className": "theme-background-dark",
+                      "headerText": "Benefits History"
+                    },
+                    "content": {
+                      "table": {
+                        "headers": [
+                          {
+                            "text": "Member",
+                            "field": "memberName"
+                          },
+                          {
+                            "text": "Case ID",
+                            "field": "caseId"
+                          },
+                          {
+                            "text": "Date of Birth",
+                            "field": "dateOfBirth"
+                          },
+                          {
+                            "text": "Status",
+                            "field": "status"
+                          },
+                          {
+                            "text": "HMO",
+                            "field": "hmo"
+                          },
+                          {
+                            "text": "Eligibility Begin Date",
+                            "field": "eligibilityBeginDate"
+                          },
+                          {
+                            "text": "Eligibility End Date",
+                            "field": "eligibilityEndDate"
+                          },
+                          {
+                            "text": "Enrollment Begin Date",
+                            "field": "enrollmentBeginDate"
+                          },
+                          {
+                            "text": "Enrollment End Date",
+                            "field": "enrollmentEndDate"
+                          },
+                          {
+                            "text": "Renewal Date",
+                            "field": "renewalDate"
+                          },
+                          {
+                            "text": "Program",
+                            "field": "program"
+                          },
+                          {
+                            "text": "Provider",
+                            "field": "provider"
+                          },
+                          {
+                            "text": "SSN",
+                            "field": "ssn"
+                          }
+                        ],
+                        "isExpandable": false,
+                        "expandableRowData": [
+                          {
+                            "text": "Program",
+                            "field": "program"
+                          },
+                          {
+                            "text": "Provider",
+                            "field": "provider"
+                          },
+                          {
+                            "text": "SSN",
+                            "field": "ssn"
+                          }
+                        ],
+                        "isToolTipEnabled": true,
+                        "tooltipInfo":{
+                          "field" : "status",
+                          "text": "<div className=\"tooltip-content\"><p><span>Active</span> : Currently enrolled in this program. </p><p><span>Inactive</span> : Not receiveing benefits for this program at this time. </p><p><span>In-process</span> : Application under review by State.</p><p><span>Submitted</span> : Application successfully submitted to State. </p><p><span>Ineligible</span> : Do not meet the eligibility criteria for this program. Not enrolled.</p></div>"
+                        },
+                        "viewHistoryButton": {
+                          "id": "223",
+                          "href": "#",
+                          "text": "BACK",
+                          "target": "/user/benefits",
+                          "name": "back",
+                          "className": "btn-dark small",
+                          "isDisabled": false,
+                          "ref": "myBenefits"
+                        },
+                        "hasPagination": true,
+                        "rowLimitPerPage": 5
+                      }
+                    },
+                    "className": "healthcare"
+                  },
+                  "snap": {
+                    "config": {
+                      "id": "6120",
+                      "align": "center",
+                      "theme": "theme-background-light-grey",
+                      "height": "tall",
+                      "headerText": "Benefits History"
+                    },
+                    "content": {
+                      "table": {
+                        "headers": [
+                          {
+                            "text": "Case ID/App ID",
+                            "field": "caseId"
+                          },
+                          {
+                            "text": "Person Id",
+                            "field": "personId"
+                          },
+                          {
+                            "text": "Status",
+                            "field": "status"
+                          },
+                          {
+                            "text": "Benefit Amount Last Received",
+                            "field": "currentMonthBenefitAmount"
+                          },
+                          {
+                            "text": "Enrollment Begin Date",
+                            "field": "enrollmentBeginDate"
+                          },
+                          {
+                            "text": "Enrollment End Date",
+                            "field": "enrollmentEndDate"
+                          }
+                        ],
+                        "isExpandable": false,
+                        "expandableRowData": [],
+                        "viewHistoryButton": {
+                          "id": "223",
+                          "href": "#",
+                          "text": "Back",
+                          "target": "/user/benefits",
+                          "name": "back",
+                          "className": "btn-dark small",
+                          "isDisabled": false,
+                          "ref": "myBenefits"
+                        },
+                        "hasPagination": true,
+                        "rowLimitPerPage": 5
+                      }
+                    },
+                    "className": "healthcare"
+                  },
+                  "tanf": {
+                    "config": {
+                      "id": "6120",
+                      "align": "center",
+                      "theme": "theme-background-light-grey",
+                      "height": "tall",
+                      "headerText": "Benefits History"
+                    },
+                    "content": {
+                      "table": {
+                        "headers": [
+                          {
+                            "text": "Case ID/App ID",
+                            "field": "caseId"
+                          },
+                          {
+                            "text": "Person Id",
+                            "field": "personId"
+                          },
+                          {
+                            "text": "Status",
+                            "field": "status"
+                          },
+                          {
+                            "text": "Benefit Amount Last Received",
+                            "field": "currentMonthBenefitAmount"
+                          },
+                          {
+                            "text": "Enrollment Begin Date",
+                            "field": "enrollmentBeginDate"
+                          },
+                          {
+                            "text": "Enrollment End Date",
+                            "field": "enrollmentEndDate"
+                          }
+                        ],
+                        "isExpandable": false,
+                        "expandableRowData": [],
+                        "viewHistoryButton": {
+                          "id": "223",
+                          "href": "#",
+                          "text": "BACK",
+                          "target": "/user/benefits",
+                          "name": "back",
+                          "className": "btn-dark small",
+                          "isDisabled": false,
+                          "ref": "myBenefits"
+                        },
+                        "hasPagination": true,
+                        "rowLimitPerPage": 5
+                      }
+                    },
+                    "className": "tanf"
+                  },
+                  "datanotfound":{
+                    "text" : "No inactive Records available for this program.",
+                    "id" : "1.3",
+                    "style": "info-section",
+                    "type" : "info"
+                  }
+                },
+                "className": "benefits-history"
+              },
+              "banner": {
+                "config": {
+                  "id": "468",
+                  "align": "right",
+                  "theme": "theme-background-dark",
+                  "bannerImage": {
+                    "alt": "banner image",
+                    "title": "",
+                    "url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+                  },
+                  "height": "short"
+                },
+                "content": {
+                  "headline": {
+                    "text": "My Benefit History"
+                  },
+                  "paragraph": {
+                    "text": ""
+                  },
+                  "primaryButton": {
+                    "id": "14672",
+                    "href": "#",
+                    "text": "",
+                    "target": ""
+                  },
+                  "hatchText": {
+                    "text": ""
+                  }
+                },
+                "className": ""
+              }
+            }
+          }
+          
+          
+    }
+}

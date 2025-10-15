@@ -1,0 +1,343 @@
+
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Infinite Computer Solutions, Aug 2021.
+ * Author: Sunny Bhattacharjee
+ */
+ @import "../../resources/constants.less";
+@import "../../resources/global.less";
+
+.dashboard-benefits-content-container {
+    .benefit-content-block {
+        .button-container {
+            text-align: right;
+            margin: 1% 0 5% 1%;
+            display: flex;
+            justify-content: flex-end;
+            .small {
+                height: 100%;
+                padding: 5px 20px;
+                font-size: 0.75rem;
+                margin-left: 1%;
+            }
+            &.footer-button{
+                justify-content: flex-start;
+            }
+        }
+        .benefit-card-wrap {
+            border: 1px solid @darker-green;
+            margin-bottom: 5%;     
+            .card-header {
+                .theme-background-dark();
+            }
+            .card-header {
+                .text-left{
+                    margin: 1% 0;
+                }
+            }
+            .card-body{
+                .MuiTable-root{
+                    .theme-background-light-grey();
+                    .expandable-subTable{
+                        margin: 1rem
+                    }
+                }
+                .b-line {
+                    border: 1px solid #555b5a !important;
+                }
+                .expandable-subTable-tableData{
+                    border-bottom: none;
+                    padding: 0;
+                    .expandable-subTable{
+                        .MuiTableBody-root{
+                            background-color: @white
+                        }
+                    }
+                }
+            }
+            .card-footer{
+                padding: 0;
+                background-color:  @white;
+                border-top: none;
+                .button-container {
+                    text-align: right;
+                    margin: 1%;
+                    display: flex;
+                    justify-content: flex-start;
+                    .small {
+                        height: 100%;
+                        padding: 10px 30px;
+                        font-size: 0.8rem;
+                        margin-left: 6px;
+                        &:disabled{
+                            border-color : @dark-grey;
+                        }
+                    }                    
+                }
+            }
+            .table-device-display{
+                .card-header{
+                    background-color: rgba(0,0,0,.03);
+                    color: #000;
+                }
+            }
+        }
+        .no-active-data{
+            .button-container {
+                margin: 4% auto;
+                display: block;
+                text-align: left;
+                .small{
+                    margin-left : 0;
+                }
+            }
+        }
+        .footer-button{
+            justify-content: flex-start;
+            .small{
+                margin-left : 0;
+            }
+        }
+        .inner-card {
+            border: 1px solid @dark-grey;
+            margin-bottom: 5%;
+            .card-header {
+                .theme-background-dark-grey();
+            }
+            .card-header {
+                .text-left{
+                    margin:0;
+                    font-size: .8rem
+                }
+            }
+            .card-body{
+                .tile {
+                    display: flex;
+                    flex-flow: row wrap;
+                    flex-wrap: wrap;
+                    
+                    .tile-inner {
+                        background-color: @light-grey;
+                        margin: 10px;
+                        text-align: center;
+                        margin: 5px;
+                        height: 150px;
+                        width: 150px;
+                        flex-basis: 150px;
+                        flex-grow: 1;
+                        padding: 10px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        @media @mobile {
+                            margin:5px 0;
+                        } 
+                        .content-wrapper{
+                            width: 75%;
+                            .box-label-value {
+                                font-size: 1.2rem;;
+                                font-weight: bold;
+                                margin: 0;
+                            }
+                            .box-label-head {
+                                font-size: .8rem;
+                                margin: 0;
+                            }
+                            .box-subtext {
+                                display: flex;
+                                flex-direction: row;
+                                justify-content: space-between;
+                                font-size: .8rem;
+                                &.totalamount{
+                                    border-top: 1px solid @dark-grey;
+                                    margin-top: 5%;
+                                    .total-pay{
+                                        font-weight: bold
+                                    }
+                                }
+                            }
+
+                        } 
+                        .content-outer-wrapper {
+                            display: flex;
+                            justify-content: space-around;
+                            font-size: .8rem;
+                            align-items: center;
+                            .content-inner-wrapper {
+                                flex-basis: 50%;
+                                flex-grow: 1;
+                                margin: 5%;
+                                .btn-dark.small {
+                                    padding: 10px 15px;
+                                    font-size: .8rem;
+                                    box-shadow: 1px 1px 2px @dark-grey;
+                                    border-radius: 2px;
+                                }
+                                .box-label-value{
+                                    margin: 0;
+                                }
+                                .box-label-label{
+                                    margin: 0;
+                                    font-weight: bold;
+                                }
+                            }
+                            .static-content{
+                                align-content: center;
+                                .box-label-value{
+                                    margin: 0;
+                                }
+                            }
+                        }
+                        
+                    }
+                }
+                .MuiTable-root{
+                    .theme-background-light-grey();
+                    .expandable-subTable{
+                        margin: 1rem
+                    }
+                }
+                .expandable-subTable-tableData{
+                    border-bottom: none;
+                    .expandable-subTable{
+                        .MuiTableBody-root{
+                            background-color: @white
+                        }
+                    }
+                }
+            }            
+        }
+    }
+}
+
+
+.tooltip-content{
+    p{
+        font-size: .8rem;
+        margin-bottom: 2%;
+            span{
+                font-weight: 600;
+            }
+    }
+}
+.benefits-dashboardHeaderLinks-container {
+	font-family: @font-family;
+	padding: 20px 35px 35px 35px;
+	.dashboard-header-link {
+		.dashboard-header-link {
+			padding: 5px;
+			margin-right: 90px;
+			a {
+				text-decoration: none;
+				p {
+					color: @black;
+					font-weight: 600;
+					font-size: 16px;
+				}
+			}
+            
+		}
+		.dashboard-header-link:last-child {
+			margin-right: 0px;
+		}
+        
+		.video-link {
+			cursor: pointer;
+		}
+	}
+	@media (max-width: 575.98px) {
+		padding: 20px 10px 35px 10px;
+	}
+}
+
+.history-table-container{
+    .benefit-content-block {
+        .no-data-block{
+            padding:20px;
+            background-color: @white
+        }
+        .button-container {
+            justify-content: center;
+            &.benefitHistoryPrint{
+                display:flex
+            }
+        }
+    }
+    .MuiTablePagination-spacer {
+        flex: 0 0 45%;
+    }
+    .benefitHistoryPrint{
+        display: flex;
+    }
+    .cp-expandable-table {
+        .MuiTableCell-root{ 
+            white-space: nowrap;
+        }
+    }
+    .cp-expandable-table.MuiTableContainer-root{
+        overflow-x: auto !important;
+    }
+}
+
+
+.card-styled-table.card {
+    border:1px solid @light-grey !important;
+    margin-bottom: 15px;
+    box-shadow: 0px 2px 4px #ababab;
+    padding: 10px 6px;
+    background-color:@white;
+    .card-body {
+        background-color: @light-grey;
+        padding: 0 !important;
+        @media @mobile {
+            padding: 5px;
+        } 
+        .cell-block {
+            display: flex;
+            flex-direction: row;
+            font-size: 0.9rem;
+            justify-content: space-between;
+            border-bottom: 1px solid @mid-light-grey;
+            padding: 12px 10px;
+            &:last-child{
+                border-bottom:none;
+            }
+            .cell-block-box {
+                text-decoration: none !important;
+                word-break: break-word;
+                width: 110px;
+                color: @black;
+                font-size: 13px;
+                font-weight: 400;
+                &.row-data{
+                    text-align: right;
+                }
+            }
+        }
+    }
+}
+// @media @mobile {
+//     .card-body{
+//         padding: 5px;
+//     }
+// } 
+.b-line {
+    border: 1px solid #555b5a !important;
+}
+.bck-btn button {
+    padding: 20px 35px !important;
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+}
+
+@media (max-width: 767.98px) {
+    .bck-btn button {
+        padding: 14px 30px !important;
+        font-size: 1rem !important;
+        font-weight: 700 !important;
+    }
+  
+}
+
+

@@ -1,0 +1,151 @@
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+* Unauthorized copying of this file, via any medium is strictly prohibited
+* Proprietary and confidential
+* Written by Inifinite Computer Solutions, Aug 2021.
+* Author: Sunny Bhattacharjee
+*/
+@import "../../resources/constants.less";
+@import "../../resources/global.less";
+
+.cp-expandable-table.MuiTableContainer-root {
+	overflow-x: hidden !important;
+}
+
+.cp-expandable-table {
+	.MuiTableContainer-root {
+		&::-webkit-scrollbar {
+			width: 1em;
+		}
+		&::-webkit-scrollbar-track {
+			box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+		}
+		&::-webkit-scrollbar-thumb {
+			background-color: darkgrey;
+			outline: 1px solid slategrey;
+		}
+	}
+	.MuiTableRow-head {
+		background-color: #555b5a;
+		color: #fff !important;
+		font-size: 0.7rem !important;
+		font-family: "Open Sans", Arial, sans-serif;
+		letter-spacing: 0px !important;
+		text-transform: capitalize !important;
+		font-weight: bold;
+	}
+	.MuiTableCell-head {
+		color: #fff !important;
+		font-size: 0.8rem !important;
+		font-family: "Open Sans", Arial, sans-serif;
+		letter-spacing: 0px !important;
+		text-transform: capitalize !important;
+		text-align: center;
+	}
+	.MuiTableCell-root {
+		font-size: 0.8rem !important;
+		font-family: "Open Sans", Arial, sans-serif;
+		border-right: none;
+		border-left: none;
+		padding: 10px;
+		text-align: left;
+	}
+	
+
+	.MuiTableHead-root {
+		.MuiTableRow-head {
+			.MuiTableCell-head {
+				white-space: nowrap;
+			}
+		}
+	}
+}
+
+.message-unread{
+    font-weight: 600;
+  }
+
+.Nodata {
+	text-indent: -999999px;
+	visibility: hidden;
+	position: absolute;
+}
+.ToolTipWrapper {
+	margin-left: 3%;
+}
+
+.pagination-container {
+	display: flex;
+	list-style-type: none;
+	justify-content: center;
+
+	.pagination-item {
+		padding: 0 5px;
+		// height: 32px;
+		text-align: center;
+		margin: auto 4px;
+		color: rgba(0, 0, 0, 0.87);
+		display: flex;
+		box-sizing: border-box;
+		align-items: center;
+		letter-spacing: 0.01071em;
+		border-radius: 16px;
+		line-height: 1.43;
+		font-size: 13px;
+		min-width: 16px;
+
+		&.dots:hover {
+			background-color: transparent;
+			cursor: default;
+		}
+		&:hover {
+			background-color: rgba(0, 0, 0, 0.04);
+			cursor: pointer;
+		}
+		&:focus {
+			background-color: rgba(0, 0, 0, 0.04);
+			cursor: pointer;
+		}
+
+		&.selected {
+			border-bottom: 2px solid @yellow;
+        	border-radius: 0px;
+   		}
+
+		.arrow {
+			&::before {
+				position: relative;
+				/* top: 3pt; Uncomment this to lower the icons as requested in comments*/
+				content: "";
+				/* By using an em scale, the arrows will size with the font */
+				display: inline-block;
+				width: 0.8em;
+				height: 0.8em;
+				border-right: 0.12em solid rgba(0, 0, 0, 0.87);
+				border-top: 0.12em solid rgba(0, 0, 0, 0.87);
+				top: 3px;
+			}
+
+			&.left {
+				transform: rotate(-135deg) translate(-50%);
+			}
+
+			&.right {
+				transform: rotate(45deg);
+			}
+		}
+
+		&.disabled {
+			pointer-events: none;
+
+			.arrow::before {
+				border-right: 0.12em solid rgba(0, 0, 0, 0.43);
+				border-top: 0.12em solid rgba(0, 0, 0, 0.43);
+			}
+
+			&:hover {
+				background-color: transparent;
+				cursor: default;
+			}
+		}
+	}
+}

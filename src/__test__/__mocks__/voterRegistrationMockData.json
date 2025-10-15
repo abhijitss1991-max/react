@@ -1,0 +1,851 @@
+{
+    "data":{
+	"statusCode": 200,
+	"success": true,
+	"timestamp": 1574077656,
+	"message": "DATA FETCHED SUCCESSFULLY",
+	"data": {
+		"stateId": "GA",
+		"languageId": "en",
+		"screenName": "Voter Registration",
+		"pageId": "184",
+		"pageName": "VoterRegistration page",
+		"config": {
+			"id": "42",
+			"align": "center",
+			"backgroundImage": {
+				"url": "/src/resources/images/white_tick.png",
+				"size": "",
+				"alt": "",
+				"position": ""
+			}
+		},
+		"content": {
+			"header": {
+				"config": {
+					"id": "43",
+					"align": "center",
+					"theme": "theme-background-light"
+				},
+				"content": {
+					"logoDetails": {
+						"items": [
+							{
+								"id": "4",
+								"url": "/src/resources/images/state_logo.png",
+								"altText": "State logo",
+								"title": "",
+								"textAlign": "center",
+								"href": "http://dhhs.ne.gov/Pages/default.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"navigationDetails": {
+						"theme": "theme-background-light",
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "2664",
+								"text": "HOME",
+								"href": "/home",
+								"highlight": false,
+								"target": "_self"
+							},
+							{
+								"id": "2665",
+								"text": "HELP",
+								"href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "2666",
+								"text": "ABOUT US",
+								"href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+								"highlight": false,
+								"target": "_blank"
+							},
+							{
+								"id": "2667",
+								"text": "MY ACCOUNT",
+								"href": "#",
+								"highlight": false,
+								"target": "_self",
+								"subMenu": [
+									{
+										"id": "2669",
+										"text": "My Profile",
+										"href": "#myprofile",
+										"target": "_self",
+										"highlight": false
+									},
+									{
+										"id": "2668",
+										"text": "Logout",
+										"href": "/logout",
+										"target": "_self",
+										"highlight": false
+									}
+								]
+							}
+						]
+					},
+					"languageDetails": {
+						"textAlign": "right",
+						"defaultLang": {
+							"value": "en",
+							"title": "English"
+						},
+						"options": [
+							{
+								"value": "en",
+								"title": "English"
+							},
+							{
+								"value": "vi",
+								"title": "Tiếng Việt"
+							},
+							{
+								"value": "uk",
+								"title": "АНГЛІЙСЬКА"
+							},
+							{
+								"value": "ru",
+								"title": "русский"
+							},
+							{
+								"value": "es",
+								"title": "ESPAÑOLA"
+							},
+							{
+								"value": "pt",
+								"title": "Português"
+							},
+							{
+								"value": "zh",
+								"title": "英语"
+							}
+						]
+					}
+				}
+			},
+			"footer": {
+				"config": {
+					"id": "52",
+					"align": "center",
+					"theme": "theme-background-dark-grey"
+				},
+				"content": {
+					"mainContent": {
+						"textAlign": "left",
+						"headline": {
+							"text": "State Information"
+						},
+						"text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+					},
+					"contactDetails": {
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "9100",
+								"text": "Chat with Us",
+								"iconDetails": {
+									"url": "/src/resources/images/chat_icon.png"
+								},
+								"altText": "Chat with Us",
+								"title": "",
+								"href": "#"
+							},
+							{
+								"id": "18",
+								"text": "Call Us",
+								"iconDetails": {
+									"url": "/src/resources/images/phone_icon.png"
+								},
+								"altText": "Call Us",
+								"title": "",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							},
+							{
+								"id": "20",
+								"text": "Email Us",
+								"iconDetails": {
+									"url": "/src/resources/images/email_icon.png"
+								},
+								"altText": "Email Us",
+								"title": "",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							}
+						]
+					},
+					"policyLinks": {
+						"textAlign": "center",
+						"items": [
+							{
+								"id": "22",
+								"text": "Privacy Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "23",
+								"text": "Accessibility Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "24",
+								"text": "Non-discrimination Policy",
+								"href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"copyright": {
+						"textAlign": "center",
+						"text": "&copy; 2012-2019. All Rights Reserved."
+					}
+				}
+			},
+			"voterRegistration": {
+				"config": {
+					"id": "14716",
+					"align": "center",
+					"theme": "theme-background-light",
+					"height": "tall"
+				},
+				"content": {
+					"id": "226",
+					"headline": {
+						"text": "",
+						"iconDetails": {
+							"url": "",
+							"altText": ""
+						}
+					},
+					"surveyModalFields": [
+						{
+							"fieldType": "Radio",
+							"dataType": "text",
+							"fieldLabel": "",
+							"validations": [
+								{
+									"type": "empty",
+									"validationRule": "",
+									"errorMessage": "Please select Yes or No"
+								}
+							],
+							"placeHolder": "",
+							"maxLength": "",
+							"minLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"prefix": "",
+							"suffix": "",
+							"tooltip": {
+								"text": ""
+							},
+							"name": "isTakeSuvey",
+							"isRequired": 0,
+							"options": [
+								{
+									"title": "Yes",
+									"value": "Yes"
+								},
+								{
+									"title": "No",
+									"value": "No"
+								}
+							],
+							"hint": "",
+							"textAlign": "center",
+							"defaultValue": "",
+							"href": ""
+						},
+						{
+							"fieldType": "Link",
+							"dataType": "text",
+							"fieldLabel": "",
+							"validations": [
+								{
+									"type": "",
+									"validationRule": "",
+									"errorMessage": ""
+								}
+							],
+							"placeHolder": "",
+							"maxLength": "",
+							"minLength": "",
+							"minValue": "",
+							"maxValue": "",
+							"prefix": "",
+							"suffix": "",
+							"tooltip": {
+								"text": ""
+							},
+							"name": "",
+							"isRequired": 0,
+							"options": [
+								{
+									"title": "",
+									"value": ""
+								}
+							],
+							"hint": "",
+							"textAlign": "center",
+							"defaultValue": "",
+							"href": "http://google.com"
+						}
+					],
+					"pages": [
+						{
+							"id": "14718",
+							"sections": [
+								{
+									"id": "14719",
+									"name": "voterRegistration",
+									"headline": {
+										"text": "",
+										"iconDetails": {
+											"url": "",
+											"altText": ""
+										}
+									},
+									"subSections": [
+										{
+											"fields": [
+												{
+													"fieldType": "disclaimer",
+													"fieldName": "disclaimer",
+													"fieldLabel": "Disclaimer",
+													"fieldValue": "",
+													"table": null,
+													"disclaimerFields": [
+														{
+															"id": "15229",
+															"name": "detailsSubField1",
+															"fields": [
+																{
+																	"fieldType": "label",
+																	"fieldName": "disclaimerText",
+																	"fieldLabel": "If you believe that someone has interfered with your right to register or to decline to register to vote, your right to privacy in deciding whether to register or in applying to register to vote, or your right to choose your own political party or other political preference, you may file a complaint with      _.” (where the blank is configured to include the appropriate official's name, address, and phone number).",
+																	"fieldValue": "",
+																	"textAlign": "center"
+																}
+															]
+														}
+													],
+													"benefits": null,
+													"subFields": []
+												}
+											],
+											"id": "15228",
+											"name": "disclaimerSubSection",
+											"headline": {
+												"text": "",
+												"link": {
+													"id": "15228",
+													"href": "#",
+													"text": "",
+													"target": "",
+													"name": "",
+													"iconDetails": {
+														"url": "",
+														"altText": ""
+													}
+												}
+											}
+										},
+										{
+											"fields": [
+												{
+													"fieldType": "benefitsInfo",
+													"fieldName": "benefitsInfo",
+													"fieldLabel": "",
+													"fieldValue": "",
+													"table": null,
+													"disclaimerFields": [],
+													"benefits": {
+														"headline": {
+															"text": null
+														},
+														"textAlign": "left",
+														"items": [
+															{
+																"id": "15250",
+																"text": "All individuals that are 18 years of age or older, who are U.S. Citizens or Naturalized Citizens must be registered to vote before they can actually vote in an election.",
+																"iconDetails": {
+																	"url": "/src/resources/images/green_bullet.png",
+																	"altText": "bullet image"
+																},
+																"title": null
+															},
+															{
+																"id": "15251",
+																"text": "Online voter registration provides an easy and secure way to register yourself and any other qualified members of your household.",
+																"iconDetails": {
+																	"url": "/src/resources/images/green_bullet.png",
+																	"altText": "bullet image"
+																},
+																"title": null
+															},
+															{
+																"id": "15252",
+																"text": "The link below will directly take you to the state's voter registration website.",
+																"iconDetails": {
+																	"url": "/src/resources/images/green_bullet.png",
+																	"altText": "bullet image"
+																},
+																"title": null
+															},
+															{
+																"id": "15253",
+																"text": "On the Voter Registration website you can get help with all your questions or concerns.",
+																"iconDetails": {
+																	"url": "/src/resources/images/green_bullet.png",
+																	"altText": "bullet image"
+																},
+																"title": null
+															}
+														]
+													},
+													"subFields": []
+												}
+											],
+											"id": "15248",
+											"name": "benefitsSubSection",
+											"headline": {
+												"text": "",
+												"link": {
+													"id": "15248",
+													"href": "#",
+													"text": "",
+													"target": "",
+													"name": "",
+													"iconDetails": {
+														"url": "",
+														"altText": ""
+													}
+												}
+											}
+										},
+										{
+											"fields": [
+												{
+													"fieldType": "formFields",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "",
+													"table": null,
+													"disclaimerFields": [],
+													"benefits": null,
+													"subFields": [
+														{
+															"fieldType": "Radio",
+															"dataType": "text",
+															"fieldLabel": "Are you registered to Vote ?",
+															"validations": [
+																{
+																	"type": "empty",
+																	"validationRule": "",
+																	"errorMessage": "Please select Yes or No"
+																}
+															],
+															"placeHolder": "",
+															"maxLength": "",
+															"minLength": "",
+															"minValue": "",
+															"maxValue": "",
+															"prefix": "",
+															"suffix": "",
+															"tooltip": {
+																"text": ""
+															},
+															"name": "isRegisteredVote",
+															"isRequired": 1,
+															"options": [
+																{
+																	"title": "Yes",
+																	"value": "yes"
+																},
+																{
+																	"title": "No",
+																	"value": "no"
+																}
+															],
+															"hint": "",
+															"textAlign": "left",
+															"defaultValue": "",
+															"href": ""
+														},
+														{
+															"fieldType": "Radio",
+															"dataType": "text",
+															"fieldLabel": "Would you like to register at this time?",
+															"validations": [
+																{
+																	"type": "empty",
+																	"validationRule": "",
+																	"errorMessage": "Please select Yes or No"
+																}
+															],
+															"placeHolder": "",
+															"maxLength": "",
+															"minLength": "",
+															"minValue": "",
+															"maxValue": "",
+															"prefix": "",
+															"suffix": "",
+															"tooltip": {
+																"text": ""
+															},
+															"name": "goingToRegister",
+															"isRequired": 0,
+															"options": [
+																{
+																	"title": "Yes",
+																	"value": "yes"
+																},
+																{
+																	"title": "No",
+																	"value": "no"
+																}
+															],
+															"hint": "",
+															"textAlign": "left",
+															"defaultValue": "",
+															"href": ""
+														}
+													]
+												},
+												{
+													"fieldType": "infoParagraph",
+													"fieldName": "",
+													"fieldLabel": "",
+													"fieldValue": "",
+													"table": null,
+													"disclaimerFields": [],
+													"benefits": null,
+													"subFields": [
+														{
+															"fieldType": "Link",
+															"dataType": "text",
+															"fieldLabel": "",
+															"validations": [],
+															"placeHolder": "",
+															"maxLength": "",
+															"minLength": "",
+															"minValue": "",
+															"maxValue": "",
+															"prefix": "",
+															"suffix": "",
+															"tooltip": {
+																"text": ""
+															},
+															"name": "",
+															"isRequired": 0,
+															"options": [],
+															"hint": "",
+															"textAlign": "left",
+															"defaultValue": "Please visit the following Link: *# Voter Registration Site.",
+															"href": "#"
+														},
+														{
+															"fieldType": "Paragraph",
+															"dataType": "text",
+															"fieldLabel": "",
+															"validations": [],
+															"placeHolder": "",
+															"maxLength": "",
+															"minLength": "",
+															"minValue": "",
+															"maxValue": "",
+															"prefix": "",
+															"suffix": "",
+															"tooltip": {
+																"text": ""
+															},
+															"name": "",
+															"isRequired": 0,
+															"options": [],
+															"hint": "",
+															"textAlign": "left",
+															"defaultValue": "Alternatively, you can contact the Phone #: *# 888-112-2345",
+															"href": ""
+														}
+													]
+												}
+											],
+											"id": "15265",
+											"name": "registrationDetails",
+											"headline": {
+												"text": "",
+												"link": {
+													"id": "15265",
+													"href": "",
+													"text": "",
+													"target": "",
+													"name": "",
+													"iconDetails": {
+														"url": "",
+														"altText": ""
+													}
+												}
+											}
+										}
+									]
+								}
+							]
+						}
+					],
+					"controls": [
+						{
+							"config": {
+								"theme": "dark"
+							},
+							"className": "nextButton",
+							"content": {
+								"text": "Back To Home",
+								"hatchText": ""
+							}
+						}
+					],
+					"modal": [
+						{
+							"id": "16118",
+							"title": null,
+							"paragraph": "Would you like to take a survey at this time?",
+							"primaryButton": {
+								"id": "16120",
+								"href": null,
+								"text": "Continue",
+								"target": "_self"
+							},
+							"closeLink": {
+								"id": "16130",
+								"image_url": "/src/resources/images/modal_close.png",
+								"url": null,
+								"altText": "close",
+								"title": ""
+							}
+						},
+						{
+							"id": "16123",
+							"title": null,
+							"paragraph": "Please select Yes or No",
+							"primaryButton": {
+								"id": "16125",
+								"href": null,
+								"text": "Ok",
+								"target": "_self"
+							},
+							"iconDetails": {
+								"id": "16131",
+								"image_url": "/src/resources/images/error_icon_lg.png",
+								"url": null,
+								"altText": "error",
+								"title": ""
+							},
+							"closeLink": {
+								"id": "16132",
+								"image_url": "/src/resources/images/modal_close.png",
+								"url": null,
+								"altText": "close",
+								"title": ""
+							}
+						}
+					]
+				}
+			},
+			"dashboardMainPanel": {
+				"content": {
+					"headerLinks": [
+						{
+							"id": "15604",
+							"text": "Application Walkthrough",
+							"href": "/src/resources/videos/instruction_video.mp4",
+							"target": "_blank",
+							"iconDetails": {
+								"url": "/src/resources/images/application_workthrough.png",
+								"altText": "Application Walkthrough"
+							},
+							"show": true
+						},
+						{
+							"id": "14717",
+							"text": "Help - Voter Registration",
+							"href": "https://gateway.ga.gov/access/accessController?PAGE_ACTION=LoadMyAccessHelp&CURRENT_PAGE_ID=AGHME&POP_UP=Y",
+							"target": "_blank",
+							"iconDetails": {
+								"url": "/src/resources/images/help_dashboard.png",
+								"altText": "Help - Voter Registration"
+							},
+							"show": true
+						}
+					],
+					"sidebar": {
+						"headline": {
+							"primaryText": "Application",
+							"secondaryText": "Progress"
+						},
+						"navigationDetails": [
+							{
+								"id": "15235",
+								"label": "Me and My Household",
+								"progressBar": true,
+								"complete": true,
+								"href": "/user/me-my-household",
+								"target": "_self"
+							},
+							{
+								"id": "15236",
+								"label": "Income Information",
+								"progressBar": true,
+								"complete": false,
+								"href": "/user/income-information",
+								"target": "_self"
+							},
+							{
+								"id": "15237",
+								"label": "Expenses",
+								"progressBar": true,
+								"complete": false,
+								"href": "",
+								"target": "_self"
+							},
+							{
+								"id": "15238",
+								"label": "Health Insurance Coverage",
+								"progressBar": true,
+								"complete": false,
+								"href": "",
+								"target": "_self"
+							},
+							{
+								"id": "15239",
+								"label": "Resources",
+								"progressBar": true,
+								"complete": false,
+								"href": "",
+								"target": "_self"
+							},
+							{
+								"id": "15240",
+								"label": "Education",
+								"progressBar": true,
+								"complete": false,
+								"href": "",
+								"target": "_self"
+							},
+							{
+								"id": "15241",
+								"label": "Additional Information",
+								"progressBar": true,
+								"complete": false,
+								"href": "",
+								"target": "_self"
+							},
+							{
+								"id": "15242",
+								"label": "Document Upload",
+								"progressBar": false,
+								"complete": false,
+								"href": "/user/document-upload",
+								"target": "_self"
+							},
+							{
+								"id": "15243",
+								"label": "Summary",
+								"progressBar": false,
+								"complete": false,
+								"href": "/user/application-summary",
+								"target": "_self"
+							},
+							{
+								"id": "15244",
+								"label": "Submit Application",
+								"progressBar": false,
+								"complete": false,
+								"href": "/user/submit-application",
+								"target": "_self"
+							},
+							{
+								"id": "15245",
+								"label": "What's next",
+								"progressBar": false,
+								"complete": false,
+								"href": "/user/whats-next",
+								"target": "_self"
+							},
+							{
+								"id": "15246",
+								"label": "Voter Registration",
+								"progressBar": false,
+								"complete": false,
+								"href": "/user/voter-registration",
+								"target": "_self"
+							}
+						]
+					}
+				},
+				"config": {
+					"id": "15233",
+					"align": "center",
+					"theme": "theme-background-light-grey",
+					"height": "short"
+				},
+				"className": "dashboardMainPanel"
+			},
+			"banner": {
+				"config": {
+					"id": "532",
+					"align": "right",
+					"theme": "theme-background-dark",
+					"bannerImage": {
+						"alt": "banner image",
+						"title": "",
+						"url": "/src/resources/images/other_program_photo_placeholder_2.jpg"
+					},
+					"height": "short"
+				},
+				"content": {
+					"headline": {
+						"text": "Voter Registration"
+					},
+					"paragraph": {
+						"text": ""
+					},
+					"primaryButton": {
+						"id": "15591",
+						"href": "#",
+						"text": "",
+						"target": "_blank"
+					},
+					"hatchText": {
+						"text": ""
+					},
+					"modal": {
+						"id": "15591",
+						"title": "",
+						"paragraph": "",
+						"primaryButton": {
+							"id": "15591",
+							"href": "#",
+							"text": "",
+							"target": ""
+						},
+						"closeLink": {
+							"image_url": "",
+							"url": "",
+							"altText": "",
+							"title": ""
+						}
+					}
+				},
+				"className": ""
+			}
+		}
+	}
+}
+}

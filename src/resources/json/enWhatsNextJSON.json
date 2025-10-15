@@ -1,0 +1,243 @@
+{
+  "module": {
+    "id": "6",
+    "value": "what-next",
+    "title": "What's Next",
+    "name": "What's Next",
+    "progressBar": false
+  },
+  "steps": [
+    {
+      "name": "whatsNextPage",
+      "id": "33",
+      "sections": [
+        {
+          "name": "whatsNextSections",
+          "id": "33.1",
+          "fields": [
+            {
+              "name": "whatsNextDetails",
+              "isWhatsNextPage": true,
+              "id": "33.1.1",
+              "style": {
+                "class": "className",
+                "colWidth": "12"
+              },
+              "subFields": [
+                {
+                  "name": "whatsNextHeader",
+                  "id": "33.1.1.1",
+                  "initialValue": "",
+                  "subFieldType": "header",
+                  "subFieldSectionType": "successInfo",
+                  "text": "What's Next",
+                  "headline": {
+                    "text": "",
+                    "href": ""
+                  },
+                  "iconDetails": {
+                    "url": "",
+                    "altText": ""
+                  },
+                  "shouldBeRendered": true
+                },
+                {
+                  "name": "whatsNextSuccessImage",
+                  "id": "33.1.1.2",
+                  "initialValue": "",
+                  "subFieldType": "image",
+                  "subFieldSectionType": "successInfo",
+                  "headline": {
+                    "text": "",
+                    "href": ""
+                  },
+                  "text": "",
+                  "iconDetails": {
+                    "url": "/src/resources/images/success_icon.png",
+                    "altText": "success"
+                  },
+                  "shouldBeRendered": true
+                },
+                {
+                  "name": "whatsNextHeader",
+                  "id": "33.1.1.3",
+                  "initialValue": "",
+                  "subFieldType": "paragraph",
+                  "headline": {
+                    "text": "",
+                    "href": ""
+                  },
+                  "subFieldSectionType": "successInfo",
+                  "text": "Congratulations !",
+                  "iconDetails": {
+                    "url": "",
+                    "altText": ""
+                  },
+                  "shouldBeRendered": true
+                },
+                {
+                  "name": "whatsNextHeader",
+                  "id": "33.1.1.4",
+                  "initialValue": "",
+                  "subFieldType": "description",
+                  "headline": {
+                    "text": "",
+                    "href": ""
+                  },
+                  "subFieldSectionType": "successInfo",
+                  "text": "you have submitted your application ..",
+                  "iconDetails": {
+                    "url": "",
+                    "altText": ""
+                  },
+                  "shouldBeRendered": true
+                },
+                {
+                  "name": "whatsNextHeader",
+                  "id": "33.1.1.6",
+                  "initialValue": "",
+                  "subFieldType": "paragraph",
+                  "subFieldSectionType": "content",
+                  "headline": {
+                    "text": "",
+                    "href": ""
+                  },
+                  "text": "\n                                  <b>Application Processing Next Steps</b>\n                                  <ol class='json-list-style'>\n                                    <li>After you submit an application through the consumer portal, the regional office that serves your county of residence will be in contact with you by phone or Email or you may get a letter regarding your eligibility determination.</li>\n                                    <li>If something is incorrect, missing,  or needs clarification, a regional office staff member will contact you. This process may take several days.</li>\n                                    <li>You can check your application status by logging into your consumer portal account.</li>\n                                    <li>You may be asked to provide any missing verifications the State needs to make a determination on your application.</li>\n                                    <li>Depending on the programs you are applying for, you may need to meet with a case worker in person or over the phone.  You will be contacted if an interview is required.</li>\n                                    <li>A letter will be mailed to you telling you what benefits you are eligible to receive.</li>\n                                    <li>You will receive an Member ID card for any benefits you are eligible for.</li>\n                                    <li>An eligibility hearing is an administrative process that you may ask for if you do not agree with a decision that has been made about your eligibility. Consumers are entitled to a fair hearing if they disagree with actions taken by the state regional office to deny, terminate or reduce services.</li>\n                                    <li>If you are eligible for benefits and your case is approved, it will be reviewed on an annual basis. Near your renewal date, you will receive a letter to review your personal information and have the opportunity to report changes if needed.</li>\n                                  </ol>\n                                  If you have questions, contact the  state office:<br>\r\nToll-free: XXX-XXX-XXXX<br>\r\nPhone: XXX-XXX-XXXX<br>\r\nOr contact the regional office that serves your county of residence.\r\n",
+                  "iconDetails": {
+                    "url": "",
+                    "altText": ""
+                  },
+                  "shouldBeRendered": true
+                },
+                {
+                  "name": "healthCoverageSection",
+                  "id": "33.1.1.7",
+                  "initialValue": "",
+                  "subFieldSectionType": "content",
+                  "headline": {
+                    "text": "Health Coverage",
+                    "href": "https://www.healthcare.gov"
+                  },
+                  "iconDetails": {
+                    "url": "/src/resources/images/small_right_banner.png",
+                    "altText": "small banner"
+                  },
+                  "subFieldType": "imageWithText",
+                  "text": "The State will try to verify the information you provide on this application about yourself and your household. If they cannot verify some of your information, they will send you a request for documents which you can submit using your \"Dashboard-Inbox\".<br><br>\r\n\r\nIf the information you give us on this application appears to make anyone in your household eligible for a qualified health plan with subsidies, your application will be forwarded to your State or the Federal Health Insurance Marketplace.",
+                  "shouldBeRendered": false
+                },
+                {
+                  "name": "snapSection",
+                  "id": "33.1.1.9",
+                  "initialValue": "",
+                  "subFieldType": "videoWithText",
+                  "subFieldSectionType": "content",
+                  "headline": {
+                    "text": "Supplemental Nutritional Assistance Program",
+                    "href": " https://www.cbpp.org/research/policy-basics-the-supplemental-nutrition-assistance-program-snap"
+                  },
+                  "text": "You have the right to file an application for the Supplemental Nutrition Assistance Program (SNAP), the same day you ask for it:<br>\r\n• You do not have to be interviewed before you file an application.<br>\r\n• Applications for SNAP benefits must be approved (and benefits issued) or denied within thirty (30) days following the date the application was filed.<br>\r\n• Applications eligible for expedited processing must be approved and benefits issued within five (5) days following the date the application was filed.<br>",
+                  "iconDetails": {
+                    "url": "/src/resources/videos/instruction_video.mp4",
+                    "altText": "instruction video"
+                  },
+                  "thumbnail": {
+                    "url": "/src/resources/images/welcome_introduction_video_thumbnail.png",
+                    "altText": "Video Thumbnail"
+                  },
+                  "shouldBeRendered": false
+                },
+                {
+                  "name": "tanfSection",
+                  "id": "33.1.1.10",
+                  "initialValue": "",
+                  "subFieldType": "paragraph",
+                  "subFieldSectionType": "content",
+                  "headline": {
+                    "text": "Temporary Assistance for Needy Families",
+                    "href": " https://www.hhs.gov/answers/programs-for-families-and-children/what-is-tanf/index.html"
+                  },
+                  "text": "",
+                  "iconDetails": {
+                    "url": "",
+                    "altText": ""
+                  },
+                  "shouldBeRendered": false
+                },
+                {
+                  "name": "liheapSection",
+                  "id": "33.1.1.11",
+                  "initialValue": "",
+                  "subFieldType": "paragraph",
+                  "subFieldSectionType": "content",
+                  "headline": {
+                    "text": "Energy Assistance",
+                    "href": " https://www.hhs.gov/answers/programs-for-families-and-children/what-is-tanf/index.html"
+                  },
+                  "text": "",
+                  "iconDetails": {
+                    "url": "",
+                    "altText": ""
+                  },
+                  "shouldBeRendered": false
+                },
+                {
+                  "name": "backToHomeButton",
+                  "id": "33.1.1.12",
+                  "initialValue": "",
+                  "subFieldType": "backToHome",
+                  "subFieldSectionType": "control",
+                  "headline": {
+                    "text": "",
+                    "href": ""
+                  },
+                  "className": "next-button what-next",
+                  "config": {
+                    "theme": "contained"
+                  },
+                  "content": {
+                    "text": "Back To Home",
+                    "hatchText": ""
+                  },
+                  "text": "",
+                  "iconDetails": {
+                    "url": "",
+                    "altText": ""
+                  },
+                  "shouldBeRendered": true
+                },
+                {
+                  "name": "nextButton",
+                  "id": "33.1.1.13",
+                  "initialValue": "",
+                  "subFieldType": "next",
+                  "subFieldSectionType": "control",
+                  "className": "next-button what-next",
+                  "config": {
+                    "theme": "contained"
+                  },
+                  "headline": {
+                    "text": "",
+                    "href": ""
+                  },
+                  "content": {
+                    "text": "NEXT",
+                    "hatchText": ""
+                  },
+                  "text": "",
+                  "iconDetails": {
+                    "url": "",
+                    "altText": ""
+                  },
+                  "shouldBeRendered": true
+                }
+              ]
+            }
+          ],
+          "ShouldBeRendered": true
+        }
+      ],
+      "ShouldBeRendered": true
+    }
+  ]
+}

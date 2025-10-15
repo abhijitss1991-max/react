@@ -1,0 +1,491 @@
+{
+    "statusCode": 200,
+    "timestamp": 1574952890,
+    "message": "SUCCESSFULLY DATA FETCHED",
+    "data": {
+        "stateId": "GA",
+        "languageId": "en",
+        "screenName": "DashboardMyAccount",
+        "pageId": 60,
+        "pageName": "DashboardMyAccount",
+        "content": {
+            "header": {
+                "config": {
+                    "id": "43",
+                    "align": "center",
+                    "theme": "theme-background-light"
+                },
+                "content": {
+                    "logoDetails": {
+                        "items": [
+                            {
+                                "id": "4",
+                                "url": "/src/resources/images/state_logo.png",
+                                "altText": "State logo",
+                                "title": "",
+                                "textAlign": "center",
+                                "href": "http://dhhs.ne.gov/Pages/default.aspx",
+                                "target": "_blank"
+                            }
+                        ]
+                    },
+                    "welcomeMessage": {
+                        "text": "Welcome"
+                    },
+                    "navigationDetails": {
+                        "theme": "theme-background-light",
+                        "textAlign": "right",
+                        "items": [
+                            {
+                                "id": "2664",
+                                "text": "HOME",
+                                "href": "/home",
+                                "highlight": false,
+                                "target": "_self"
+                            },
+                            {
+                                "id": "2665",
+                                "text": "HELP",
+                                "href": "/help",
+                                "highlight": false,
+                                "target": "_blank"
+                            },
+                            {
+                                "id": "2666",
+                                "text": "ABOUT US",
+                                "href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+                                "highlight": false,
+                                "target": "_blank"
+                            },
+                            {
+                                "id": "2667",
+                                "text": "MY ACCOUNT",
+                                "href": "#",
+                                "highlight": false,
+                                "target": "_self",
+                                "subMenu": [
+                                    {
+                                        "id": "2669",
+                                        "text": "My Profile",
+                                        "href": "/user/my-account",
+                                        "target": "_self",
+                                        "highlight": false
+                                    },
+                                    {
+                                        "id": "2668",
+                                        "text": "Logout",
+                                        "href": "/logout",
+                                        "target": "_self",
+                                        "highlight": false
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    "languageDetails": {
+                        "textAlign": "right",
+                        "defaultLang": {
+                            "value": "en",
+                            "title": "English"
+                        },
+                        "options": [
+                            {
+                                "value": "en",
+                                "title": "English"
+                            },
+                            {
+                                "value": "vi",
+                                "title": "Ti\u1ebfng Vi\u1ec7t"
+                            },
+                            {
+                                "value": "uk",
+                                "title": "\u0410\u041d\u0413\u041b\u0406\u0419\u0421\u042c\u041a\u0410"
+                            },
+                            {
+                                "value": "ru",
+                                "title": "\u0440\u0443\u0441\u0441\u043a\u0438\u0439"
+                            },
+                            {
+                                "value": "es",
+                                "title": "ESPA\u00d1OLA"
+                            },
+                            {
+                                "value": "pt",
+                                "title": "Portugu\u00eas"
+                            },
+                            {
+                                "value": "zh",
+                                "title": "\u82f1\u8bed"
+                            }
+                        ]
+                    }
+                }
+            },
+            "footer": {
+                "config": {
+                    "id": "52",
+                    "align": "center",
+                    "theme": "theme-background-dark-grey"
+                },
+                "content": {
+                    "mainContent": {
+                        "textAlign": "left",
+                        "headline": {
+                            "text": "State Information"
+                        },
+                        "text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+                    },
+                    "contactDetails": {
+                        "textAlign": "right",
+                        "items": [
+                            {
+                                "id": "9100",
+                                "text": "Chat with Us",
+                                "iconDetails": {
+                                    "url": "/src/resources/images/chat_icon.png"
+                                },
+                                "altText": "Chat with Us",
+                                "title": "",
+                                "href": "https://kog.chfs.ky.gov/public/contact/"
+                            },
+                            {
+                                "id": "18",
+                                "text": "Call Us",
+                                "iconDetails": {
+                                    "url": "/src/resources/images/phone_icon.png"
+                                },
+                                "altText": "Call Us",
+                                "title": "",
+                                "href": "https://kog.chfs.ky.gov/public/contact/"
+                            },
+                            {
+                                "id": "20",
+                                "text": "Email Us",
+                                "iconDetails": {
+                                    "url": "/src/resources/images/email_icon.png"
+                                },
+                                "altText": "Email Us",
+                                "title": "",
+                                "href": "https://kog.chfs.ky.gov/public/contact/"
+                            }
+                        ]
+                    },
+                    "policyLinks": {
+                        "textAlign": "center",
+                        "items": [
+                            {
+                                "id": "22",
+                                "text": "Privacy Policy",
+                                "href": "http://www.nebraska.gov/policies/",
+                                "target": "_blank"
+                            },
+                            {
+                                "id": "23",
+                                "text": "Accessibility Policy",
+                                "href": "http://www.nebraska.gov/policies/",
+                                "target": "_blank"
+                            },
+                            {
+                                "id": "24",
+                                "text": "Non-discrimination Policy",
+                                "href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+                                "target": "_blank"
+                            }
+                        ]
+                    },
+                    "copyright": {
+                        "textAlign": "center",
+                        "text": "&copy; 2012-2019. All Rights Reserved."
+                    }
+                }
+            },
+            "main": {
+                "config": {
+                    "id": "16361",
+                    "align": "center",
+                    "theme": "theme-background-light",
+                    "height": "tall"
+                },
+                "content": {
+                    "headline": {
+                        "text": "",
+                        "iconDetails": {
+                            "url": "",
+                            "altText": ""
+                        }
+                    },
+                    "securityQuestions": [
+                        {
+                            "title": "Choose a Security Question *",
+                            "value": "q0"
+                        },
+                        {
+                            "title": "Who is your favorite actor?",
+                            "value": "q1"
+                        },
+                        {
+                            "title": "What is the name of your high school?",
+                            "value": "q2"
+                        },
+                        {
+                            "title": "What is your favorite movie?",
+                            "value": "q3"
+                        },
+                        {
+                            "title": "What street did you grow up on?",
+                            "value": "q4"
+                        },
+                        {
+                            "title": "What is your favorite social media website?",
+                            "value": "q5"
+                        },
+                        {
+                            "title": "What is your mother's maiden name?",
+                            "value": "q6"
+                        },
+                        {
+                            "title": "What was your favorite place to visit as a child?",
+                            "value": "q7"
+                        },
+                        {
+                            "title": "In what city were you born?",
+                            "value": "q8"
+                        },
+                        {
+                            "title": "What is the name of your favorite pet?",
+                            "value": "q9"
+                        }
+                    ],
+                    "pages": [
+                        {
+                            "id": "16366",
+                            "headline": {
+                                "config": {
+                                    "id": "",
+                                    "align": "center",
+                                    "theme": "theme-background-dark",
+                                    "height": "medium"
+                                },
+                                "content": {
+                                    "text": "",
+                                    "fields": [
+                                        {
+                                            "fieldType": "label",
+                                            "fieldName": "userName",
+                                            "fieldLabel": "User Name",
+                                            "fieldValue": "",
+                                            "align": "",
+                                            "link": null
+                                        },
+                                        {
+                                            "fieldType": "label",
+                                            "fieldName": "lastUpdatedDate",
+                                            "fieldLabel": "Last update date",
+                                            "fieldValue": "",
+                                            "align": "right",
+                                            "link": null
+                                        },
+                                        {
+                                            "fieldType": "label",
+                                            "fieldName": "userId",
+                                            "fieldLabel": "User ID",
+                                            "fieldValue": "",
+                                            "align": "left",
+                                            "link": null
+                                        },
+                                        {
+                                            "fieldType": "label",
+                                            "fieldName": "updatePasswordLink",
+                                            "fieldLabel": "Update Password",
+                                            "fieldValue": "",
+                                            "align": "right",
+                                            "link": {
+                                                "id": "",
+                                                "href": "/user/update-password",
+                                                "name": "updatePassword",
+                                                "text": "Update Password",
+                                                "target": "_self"
+                                            }
+                                        }
+                                    ]
+                                }
+                            },
+                            "sections": [
+                                {
+                                    "id": "16369",
+                                    "name": "myAccountInfo",
+                                    "headline": {
+                                        "text": "My Profile",
+                                        "iconDetails": {
+                                            "url": "/src/resources/images/icon-edit.png",
+                                            "altText": ""
+                                        }
+                                    },
+                                    "subSections": [
+                                        {
+                                            "id": "16370",
+                                            "name": "personalInfo",
+                                            "headline": {
+                                                "text": "Personal Information",
+                                                "link": {
+                                                    "id": "16436",
+                                                    "href": "/user/update-personal-information",
+                                                    "text": "Edit",
+                                                    "target": "",
+                                                    "name": "edit",
+                                                    "iconDetails": {
+                                                        "url": "/src/resources/images/icon-edit.png",
+                                                        "altText": "edit"
+                                                    }
+                                                }
+                                            },
+                                            "fields": [
+                                                {
+                                                    "fieldType": "label",
+                                                    "fieldName": "lastName",
+                                                    "fieldLabel": "Last Name",
+                                                    "fieldValue": "",
+                                                    "table": null,
+                                                    "disclaimerFields": null,
+                                                    "subFields": null
+                                                },
+                                                {
+                                                    "fieldType": "label",
+                                                    "fieldName": "emailId",
+                                                    "fieldLabel": "Email Address",
+                                                    "fieldValue": "",
+                                                    "table": null,
+                                                    "disclaimerFields": null,
+                                                    "subFields": null
+                                                },
+                                                {
+                                                    "fieldType": "label",
+                                                    "fieldName": "mobileNumber",
+                                                    "fieldLabel": "Mobile Number",
+                                                    "fieldValue": "",
+                                                    "table": null,
+                                                    "disclaimerFields": null,
+                                                    "subFields": null
+                                                },
+                                                {
+                                                    "fieldType": "label",
+                                                    "fieldName": "zipCode",
+                                                    "fieldLabel": "Zip Code",
+                                                    "fieldValue": "",
+                                                    "table": null,
+                                                    "disclaimerFields": null,
+                                                    "subFields": null
+                                                },
+                                                {
+                                                    "fieldType": "label",
+                                                    "fieldName": "contactMode",
+                                                    "fieldLabel": "Contact Preference(s)",
+                                                    "fieldValue": "",
+                                                    "table": null,
+                                                    "disclaimerFields": null,
+                                                    "subFields": [
+                                                        {
+                                                            "fieldType": "label",
+                                                            "fieldName": "phoneNumber",
+                                                            "fieldLabel": "",
+                                                            "fieldValue": "Mobile",
+                                                            "textAlign": "left"
+                                                        },
+                                                        {
+                                                            "fieldType": "label",
+                                                            "fieldName": "emailId",
+                                                            "fieldLabel": "",
+                                                            "fieldValue": "Email",
+                                                            "textAlign": "left"
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": "16508",
+                                            "name": "securityQuestionsInfo",
+                                            "headline": {
+                                                "text": "Security Questions",
+                                                "link": {
+                                                    "id": "16510",
+                                                    "href": "/user/update-security-questions",
+                                                    "text": "Edit",
+                                                    "target": "",
+                                                    "name": "edit",
+                                                    "iconDetails": {
+                                                        "url": "/src/resources/images/icon-edit.png",
+                                                        "altText": "edit"
+                                                    }
+                                                }
+                                            },
+                                            "fields": [
+                                                {
+                                                    "fieldType": "label",
+                                                    "fieldName": "questions",
+                                                    "fieldLabel": "Security Questions",
+                                                    "fieldValue": "",
+                                                    "table": null,
+                                                    "disclaimerFields": null,
+                                                    "subFields": null
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            "banner": {
+                "config": {
+                    "id": "567",
+                    "align": "right",
+                    "theme": "theme-background-dark",
+                    "bannerImage": {
+                        "alt": "banner image",
+                        "title": "",
+                        "url": "/src/resources/images/small_banner.jpg"
+                    },
+                    "height": "short"
+                },
+                "content": {
+                    "headline": {
+                        "text": "Profile"
+                    },
+                    "paragraph": {
+                        "text": ""
+                    },
+                    "primaryButton": {
+                        "id": "16338",
+                        "href": "#",
+                        "text": "",
+                        "target": ""
+                    },
+                    "hatchText": {
+                        "text": ""
+                    },
+                    "modal": {
+                        "id": "16338",
+                        "title": "",
+                        "paragraph": "",
+                        "primaryButton": {
+                            "id": "16338",
+                            "href": "#",
+                            "text": "",
+                            "target": ""
+                        },
+                        "closeLink": {
+                            "image_url": "",
+                            "url": "",
+                            "altText": "",
+                            "title": ""
+                        }
+                    }
+                },
+                "className": ""
+            }
+        }
+    }
+}

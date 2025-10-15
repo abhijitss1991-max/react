@@ -1,0 +1,41 @@
+@import '../../resources/constants.less';
+
+.view-announcement-container {
+	font-family: @font-family;
+	padding: 45px 20px;
+	.headline {
+		margin-bottom: 40px;
+		font-weight: 500;
+		color: @black;
+		font-size: 30px;
+	}
+	ul {
+		padding: 20px;
+		li {
+			padding-bottom: 20px;
+			> p {
+				display: flex;
+			}
+			.headline-title {
+				font-weight: bold;
+				color: @black;
+				font-size: 18px;
+			}
+			.headline-text {
+				font-weight: lighter;
+				color: @black;
+				font-size: 16px;
+				margin-bottom: 20px;
+				@media (max-width: 767px) {
+					font-weight: 400;
+					letter-spacing: 0.1em;
+				}
+			}
+		}
+		list-style: none;
+	}
+
+	.btn-dark {
+		font-weight: bold;
+	}
+}

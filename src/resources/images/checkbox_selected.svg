@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #274463;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="Check-Box_new" data-name="Check-Box new" transform="translate(-492 -1118)">
+    <rect id="Rectangle_1" data-name="Rectangle 1" class="cls-1" width="18" height="18" rx="1" transform="translate(492 1118)"/>
+    <path id="Path_4" data-name="Path 4" class="cls-2" d="M495.374,1126.005l3.6,3.158,7.861-7.621,1.236,1.442-8.925,8.925-5.046-4.669Z"/>
+  </g>
+</svg>

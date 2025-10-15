@@ -1,0 +1,576 @@
+.wfe-modal {
+	//adding width for expedited snap page modal width
+	&.modal.show .modal-dialog {
+		max-width: 802px;
+		// address verification modal styling
+		.modal-content {
+			.modal-body {
+				.form-group > .radio {
+					text-align: left;
+					background: #F4F4F4 0% 0% no-repeat padding-box;
+					border: 1px dashed #D4D4D4;
+					padding: 10px 30px;
+					border-radius: 3px;
+					margin: 0px 0px 5px 0px;
+
+					input {
+						position: relative;
+						right: 20px;
+						bottom: 18px;
+						-webkit-appearance: none;
+						outline: none;
+						@supports (-ms-ime-align: auto) {
+							position: relative;
+							right: 11px;
+							bottom: 0px;
+							-webkit-appearance: none;
+							outline: none;
+						}
+						@media all and (-ms-high-contrast:none) {
+							position: relative;
+							right: 11px;
+							bottom: 0px;
+							-webkit-appearance: none;
+							outline: none;
+						}
+						&:checked::before, &:not(:checked)::before {
+
+							content: '';
+							position: absolute;
+							left: 0;
+							top: 4px;
+							width: 16px;
+							height: 16px;
+							border: 1.5px solid #274463 !important;
+							visibility: visible;
+							border-radius: 100%;
+							outline: none;
+							background: #fff;
+						}
+						&:not(:checked)::before{
+							border: 1.5px solid rgba(0, 0, 0, 0.54);
+						}
+						&:checked::after, &:not(:checked)::after {
+
+							content: '';
+							width: 8px;
+							height: 8px;
+							background: #274463;
+							position: absolute;
+							top: 8px;
+							visibility: visible;
+							left: 4px;
+							border-radius: 100%;
+							-webkit-transition: all 0.2s ease;
+							transition: all 0.2s ease;
+						}
+						&:not(:checked)::after {
+							opacity: 0;
+							-webkit-transform: scale(0);
+							transform: scale(0);
+						}
+					}
+				}
+				.page {
+					.sections {
+						.section {
+							&.section-id-39346 { // address modal
+								.section-fields > .field-name-okbutton {
+									display: none;
+								}
+								.section-fields > .field-name-xbutton {
+									position: relative;
+									.btn.XButton {
+										background-image: url('/src/resources/images/modal_close.png');
+										background-repeat: no-repeat;
+										position: absolute;
+										right: -77px;
+										top: -81px;
+										padding: 10px 10px;
+										opacity: 0.5;
+										color: transparent;
+										@media (max-width: 320px){
+											right: -72px;
+											top: -111px;
+										}
+										//iphone 6/7/8 plus
+										@media (max-width: 414px) and (min-width: 412px) {
+											right: -72px;
+											top: -111px;
+										}
+										@media (max-width: 360px) and (min-width: 320px){
+											right: -83px;
+											top: -148px;
+										}
+										@media (max-width: 360px) and (min-width: 320px) and (orientation: portrait){
+											right: -66px;
+											top: -114px;
+										}
+										@media (max-width: 411px) and (min-width: 361px) {
+											right: -75px;
+											top: -114px;
+										}
+										@media (max-width: 823px) and (min-width: 414px) {
+											right: -83px;
+											top: -81px;
+										}
+									}
+									.btn.XButton:hover, .btn.XButton:focus {
+										opacity: 1;
+									}
+								}
+								.section-fields > .field-type-label > .text-content {
+									font: Bold 24px Open Sans;
+									letter-spacing: 0;
+									color: #274463;
+									opacity: 1;
+									padding: 0px 0px 24px 0px;
+								}
+							}
+							&.section-id-39336 { // expediteSnapDisclaimerModal modal
+								.section-fields > .field-name-okbutton {
+									padding: 70px 0px 0px 0px;
+									.btn {
+										text-transform: uppercase;
+										font-family: "Open Sans", Arial, sans-serif;
+										font-size: 18px;
+										font-weight: 700;
+										padding: 12px 35px;
+										color: #fff;
+										background-color: #274463;
+										border: 2px solid #274463;
+										margin: 0px auto;
+										border-radius: 3px;
+									}
+								}
+								.section-fields > .field-name-xbutton {
+									position: relative;
+									.btn.XButton {
+										background-image: url('/src/resources/images/modal_close.png');
+										background-repeat: no-repeat;
+										position: absolute;
+										right: -76px;
+										top: -268px;
+										padding: 10px 10px;
+										opacity: 0.5;
+										color: transparent;
+										@media (max-width: 320px){
+											right: -83px;
+											top: -115px;
+										}
+										//iphone 6/7/8 plus
+										@media (max-width: 414px) and (min-width: 412px) {
+											right: -83px;
+											top: -115px;
+										}
+										@media (max-width: 360px) and (min-width: 320px){
+											right: -78px;
+											top: -297px;
+										}
+										@media (max-width: 411px) and (min-width: 361px) and (orientation: portrait){
+											right: -75px;
+    										top: -302px;
+										}
+										@media (max-width: 823px) and (min-width: 414px) and (orientation: portrait){
+											    right: -77px;
+    											top: -267px;
+										}
+										@media (max-width: 823px) and (min-width: 414px) and (orientation: landscape){
+											right: -76px;
+    										top: -269px;
+										}
+										@media (max-width: 1024px) and (orientation: landscape){
+											right: -76px;
+    										top: -269px;
+										}
+									}
+									.btn.XButton:hover, .btn.XButton:focus {
+										opacity: 1;
+									}
+								}
+								.section-fields > .field-type-label > .text-content {
+									font: Bold 24px Open Sans;
+									letter-spacing: 0;
+									color: #274463;
+									opacity: 1;
+									padding: 20px 0px 0px 0px;
+								}
+							}
+							&.section-id-39323, &.section-id-39314 { // expediteSnapSuccessfulModal and  expediteSnapFailureModal modal
+								.section-fields > .field-name-okbutton {
+									padding: 70px 0px 0px 0px;
+									.btn {
+										text-transform: uppercase;
+										font-family: "Open Sans", Arial, sans-serif;
+										font-size: 18px;
+										font-weight: 700;
+										padding: 12px 35px;
+										color: #fff;
+										background-color: #274463;
+										border: 2px solid #274463;
+										margin: 0px auto;
+										border-radius: 3px;
+									}
+								}
+								.section-fields > .field-name-xbutton {
+									position: relative;
+									.btn.XButton {
+										background-image: url('/src/resources/images/modal_close.png');
+										background-repeat: no-repeat;
+										position: absolute;
+										right: -76px;
+    									top: -237px;
+										padding: 10px 10px;
+										opacity: 0.5;
+										color: transparent;
+										@media (max-width: 320px){
+											right: -83px;
+											top: -115px;
+										}
+										//iphone 6/7/8 plus
+										@media (max-width: 414px) and (min-width: 412px) {
+											right: -83px;
+											top: -115px;
+										}
+										@media (max-width: 360px) and (min-width: 320px){
+											right: -78px;
+											top: -236px;
+										}
+										@media (max-width: 411px) and (min-width: 361px) and (orientation: portrait){
+											right: -75px;
+    										top: -235px;
+										}
+										@media (max-width: 823px) and (min-width: 414px) and (orientation: portrait){
+											    right: -77px;
+    											top: -235px;
+										}
+										@media (max-width: 823px) and (min-width: 414px) and (orientation: landscape){
+											right: -76px;
+    										top: -269px;
+										}
+										@media (max-width: 1024px) and (orientation: landscape){
+											right: -76px;
+    										top: -237px;
+										}
+										@media (max-width: 1024px) and (orientation: portrait){
+											right: -74px;
+    										top: -235px;
+										}
+									}
+									.btn.XButton:hover, .btn.XButton:focus {
+										opacity: 1;
+									}
+								}
+								.section-fields > .field-type-label > .text-content {
+									font: Bold 24px Open Sans;
+									letter-spacing: 0;
+									color: #274463;
+									opacity: 1;
+									padding: 20px 0px 0px 0px;
+								}
+							}
+
+							&.section-id-39288, &.section-id-39302 { //Save as draft modal
+								.section-fields > .field-name-okbutton {
+									padding: 70px 0px 0px 0px;
+									.btn {
+										text-transform: uppercase;
+										font-family: "Open Sans", Arial, sans-serif;
+										font-size: 18px;
+										font-weight: 700;
+										padding: 12px 35px;
+										color: #fff;
+										background-color: #274463;
+										border: 2px solid #274463;
+										margin: 0px auto;
+										border-radius: 3px;
+									}
+								}
+								.section-fields > .field-name-xbutton {
+									position: relative;
+									.btn.XButton {
+										background-image: url('/src/resources/images/modal_close.png');
+										background-repeat: no-repeat;
+										position: absolute;
+										right: -72px;
+										top: -201px;
+										padding: 10px 10px;
+										opacity: 0.5;
+										color: transparent;
+										@media (max-width: 320px){
+											right: -83px;
+											top: -115px;
+										}
+										//iphone 6/7/8 plus
+										@media (max-width: 414px) and (min-width: 412px) {
+											right: -83px;
+											top: -115px;
+										}
+										@media (max-width: 360px) and (min-width: 320px){
+											right: -83px;
+											top: -268px;
+										}
+										@media (max-width: 411px) and (min-width: 361px) and (orientation: portrait){
+											right: -83px;
+											top: -268px;
+										}
+										@media (max-width: 411px) and (min-width: 361px) {
+											right: -83px;
+											top: -235px;
+										}
+										@media (max-width: 568px) and (orientation: landscape) {
+											right: -83px;
+											top: -235px;
+										}
+										@media (max-width: 823px) and (min-width: 414px) {
+											right: -83px;
+											top: -232px;
+										}
+										@media (max-width: 823px) and (min-width: 414px) and (orientation: landscape){
+											right: -83px;
+											top: -204px;
+										}
+										@media (max-width: 823px) and (min-width: 414px) and (orientation: portrait){
+											right: -76px;
+											top: -203px;
+										}
+									}
+									.btn.XButton:hover, .btn.XButton:focus {
+										opacity: 1;
+									}
+								}
+								.section-fields > .field-type-label > .text-content {
+									font: Bold 24px Open Sans;
+									letter-spacing: 0;
+									color: #274463;
+									opacity: 1;
+									padding: 20px 0px 0px 0px;
+								}
+							}
+							&.section-id-40932 { // memberInfoActionModal modal
+								.section-fields > .field-name-okbutton {
+									padding: 70px 0px 0px 0px;
+									position: absolute;
+									left: 187px;
+									@media (max-width: 411px) and (min-width: 361px) and (orientation: portrait){
+										padding: 50px 0px 0px 0px;
+										position: absolute;
+    									left: 10px;
+									}
+									@media (max-width: 360px) and (orientation: portrait){
+										padding: 50px 0px 0px 0px;
+										position: absolute;
+    									left: 10px;
+									}
+									@media (max-width: 320px) and (orientation: portrait){
+										padding: 50px 0px 0px 0px;
+										position: absolute;
+    									left: 0px;
+									}
+									@media (max-width: 640px) and (orientation: landscape){
+										left: 119px;
+									}
+									@media (max-width: 667px) and (orientation: landscape){
+										left: 157px;
+									}
+									@media (max-width: 568px) and (orientation: landscape){
+										left: 95px;
+									}
+									@media (max-width: 414px) and (orientation: portrait){
+										left: 0px;
+									}
+									.btn {
+										text-transform: uppercase;
+										font-family: "Open Sans", Arial, sans-serif;
+										font-size: 18px;
+										font-weight: 700;
+										padding: 16px 40px;
+										color: #fff;
+										background-color: #274463;
+										border: 2px solid #274463;
+										margin: 0px auto;
+										border-radius: 3px;
+										@media (max-width: 411px) and (min-width: 361px) and (orientation: portrait){
+											padding: 15px 30px 15px 30px;
+										}
+										@media (max-width: 360px) and (orientation: portrait){
+											padding: 15px 20px 15px 20px;
+										}
+										@media (max-width: 320px) and (orientation: portrait){
+											padding: 15px 15px 15px 15px;
+										}
+										@media (max-width: 414px) and (orientation: portrait){
+											padding: 15px 30px 15px 30px;
+										}
+									}
+								}
+								.section-fields > .field-name-cancelbutton {
+									padding: 70px 0px 0px 0px;
+									padding-left: 200px;
+									@media (max-width: 411px) and (min-width: 361px) and (orientation: portrait){
+										padding: 50px 1px 0px 0px;
+										margin-left: 100px;
+									}
+									@media (max-width: 360px) and (orientation: portrait){
+										padding: 50px 1px 0px 0px;
+										margin-left: 82px;
+									}
+									@media (max-width: 320px) and (orientation: portrait){
+										margin-left: 54px;
+									}
+									@media (max-width: 320px) and (orientation: portrait){
+										margin-left: 97px;
+									}
+									@media (max-width: 375px) and (orientation: portrait){
+										margin-left: 98px;
+									}
+									@media (max-width: 414px) and (orientation: portrait){
+										padding-left: 0px;
+										margin-left: 99px;
+									}
+									.btn {
+										text-transform: uppercase;
+										font-family: "Open Sans", Arial, sans-serif;
+										font-size: 18px;
+										font-weight: 700;
+										padding: 16px 35px;
+										color: #fff;
+										background-color: #274463;
+										border: 2px solid #274463;
+										margin: 0px auto;
+										border-radius: 3px;
+										@media (max-width: 411px) and (min-width: 361px) and (orientation: portrait){
+											padding: 15px 16px 15px 16px;
+										}
+										@media (max-width: 360px) and (orientation: portrait){
+											padding: 15px 16px 15px 16px;
+										}
+										@media (max-width: 320px) and (orientation: portrait){
+											padding: 15px 10px 15px 10px;
+										}
+										@media (max-width: 414px) and (orientation: portrait){
+											padding: 15px 20px 15px 20px;
+										}
+									}
+								}
+								.section-fields > .field-name-xbutton {
+									position: relative;
+									.btn.XButton {
+										background-image: url('/src/resources/images/modal_close.png');
+										background-repeat: no-repeat;
+										position: absolute;
+										right: -74px;
+    									top: -308px;
+										padding: 10px 10px;
+										opacity: 0.5;
+										color: transparent;
+										@media (max-width: 320px){
+											right: -83px;
+											top: -115px;
+										}
+										//iphone 6/7/8 plus
+										@media (max-width: 414px) and (min-width: 412px) {
+											right: -83px;
+											top: -115px;
+										}
+										@media (max-width: 360px) and (min-width: 320px){
+											right: -78px;
+											top: -716px;
+										}
+										@media (max-width: 375px) and (orientation: 320px){
+											right: -75px;
+    										top: -548px;
+										}
+										@media (max-width: 640px) and (orientation: landscape){
+											right: -76px;
+											top: -372px;
+										}
+										@media (max-width: 411px) and (min-width: 361px) and (orientation: portrait){
+											right: -75px;
+    										top: -483px;
+										}
+										@media (max-width: 823px) and (min-width: 414px) and (orientation: portrait){
+											right: -77px;
+											top: -267px;
+										}
+										@media (max-width: 823px) and (min-width: 414px) and (orientation: landscape){
+											right: -76px;
+    										top: -269px;
+										}
+										@media (max-width: 823px) and (orientation: landscape){
+											right: -76px;
+    										top: -309px;
+										}
+										@media (max-width: 1024px) and (orientation: landscape){
+											right: -76px;
+    										top: -309px;
+										}
+										@media (max-width: 568px) and (orientation: landscape){
+											right: -76px;
+    										top: -407px;
+										}
+										@media (max-width: 568px) and (orientation: landscape){
+											right: -76px;
+    										top: -373px;
+										}
+										@media (max-width: 768px) and (orientation: portrait){
+											right: -77px;
+    										top: -305px;
+										}
+										@media (max-width: 375px) and (orientation: portrait){
+											right: -75px;
+    										top: -548px;
+										}
+										@media (max-width: 414px) and (orientation: portrait){
+											right: -77px;
+    										top: -504px;
+										}
+										@media (max-width: 736px) and (orientation: landscape){
+											right: -76px;
+    										top: -342px;
+										}
+									}
+									.btn.XButton:hover, .btn.XButton:focus {
+										opacity: 1;
+									}
+								}
+								.section-fields > .field-type-label > .text-content {
+									font: Bold 24px Open Sans;
+									letter-spacing: 0;
+									color: #274463;
+									opacity: 1;
+									padding: 20px 0px 0px 0px;
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		.modal-content > .btn {
+			text-transform: uppercase;
+			font-family: "Open Sans", Arial, sans-serif;
+			font-size: 18px;
+			font-weight: 700;
+			padding: 12px 35px;
+			color: #fff;
+			background-color: #274463;
+			border: 2px solid #274463;
+			margin: 0px auto;
+			border-radius: 3px;
+			@media all and (-ms-high-contrast:none){
+			text-transform: uppercase;
+			font-family: "Open Sans", Arial, sans-serif;
+			font-size: 18px;
+			font-weight: 700;
+			width: 18%;
+			color: #fff;
+			background-color: #274463;
+			border: 2px solid #274463;
+			margin: 0px auto;
+			border-radius: 3px;
+			padding: 14px;
+			}
+		}
+	}
+}

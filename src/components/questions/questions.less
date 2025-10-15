@@ -1,0 +1,68 @@
+
+/* Copyright (C) Conduent Inc. - All Rights Reserved
+ * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Proprietary and confidential
+ * Written by Inadev Corporation, September 2019.
+ */
+@import "../../resources/constants.less";
+
+.progress-container{
+	.progress-bar {
+		background-color: @light-green;
+	}
+	.progress {
+    background-color: @dark-grey;
+    border: 1px solid @mid-grey;
+    height: 0.75rem;
+    border-radius: 0;
+    font-size: @normal-font-size;
+    font-weight: @normal-font-weight;
+	}
+}
+.questions-card-wrap.card{
+  border: 1px solid @dark-grey;
+  border-radius: 0px;
+  .card-header:first-child {
+    border-radius: 0px;
+  }
+	.card-header {
+    border-bottom: 1px solid @dark-grey;
+		background-color: @dark-grey;
+    color: @white;
+    .card-title {
+      font-size: @normal-font-size;
+      font-weight: @normal-font-weight;
+    }
+    .progress-status{
+      font-size: @small-font-size;
+    }
+	}
+	.card-body {
+    padding: 32px;
+	}
+	.card-footer {
+		background-color: @white;
+		border-top: none;
+		padding: 0 32px 32px 32px;
+	}
+}
+.btn-grp-hld .btn:not(:last-child) {
+  margin-right: 15px;
+}
+.btn-grp-hld{
+  .btn-disabled-cst{
+    // pointer-events: none;
+    cursor: default;
+    opacity: 0.6;
+  }
+}
+
+@media (max-width: 767px) {
+  .btn-grp-hld {
+    .btn {
+      width: 50%;
+    }
+    display: flex;
+    justify-content: space-between;
+  }
+}

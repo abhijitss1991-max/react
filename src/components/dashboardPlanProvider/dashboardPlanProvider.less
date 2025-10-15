@@ -1,0 +1,190 @@
+.report-block-container .small {
+  padding: 5px 20px;
+  font-size: 0.75rem;
+  margin-left: 1%;
+}
+.plan-provider-container .plan-provider-card-wrap .card-header,
+.plan-provider-selection-wrap .card-header {
+  background-color: #00837b;
+  color: #fff;
+  font-size: 18px;
+  padding-left: 40px;
+  padding-right: 40px;
+  /* height: 92px; */
+}
+.plan-provider-container {
+  font-family: "Open Sans", Arial, sans-serif;
+}
+
+.plan-provider-card-wrap {
+  border: 1px solid #EFEFEF;
+  margin-bottom: 5%;
+}
+.plan-provider-container .plan-provider-card-wrap .card-header .card-title  {
+  margin: 1% 0;
+}
+.plan-provider-card-wrap .card-body {
+  padding: 0;
+}
+.plan-provider-selection-wrap .card-body {
+  padding: 18% 9%;
+  min-height: 240px;
+  
+}
+.plan-provider-selection-wrap .plan-select-col .card {
+  cursor: pointer;
+  //transition: all 0.2s 0s ease-in-out, all 0.5s 0s ease;
+}
+.plan-provider-selection-wrap .plan-select-col .card:hover, .card:focus, .plan-provider-selection-wrap .plan-select-col.active {
+  border: 3px solid #ffcc00;
+  //transition: all 0.2s 0s ease-in-out, all 0.5s 0s ease;
+  margin: -2px;
+}
+.plan-provider-card-wrap .card-body .cp-expandable-table table .MuiTableHead-root .MuiTableRow-head {
+  background-color: #f4f4f4;
+  padding : 20px 30px;
+  color: #000 !important;
+} 
+.plan-provider-card-wrap .card-body .cp-expandable-table.MuiTableContainer-root {
+  box-shadow: none;
+  border-radius: 0;
+}
+.plan-provider-card-wrap .card-body .cp-expandable-table table .MuiTableHead-root .MuiTableRow-head .MuiTableCell-head {
+  color: #000 !important;
+  padding: 15px 20px;
+  font-weight: bold;
+  font-size: 16px !important;
+  border-right: 1px solid rgba(224, 224, 224, 1);
+  border-left: 1px solid rgba(224, 224, 224, 1);
+}
+/*
+.plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root {
+  background-color: #fff;
+}*/
+.plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root tr td {
+  padding: 5px 5px 5px 18px;
+  font-size: 1rem !important;
+  border-right: 1px solid rgba(224, 224, 224, 1);
+  font-size: 16px !important;
+}
+.review-change-warpper .plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root tr td {
+  padding: 17px;
+}
+.plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root tr.highlightRow td {
+  color: #000;
+}
+
+p.custom-dashboard-th-hide {
+  margin: 0;
+  line-height: 0;
+  font-size: 1px;
+  color: #555b5a;
+  padding: 0;
+}
+/*
+.plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root tr {
+  background-color: #fff;
+}*/
+.plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root tr.highlightRow {
+  color: #000;
+  background-color: #fff;
+}
+.plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root tr.disableRow{
+  background-color: #dadddc;
+  pointer-events: none;
+}
+.disclosure-container {
+  border: 1px dashed rgb(170, 175, 185);
+}
+.disclosure-container p {
+  padding: 30px; 
+  text-align: center;
+  font-size: 16px;
+  color: #000;
+  font-weight: 700;
+}
+.review-change-warpper .btn.small {
+  font-size: 14px;
+  padding: 5px 15px;
+  text-transform: uppercase;
+}
+.back-btn.provider-next-btn {
+  text-transform: uppercase;
+}
+.show-mobile {
+  display: none;
+}
+.plan-provider-font {
+  font-size: 1rem !important;
+}
+.plan-select-col .card-text {
+  font-size: 1rem;
+}
+
+/* Media Query */
+@media only screen and (max-width: 768px)  {
+  .plan-provider-container .plan-provider-card-wrap .card-header, .plan-provider-selection-wrap .card-header {
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+  }
+  .show-mobile {
+    display: inline-block;
+  }
+  .plan-provider-card-wrap .card-body .cp-expandable-table table .hide-mobile,.hide-mobile {
+    display: none;
+  }
+  .plan-provider-card-wrap .card-body .cp-expandable-table table,
+  .plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root,
+  .plan-provider-card-wrap .card-body .cp-expandable-table table .MuiTableHead-root .MuiTableRow-head,
+  .plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root tr {
+    display: flex;
+    flex-direction: column;
+  }
+  .plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root tr td .MuiCheckbox-root {
+    float: right;
+    padding: 0;
+    margin-right: 10px;
+  }
+  .plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root tr {
+    border: 1px solid #e0e0e0;
+    margin-bottom: 5px;
+  }
+  .plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root tr td {
+    border: none;
+  }
+  .plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root {
+    padding: 5px;
+  }
+  .plan-provider-card-wrap .card-body .cp-expandable-table table.MuiTable-root .MuiTableBody-root tr td.checkbox-row {
+    background-color: #dadddc;
+  }
+  .two-col div {
+    flex: 0 0 50%;
+  }
+  .checkbox-mobile .MuiCheckbox-root span.MuiIconButton-label {
+    background-color: #fff;
+  }
+  .checkbox-mobile .MuiCheckbox-root {
+    color: #fff;
+    padding: 0;
+    margin-right: 3px;
+  }
+  .checkbox-mobile .MuiCheckbox-root span.MuiIconButton-label svg.MuiSvgIcon-root {
+    font-size: 18px;
+  }
+  
+}
+@media only screen and (max-width: 991px) {
+  .plan-provider-selection-wrap .card-body {
+    min-height: auto;
+    
+  }
+}
+
+
+@media only screen and (min-width: 998px) and (max-width:1115px){
+
+  .plan-select-col .card {
+    min-height: 352px;
+}
+}

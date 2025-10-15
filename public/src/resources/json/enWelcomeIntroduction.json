@@ -1,0 +1,422 @@
+{
+	"statusCode": 200,
+        "timestamp": 1564664557,
+        "message": "SUCCESSFULLY DATA FETCHED",
+        "data": {
+		"stateId": "GA",
+		"languageId": "en",
+		"screenName": "WelcomeIntroduction",
+		"pageId": "60",
+		"pageName": "WelcomeIntroduction page",
+		"config": {
+			"id": "42",
+			"align": "center",
+			"backgroundImage": {
+				"url": "",
+				"size": "",
+				"alt": "",
+				"position": ""
+			}
+		},
+		"content": {
+			"header": {
+				"config": {
+					"id": "43",
+					"align": "center",
+					"theme": "theme-background-light"
+				},
+				"content": {
+					"logoDetails": {
+						"items": [
+							{
+								"id": "4",
+								"url": "/src/resources/images/state_logo.png",
+								"altText": "Test",
+								"title": "test",
+								"textAlign": "center",
+								"href": "http://dhhs.ne.gov/Pages/default.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"navigationDetails": {
+						"theme": "theme-background-light",
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "880",
+								"text": "HOME",
+								"href": "/home",
+								"highlight": true,
+								"target": "_self"
+							},
+							{
+								"id": "883",
+								"text": "HELP",
+								"href": "/help",
+								"highlight": false,
+								"target": "_blank",
+								"subMenu": []
+							},
+							{
+								"id": "884",
+								"text": "ABOUT US",
+								"href": "http://dhhs.ne.gov/Pages/About-DHHS.aspx",
+								"highlight": false,
+								"target": "_blank",
+								"subMenu": []
+							},
+							{
+								"id": "885",
+								"text": "MY ACCOUNT",
+								"href": "",
+								"highlight": false,
+								"target": "_self",
+								"subMenu": [
+									{
+										"id": "886",
+										"text": "My Profile",
+										"href": "#",
+										"highlight": false,
+										"target": "_self",
+										"subMenu": []
+									},
+									{
+										"id": "887",
+										"text": "Logout",
+										"href": "/logout",
+										"highlight": false,
+										"target": "_self",
+										"subMenu": []
+									}
+								]
+							}
+						]
+					},
+					"languageDetails": {
+						"textAlign": "right",
+						"defaultLang": {
+							"value": "en",
+							"title": "English"
+						},
+						"options": [
+							{
+								"value": "en",
+								"title": "English"
+							},
+							{
+								"value": "vi",
+								"title": "Tiếng Việt"
+							},
+							{
+								"value": "uk",
+								"title": "АНГЛІЙСЬКА"
+							},
+							{
+								"value": "ru",
+								"title": "русский"
+							},
+							{
+								"value": "es",
+								"title": "ESPAÑOLA"
+							},
+							{
+								"value": "pt",
+								"title": "Português"
+							},
+							{
+								"value": "zh",
+								"title": "英语"
+							}
+						]
+					}
+				}
+			},
+			"footer": {
+				"config": {
+					"id": "52",
+					"align": "center",
+					"theme": "theme-background-dark-grey"
+				},
+				"content": {
+					"mainContent": {
+						"textAlign": "left",
+						"headline": {
+							"text": "State Information"
+						},
+						"text": "The department of Social and Family Services helps children and families succeed as adults and helps the elderly and disabled live with dignity and respect. Our goal is to promote healthier families and safer, more prosperous communities."
+					},
+					"contactDetails": {
+						"textAlign": "right",
+						"items": [
+							{
+								"id": "18",
+								"text": "Call Us",
+								"iconDetails": {
+									"url": "/src/resources/images/phone_icon.png"
+								},
+								"altText": "Call Us",
+								"title": "Call Us",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							},
+							{
+								"id": "20",
+								"text": "Email Us",
+								"iconDetails": {
+									"url": "/src/resources/images/email_icon.png"
+								},
+								"altText": "Email Us",
+								"title": "Email Us",
+								"href": "https://kog.chfs.ky.gov/public/contact/"
+							}
+						]
+					},
+					"policyLinks": {
+						"textAlign": "center",
+						"items": [
+							{
+								"id": "22",
+								"text": "Privacy Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "23",
+								"text": "Accessibility Policy",
+								"href": "http://www.nebraska.gov/policies/",
+								"target": "_blank"
+							},
+							{
+								"id": "24",
+								"text": "Non-discrimination Policy",
+								"href": "http://dhhs.ne.gov/Pages/Non-Discrimination-Notice.aspx",
+								"target": "_blank"
+							}
+						]
+					},
+					"copyright": {
+						"textAlign": "center",
+						"text": "&copy; 2012-2019. All Rights Reserved."
+					}
+				}
+			},
+			"welcomeIntroduction": {
+				"config": {
+					"id": "welcomeAndIntroduction",
+					"align": "center",
+					"theme": "theme-background-light-grey"
+				},
+				"content": {
+					"headline": {
+						"text": "<strong>Let's get Started</strong>"
+					},
+					"banner": {
+						"config": {
+							"id": "welcomeAndIntroductionBanner",
+							"bannerImage": {
+								"url": "/src/resources/images/small_right_banner.png",
+								"alt": "Banner Image",
+								"title": "Banner Image"
+							},
+							"theme": "theme-background-dark-grey",
+							"height": "short",
+							"align": "left"
+						},
+						"content": {
+							"headline": {
+								"text": "<strong>Before You Begin</strong>"
+							},
+							"paragraph": {
+								"text": ""
+							}
+						}
+					},
+					"instructions": [
+						{
+							"id": "1",
+							"headline": {
+								"text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.",
+								"links": {}
+							},
+							"video": {
+
+							},
+							"programs": [],
+							"progress": []
+						},
+						{
+							"id": "2",
+							"headline": {
+								"text": "For full list of documents, click here.",
+								"links": {
+									"id": "1",
+									"text": "click here",
+									"target": "_blank",
+									"href": "https://google.com"
+								},
+								"iconDetails": {
+									"url": "/src/resources/images/document.png",
+									"altText": "List of Documents",
+									"title": ""
+								}
+							},
+							"video": {
+
+							},
+							"programs": [],
+							"progress": []
+						},
+						{
+							"id": "3",
+							"headline": {
+								"text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+								"links": {}
+							},
+							"video": {
+								"title": "",
+								"paragraph": "",
+								"closeLink": {
+									"image_url": "/src/resources/images/modal_close.png",
+									"altText": "Close",
+									"title": ""
+								},
+								"url": "/src/resources/videos/instruction_video.mp4",
+								"autoPlay": false,
+								"muted": true,
+								"thumbnail": {
+									"url": "/src/resources/images/welcome_introduction_video_thumbnail.png",
+									"altText": "Video Thumbnail"
+								},
+								"primaryButton": null,
+								"secondaryButton": null
+							},
+							"programs": [],
+							"progress": []
+						},
+						{
+							"id": "4",
+							"headline": {
+								"text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+								"links": {}
+							},
+							"video": {
+
+							},
+							"programs": [
+								{
+									"id": "1",
+									"programId": "P01",
+									"text": "Health Coverage",
+									"programContent": "Federal and State programs that help pay for health care costs",
+									"tooltipLink": {
+										"text": "Learn More",
+										"href": "http://dhhs.ne.gov/Pages/Medicaid-Eligibility.aspx",
+										"target": "_blank",
+										"title": "Health Coverage"
+									}
+								},
+								{
+									"id": "2",
+									"programId": "P02",
+									"text": "Emergency Cash Assistance",
+									"programContent": "Temporary Assistance for Needy Families",
+									"tooltipLink": {
+										"text": "Learn More",
+										"href": "http://dhhs.ne.gov/Pages/TANF.aspx",
+										"target": "_blank",
+										"title": "Emergency Cash Assistance"
+									}
+								},
+								{
+									"id": "3",
+									"programId": "P03",
+									"text": "Help Paying For Food",
+									"programContent": "Supplemental Nutrition Assistance Program",
+									"tooltipLink": {
+										"text": "Learn More",
+										"href": "http://dhhs.ne.gov/Pages/SNAP.aspx",
+										"target": "_blank",
+										"title": "Help Paying For Food"
+									}
+								}
+							]
+						},
+						{
+							"id": "5",
+							"headline": {
+								"text": "",
+								"links": {}
+							},
+							"video": {
+
+							},
+							"programs": [],
+							"progress": [
+								{
+									"id": "1",
+									"title": "",
+									"description": "It will turn green when you complete that section.",
+									"complete": false
+								}
+							]
+						}
+					],
+					"primaryButton": {
+						"id": "1",
+						"href": "#",
+						"text": "NEXT",
+						"target": "_blank"
+					}
+				}
+			},
+			"banner": {
+				"config": {
+					"id": "155",
+					"align": "right",
+					"theme": "theme-background-dark",
+					"bannerImage": {
+						"alt": "banner image",
+						"title": "banner image",
+						"url": "/src/resources/images/small_banner.jpg"
+					},
+					"height": "short"
+				},
+				"content": {
+					"headline": {
+						"text": "Welcome to <strong>Begin Application</strong>"
+					},
+					"paragraph": {
+						"text": ""
+					},
+					"primaryButton": {
+						"id": "958",
+						"href": "#",
+						"text": "",
+						"target": ""
+					},
+					"hatchText": {
+						"text": ""
+					},
+					"modal": {
+						"id": "958",
+						"title": "",
+						"paragraph": "",
+						"primaryButton": {
+							"id": "958",
+							"href": "#",
+							"text": "",
+							"target": ""
+						},
+						"closeLink": {
+							"image_url": "",
+							"url": "",
+							"altText": "",
+							"title": ""
+						}
+					}
+				},
+				"className": ""
+			}
+		}
+	}
+}

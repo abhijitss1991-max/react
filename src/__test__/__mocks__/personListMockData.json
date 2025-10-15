@@ -1,0 +1,22 @@
+{
+    "data":{
+    "statusCode": 200,
+    "success": true,
+    "timestamp": 1637047348972,
+    "message": "PERSON LIST RETRIEVED SUCCESSFULLY",
+    "data": {
+        "consumerAccountId": 3074,
+        "userId": "svs_1234",
+        "authToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJzdnNfMTIzNCIsImNvbnN1bWVyQWNjb3VudElkIjozMDc0LCJpYXQiOjE2MzcwNDczNDgsImV4cCI6MTYzNzA0ODU0OH0.gJ_G39vQT_nTq99zIYCwcxXP2VmJx58xcnxj66aLUDg",
+        "personsList": [
+            "sdsd d sd I",
+            "s d"
+        ],
+        "trackingId": 2198
+    },
+    "submittedData": true,
+    "healthcareInd": true,
+    "snapInd": false,
+    "tanfInd": false
+}
+}

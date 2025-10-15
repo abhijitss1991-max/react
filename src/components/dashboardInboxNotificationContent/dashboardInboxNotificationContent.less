@@ -1,0 +1,224 @@
+@import '../../resources/constants.less';
+
+.dashboard-inbox-notifications-content-container {
+	padding: 30px 0px;
+	.MuiInputBase-input{
+		font-family: "Open Sans", sans-serif !important;
+	}
+	.notificationIntro-content {
+		padding: 20px 0;
+		margin: 5px;
+		.MuiTableContainer-root{
+			overflow: hidden;
+		}
+		.arrow {
+			&::before {
+			  position: relative;
+			  /* top: 3pt; Uncomment this to lower the icons as requested in comments*/
+			  content: '';
+			  /* By using an em scale, the arrows will size with the font */
+			  display: inline-block;
+			  width: 0.8em;
+			  height: 0.8em;
+			  border-right: 0.12em solid rgba(0, 0, 0, 0.87);
+			  border-top: 0.12em solid rgba(0, 0, 0, 0.87);
+			  top: 3px;
+			}
+	  
+			&.left {
+			  transform: rotate(-135deg) translate(-50%);
+			}
+	  
+			&.right {
+			  transform: rotate(45deg);
+			}
+		  }
+		.notificationIntro-header {
+			padding: 5px;
+			.notificationIntro-header-text {
+				color: @black;
+				font-family: @font-family;
+				font-size: 21px;
+				font-weight: 600;
+				line-height: 28px;
+				margin-bottom: 0;
+			}
+		}
+		.notificationIntro-paragraph {
+			padding: 5px;
+			.notificationIntro-paragraph-text {
+				color: @black;
+				font-family: @font-family;
+				font-size: 18px;
+				line-height: 28px;
+				min-height: auto;
+				font-weight: 500;
+				text-align: left;
+			}
+			.application-header-text {
+				font-size: 18px;
+			}
+			.application-header-title {
+				font-size: 18px;
+			}
+		}
+		.notificationIntro-button {
+			padding: 5px;
+			text-align: right;
+			.inbox-document-button {
+				padding: 8px 16px;
+				font-size: 16px;
+				font-weight: 600;
+				background-color:#0462fd;
+				border-color:#0462fd;
+				&.btn-grey{
+					color: #000;
+					background-color: #a9a9a9;
+					border-color: #a9a9a9;
+					margin-left: 2rem !important;
+					width: auto;
+					margin-top: 0px;
+				}
+			}
+			@media (max-width: 767.9px) {
+				.inbox-document-button {
+					padding: 8px 10px;
+				}
+				button.inbox-document-button.btn.btn-grey {
+					width: 100% !important;
+					margin-left: 0px !important;
+					margin-top: 15px !important;
+				}
+			}
+		}
+		.attachmentIcon{
+			img{
+				height: 20px !important;
+				height: auto;
+			}
+		}
+		.added-margin{
+			margin-left: 15px;
+			margin-right: 15px;
+		}
+		.custom-pagination{
+			text-align: center;
+    		margin: 20px 0;
+			span{
+				margin:10px;
+				cursor:pointer;
+				font-weight: 600;
+				&.active{
+					font-weight: 600;
+					border-bottom: 1px solid #ffbf00;
+				}
+				&.disabled{
+					opacity: 0.5;
+    				cursor: not-allowed;
+				}
+			}
+		}
+		.padding-right-1_5{
+			padding-right:1.5rem;
+		}
+		.padding-left-1_5{
+			padding-left:1.5rem;
+			padding-right: 5px;
+		}
+		.padding-right-3{
+			padding-right:3rem;
+		}
+		.new-msg{
+			background-color: #e7e2e2;
+    		color: #000!important;
+			border-radius: 3.2px;
+			padding-right: 15px;
+			padding-left: 15px;
+		}
+		.padding-top-4{
+			padding-top: 4rem
+		}
+		@media (max-width: 575.98px) {
+			.padding-right-1_5{
+				padding-right:5px;
+			}
+			.padding-left-1_5{
+				padding-left:5px;
+			}
+			.padding-right-3{
+				padding-right:5px;
+			}
+		}
+		table{
+			tr{
+				th, td{
+					width:10%;
+					&:nth-child(1){
+                      width:25%
+					}
+					&:nth-child(2){
+						width:43%
+					}
+					&:last-child{
+						width: 22%
+					}
+				}
+				th{
+					font-size: 18px !important;
+					text-transform: none !important;
+                    font-weight: 600 !important;
+                    padding: 1rem;
+				}
+				td{
+					font-size: 18px !important;
+                    font-weight: 500 !important;
+					padding: 0.5rem 1rem;
+					border: 1px solid rgba(224, 224, 224, 1);
+					cursor: pointer;
+				}
+			}
+		}
+		.strongText{
+			font-weight: 600;
+		}
+	}
+}
+
+span.attachmentIcon.notification-text1 {
+	text-decoration: none !important;
+}
+
+.sub-menu-container .sub-menu .sub-menu-item{
+	border-left: 0;
+	
+}
+.sub-menu-container .sub-menu .sub-menu-item:last-child{
+	border-right: 0
+}
+
+
+
+@media only screen and (min-width: 768px) and (max-width: 1023.7px) {
+	span.attachmentIcon.notification-text1 {
+		text-decoration: none !important;
+	}
+	.calendar-i button.MuiButtonBase-root.MuiIconButton-root {
+		position: absolute;
+		left: 85px;
+	}
+}
+
+
+@media only screen and (max-width: 768px){
+
+.menu-container .menu .menu-item a{
+	padding: 0px;
+}
+.dashboard-inbox-notifications-content-container .notificationIntro-content .notificationIntro-button {
+    padding:0px;
+   
+}
+.application-header-text, .application-header-title {
+    font-size: 16px;
+}
+}

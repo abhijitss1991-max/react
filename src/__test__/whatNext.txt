@@ -1,0 +1,215 @@
+import React from 'react';
+import '../matchMedia.mock';
+import { render } from '@testing-library/react';
+import {whatNextService}  from '../actions/whatNext/whatNextService';
+import CONFIG from '../config/index';
+import { BrowserRouter as Router } from 'react-router-dom';
+import Adapter from 'enzyme-adapter-react-16';
+import { shallow } from 'enzyme';
+import Enzyme from 'enzyme';
+import * as actions from '../actions/whatNext/whatNextActions';
+import WhatNextPage from '../components/whatNextComponent/whatNextComponent';
+import * as types from '../actions/actionTypes';
+import whatNextReducer from '../reducers/whatNext/whatNextReducer';
+import { initialState } from '../reducers/initialState';
+import configureMockStore from 'redux-mock-store';
+import configureStore from '../store/configureStore';
+import thunk from 'redux-thunk';
+import fetchMock from 'fetch-mock';
+import expect from 'expect';
+import { Provider } from 'react-redux';
+
+
+const languageId = CONFIG.defaultLang;
+const stateId = CONFIG.defaultState;
+let WhatNextPageData = {};
+
+const store = configureStore();
+const middlewares = [thunk];
+const mockStore = configureMockStore(middlewares);
+
+describe('WhatNext component tseting',() => {
+	test('WhatNextPage should not be null', async () => {
+		WhatNextPageData = await whatNextService(languageId,stateId);
+		expect(WhatNextPageData.statusCode).toBe(200);
+		WhatNextPageData = WhatNextPageData.data;
+	},60000);
+});
+
+// describe('WhatNextPage component rendering test', () => {
+// 	test('WhatNextPage Component should render correctly', () => {
+// 		render(
+// 			<Provider store={store}>
+// 					<Router>
+// 							<WhatNextPage
+// 								{...WhatNextPageData.content.whatNext}
+// 								onClickNextButton={() => {}}
+// 								onClickBackToHomeButton={() => {}}
+// 								currentPageIndex={1}
+// 								meMyHouseholdFormData={{ lastSaved: '' }}
+// 								showSurveyModal={false}
+// 								onHandleClose={() => {}}
+// 								onSurveyModalButtonClick={() => {}}
+// 								isTakeSuvey={false}
+// 								handleChange={() => {}}
+// 							/>
+// 						</Router>
+// 			</Provider>
+// 		);
+// 	}, 60000);
+// });
+//Actions test for  whatNext
+describe('Actions test for whatNext',() => {
+	// Actions for fetch Config JSon
+	it('should create an action to fetch config data begin', () => {
+		const expectedAction = {
+			type: types.FETCH_WHAT_NEXT_DATA_BEGIN
+		};
+		expect(actions.fetchWhatNextDataBegin()).toEqual(expectedAction);
+	},60000);
+	it('should create an action to fetch config data success', () => {
+		const expectedAction = {
+			type: types.FETCH_WHAT_NEXT_DATA_SUCCESS,
+			payload: {
+				data: 'test'
+			}
+		};
+		expect(actions.fetchWhatNextDataSuccess('test')).toMatchObject(expectedAction);
+	},60000);
+	it('should create an action to fetch config data error', () => {
+		const err = 'Error occured';
+		const expectedAction = {
+			type: types.FETCH_WHAT_NEXT_DATA_FAILURE,
+			payload: {
+				error: err
+			}
+		};
+		expect(actions.fetchWhatNextDataFailure(err)).toMatchObject(expectedAction);
+    },60000);
+});
+
+//Service call checking for whatNext
+describe('async actions test', () => {
+	afterEach(() => {
+		fetchMock.restore();
+    });
+
+    test('creates FETCH_WHAT_NEXT_DATA_SUCCESS when fetching data has been done', () => {
+		const endpoint = `${CONFIG.api.baseUrl}nodebackend/fetchConfigJson?`;
+	    let queryparams = `languageId=${languageId}`;
+	    queryparams += `&stateId=${stateId}`;
+	    queryparams += '&screenName=WhatsNext';
+
+		fetchMock.getOnce(endpoint+queryparams, {
+			resData: {
+				statusCode: 200,
+				success: true,
+				data: 'do something'
+			},
+			headers: { 'content-type': 'application/json' }
+		});
+
+		const expectedActions = [
+			{ type: types.FETCH_WHAT_NEXT_DATA_BEGIN },
+			{
+				type: types.FETCH_WHAT_NEXT_DATA_SUCCESS, payload: {
+					data: {
+						userId: 'rahul2911',
+						consumerAccountId: 7
+					}
+				}
+			}
+		];
+		const store = mockStore({});
+
+		return store.dispatch(actions.fetchWhatNextData(languageId, stateId)).then(() => {
+			// return of async actions
+			expect(store.getActions()[0].type).toEqual(expectedActions[0].type);
+		});
+	},60000);
+
+	test('creates FETCH_WHAT_NEXT_DATA_FAILURE when fetching data has been done', (done) => {
+		const endpoint = `${CONFIG.api.baseUrl}nodebackend/fetchConfigJson?`;
+	    let queryparams = `languageId=${languageId}`;
+	    queryparams += `&stateId=${stateId}`;
+	    queryparams += '&screenName=WhatsNext';
+
+		fetchMock.getOnce(endpoint+queryparams, {
+			resData: {
+				statusCode: 200,
+				success: true,
+				data: 'do something'
+			},
+			headers: { 'content-type': 'application/json' }
+		});
+
+		const expectedActions = [
+			{ type: types.FETCH_WHAT_NEXT_DATA_BEGIN },
+			{
+				type: types.FETCH_WHAT_NEXT_DATA_FAILURE, payload: {
+					data: {}
+				}
+			}
+		];
+		const store = mockStore({});
+
+		setTimeout(function() {
+			done();
+		},20000);
+
+		return store.dispatch(actions.fetchWhatNextData('','')).catch((error) => {
+			expect.assertions(1);
+			Promise.reject(error);
+			expect(error).rejects.toMatch('error');
+		});
+	},60000);
+});    
+
+//Reducers Checking for voterRegistration
+describe('Reducers checking for voterRegistration',() => {
+	it('should return the initial state', () => {
+		expect(whatNextReducer(undefined, {})).toEqual(initialState.whatNextReducer);
+	},60000);
+	it('should handle FETCH_WHAT_NEXT_DATA_BEGIN', () => {
+		expect(
+			whatNextReducer({}, {
+				type: types.FETCH_WHAT_NEXT_DATA_BEGIN
+			})
+		).toMatchObject(
+			{
+				loading: true,
+				error: null
+			}
+		);
+	},60000);
+	it('should handle FETCH_WHAT_NEXT_DATA_SUCCESS', () => {
+		expect(
+			whatNextReducer({}, {
+				type: types.FETCH_WHAT_NEXT_DATA_SUCCESS,
+				payload: 'my test'
+			})
+		).toMatchObject(
+			{
+				loading: false,
+				whatNextData: 'my test'
+			}
+		);
+	},60000);
+	it('should handle FETCH_WHAT_NEXT_DATA_FAILURE', () => {
+		expect(
+			whatNextReducer({}, {
+				type: types.FETCH_WHAT_NEXT_DATA_FAILURE,
+				payload: {
+					error: 'my test error'
+				}
+			})
+		).toMatchObject(
+			{
+				loading: false,
+				whatNextData: {},
+				error: 'my test error'
+			}
+		);
+    },60000); 
+});    
+
